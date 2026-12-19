@@ -1,0 +1,599 @@
+{
+  "lessons": [
+    {
+      "id": "ir-tfng",
+      "course": "ielts",
+      "section": "reading",
+      "skill": "ielts-tfng",
+      "skillName": "True / False / Not Given",
+      "skillAdvice": "Javobni bitta gapdan toping: matn tasdiqlasa TRUE, inkor qilsa FALSE, gapirmasa NOT GIVEN.",
+      "stage": 1,
+      "order": 301,
+      "minutes": 16,
+      "title": "True / False / Not Given: matn aytganini tekshirish",
+      "subtitle": "Uch javobning chegarasi, NOT GIVEN ning haqiqiy ma'nosi va bir gap bilan ishlash usuli",
+      "video": {
+        "title": "IELTS Reading: True False Not Given",
+        "query": "IELTS reading true false not given strategy"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "TFNG savolini yechish tartibi",
+        "steps": [
+          {"label": "1-qadam", "text": "Savol gapini o'qing va undagi ikki-uchta tayanch so'zni belgilang: kim, qachon, qancha."},
+          {"label": "2-qadam", "text": "Matndan shu so'zlarning sinonimini qidirib, bitta aniq gapni toping va uni oxirigacha o'qing."},
+          {"label": "3-qadam", "text": "Gap savolni tasdiqlasa TRUE qo'ying; qarama-qarshi ma'lumot bersa FALSE."},
+          {"label": "4-qadam", "text": "Gap savol haqida hech narsa demasa, dalil o'ylab topmasdan NOT GIVEN qo'ying."}
+        ]
+      },
+      "passage": "Over the past twenty years, beekeeping in cities has changed from a hobby for a few enthusiasts into a small industry. In London alone, the number of registered hives rose from roughly 1,500 in 2008 to more than 5,000 by 2019. Supporters argue that urban hives help pollinators and give residents a closer view of nature. Recent research, however, suggests that the benefits are less obvious than they appear. A three-year survey of rooftop hives in Paris found that colonies in the city centre produced less honey per hive than colonies on the outskirts, and that many swarms died in their first winter. The authors do not recommend banning urban hives; they ask instead for limits on hive density.",
+      "explain": [
+        {"type": "p", "text": "True / False / Not Given (qisqasi TFNG) — IELTS Reading ning eng ko'p qo'rqiladigan turi, lekin mantiqi juda sodda. Sizga ingliz tilidagi bitta gap beriladi va faqat bitta savolga javob kutiladi: matn shu gapni tasdiqlaydimi? Javob sizning fikringizga emas, faqat matndagi ma'lumotga tayanadi. Matnda yozilmagan narsani siz bilgan bo'lsangiz ham, u javobga ta'sir qilmaydi."},
+        {"type": "h", "text": "Uch javob — uch xil holat"},
+        {"type": "list", "items": ["TRUE — matnda aynan shu ma'lumot bor va u savol bilan mos keladi.", "FALSE — matnda savolga qarama-qarshi dalil bor, ya'ni matn gapni inkor qiladi.", "NOT GIVEN — matn bu haqda umuman gapirmaydi: na tasdiq bor, na inkor."]},
+        {"type": "p", "text": "Eng katta xato — FALSE va NOT GIVEN ni aralashtirish. FALSE bo'lishi uchun matnda qarama-qarshi dalil turishi shart. Matnda 'The museum closes at 6 pm' yozilgan bo'lsa, 'The museum closes at 9 pm' gapi FALSE bo'ladi, chunki ikki vaqt bir vaqtda to'g'ri bo'la olmaydi. Ammo 'The museum is free on Sundays' gapiga matnda javob yo'q, shuning uchun u NOT GIVEN."},
+        {"type": "example", "title": "FALSE va NOT GIVEN farqi", "lines": ["Matn: The course begins in September and lasts twelve weeks.", "Gap: The course lasts twelve weeks. → TRUE (aynan mos).", "Gap: The course lasts six months. → FALSE (matn inkor qiladi).", "Gap: The course costs 400 dollars. → NOT GIVEN (narx aytilmagan)."]},
+        {"type": "p", "text": "Amaliy tartib: savoldagi tayanch so'zlarni belgilang, keyin paragrafda ularning sinonimini qidiring — IELTS da so'zlar deyarli aynan takrorlanmaydi. Dalil topilgach butun gapni o'qing, chunki javob ko'pincha gapning ikkinchi yarmida yashiringan bo'ladi. Bitta savolga 60-75 soniyadan ko'p bermang."},
+        {"type": "list", "items": ["Gapda all, always, only, never kabi qat'iy so'zlar bo'lsa, FALSE ehtimoli yuqori.", "Taqqoslash (more than, less than) bo'lsa, matnda ikkala tomon ham bo'lishi kerak.", "Raqamlar aniq mos tushishi shart: 'roughly 1,500' va 'exactly 1,500' bir xil emas.", "Sabab va natijani almashtirmang: matn A sabab, B natija desa, savol teskari bo'lsa FALSE."]},
+        {"type": "wrong", "text": "Xato: 'bu so'z matnda bor, demak TRUE'. So'zning o'zi hech narsani isbotlamaydi — gapning ma'nosi mos kelishi kerak. Yana bir xato: javobni umumiy bilim asosida tanlash; matn tajribangizga zid bo'lsa ham, faqat matnga ishoning."},
+        {"type": "tip", "text": "Agar javobni tanlash uchun 'ehtimol shundaydir' deb dalil o'ylab topayotgan bo'lsangiz, bu deyarli har doim NOT GIVEN: matnda aniq dalil yo'q, demak javob ham yo'q."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "ielts-tfng", "prompt": "The number of registered hives in London more than tripled between 2008 and 2019.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": 0, "explain": "To'g'ri: matnda 1,500 dan 5,000 dan ko'pga ko'tarilgani aytilgan. Uch barobar 4,500 bo'ladi, 5,000 undan katta, shuning uchun 'more than tripled' mos keladi. FALSE qo'yish uchun matnda raqamlar kamaygani yoki uch barobardan kam o'sgani yozilishi kerak edi."},
+        {"id": "q2", "type": "mcq", "skill": "ielts-tfng", "prompt": "Urban hives in the centre of Paris produced more honey per hive than hives on the outskirts.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": 1, "explain": "To'g'ri javob FALSE: matn 'colonies in the city centre produced less honey per hive than colonies on the outskirts' deydi, ya'ni markaz kamroq asal bergan. Savol esa teskarisini da'vo qilmoqda, demak qarama-qarshilik bor. Bu yerda NOT GIVEN emas, chunki matn aynan shu taqqoslashni beradi."},
+        {"id": "q3", "type": "mcq", "skill": "ielts-tfng", "prompt": "The Paris survey lasted longer than the count of London hives.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": 2, "explain": "NOT GIVEN: tadqiqot uch yil davom etgani aytilgan, lekin London hisobi qancha vaqt olgani umuman yozilmagan. Taqqoslash uchun ikkala tomon kerak, ikkinchisi yo'q. Shuning uchun bu gap noto'g'ri ham, to'g'ri ham deb bo'lmaydi."},
+        {"id": "q4", "type": "mcq", "skill": "ielts-tfng", "prompt": "The researchers recommend that city authorities ban urban beekeeping.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": 1, "explain": "FALSE: matn aniq aytadi — 'The authors do not recommend banning urban hives'. Ular taqiqlashni emas, uyalar zichligini cheklashni so'raydi. 'Ban' so'zi matnda borligi sizni chalg'itmasin: u inkor gap ichida kelgan, shuning uchun ma'no teskari."},
+        {"id": "q5", "type": "mcq", "skill": "ielts-tfng", "prompt": "Which sentence best describes the position of the researchers?", "options": ["They accept urban hives but want their density limited.", "They want all urban hives removed from cities.", "They believe city honey tastes better than country honey.", "They think the London figures were exaggerated."], "answer": 0, "explain": "Matnning oxirgi gapi aynan shuni aytadi: taqiqlash tavsiya etilmaydi, lekin zichlik cheklansin. Ikkinchi variant 'ban' so'ziga tayangan tuzoq. Uchinchi variant matnda yo'q. To'rtinchi variant ham asossiz, chunki London raqamlari shubha ostiga olinmagan."}
+      ]
+    },
+    {
+      "id": "ir-headings",
+      "course": "ielts",
+      "section": "reading",
+      "skill": "ielts-headings",
+      "skillName": "Matching headings",
+      "skillAdvice": "Avval paragrafning birinchi va oxirgi gapini o'qing, keyin sarlavhani ma'no bo'yicha tanlang.",
+      "stage": 1,
+      "order": 302,
+      "minutes": 15,
+      "title": "Matching headings: paragrafning asosiy fikrini topish",
+      "subtitle": "Topic sentence, paraphrase qilingan sarlavhalar va o'xshash variantlar tuzog'i",
+      "video": {
+        "title": "IELTS Reading: Matching Headings",
+        "query": "IELTS reading matching headings strategy"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Sarlavha tanlash tartibi",
+        "steps": [
+          {"label": "1-qadam", "text": "Sarlavhalar ro'yxatini bir marta o'qib chiqing va umumiy mavzuni sezing."},
+          {"label": "2-qadam", "text": "Har bir paragrafda birinchi gapni, keyin oxirgi gapni o'qing va mavzuni bir so'z bilan yozib qo'ying."},
+          {"label": "3-qadam", "text": "O'sha mavzuga ma'no jihatdan mos sarlavhani tanlang, so'z bir xilligiga ishonmang."},
+          {"label": "4-qadam", "text": "Ikki paragrafga bitta sarlavha mos tushsa, qaysi birida bu fikr markaziy ekanini qayta tekshiring."}
+        ]
+      },
+      "passage": "A. City trees are usually planted for shade and beauty, but a newer argument concerns sound: a wide belt of trees between a road and houses can lower traffic noise by several decibels.\n\nB. The size of the effect depends on the belt itself. A single row of young trees changes little; dense belts over thirty metres wide, mixing trees of different heights, work best.\n\nC. Several councils now require tree belts beside new roads, though the cost of planting and of long-term maintenance makes planners cautious.\n\nD. Residents rarely mention decibels. They describe quieter evenings and, more often, the return of birdsong that vanished when the road was widened.",
+      "explain": [
+        {"type": "p", "text": "Matching headings — har bir paragraf uchun ro'yxatdan eng mos sarlavhani tanlash. Bu yerda sizdan detal emas, asosiy fikr so'raladi. Paragrafdagi bitta qiziqarli fakt sarlavha bo'la olmaydi: sarlavha butun paragrafni qamrab olishi kerak, aks holda u juda tor bo'lib qoladi."},
+        {"type": "h", "text": "Asosiy fikr qayerda yashaydi?"},
+        {"type": "p", "text": "Ko'p paragrafda asosiy fikr birinchi gapda turadi — uni topic sentence deyishadi. Shuning uchun avval birinchi gapni, keyin oxirgi gapni o'qing: oxirgi gap ko'pincha xulosa yoki natijani beradi. O'rtadagi gaplar odatda misol, raqam va tafsilot bilan shu fikrni isbotlaydi, shuning uchun ularni birinchi o'qishda chetlab o'tsangiz ham bo'ladi."},
+        {"type": "list", "items": ["Birinchi gap umumiy fikr bersa, sarlavhani shu gapdan qidiring.", "Oxirgi gap 'shuning uchun', 'natijada' kabi so'z bilan boshlansa, paragraf xulosa bilan tugagan.", "Paragraf savol bilan boshlansa, javob keyingi gaplarda bo'ladi.", "Ikki marta o'qishga to'g'ri kelsa, mavzu noaniq: kalit so'zlarni belgilang."]},
+        {"type": "p", "text": "Sarlavhalar matndagi so'zlarni deyarli takrorlamaydi. Matnda 'the cost of maintenance' bo'lsa, sarlavhada 'expense of upkeep' bo'lishi mumkin. Shuning uchun sarlavhani so'z bo'yicha emas, ma'no bo'yicha taqqoslang: paragraf nima haqida gapiryapti, sarlavha ham shuni aytishi kerak."},
+        {"type": "example", "title": "Paraphrase misoli", "lines": ["Matn: Dense belts over thirty metres wide work best.", "Mos sarlavha: How width and density decide the benefit.", "Tuzoq: Thirty metres is the ideal width — bu faqat raqamni takrorlaydi, asosiy fikrni bermaydi."]},
+        {"type": "p", "text": "Har bir sarlavha faqat bir marta ishlatiladi. Agar bitta sarlavha ikki paragrafga mos kelayotgandek tuyulsa, demak siz detallarga qarab qoldingiz: qaysi paragrafda bu fikr markaziy ekanini tekshiring. Ishlatilgan sarlavhani ro'yxatdan o'chirib boring, variantlar kamayadi va tanlash tezlashadi."},
+        {"type": "wrong", "text": "Xato: sarlavhada matn so'zi aynan takrorlangan variantni tanlash. IELTS aynan shu tuzoqni qo'yadi — so'z bir xil, ma'no boshqa. Yana bir xato: paragrafni so'zma-so'z o'qib chiqish; birinchi va oxirgi gap yetarli, vaqt esa cheklangan."},
+        {"type": "tip", "text": "Sarlavhani tanlagach o'zingizga savol bering: 'Bu paragrafda shu fikrdan boshqa nima haqida gapirilgan?' Agar javob paragrafning yarmini tashkil qilsa, tanlangan sarlavha juda tor."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "ielts-headings", "prompt": "Which heading best fits paragraph A?", "options": ["Trees as a barrier against road noise", "The cost of maintaining street trees", "Why residents prefer wider roads", "A study that found no effect"], "answer": 0, "explain": "A paragrafi daraxtlarning asosiy maqsadi soyadan ko'ra ovozni kamaytirish ekanini aytadi, shuning uchun 'barrier against road noise' mos. Xarajat C paragrafida, kengroq yo'l haqida matn umuman gapirmaydi, 'no effect' esa B dagi qisman ta'sirga zid."},
+        {"id": "q2", "type": "mcq", "skill": "ielts-headings", "prompt": "Which heading best fits paragraph B?", "options": ["Width and density matter more than the number of trees", "Young trees grow faster than old ones", "Why councils refuse to plant trees", "The history of urban planting"], "answer": 0, "explain": "B paragrafi ta'sir kattaligi belbog'ning o'ziga bog'liqligini aytadi: bir qator yosh daraxt kam, qalin va keng belbog' ko'p foyda beradi. O'sish tezligi, rad etish yoki tarix haqida bu paragrafda bir og'iz ham so'z yo'q."},
+        {"id": "q3", "type": "mcq", "skill": "ielts-headings", "prompt": "Which heading best fits paragraph C?", "options": ["Rules, costs and planners' caution", "Residents' complaints about birds", "How to measure decibels correctly", "A design that failed in practice"], "answer": 0, "explain": "C paragrafida kengashlar talabi (rules), ekish va parvarish xarajati (costs) va rejachilarning ehtiyotkorligi (caution) bor. Qushlar D paragrafida, desibel o'lchash usuli hech qayerda, muvaffaqiyatsiz loyiha haqida ham ma'lumot yo'q."},
+        {"id": "q4", "type": "mcq", "skill": "ielts-headings", "prompt": "Which heading best fits paragraph D?", "options": ["What people notice is not the measurement", "Traffic levels after the road was widened", "The birdsong that disappeared", "Why residents oppose tree belts"], "answer": 0, "explain": "D paragrafining birinchi gapi kalit: aholi desibellarni deyarli tilga olmaydi, ular tinchroq kechalar va qushlarni aytadi. 'The birdsong that disappeared' — bu faqat detal, butun paragrafning fikri emas. Aholi belbog'larga qarshi ekani esa matnda yo'q."},
+        {"id": "q5", "type": "mcq", "skill": "ielts-headings", "prompt": "Which heading repeats words from paragraph B but should NOT be chosen for it?", "options": ["A single row of young trees changes very little", "How width and density decide the benefit", "Why tree belts are expensive to maintain", "What residents hear in the evening"], "answer": 0, "explain": "Birinchi variant matn so'zlarini deyarli aynan takrorlaydi, lekin u bitta detalni oladi, paragrafning umumiy fikrini emas. Ikkinchi variant to'g'ri sarlavha. Uchinchisi C ga, to'rtinchisi D ga tegishli, shuning uchun ular B uchun mos emas."}
+      ]
+    },
+    {
+      "id": "ir-mcq",
+      "course": "ielts",
+      "section": "reading",
+      "skill": "ielts-reading",
+      "skillName": "Reading multiple choice",
+      "skillAdvice": "Savolni o'qib, matndan dalilni toping; variantni tanlashdan oldin dalilni barmoq bilan belgilang.",
+      "stage": 1,
+      "order": 303,
+      "minutes": 16,
+      "title": "Reading multiple choice: dalilni topish va tuzoqlarni ajratish",
+      "subtitle": "Aynan so'z tuzog'i, 'all of the above' variantlari va noto'g'ri javoblarning uch turi",
+      "video": {
+        "title": "IELTS Reading: Multiple Choice Questions",
+        "query": "IELTS reading multiple choice strategy tips"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Multiple choice yechish tartibi",
+        "steps": [
+          {"label": "1-qadam", "text": "Savol o'zagini o'qing va matnda qaysi paragrafga tegishli ekanini taxmin qiling."},
+          {"label": "2-qadam", "text": "Matndan dalilni toping va uni bir marta to'liq o'qing, variantlarga hali qaramang."},
+          {"label": "3-qadam", "text": "Har bir variantni dalil bilan solishtiring: matnda yo'q so'z qo'shilgan variantni o'chiring."},
+          {"label": "4-qadam", "text": "Ikkita variant qolsa, qaysi biri dalilni to'liq qoplayotganini tanlang."}
+        ]
+      },
+      "passage": "Sleep researchers have long known that a full night's rest helps the brain store new information. A study published in 2021 asked 120 volunteers to learn forty word pairs in the morning. Half were then allowed a ninety-minute nap; the others stayed awake and watched a film. In the evening both groups were tested. The napping group recalled about 15 per cent more pairs, but the advantage appeared only for pairs the volunteers had found difficult; easy pairs were remembered equally well by both groups. The researchers note that the nap did not create new memories. It protected the fragile ones formed that morning, before later learning could overwrite them.",
+      "explain": [
+        {"type": "p", "text": "Multiple choice o'zbek maktabidagi testdan farq qiladi: variantlarning uchtasi ham matnga o'xshab turadi, faqat bittasi dalilga to'liq mos keladi. Shuning uchun savolni o'qib, avval matndan dalilni topasiz, keyin variantlarga qaraysiz. Teskari tartib — avval variantlarni o'qish — sizni tuzoqqa olib boradi, chunki miya tanish so'zni ko'rganda darhol 'shu' deb tanlaydi."},
+        {"type": "h", "text": "Noto'g'ri variantlarning uch turi"},
+        {"type": "list", "items": ["Aynan so'z tuzog'i: matndagi so'z bor, lekin gapning ma'nosi boshqa.", "Ortiqcha da'vo: matnda 'some' bor, variantda 'all' yozilgan.", "Matnda yo'q sabab: ma'lumot to'g'ri, lekin sabab o'ylab topilgan (masalan, film ta'siri)."]},
+        {"type": "p", "text": "Savol odatda ikki xil bo'ladi. Birinchisi 'according to the passage' — matnda aynan nima deyilgani. Ikkinchisi 'the writer mentions X in order to' — muallifning maqsadi. Ikkinchi turda javob matnda so'zma-so'z yozilmaydi, uni mantiqan chiqarasiz: nega bu detal keltirilgan?"},
+        {"type": "example", "title": "Dalil va variantni solishtirish", "lines": ["Matn: easy pairs were remembered equally well by both groups.", "Tuzoq variant: The nap improved memory for all pairs. → 'all' qo'shilgan, noto'g'ri.", "To'g'ri variant: The benefit was limited to the harder pairs."]},
+        {"type": "list", "items": ["Asosiy fikr savoli: qaysi variant butun matnni qamrab oladi.", "Detal savoli: matndagi aniq raqam, ism yoki sana qaysi variantda to'g'ri berilgan.", "Muallif maqsadi savoli: bu detal nima uchun keltirilgan."]},
+        {"type": "p", "text": "Variantlarda 'All of the above' yoki 'None of the above' chiqsa, ehtiyot bo'ling: u odatda chalg'ituvchi. Har bir bandni alohida tekshiring — bittasi matnga zid bo'lsa, 'all' varianti avtomatik o'ladi. 'Both A and B' tipidagi variantlar ham shunday: ikkala qism ham matnda tasdiqlanishi shart."},
+        {"type": "wrong", "text": "Xato: savol so'zlariga o'xshash variantni 'to'g'ri' deb belgilash. IELTS variantlari ataylab matn so'zlarini takrorlaydi. Yana bir xato: javobni umumiy bilim bo'yicha tanlash — tadqiqot natijasi siz kutgandan boshqacha bo'lsa ham, matn nima deyishini yozing."},
+        {"type": "tip", "text": "Javobni tanlagach, dalil gapni yoniga yozib qo'ying (masalan, 'paragraf 2, oxirgi gap'). Tekshirish paytida bu qayd sizni qayta o'qishdan qutqaradi va xatoni darhol ko'rsatadi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "ielts-reading", "prompt": "What is the main purpose of the passage?", "options": ["To describe a study showing that a short nap protects difficult new memories", "To argue that students should sleep less before exams", "To compare two films used in an experiment", "To explain why word pairs are hard to learn"], "answer": 0, "explain": "Matn tadqiqotni tasvirlaydi: 120 kishi, 90 daqiqalik uyqu va qiyin juftliklar uchun afzallik. Kam uxlashni targ'ib qilish yo'q, filmlar faqat nazorat guruhi mashg'uloti sifatida tilga olingan, so'z juftliklarining qiyinligi esa sababi tushuntirilmagan."},
+        {"id": "q2", "type": "mcq", "skill": "ielts-reading", "prompt": "The napping group remembered more pairs only when the pairs were", "options": ["difficult for the volunteers", "written in a foreign language", "learned in the evening", "short and familiar"], "answer": 0, "explain": "Matn 'the advantage appeared only for pairs the volunteers had found difficult' deydi, oson juftliklar ikkala guruhda bir xil eslab qolingan. Chet tili, kechqurun o'rganish yoki qisqa juftliklar haqida matnda hech narsa aytilmagan, shuning uchun ular o'ylab topilgan variantlar."},
+        {"id": "q3", "type": "mcq", "skill": "ielts-reading", "prompt": "According to the researchers, the nap", "options": ["created completely new memories", "protected memories formed earlier that morning", "replaced the need for a full night's sleep", "improved the volunteers' general intelligence"], "answer": 1, "explain": "Oxirgi ikki gap aynan shuni aytadi: uyqu yangi xotira yaratmadi, ertalab shakllangan zaif xotiralarni keyingi o'rganishdan himoya qildi. 'Created new memories' matnga zid, tun uyqusi va umumiy intellekt esa umuman muhokama qilinmagan."},
+        {"id": "q4", "type": "mcq", "skill": "ielts-reading", "prompt": "Which statement is supported by the passage?", "options": ["Both groups were tested on the same day.", "The awake group learned a second list of words.", "The study followed volunteers for several months.", "Volunteers were tested before they had a nap."], "answer": 0, "explain": "Tadqiqot bir kunda o'tgan: ertalab o'rganish, kunduzi uyqu yoki film, kechqurun test. Ikkinchi ro'yxat o'rganilmagan, tadqiqot bir necha oy davom etmagan, test esa uyqudan keyin bo'lgan — shuning uchun qolgan uchtasi matnga zid."},
+        {"id": "q5", "type": "mcq", "skill": "ielts-reading", "prompt": "The writer mentions that the awake group watched a film in order to", "options": ["show that the control group spent the same period awake rather than asleep", "prove that films improve memory", "compare two methods of learning new words", "All of the above"], "answer": 0, "explain": "Film — nazorat guruhi uyqusiz o'tkazgan vaqtni ko'rsatish uchun keltirilgan detal, filmning foydasi haqida xulosa yo'q. 'All of the above' shu sababli o'ladi: uchinchi band ham noto'g'ri, chunki matnda ikki o'rganish usuli taqqoslanmaydi."}
+      ]
+    },
+    {
+      "id": "ir-gapfill",
+      "course": "ielts",
+      "section": "reading",
+      "skill": "ielts-reading",
+      "skillName": "Summary / sentence completion",
+      "skillAdvice": "Bo'sh joydan oldin va keyin qaysi so'z turi kerakligini aniqlang, keyin matndan aynan ko'chiring.",
+      "stage": 2,
+      "order": 304,
+      "minutes": 15,
+      "title": "Summary va gap fill: so'z turini oldindan aytish",
+      "subtitle": "Word limit, aynan ko'chirish va grammatik moslikni tekshirish",
+      "video": {
+        "title": "IELTS Reading: Summary Completion",
+        "query": "IELTS reading summary completion gap fill strategy"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Bo'sh joyni to'ldirish tartibi",
+        "steps": [
+          {"label": "1-qadam", "text": "Bo'sh joy turgan gapni o'qing va undan oldin hamda keyin qaysi so'z turi kelishini aniqlang."},
+          {"label": "2-qadam", "text": "Matnda shu gapning qayta aytilgan variantini toping, savol so'zlarini aynan qidirmang."},
+          {"label": "3-qadam", "text": "Javobni matndan so'z o'zgartirmasdan ko'chiring va word limitga sig'ishini sanang."},
+          {"label": "4-qadam", "text": "Gapni javob bilan qayta o'qing: son, zamon va artikl mos kelmasa, javob noto'g'ri."}
+        ]
+      },
+      "passage": "Wolves disappeared from Yellowstone National Park in the 1920s, after decades of hunting and trapping. For almost seventy years the park had no breeding wolf packs. In 1995 officials brought fourteen wolves from Canada and released them in the northern valleys. The results surprised biologists. Elk, which had grazed freely along the streams, began to move more often and to avoid open ground. Willow and aspen saplings grew back on the banks, and beavers returned to stretches of water they had left. Visitor numbers rose sharply over the following decade, although park managers admit that the new wolves were only one cause among several.",
+      "explain": [
+        {"type": "p", "text": "Summary completion va sentence completion da matnning bir qismi qayta yoziladi, ba'zi so'zlar o'rniga bo'sh joy qoldiriladi. Siz matndan so'z topib, bo'sh joyga qo'yasiz. Bu turda javob deyarli har doim matnda mavjud, shuning uchun o'z so'zingizni yozish emas, topilgan so'zni to'g'ri ko'chirish muhim."},
+        {"type": "h", "text": "Birinchi qadam: so'z turini aytish"},
+        {"type": "p", "text": "Bo'sh joyni to'ldirishdan oldin gapning grammatikasiga qarang. 'the ___ of the park' desa, ot kerak; 'wolves ___ in 1995' desa, fe'l kerak; 'a ___ decline' desa, sifat kerak. Bu taxmin qidiruvni toraytiradi: matndan faqat shu turdagi so'zni izlaysiz, boshqa hamma narsani chetlab o'tasiz."},
+        {"type": "list", "items": ["Artikldan keyin (a, an, the) odatda ot keladi.", "Egasidan keyin fe'l keladi va u gapning zamoniga moslashadi.", "Sifat otning oldida turadi: a sharp rise, a steady decline.", "Sanoq ifodasidan keyin ko'plik ot yoki raqam bo'ladi."]},
+        {"type": "example", "title": "Turi bo'yicha taxmin", "lines": ["Gap: Wolves were absent for almost seventy ___.", "Taxmin: raqamdan keyin ot kerak, ko'plikda → years.", "Matn: For almost seventy years the park had no breeding wolf packs."]},
+        {"type": "p", "text": "Word limitni har doim tekshiring: 'NO MORE THAN TWO WORDS' ikki so'zdan ko'p yozish mumkin emasligini bildiradi. Raqam ham so'z hisoblanadi, shuning uchun 'in 1995' o'rniga faqat '1995' yozgan ma'qul. Javobni ko'chirganda so'z shaklini o'zgartirmang: matnda 'grazing' bo'lsa, 'graze' deb yozish ball yo'qotadi."},
+        {"type": "p", "text": "Grammatik moslikni tekshirish uchun gapni javob bilan ovoz chiqarib o'qing. 'Beavers returned' to'g'ri, 'beavers return' esa matn o'tgan zamonda bo'lsa xato. Ko'plik va birlik ham muhim: 'one of the reason' emas, 'one of the reasons'. Bu kichik xatolar javob to'g'ri topilgan bo'lsa ham ballni yo'qotadi."},
+        {"type": "wrong", "text": "Xato: bo'sh joyga o'z so'zingiz bilan mos ma'no yozish, masalan matnda 'years' bo'lsa 'decades' deb yozish. Matnda boshqa so'z bor bo'lsa, u javob emas. Yana bir xato: artiklni qo'shib yuborish — 'the years' uch so'z bo'lib, limitdan chiqib ketadi."},
+        {"type": "tip", "text": "Javobni topgach, butun gapni qayta o'qing. Agar gap mantiqan va grammatik jihatdan to'liq yangrasa, javob to'g'ri; agar 'wolves was' kabi noqulaylik sezsangiz, sonni qayta tekshiring."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "gap", "skill": "ielts-reading", "prompt": "Complete the summary. Write NO MORE THAN TWO WORDS FROM THE PASSAGE. Wolves were absent from the park for almost seventy ______.", "accepted": ["years"], "explain": "Javob matndagi 'For almost seventy years the park had no breeding wolf packs' gapidan olinadi. 'years' — ot, ko'plikda va raqamdan keyin turadi, shuning uchun grammatik jihatdan ham mos. 'decades' yoki 'a long time' kabi variantlar matnda yo'q, shuning uchun qabul qilinmaydi."},
+        {"id": "q2", "type": "mcq", "skill": "ielts-reading", "prompt": "The summary says: 'After 1995, elk spent less time ___ near the streams.' Which type of word completes the gap?", "options": ["a verb in the -ing form, for example grazing", "a plural noun, for example streams", "an adjective, for example northern", "a number, for example fourteen"], "answer": 0, "explain": "'Spent less time' iborasidan keyin harakat nomi keladi: spend time doing something. Shuning uchun -ing shaklidagi fe'l kerak, matnda esa 'had grazed' va 'began to move' shu ma'noni beradi. Ot, sifat yoki raqam bu o'rinda grammatik jihatdan ishlamaydi."},
+        {"id": "q3", "type": "mcq", "skill": "ielts-reading", "prompt": "The passage says visitor numbers 'rose sharply'. With ONE WORD allowed, which answer is correct?", "options": ["sharply", "sharp", "sharpened", "very sharp"], "answer": 0, "explain": "Matndagi shakl qo'shimchasiz ko'chiriladi: 'sharply' — ravish, fe'lni tavsiflaydi. 'Sharp' sifat bo'lib fe'lga to'g'ri kelmaydi, 'sharpened' boshqa fe'l, 'very sharp' esa ikki so'z bo'lib limitdan chiqadi. Bu yerda ma'no emas, shakl hal qiluvchi."},
+        {"id": "q4", "type": "mcq", "skill": "ielts-reading", "prompt": "The instruction is NO MORE THAN TWO WORDS. Which of these answers would be marked wrong?", "options": ["a sharp rise", "sharply", "fourteen wolves", "the banks"], "answer": 0, "explain": "'A sharp rise' uch so'zdan iborat, shuning uchun limit buziladi va javob qabul qilinmaydi, garchi ma'nosi matnga mos bo'lsa ham. Qolgan uchtasi bir yoki ikki so'z: 'sharply', 'fourteen wolves', 'the banks' — ular limitga sig'adi."},
+        {"id": "q5", "type": "mcq", "skill": "ielts-reading", "prompt": "The summary says: 'Beavers ___ to stretches of water they had left.' Which verb fits the passage and the grammar?", "options": ["returned", "return", "will return", "have returning"], "answer": 0, "explain": "Matn butunlay o'tgan zamonda yozilgan va 'beavers returned' deb aytadi, shuning uchun 'returned' to'g'ri. 'Return' hozirgi zamon bo'lib ziddiyat yaratadi, 'will return' kelajakni bildiradi, 'have returning' esa umuman mavjud bo'lmagan shakl."}
+      ]
+    },
+    {
+      "id": "ir-matching-info",
+      "course": "ielts",
+      "section": "reading",
+      "skill": "ielts-reading",
+      "skillName": "Matching information",
+      "skillAdvice": "Savoldagi ma'lumotni paragrafning mavzusi bilan emas, undagi aniq detal bilan bog'lang.",
+      "stage": 2,
+      "order": 305,
+      "minutes": 16,
+      "title": "Matching information: paragrafni topishning tez yo'li",
+      "subtitle": "Kalit so'z bilan skanerlash, takror ishlatiladigan paragraflar va tartibsiz javoblar",
+      "video": {
+        "title": "IELTS Reading: Matching Information to Paragraphs",
+        "query": "IELTS reading matching information paragraphs strategy"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Paragrafni topish tartibi",
+        "steps": [
+          {"label": "1-qadam", "text": "Barcha savollarni bir marta o'qib, har biridagi noyob so'zni belgilang: raqam, kasb, joy nomi."},
+          {"label": "2-qadam", "text": "Har bir paragrafning birinchi va oxirgi gapini o'qib, mavzusini bir-ikki so'zda yozib qo'ying."},
+          {"label": "3-qadam", "text": "Noyob so'zni butun matn bo'ylab skanerlang va topilgan gapni to'liq o'qing."},
+          {"label": "4-qadam", "text": "Javoblarni tartib bo'yicha emas, topilgan tartibda belgilang; bitta paragraf ikki marta chiqishi mumkin."}
+        ]
+      },
+      "passage": "A. Ten years ago the cargo bike was a curiosity in European cities; today more than 60,000 are registered in Germany alone. Delivery firms say the change came from congestion charges rather than from concern about the climate.\n\nB. Money explains a good deal of it. A small electric cargo bike costs about a fifth of a delivery van and needs no licence, no parking permit and far less insurance.\n\nC. The limits are practical. Rain, steep streets and loads above 150 kilograms still send drivers back to vans, and firms report that winter volumes drop by a third.\n\nD. City halls have responded with loading bays reserved for bikes and short trials on quiet streets. Where a trial was extended beyond six months, the number of vans entering the centre fell by roughly a tenth.",
+      "explain": [
+        {"type": "p", "text": "Matching information savolida sizdan paragrafning mavzusi emas, undagi aniq ma'lumot so'raladi: qaysi paragrafda narx haqida gap bor, qaysi birida qishki pasayish tilga olingan. Shuning uchun bu tur headings ga o'xshamaydi: bu yerda bitta detal yetarli, lekin o'sha detalni topish uchun butun matnni ko'zdan kechirish kerak."},
+        {"type": "h", "text": "Javoblar tartibda kelmaydi"},
+        {"type": "p", "text": "Eng muhim farq: savollar matn tartibida joylashmagan. Birinchi savolning javobi D paragrafida, ikkinchisiniki A da bo'lishi mumkin. Shuning uchun matnni boshidan oxirigacha bir marta yurib chiqib, yo'lda uchragan javoblarni belgilash tezroq ishlaydi, har bir savol uchun matnni qaytadan o'qish esa vaqtni yo'qotadi."},
+        {"type": "list", "items": ["Raqam va foizlar eng oson topiladi: 60,000, 150 kilograms, a third.", "Kasb va tashkilot nomlari ham yaxshi langar: delivery firms, city halls, planners.", "Mavhum so'zlar (benefit, problem, change) deyarli har paragrafda bor — ular bilan ishlamang.", "Paragraf tez-tez takrorlanadi: bitta harf ikki-uch savolga javob bo'lishi mumkin."]},
+        {"type": "example", "title": "Aniq detalni qidirish", "lines": ["Savol: Which paragraph mentions a seasonal fall in use?", "Kalit: seasonal → winter; fall → drop.", "Matn C: 'winter volumes drop by a third' → javob C."]},
+        {"type": "p", "text": "Oxirida paragraflar sonini savollar soni bilan solishtiring. To'rt paragraf va besh savol bo'lsa, hech bo'lmasa bitta paragraf ikki marta ishlatilgan. Bo'sh qolgan paragraflarni qayta ko'zdan kechiring: javob topilmagan savol ko'pincha o'sha yerda yashiringan bo'ladi, chunki siz u paragrafni 'foydasiz' deb tashlab ketgansiz."},
+        {"type": "p", "text": "Savol so'zini aynan qidirmang, chunki matn uni boshqa so'z bilan beradi. 'Cost' so'zi o'rniga 'a fifth of the price', 'rules' o'rniga 'require' yoki 'permit' kelishi mumkin. Avval savolning ma'nosini bir-ikki so'zga aylantiring, keyin shu ma'noni matndan izlang."},
+        {"type": "wrong", "text": "Xato: savol so'zi uchragan birinchi gapni darhol javob deb belgilash. So'z tasodifan ham uchrashi mumkin, shuning uchun gapning ma'nosi savolga mos kelishini tekshiring. Yana bir xato: har bir savol uchun matnni boshidan o'qish — bu uch daqiqadan ko'p vaqt oladi."},
+        {"type": "tip", "text": "Javoblarni harf bilan emas, savol raqami bilan yozib boring, masalan 'B — 3, 5'. Bu sizga qaysi paragraflar bo'sh qolganini ko'rsatadi va oxirida tekshirishni osonlashtiradi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "ielts-reading", "prompt": "Which paragraph explains a financial reason for the change?", "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"], "answer": 1, "explain": "B paragrafi xarajatni taqqoslaydi: velosiped furgon narxining beshdan bir qismi, litsenziya va to'xtash ruxsatnomasi kerak emas. A sabab sifatida tiqilinch to'lovlarini aytadi, bu pul bilan bog'liq bo'lsa ham, paragrafning asosiy gapi xarajat emas. C va D da narx haqida gap yo'q."},
+        {"id": "q2", "type": "mcq", "skill": "ielts-reading", "prompt": "Which paragraph mentions a seasonal fall in use?", "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"], "answer": 2, "explain": "C paragrafida 'winter volumes drop by a third' deyilgan — qishda hajm uchdan birga tushadi. 'Seasonal' so'zi matnda yo'q, lekin 'winter' aynan shu ma'noni beradi. Boshqa paragraflarda mavsum haqida birorta so'z yo'q."},
+        {"id": "q3", "type": "mcq", "skill": "ielts-reading", "prompt": "Which paragraph says that concern about the environment was not the main cause?", "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"], "answer": 0, "explain": "A paragrafi 'the change came from congestion charges rather than from concern about the climate' deydi: o'zgarish iqlim tashvishidan emas, tiqilinch to'lovlaridan kelgan. 'Rather than' inkor ma'nosini beradi, shuning uchun javob A. B, C, D da atrof-muhit umuman tilga olinmagan."},
+        {"id": "q4", "type": "mcq", "skill": "ielts-reading", "prompt": "Which paragraph describes action taken by local government?", "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"], "answer": 3, "explain": "D paragrafi 'city halls have responded with loading bays reserved for bikes and short trials' deb boshlanadi — bu mahalliy hokimiyatning amaliy qadami. A da faqat firma izohi, B da narx, C da cheklovlar bor, lekin hukumat harakati yo'q."},
+        {"id": "q5", "type": "mcq", "skill": "ielts-reading", "prompt": "Which paragraph compares the cost of two types of vehicle?", "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"], "answer": 1, "explain": "Bu savol ham B ga to'g'ri keladi, ya'ni bitta paragraf ikki marta ishlatilmoqda — bu matching information da odatiy hol. B da velosiped narxi furgon narxi bilan taqqoslanadi ('a fifth of a delivery van'). A, C, D da bunday taqqoslash yo'q."}
+      ]
+    },
+    {
+      "id": "ir-matching-features",
+      "course": "ielts",
+      "section": "reading",
+      "skill": "ielts-reading",
+      "skillName": "Matching features",
+      "skillAdvice": "Ism va atamalarni katta harflari bilan skanerlang, keyin ularning yonidagi fe'lni o'qing.",
+      "stage": 2,
+      "order": 306,
+      "minutes": 16,
+      "title": "Matching features: ism va nazariyalarni bog'lash",
+      "subtitle": "Katta harfli ismlar langar bo'lib xizmat qiladi, variantlar esa qayta ishlatiladi",
+      "video": {
+        "title": "IELTS Reading: Matching Features",
+        "query": "IELTS reading matching features names strategy"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Feature moslashtirish tartibi",
+        "steps": [
+          {"label": "1-qadam", "text": "Variantlar ro'yxatini o'qing va ulardagi katta harfli ismlarni yodda saqlang."},
+          {"label": "2-qadam", "text": "Matnni skanerlab, har bir ism qaysi gapda va qaysi fe'l bilan kelganini belgilang."},
+          {"label": "3-qadam", "text": "Savolning asosiy fe'li yoki sifatini topib, ism yonidagi ma'lumot bilan solishtiring."},
+          {"label": "4-qadam", "text": "Bitta ism bir nechta savolga javob bo'lishi mumkinligini unutmang."}
+        ]
+      },
+      "passage": "Three research teams have measured how much shade lowers street temperature. Dr Halvorsen compared streets with mature trees in Oslo and found a difference of up to four degrees at midday, but almost nothing after sunset. Professor Ito, working in Tokyo, argues that the species matters more than the number: broad-leaved trees cool the air through evaporation, while narrow-leaved species mainly block sunlight. Dr Mensah studied painted roofs in Accra and reports that white paint lowered indoor temperatures by three degrees at a fraction of the cost of planting, though the effect faded as dust collected. All three agree that measurements taken only at noon exaggerate the benefit of any single method.",
+      "explain": [
+        {"type": "p", "text": "Matching features da matnda bir nechta odam, nazariya yoki davlat nomi bo'ladi, savollar esa 'kim buni aytdi?' deb so'raydi. Bu tur texnik jihatdan osonroq, chunki ismlar katta harf bilan yoziladi va ko'z ularni darhol ilib oladi. Qiyin qism — har bir ism yonidagi fikrni to'g'ri o'qish."},
+        {"type": "h", "text": "Langarni qanday ishlatish kerak"},
+        {"type": "p", "text": "Avval matnni o'qimang, avval variantlar ro'yxatini o'qing: Dr Halvorsen, Professor Ito, Dr Mensah. Keyin matnni faqat shu ismlarni qidirib skanerlang. Har bir ism topilganda, undan keyingi 1-2 gapni o'qing — fikr odatda shu yerda tugaydi. Bu usul butun matnni o'qishdan ikki baravar tez."},
+        {"type": "list", "items": ["Ism va familiya ko'pincha faqat bir marta, keyin 'he', 'she' yoki 'the team' bilan almashtiriladi.", "Nazariya nomlari kursiv yoki tirnoq ichida bo'lishi mumkin.", "Davlat va shahar nomlari ham langar: Oslo, Tokyo, Accra.", "Bitta ism bir nechta savolga mos kelishi mumkin, shuning uchun variantni o'chirmang."]},
+        {"type": "p", "text": "Savol va matn bir xil so'z bilan yozilmaydi. Savolda 'cheaper' bo'lsa, matnda 'a fraction of the cost' bo'lishi mumkin; savolda 'disappeared at night' bo'lsa, matnda 'almost nothing after sunset' bo'ladi. Shuning uchun fe'l va sifatlarni ma'no bo'yicha taqqoslang, otlarni emas."},
+        {"type": "example", "title": "Bir ism, ikki savol", "lines": ["Savol: Who found that the benefit weakened over time?", "Matn: Dr Mensah ... the effect faded as dust collected.", "Keyingi savol: Who studied a cheaper method? → yana Dr Mensah."]},
+        {"type": "p", "text": "Tekshirish paytida har bir javobni matndagi gap bilan qayta o'qib chiqing. Savol 'who studied painted roofs' bo'lsa, matnda aynan 'painted roofs' iborasi bo'lishi shart; agar faqat 'roofs' haqida gap bo'lsa, ismni almashtirib yuborgan bo'lishingiz mumkin. Ism esa gapning egasi bo'lishi kerak, ya'ni tadqiqotni o'sha odam olib borgan."},
+        {"type": "wrong", "text": "Xato: 'all three agree' kabi umumiy gapni e'tiborsiz qoldirish. Bunday gap ba'zi savollarga javob bermaydi, lekin 'None of the researchers' varianti aynan shu yerga tayanadi. Yana bir xato: ism topilgan birinchi gapni o'qib, fikrning oxirini ko'rmaslik."},
+        {"type": "tip", "text": "Har bir ism uchun matnda bitta kalit so'z yozib qo'ying (masalan 'Halvorsen — sunset'). Keyin savollarni shu ro'yxat bilan solishtiring; bu usul chalkashishni deyarli yo'q qiladi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "ielts-reading", "prompt": "Which researcher found that the cooling benefit disappeared after dark?", "options": ["Dr Halvorsen", "Professor Ito", "Dr Mensah", "None of the researchers"], "answer": 0, "explain": "Dr Halvorsen Oslo ko'chalarida kunduzi to'rt darajagacha farq topdi, lekin 'almost nothing after sunset' dedi — quyosh botgach ta'sir deyarli yo'q. Ito daraxt turiga, Mensah bo'yalgan tomga e'tibor bergan, shuning uchun ular bu savolga mos emas."},
+        {"id": "q2", "type": "mcq", "skill": "ielts-reading", "prompt": "Which researcher argues that the type of tree matters more than how many trees there are?", "options": ["Dr Halvorsen", "Professor Ito", "Dr Mensah", "None of the researchers"], "answer": 1, "explain": "Professor Ito 'the species matters more than the number' deb yozgan: keng bargli daraxtlar havoni bug'lanish orqali sovutadi, tor barglilari faqat quyoshni to'sadi. Halvorsen daraxt yoshi va vaqtni, Mensah butunlay boshqa usulni o'rgangan."},
+        {"id": "q3", "type": "mcq", "skill": "ielts-reading", "prompt": "Which researcher studied a method that costs much less than planting trees?", "options": ["Dr Halvorsen", "Professor Ito", "Dr Mensah", "None of the researchers"], "answer": 2, "explain": "Dr Mensah oq bo'yoqni o'rgandi va bu usul ekish narxining kichik qismiga tushishini aytdi ('a fraction of the cost of planting'). Savoldagi 'much less' shu iboraning paraphrase i. Halvorsen va Ito xarajat haqida gapirmagan."},
+        {"id": "q4", "type": "mcq", "skill": "ielts-reading", "prompt": "Which researcher warns that measurements taken at noon overstate the benefit?", "options": ["Dr Halvorsen", "Professor Ito", "Dr Mensah", "None of the researchers"], "answer": 3, "explain": "Bu fikr bitta tadqiqotchiga tegishli emas: oxirgi gap 'All three agree' deb boshlanadi, ya'ni uchtasi ham shunday deydi. Shuning uchun 'None of the researchers' to'g'ri javob. Bu yerda tuzoq — ism qidirishga berilib, umumiy gapni o'tkazib yuborish."},
+        {"id": "q5", "type": "mcq", "skill": "ielts-reading", "prompt": "Which researcher reported an effect that became weaker over time?", "options": ["Dr Halvorsen", "Professor Ito", "Dr Mensah", "None of the researchers"], "answer": 2, "explain": "Dr Mensahning natijasi vaqt o'tishi bilan kuchsizlangan: 'the effect faded as dust collected', ya'ni chang yig'ilganda ta'sir pasaygan. Savoldagi 'became weaker over time' — 'faded' ning paraphrase i. Bu Dr Mensahning ikkinchi javobi, chunki bir ism qayta ishlatilishi mumkin."}
+      ]
+    },
+    {
+      "id": "ir-skim-scan",
+      "course": "ielts",
+      "section": "reading",
+      "skill": "ielts-reading",
+      "skillName": "Skimming & scanning",
+      "skillAdvice": "Birinchi ikki daqiqada har paragrafning mavzusini yozib chiqing, keyin savollarga qayting.",
+      "stage": 2,
+      "order": 307,
+      "minutes": 14,
+      "title": "Skimming va scanning: 2 daqiqada matn xaritasini tuzish",
+      "subtitle": "Birinchi va oxirgi gap, oson topiladigan kalit so'zlar va paragraf xaritasi",
+      "video": {
+        "title": "IELTS Reading: Skimming and Scanning",
+        "query": "IELTS reading skimming scanning techniques"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Ikki daqiqalik xarita",
+        "steps": [
+          {"label": "1-qadam", "text": "Sarlavha va birinchi paragrafni o'qib, matn nima haqida ekanini bir gapda ayting."},
+          {"label": "2-qadam", "text": "Har bir paragrafning birinchi va oxirgi gapini o'qib, mavzusini ikki so'zda chetiga yozing."},
+          {"label": "3-qadam", "text": "Ism, sana va raqamlarni ko'zingiz bilan belgilang, ular keyin langar bo'ladi."},
+          {"label": "4-qadam", "text": "Savollarga o'ting va faqat kerakli paragrafga qaytib, o'sha joyni diqqat bilan o'qing."}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "IELTS Reading da uch xil o'qish tezligi bor. Skimming — matnning umumiy mazmunini tez ilib olish uchun yuqoridan pastga qarab o'qish. Scanning — aniq bir ma'lumotni, masalan sanani yoki ismni, ko'z bilan qidirish. Diqqat bilan o'qish esa faqat javob topilgan gap uchun ishlatiladi. Yangi boshlovchining asosiy xatosi — butun matnni boshidan diqqat bilan o'qish."},
+        {"type": "h", "text": "Ikki daqiqada nima qilinadi"},
+        {"type": "list", "items": ["Sarlavhani va birinchi paragrafni o'qing: mavzu shu yerda e'lon qilinadi.", "Har bir paragrafning birinchi gapini o'qing — u odatda mavzuni aytadi.", "Har bir paragrafning oxirgi gapini ham o'qing: xulosa yoki natija ko'pincha shu yerda.", "Matndagi ism, sana va raqamlarni ko'z bilan belgilab chiqing: ular keyin tez topiladi."]},
+        {"type": "p", "text": "Bu ikki daqiqa behuda emas. Savollarning aksariyati matnning ma'lum bir qismiga tegishli, shuning uchun xarita tuzgan o'quvchi qayerga qaytishni biladi va matnni qaytadan o'qimaydi. Xarita bo'lmasa, har bir savol uchun butun matnni varaqlashga to'g'ri keladi va 20 daqiqa yetmay qoladi."},
+        {"type": "example", "title": "Chetga yozilgan xarita", "lines": ["A — growth numbers, dates", "B — costs, comparison", "C — practical limits", "D — government action"]},
+        {"type": "p", "text": "Ba'zi kalit so'zlar juda oson topiladi: yil va raqamlar (1995, 60,000), katta harfli ismlar (Dr Mensah, Oslo), texnik atamalar va tirnoq ichidagi so'zlar. Ular butun matnda ko'zga tashlanadi, shuning uchun savolda shunday so'z bo'lsa, avval shuni skanerlang. Mavhum so'zlar (problem, benefit, change) esa har paragrafda uchraydi va langar bo'la olmaydi."},
+        {"type": "p", "text": "Agar savolda faqat mavhum so'z bo'lsa, uni sinonimga aylantiring va paragraf xaritasidan foydalaning. 'Why did firms stop using vans?' savolida 'stop' → 'limits', 'vans' → 'delivery' bo'lishi mumkin. Xaritangizda C paragrafi 'practical limits' deb yozilgan bo'lsa, to'g'ri joyni darhol topasiz."},
+        {"type": "wrong", "text": "Xato: matnni birinchi marta o'qiyotganda hamma narsani chizib chiqish. Agar har uchinchi so'z belgilansa, belgilar ma'nosini yo'qotadi va vaqt ketadi. Faqat savolga bog'liq joyni belgilang. Yana bir xato: skimming ni diqqat bilan o'qish bilan aralashtirish — sekinlashsangiz, 20 daqiqa tugaydi."},
+        {"type": "tip", "text": "Paragraf mavzusini ingliz tilida ikki so'z bilan yozing, o'zbekchada emas: savol va matn ingliz tilida, shuning uchun inglizcha yorliq miyaga tezroq qaytadi. Bo'sh joy bo'lmasa, qisqartma ishlating: 'gov action', 'cost cmp'."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "ielts-reading", "prompt": "What is the best use of the first two minutes of a new passage?", "options": ["Reading the title and the first and last sentence of each paragraph to build a map", "Reading every sentence carefully from the beginning", "Answering the easiest questions without looking at the text", "Memorising all the numbers in the passage"], "answer": 0, "explain": "Birinchi ikki daqiqa xarita uchun: sarlavha, har paragrafning birinchi va oxirgi gapi. So'zma-so'z o'qish butun vaqtni oladi, savollarni matnsiz yechish esa xatoga olib keladi. Raqamlarni yodlash kerak emas — ularni faqat belgilab qo'yish yetarli."},
+        {"id": "q2", "type": "mcq", "skill": "ielts-reading", "prompt": "Which keyword is quickest to find by scanning?", "options": ["A date such as 1995", "A common verb such as make", "A general noun such as problem", "A pronoun such as they"], "answer": 0, "explain": "Sana, raqam va katta harfli ismlar matnda ko'zga tashlanadi, chunki ular shakli bilan ajralib turadi. 'Make', 'problem', 'they' kabi so'zlar har paragrafda uchraydi va qidiruvni toraytirmaydi — ular bilan skanerlash vaqtni yo'qotadi."},
+        {"id": "q3", "type": "mcq", "skill": "ielts-reading", "prompt": "While skimming a paragraph, which sentences usually carry the main idea?", "options": ["The first and the last sentences", "The shortest sentences in the middle", "Sentences containing numbers", "Only sentences with names in them"], "answer": 0, "explain": "Birinchi gap mavzuni e'lon qiladi (topic sentence), oxirgi gap esa xulosa yoki natijani beradi. O'rtadagi gaplar odatda misol va tafsilot. Raqamli yoki ismli gaplar muhim bo'lishi mumkin, lekin ular paragrafning asosiy fikrini emas, dalilni beradi."},
+        {"id": "q4", "type": "mcq", "skill": "ielts-reading", "prompt": "A question asks in which year a law was passed. What do you scan for?", "options": ["Four-digit numbers in the paragraphs about law or government", "The word 'law' in every paragraph", "The first sentence of the passage", "Words ending in -tion"], "answer": 0, "explain": "Yil — to'rt xonali raqam, uni ko'z bir zumda ilib oladi. Faqat 'law' so'zini qidirish xavfli, chunki matn 'legislation', 'rule' yoki 'act' deb yozishi mumkin. Birinchi gap va -tion qo'shimchasi yilni topishga hech qanday yordam bermaydi."},
+        {"id": "q5", "type": "mcq", "skill": "ielts-reading", "prompt": "Why is careful reading of the whole passage a poor strategy?", "options": ["It uses time that the questions need, and most sentences contain no answer", "It always leads to misunderstanding the topic", "It makes scanning impossible later", "It is forbidden in the exam rules"], "answer": 0, "explain": "Matnning katta qismi savollarga aloqasi yo'q: misollar, tafsilotlar, takrorlar. Ularni diqqat bilan o'qish 20 daqiqadan 10-12 daqiqani oladi va savollarga vaqt qolmaydi. Bu taqiqlanmagan va skanerlashga to'sqinlik qilmaydi — shunchaki samarasiz."}
+      ]
+    },
+    {
+      "id": "ir-paraphrase",
+      "course": "ielts",
+      "section": "reading",
+      "skill": "ielts-reading",
+      "skillName": "Paraphrase recognition",
+      "skillAdvice": "Savol va matn hech qachon bir xil so'z bilan yozilmaydi: har doim sinonim va shakl o'zgarishini kuting.",
+      "stage": 3,
+      "order": 308,
+      "minutes": 16,
+      "title": "Paraphrase: bir xil ma'no, boshqa so'zlar",
+      "subtitle": "Sinonim, so'z shakli, inkor va miqyos o'zgarishi — IELTS Reading ning yuragi",
+      "video": {
+        "title": "IELTS Reading: Paraphrasing and Synonyms",
+        "query": "IELTS reading paraphrase synonyms practice"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Paraphrase ni tekshirish tartibi",
+        "steps": [
+          {"label": "1-qadam", "text": "Savol gapining o'zagini toping: kim, nima qildi, qancha va qachon."},
+          {"label": "2-qadam", "text": "Matndan shu o'zakning sinonim variantini qidiring, so'zma-so'z moslikni kutmang."},
+          {"label": "3-qadam", "text": "Miqyos so'zlarini solishtiring: all/some, always/often, may/does."},
+          {"label": "4-qadam", "text": "Inkor bor-yo'qligini tekshiring: not, rarely, fail to gap ma'nosini teskari qiladi."}
+        ]
+      },
+      "passage": "In 2022 a British research group ran a six-month trial in which 61 companies let staff work four days for the same pay. Most firms reported that output stayed level or improved, and staff turnover fell by half. The organisers were careful in their conclusion: the trial was small, the firms had volunteered, and the results cannot show what would happen in a hospital or a factory. Two of the participating companies later returned to five days, citing customers who expected replies on Fridays. The organisers now want a larger trial that includes public services.",
+      "explain": [
+        {"type": "p", "text": "Paraphrase — bir xil ma'noni boshqa so'zlar bilan aytish. IELTS Reading ning deyarli har bir savoli shu tamoyilga qurilgan: savolda 'cheap' bo'lsa, matnda 'a fraction of the cost' bo'ladi. Shuning uchun savol so'zlarini matndan aynan qidirgan o'quvchi hech narsa topmaydi va vaqtini yo'qotadi. Bu ko'nikma barcha savol turlarida kerak."},
+        {"type": "h", "text": "To'rt xil o'zgarish"},
+        {"type": "list", "items": ["Sinonim: cheap → inexpensive, rise → climb, research → study.", "So'z shakli: decide → decision, grow → growth, strong → strength.", "Qurilma: faol → passiv, 'officials released wolves' → 'wolves were released'.", "Inkor orqali: 'failed to arrive' → 'did not arrive', 'rarely' → 'almost never'."]},
+        {"type": "p", "text": "Eng xavfli o'zgarish — miqyos va daraja. Matn 'some companies' desa, variant 'all companies' bo'lsa, ma'no buzilgan. 'Often' va 'always', 'may' va 'does', 'a third' va 'half' — bularning hammasi tuzoq. Savolda miqyos so'zini topib, matndagi miqyos bilan solishtirmasangiz, javob noto'g'ri chiqadi."},
+        {"type": "example", "title": "Mos va tuzoq variant", "lines": ["Matn: staff turnover fell by half.", "Mos: half as many employees left their jobs.", "Tuzoq: the staff worked half as many hours. — 'turnover' ishdan chiqish, ish vaqti emas."]},
+        {"type": "p", "text": "Amaliy usul: gapning o'zagini ajratib oling — kim, nima qildi, nimaga, qancha. Keyin matndan shu o'zakni qidiring, qolgan so'zlar o'zgargan bo'ladi. Masalan, 'The organisers were careful in their conclusion' gapining o'zagi 'organisers + cautious + result', shuning uchun 'promising but limited' kabi variantni tanlaysiz."},
+        {"type": "formula", "text": "Paraphrase = bir xil ma'no + boshqa so'zlar; tuzoq = bir xil so'zlar + boshqa ma'no"},
+        {"type": "wrong", "text": "Xato: matn so'zlari ko'p takrorlangan variantni tanlash. IELTS variantlari ataylab 3-4 ta umumiy so'zni takrorlaydi, lekin bitta muhim so'zni almashtiradi: 'most' o'rniga 'all', 'some' o'rniga 'every'. Yana bir xato: inkor qo'shimchasini ko'rmaslik."},
+        {"type": "tip", "text": "Javobni tanlashdan oldin o'zingizdan so'rang: 'Bu variant matn aytganidan kuchliroq yoki kengroq da'vo qilyaptimi?' Agar ha bo'lsa, u tuzoq. FAQAT matnda bor narsani tanlang, xulosa qo'shmang."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "ielts-reading", "prompt": "Which option best paraphrases 'staff turnover fell by half'?", "options": ["Half as many employees left their jobs as before.", "The staff worked half as many hours.", "The companies halved their prices.", "Half of the staff were replaced by machines."], "answer": 0, "explain": "'Turnover' — xodimlarning ishdan ketishi, 'fell by half' esa ikki baravar kamaygani. Shuning uchun 'half as many employees left' to'g'ri. Ish vaqti, narx va mashina haqidagi variantlar so'zma-so'z o'xshash bo'lsa ham, butunlay boshqa tushunchani bildiradi."},
+        {"id": "q2", "type": "mcq", "skill": "ielts-reading", "prompt": "Which option correctly restates 'the firms had volunteered'?", "options": ["The companies chose to take part.", "The companies were chosen at random.", "The companies paid to join the trial.", "The companies were forced to join."], "answer": 0, "explain": "'Volunteer' — o'z xohishi bilan qatnashish. 'Chose to take part' aynan shu ma'no. 'Chosen at random' va 'forced' ixtiyoriylikni inkor qiladi, 'paid' esa matnda umuman yo'q. Bu yerda muallifning ehtiyotkor xulosasiga ishora qilinmoqda."},
+        {"id": "q3", "type": "mcq", "skill": "ielts-reading", "prompt": "Which statement changes the meaning of 'output stayed level or improved'?", "options": ["Output rose in every company.", "Production did not fall.", "The amount produced was unchanged or higher.", "Output was at least as high as before."], "answer": 0, "explain": "Matn ikki holatni beradi: o'zgarmadi yoki yaxshilandi, ya'ni ba'zi firmalarda o'sish bo'lmagan. 'Rose in every company' esa hamma joyda o'sgan dedi — bu miqyosni kengaytirib yuborish. Qolgan uchtasi 'stayed level or improved' ning to'g'ri paraphrase lari."},
+        {"id": "q4", "type": "mcq", "skill": "ielts-reading", "prompt": "The organisers' conclusion is closest to which statement?", "options": ["The results are encouraging but cannot be generalised.", "The four-day week works everywhere.", "The trial proved that hospitals cannot change.", "The trial was too small to be worth reporting."], "answer": 0, "explain": "Matnda 'careful in their conclusion', 'the trial was small', 'cannot show what would happen in a hospital' deyilgan: natija ijobiy, lekin umumlashtirib bo'lmaydi. 'Works everywhere' aynan teskarisi, 'proved hospitals cannot change' matnda yo'q, 'not worth reporting' esa tadqiqotni butunlay inkor qiladi."},
+        {"id": "q5", "type": "mcq", "skill": "ielts-reading", "prompt": "Why did two companies return to a five-day week?", "options": ["Their customers expected replies on Fridays.", "Their output fell sharply during the trial.", "Their staff asked for longer hours.", "The organisers ended the trial early."], "answer": 0, "explain": "Matn sababni aniq aytadi: 'citing customers who expected replies on Fridays'. Ishlab chiqarish pasaygani, xodimlar ko'proq soat so'ragani yoki tadqiqot erta tugagani haqida hech narsa yo'q — bu variantlar o'quvchining taxmini, matnning ma'lumoti emas."}
+      ]
+    },
+    {
+      "id": "ir-diagram",
+      "course": "ielts",
+      "section": "reading",
+      "skill": "ielts-reading",
+      "skillName": "Diagram labelling",
+      "skillAdvice": "Diagrammadagi yorliqlarni avval o'qing, keyin matndan faqat o'sha qismning nomini qidiring.",
+      "stage": 3,
+      "order": 309,
+      "minutes": 16,
+      "title": "Diagram va flowchart: yorliqni to'g'ri joyga qo'yish",
+      "subtitle": "Jarayon tartibi, joy predloglari va yorliqning so'z turi",
+      "video": {
+        "title": "IELTS Reading: Diagram Labelling",
+        "query": "IELTS reading diagram labelling strategy"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Diagrammani yorliqlash tartibi",
+        "steps": [
+          {"label": "1-qadam", "text": "Diagrammadagi mavjud yorliqlarni o'qing va ularning qayerda turganini aniqlang."},
+          {"label": "2-qadam", "text": "Bo'sh joy qaysi qismga ishora qilayotganini va u yerda qanday so'z turi kerakligini ayting."},
+          {"label": "3-qadam", "text": "Matndan jarayonning shu bosqichini toping: kirish, ichki qatlam yoki chiqish."},
+          {"label": "4-qadam", "text": "Javobni matndan aynan ko'chiring va word limitni sanang."}
+        ]
+      },
+      "passage": "A slow sand filter is built from a large tank, usually of concrete, filled from the bottom upwards. A layer of gravel is placed at the base, and clean sand is poured on top of it. Raw water enters through a pipe above the sand and passes down through the layers; the finest particles are caught in the top few centimetres, which form a thin biological skin after a week or two. Clean water collects in a space below the gravel and leaves through an outlet on the side, close to the floor. Because the filter works by gravity, the tank must stand higher than the tap it supplies.",
+      "explain": [
+        {"type": "p", "text": "Diagram labelling da matn bir jarayon yoki qurilmani tasvirlaydi, siz esa rasmning bo'sh qismlariga nom qo'yasiz. Bu turda savollar tartibda keladi va deyarli har doim matn tartibiga mos tushadi: matn qaysi qismni birinchi aytsa, diagrammada ham o'sha qism yuqorida yoki chapda bo'ladi. Shuning uchun matnni tartib bo'yicha kuzatish kifoya."},
+        {"type": "h", "text": "Yorliq qanday so'z bo'ladi"},
+        {"type": "list", "items": ["Bo'sh joy odatda ot bo'ladi: gravel, sand, outlet, pipe.", "Sifat ham bo'lishi mumkin: 'a thin biological ___' → skin kabi ot, lekin 'a ___ layer' → thin, outer.", "Jarayon fe'llari kamdan-kam so'raladi, chunki yorliq narsani nomlaydi.", "Word limitga e'tibor bering: ko'pincha 'NO MORE THAN TWO WORDS'."]},
+        {"type": "p", "text": "Joy predloglari javobni aniqlashda hal qiluvchi. 'At the base' — eng pastda, 'on top of' — ustida, 'below' — ostida, 'above' — yuqorida, 'close to the floor' — pastga yaqin, 'on the side' — yon tomonda. Diagrammada bo'sh joy qayerda turganini shu predloglar bilan solishtirsangiz, javob o'z-o'zidan chiqadi."},
+        {"type": "example", "title": "Predlogdan javobga", "lines": ["Matn: A layer of gravel is placed at the base.", "Diagramma: pastdagi bo'sh joy → gravel.", "Matn: clean sand is poured on top of it → sand gravel ustida."]},
+        {"type": "p", "text": "Flowchart da o'qlar tartibni ko'rsatadi va fe'llar passiv bo'ladi: is placed, is poured, is collected, is released. Passive qurilma jarayonni emas, natijani oldinga chiqaradi, shuning uchun 'who does it' emas, 'what happens' ga qarang. Zamon butun matnda bir xil bo'ladi, shuning uchun javobni ko'chirganda shaklni o'zgartirmang."},
+        {"type": "wrong", "text": "Xato: diagrammaga umumiy bilim asosida yorliq qo'yish. Siz filtrda 'filter paper' yoki 'pump' bor deb o'ylashingiz mumkin, lekin matnda bunday so'z bo'lmasa, javob noto'g'ri. Har bir yorliq matnda aynan yozilgan bo'lishi shart, aks holda ball berilmaydi."},
+        {"type": "p", "text": "Diagrammada allaqachon berilgan yorliqlar ham ma'lumot manbai. Agar rasmda 'outlet' yozilgan bo'lsa, matndan 'outlet' so'zini qayta qidirmang — u allaqachon ishlatilgan, demak javob boshqa qism bo'ladi. Berilgan yorliqlar qaysi qismlar bandligini ko'rsatadi va qidiruv maydonini yarmiga qisqartiradi."},
+        {"type": "tip", "text": "Javobni yozgach, yorliqni diagrammadagi qo'shnilari bilan o'qing: 'sand above gravel' mantiqiy, 'gravel above sand' esa matnga zid. Bu oddiy tekshiruv eng ko'p uchraydigan joy xatosini ushlaydi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "ielts-reading", "prompt": "In the diagram, the gravel lies", "options": ["between the sand and the space where clean water collects", "above the pipe that brings raw water", "inside the outlet pipe", "on the surface of the sand"], "answer": 0, "explain": "Matn bo'yicha gravel eng pastda ('at the base'), sand esa uning ustida; toza suv gravel ostidagi bo'shliqda yig'iladi. Shuning uchun gravel sand bilan suv yig'iladigan joy orasida turadi. Raw water quvuri sandning ustida, outlet esa yon tomonda."},
+        {"id": "q2", "type": "gap", "skill": "ielts-reading", "prompt": "Label the diagram. Write NO MORE THAN TWO WORDS FROM THE PASSAGE. The thin layer that forms on top of the sand is called a biological ______.", "accepted": ["skin"], "explain": "Matnda 'a thin biological skin' deb yozilgan, shuning uchun javob 'skin'. 'Layer' so'zi savolda allaqachon bor, uni takrorlash kerak emas. Javob bir so'z bo'lib, word limitga bemalol sig'adi va matndagi shakli o'zgartirilmaydi."},
+        {"id": "q3", "type": "mcq", "skill": "ielts-reading", "prompt": "Clean water leaves the filter through", "options": ["an outlet on the side, near the floor of the tank", "a pipe at the top of the tank", "the same pipe that brings in raw water", "small holes in the sand layer"], "answer": 0, "explain": "Matn 'leaves through an outlet on the side, close to the floor' deydi. Bu — joy predlogiga asoslangan savol: 'on the side' va 'close to the floor' birgalikda javobni beradi. Yuqoridagi quvur kirish uchun, sanddagi teshiklar esa matnda umuman tilga olinmagan."},
+        {"id": "q4", "type": "mcq", "skill": "ielts-reading", "prompt": "Why does the water move down through the filter?", "options": ["Gravity pulls it downwards through the layers.", "A pump pushes it upwards from below.", "The sand absorbs the water and releases it.", "Air pressure at the outlet draws it out."], "answer": 0, "explain": "Oxirgi gap sababni aniq aytadi: 'the filter works by gravity'. Shuning uchun nasos, so'rish yoki absorbsiya haqidagi variantlar matnga zid. 'The tank must stand higher than the tap' gapi ham gravitatsiya bilan ishlashini tasdiqlaydi."},
+        {"id": "q5", "type": "mcq", "skill": "ielts-reading", "prompt": "Which order of labels follows the filter from top to bottom?", "options": ["raw water – sand – gravel – clean water", "clean water – gravel – sand – raw water", "sand – raw water – gravel – clean water", "raw water – gravel – clean water – sand"], "answer": 0, "explain": "Matn tartibi: raw water yuqoridagi quvurdan kiradi, sand ustki qatlam, gravel uning ostida, toza suv esa eng pastda yig'iladi. Ikkinchi variant jarayonni teskari qiladi, uchinchisida suv sanddan oldin turadi, to'rtinchisida gravel sanddan yuqoriga chiqib ketgan."}
+      ]
+    },
+    {
+      "id": "ir-yes-no",
+      "course": "ielts",
+      "section": "reading",
+      "skill": "ielts-yesno",
+      "skillName": "Yes / No / Not Given",
+      "skillAdvice": "Savol matn faktini emas, muallifning fikrini so'raydi: avval kim gapiryapti, shuni aniqlang.",
+      "stage": 3,
+      "order": 310,
+      "minutes": 16,
+      "title": "Yes / No / Not Given: muallifning fikrini o'qish",
+      "subtitle": "Da'vo va fakt farqi, fikr fe'llari va ehtiyotkorlik (hedging) tili",
+      "video": {
+        "title": "IELTS Reading: Yes No Not Given",
+        "query": "IELTS reading yes no not given writer views"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "YNNG savolini yechish tartibi",
+        "steps": [
+          {"label": "1-qadam", "text": "Savol qaysi mavzuga tegishli ekanini aniqlang va matndan muallif shu haqda gapirgan joyni toping."},
+          {"label": "2-qadam", "text": "Gap muallifning o'z fikrimi yoki boshqa birovning so'zimi — shuni tekshiring."},
+          {"label": "3-qadam", "text": "Muallif shu fikrda bo'lsa YES, qarshi chiqsa NO qo'ying."},
+          {"label": "4-qadam", "text": "Muallif bu mavzuda fikr bildirmagan bo'lsa, NOT GIVEN qo'ying."}
+        ]
+      },
+      "passage": "Open-plan offices were sold to companies as a way of making staff talk to each other. In my experience they do the opposite. When forty people share one room, the cheapest way to protect your attention is to put on headphones, and a person wearing headphones is not exchanging ideas. I am not arguing for a return to closed cubicles; those isolated workers just as effectively. What the evidence does support is a middle position: small shared rooms for teams, plus quiet areas that nobody may book for meetings. Managers who claim that open plans save money are right about the rent, but they rarely count the hours lost to interruption.",
+      "explain": [
+        {"type": "p", "text": "Yes / No / Not Given tashqi ko'rinishdan TFNG ga o'xshaydi, lekin savol boshqacha: matnda fakt bormi emas, muallif shu fikrdami? Javoblar YES, NO, NOT GIVEN. Agar savol 'The writer believes...' yoki 'The writer suggests...' deb boshlansa, siz fakt emas, muallifning pozitsiyasini baholayapsiz. Bu farqni tushunmaslik eng ko'p uchraydigan xatodir."},
+        {"type": "h", "text": "Fakt va fikrni qanday ajratish kerak"},
+        {"type": "list", "items": ["Fikr belgilari: I argue, in my view, should, ought to, unfortunately, clearly.", "Ehtiyotkor fikr: may, tends to, probably, in most cases — bu ham fikr, faqat yumshoqroq.", "Boshqa odamning fikri: managers claim, critics argue — bu muallifning fikri emas.", "Fakt: raqam, sana, o'lchov — bularga YES/NO emas, odatda TFNG savoli beriladi."]},
+        {"type": "p", "text": "NO qo'yish uchun matnda muallifning qarama-qarshi fikri turishi shart, shunchaki boshqa mavzu haqida gapirishi yetarli emas. Masalan, muallif 'I am not arguing for a return to closed cubicles' desa, 'The writer wants a return to cubicles' gapiga NO qo'yiladi. NOT GIVEN esa muallif bu masalada umuman fikr bildirmagan holatda ishlatiladi."},
+        {"type": "example", "title": "Kimning fikri?", "lines": ["Matn: Managers who claim that open plans save money are right about the rent.", "Savol: The writer accepts that open plans reduce rent. → YES.", "Sabab: 'are right about the rent' — muallifning o'z tasdig'i."]},
+        {"type": "p", "text": "Hedging — muallifning o'zini sug'urtalashi. 'Tends to', 'in most cases', 'may' so'zlari fikrni mutlaq holatdan chiqaradi. Savolda esa ko'pincha qat'iy shakl bo'ladi: 'The writer proves that...'. Agar matnda 'suggests' bo'lsa, savoldagi 'proves' bilan mos kelmaydi va javob NO bo'ladi. Bu so'zlar ustida mashq qilish ballni tez oshiradi."},
+        {"type": "wrong", "text": "Xato: matnda keltirilgan boshqa odamning fikrini muallifning fikri deb qabul qilish. 'Critics argue that the plan is costly' — bu tanqidchilarning gapi, muallif esa keyingi gapda ularga qo'shilishi yoki qarshi chiqishi mumkin. Shuning uchun har doim keyingi gapni ham o'qing."},
+        {"type": "formula", "text": "YES = muallif shu fikrda · NO = muallif qarshi · NOT GIVEN = muallif fikr bildirmagan"},
+        {"type": "tip", "text": "Passage ni o'qiyotganda fikr fe'llarini (argue, believe, should, claim) yoniga belgi qo'ying. Savol kelganda shu belgilar orasidan kerakli joyni bir necha soniyada topasiz."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "ielts-yesno", "prompt": "The writer believes that open-plan offices encourage staff to talk to each other.", "options": ["YES", "NO", "NOT GIVEN"], "answer": 1, "explain": "Muallif 'In my experience they do the opposite' deydi: uning tajribasida ochiq ofislar teskarisini qiladi. Demak u bu fikrga qarshi, javob NO. YES bo'lishi uchun muallif reklama da'vosini qo'llab-quvvatlashi kerak edi, lekin u aynan shu da'voni rad etadi."},
+        {"id": "q2", "type": "mcq", "skill": "ielts-yesno", "prompt": "The writer wants companies to return to closed cubicles.", "options": ["YES", "NO", "NOT GIVEN"], "answer": 1, "explain": "Matnda aniq gap bor: 'I am not arguing for a return to closed cubicles'. Muallif yopiq kabinalarni ham tanqid qiladi, chunki ular ham odamlarni izolyatsiya qiladi. Shuning uchun savol uning pozitsiyasiga zid — NO. Bu yerda 'cubicles' so'zi matnda borligi tuzoq bo'lishi mumkin."},
+        {"id": "q3", "type": "mcq", "skill": "ielts-yesno", "prompt": "The writer suggests that people wear headphones in order to protect their concentration.", "options": ["YES", "NO", "NOT GIVEN"], "answer": 0, "explain": "Matn 'the cheapest way to protect your attention is to put on headphones' deydi — diqqatni himoya qilish uchun eng arzon yo'l. Bu muallifning o'z izohi, shuning uchun YES. Eshitish vositalarining boshqa sabablari haqida gap yo'q, lekin savol aynan shu sababni so'ramoqda."},
+        {"id": "q4", "type": "mcq", "skill": "ielts-yesno", "prompt": "The writer accepts that open-plan offices reduce the cost of rent.", "options": ["YES", "NO", "NOT GIVEN"], "answer": 0, "explain": "Oxirgi gapda 'Managers ... are right about the rent' deyilgan, ya'ni muallif ijara xarajati kamayishini tan oladi. U faqat umumiy tejamkorlikni shubha ostiga oladi, chunki uzilish soatlari hisobga olinmaydi. Shuning uchun bu yerda NO emas, YES to'g'ri."},
+        {"id": "q5", "type": "mcq", "skill": "ielts-yesno", "prompt": "The writer has measured how many hours are lost to interruption.", "options": ["YES", "NO", "NOT GIVEN"], "answer": 2, "explain": "Muallif 'they rarely count the hours lost to interruption' deydi, ya'ni menejerlar bu soatlarni sanamaydi. U o'zi o'lchov o'tkazgani haqida bir og'iz ham aytmaydi, raqam keltirmaydi. Shuning uchun savolga YES yoki NO emas, NOT GIVEN javobi mos keladi."}
+      ]
+    },
+    {
+      "id": "ir-timing",
+      "course": "ielts",
+      "section": "reading",
+      "skill": "ielts-reading",
+      "skillName": "Time management",
+      "skillAdvice": "Har bir passage uchun 20 daqiqa ajratib, bitta savolda 90 soniyadan ko'p qolmang.",
+      "stage": 4,
+      "order": 311,
+      "minutes": 13,
+      "title": "Reading vaqtini boshqarish: 20 daqiqa qoidasi",
+      "subtitle": "Qaysi savoldan boshlash, qachon tashlab ketish va oxirgi 5 daqiqani qanday ishlatish",
+      "video": {
+        "title": "IELTS Reading: Time Management",
+        "query": "IELTS reading time management 20 minutes per passage"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Bir passage uchun vaqt rejasi",
+        "steps": [
+          {"label": "1-qadam", "text": "Birinchi 2 daqiqada sarlavha va paragraflar bo'ylab xarita tuzing."},
+          {"label": "2-qadam", "text": "Keyingi 15 daqiqada savollarni tartib bilan yeching, har biriga o'rtacha 75-90 soniya."},
+          {"label": "3-qadam", "text": "Javob topilmagan savolni belgilab qo'ying va davom eting, keyin qaytib kelasiz."},
+          {"label": "4-qadam", "text": "Oxirgi 2-3 daqiqada bo'sh joy qolmaganini tekshiring va taxminiy javob yozing."}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "IELTS Reading 60 daqiqa, uchta passage va 40 savol. Hech qanday qo'shimcha vaqt berilmaydi, shuning uchun vaqt boshqaruvi bilimdan kam bo'lmagan ko'nikma. Oddiy hisob: har bir passage uchun 20 daqiqa, har bir savol uchun o'rtacha 90 soniya. Bu o'rtacha — ba'zi savollar 40 soniyada yechiladi, ba'zilari 2 daqiqa oladi."},
+        {"type": "h", "text": "20 daqiqani uchga bo'lish"},
+        {"type": "list", "items": ["2 daqiqa: xarita tuzish — sarlavha, birinchi va oxirgi gaplar, raqamlar.", "15 daqiqa: savollarni yechish, savol to'plamlarini almashtirmasdan ketma-ket ishlash.", "2-3 daqiqa: bo'sh javoblarni to'ldirish va imlo hamda word limitni tekshirish.", "Vaqt tugasa, passage ni tashlab, keyingisiga o'ting — qolgan savollar ko'proq ball beradi."]},
+        {"type": "p", "text": "Savollarni qaysi tartibda yechish kerak? Matn tartibida keladigan turlardan boshlang: sentence completion, TFNG, qisqa javobli savollar. Ular sizni matn bo'ylab olib boradi va xaritani mustahkamlaydi. Matching headings kabi butun matnni talab qiladigan tur eng oxiriga qoladi, chunki u boshidanoq umumiy tushunchani talab qiladi."},
+        {"type": "p", "text": "Bitta savolga 90 soniyadan ko'p bermang. Agar dalil topilmasa, savol raqamini belgilang, taxminiy javob yozib qo'ying va keyingisiga o'ting. Ko'p o'quvchilar bitta qiyin savolga 5 daqiqa sarflab, oxirida uchta oson savolni javobsiz qoldiradi — bu eng qimmat xato, chunki har bir savol bir xil ball."},
+        {"type": "example", "title": "Vaqt jurnali", "lines": ["Passage 1: xarita 2 daq., savollar 14 daq., tekshirish 2 daq. = 18 daq.", "Passage 2: 21 daq. — sekinlashdim, 3-savolni tashlab o'tdim.", "Passage 3: 19 daq., oxirgi 2 daq. bo'sh javoblarni to'ldirdim."]},
+        {"type": "wrong", "text": "Xato: passage larni tartibdan tashqari, 'qulayroq' bo'lganidan boshlash, chunki oxirida vaqt yetmay qoladi va siz o'zingizni bosim ostida qoldirasiz. Yana bir xato: hamma savolga javob yozmaslik. Javob qo'yilmagan savol 0 ball, taxminiy javob esa 25 foiz imkoniyat beradi."},
+        {"type": "formula", "text": "60 daqiqa = 3 × 20; bir savol = 90 soniya; 55-daqiqada hamma joy to'ldiriladi"},
+        {"type": "tip", "text": "Har mashqda taymer qo'ying va passage tugagan vaqtni yozib boring. Uch mashqdan keyin qaysi passage sizga qimmatga tushayotganini ko'rasiz — odatda bu eng uzun matn emas, eng notanish mavzu bo'ladi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "ielts-reading", "prompt": "How long does the lesson recommend for one passage?", "options": ["About 20 minutes", "About 10 minutes", "About 30 minutes", "As long as the passage needs"], "answer": 0, "explain": "Uch passage va 60 daqiqa bo'lsa, har biriga 20 daqiqa tushadi. 30 daqiqa bir passage uchun butun vaqtning yarmini oladi va qolgan ikkitasiga 15 daqiqadan qoladi. 'Qancha kerak bo'lsa' degan yondashuv imtihonda ishlamaydi, chunki vaqt qat'iy cheklangan."},
+        {"id": "q2", "type": "mcq", "skill": "ielts-reading", "prompt": "You have spent three minutes on one question and still cannot find the answer. What is the best next step?", "options": ["Write a provisional answer, mark the question and move on", "Continue until you find the exact sentence", "Leave it blank and forget it", "Restart the passage from the beginning"], "answer": 0, "explain": "Uch daqiqa — belgilangan 90 soniyadan ikki baravar ko'p, demak bu savol sizni ushlab turmoqda. Taxminiy javob yozib, belgi qo'yib o'tish keyingi savollarni saqlaydi va qaytish imkonini beradi. Davom etish vaqtni yo'qotadi, bo'sh qoldirish esa ball imkoniyatini yo'q qiladi."},
+        {"id": "q3", "type": "mcq", "skill": "ielts-reading", "prompt": "What is the first thing to do when you start a new passage?", "options": ["Spend two minutes building a map of the paragraphs", "Start answering the first question immediately", "Read all forty questions first", "Copy the passage into notes"], "answer": 0, "explain": "Ikki daqiqalik xarita keyingi savollarda qayerga qaytishni ko'rsatadi. Darhol savolga kirishish matnni har safar qaytadan varaqlashga olib keladi. Qirq savolni o'qish vaqtni yeb qo'yadi, matnni ko'chirish esa imtihonda umuman ma'nosiz."},
+        {"id": "q4", "type": "mcq", "skill": "ielts-reading", "prompt": "Which question types should you usually answer first?", "options": ["The types whose answers follow the order of the passage", "The types with the longest instructions", "Matching headings, because it covers the whole passage", "Whichever type appears last in the booklet"], "answer": 0, "explain": "Matn tartibida keladigan turlar (sentence completion, TFNG) sizni passage bo'ylab olib boradi va xaritani mustahkamlaydi. Matching headings butun matnni talab qiladi, shuning uchun u oxiriga qoladi. Ko'rsatma uzunligi qiyinlikni emas, formatni bildiradi."},
+        {"id": "q5", "type": "mcq", "skill": "ielts-reading", "prompt": "At 55 minutes you still have four blank answers. What should you do?", "options": ["Write an answer for each blank, even if you must guess", "Leave them blank and check the others", "Go back and read the whole passage again", "Ask for extra time"], "answer": 0, "explain": "Bo'sh javob hech qachon ball olmaydi, taxminiy javob esa to'g'ri chiqish imkoniyatiga ega. Oxirgi 5 daqiqada matnni qaytadan o'qish uchun vaqt yo'q va qo'shimcha vaqt berilmaydi. Shuning uchun eng oqilona qadam — barcha bo'sh joylarni to'ldirish."}
+      ]
+    },
+    {
+      "id": "ir-longpassage",
+      "course": "ielts",
+      "section": "reading",
+      "skill": "ielts-reading",
+      "skillName": "Long passage strategy",
+      "skillAdvice": "Har paragrafning funksiyasini bir so'z bilan belgilang: da'vo, mexanizm, e'tiroz yoki natija.",
+      "stage": 4,
+      "order": 312,
+      "minutes": 18,
+      "title": "Uzun matn strategiyasi: paragraf vazifasini o'qish",
+      "subtitle": "Signposting so'zlari va bir passage ichida turli savol to'plamlarini kuzatish",
+      "video": {
+        "title": "IELTS Reading: Long Passage Strategy",
+        "query": "IELTS reading long passage paragraph structure strategy"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Uzun matn bilan ishlash tartibi",
+        "steps": [
+          {"label": "1-qadam", "text": "Har paragrafning birinchi gapini o'qib, uning vazifasini bir so'z bilan yozing."},
+          {"label": "2-qadam", "text": "Signposting so'zlarini belgilang: however, as a result, critics argue, economists note."},
+          {"label": "3-qadam", "text": "Savol to'plamlarini ajratib, qaysi biri matn tartibida kelishini aniqlang."},
+          {"label": "4-qadam", "text": "To'plamlarni birma-bir yeching va har javob yoniga paragraf harfini yozing."}
+        ]
+      },
+      "passage": "A. Before 1956, cargo was loaded piece by piece. A ship could spend as long in port as at sea, and theft from the docks was routine.\n\nB. The steel container, standardised in size, moved the cost of handling from people to cranes. Ports that invested in cranes and deep berths flourished; older docks closed.\n\nC. Dockworkers' unions resisted the change, and some strikes lasted months. Yet employment in the industry did not vanish; it shifted to fewer, better-paid crane operators.\n\nD. Economists note that the largest gain went to consumers, since transport became a small part of the price of goods, and manufacturing moved to wherever labour was cheapest.",
+      "explain": [
+        {"type": "p", "text": "Haqiqiy imtihonda uchinchi passage 900-1000 so'z bo'ladi va 14 savol beriladi. Bunday matnni so'zma-so'z o'qish uchun vaqt yo'q, lekin uni tushunmasdan ham javob berib bo'lmaydi. Yechim — paragrafning vazifasini tushunish: har bir paragraf matnda bitta ish qiladi, masalan da'vo qiladi, mexanizmni tushuntiradi, e'tiroz keltiradi yoki natijani aytadi."},
+        {"type": "h", "text": "Signposting so'zlari"},
+        {"type": "list", "items": ["'However', 'yet', 'by contrast' — qarama-qarshi fikr boshlanadi.", "'As a result', 'therefore', 'consequently' — natija keladi.", "'For example', 'in particular' — oldingi fikrning dalili keladi.", "'Critics argue', 'economists note' — boshqa guruhning pozitsiyasi beriladi."]},
+        {"type": "p", "text": "Bu so'zlar sizga savolning javobi qaysi turdagi gapda bo'lishini oldindan aytadi. Savol 'Why does the writer mention X?' deb so'rasa, javob odatda shu detalning vazifasida: u dalilmi, qarama-qarshilikmi yoki natijami? Funksiyani bilsangiz, butun paragrafni qayta o'qish shart bo'lmaydi."},
+        {"type": "p", "text": "Savol to'plamlari bilan ishlashda tartib muhim. Passage da odatda 2-3 xil tur bo'ladi: masalan, 6 ta TFNG, 4 ta matching headings va 4 ta summary. Har bir to'plamni alohida yeching, chunki har xil turda miya boshqacha ishlaydi; turarni aralashtirish esa har safar qayta yo'naltirishga majbur qiladi. Har to'plamning savol sonini yozib qo'ying: 6 ta TFNG tugagach, keyingi to'plamga o'tganingizni bilib turasiz va bitta savolni ham o'tkazib yubormaysiz."},
+        {"type": "example", "title": "Funksiya va javob", "lines": ["Savol: Who gained most from containerisation?", "D paragrafi: 'Economists note ... the largest gain went to consumers'.", "'Economists note' — tahlil qismi, shuning uchun javob shu yerda."]},
+        {"type": "wrong", "text": "Xato: matnni avval to'liq, normal tezlikda o'qib chiqish, keyin savollarga o'tish. 1000 so'z uchun 8-10 daqiqa ketadi va 14 savolga vaqt qolmaydi. Yana bir xato: savol to'plamlari orasida sakrab yurish — bu dalilni yo'qotishga va takroriy o'qishga olib keladi."},
+        {"type": "formula", "text": "Paragraf vazifasi: da'vo → mexanizm → e'tiroz → natija"},
+        {"type": "tip", "text": "Har paragraf yoniga bitta so'z yozing: claim, how, but, so. To'rt so'z butun matnning tuzilishini ko'rsatadi va 'why does the writer mention' tipidagi savollarda javobni bir zumda topadi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "ielts-reading", "prompt": "What problem with pre-1956 cargo handling is described in paragraph A?", "options": ["Loading goods piece by piece kept ships in port for a long time", "Steel containers were too expensive to produce", "Dockworkers refused to work at night", "Ports had no cranes at all"], "answer": 0, "explain": "A paragrafi 'cargo was loaded piece by piece' va 'a ship could spend as long in port as at sea' deydi: yuk bo'lak-bo'lak ortilar, kema portda dengizdagidek vaqt o'tkazardi. Konteyner narxi, tungi ish va kranlar haqida bu paragrafda gap yo'q."},
+        {"id": "q2", "type": "mcq", "skill": "ielts-reading", "prompt": "According to paragraph B, the container cut costs mainly by", "options": ["moving the work of handling goods from people to cranes", "making ships travel faster between ports", "reducing the weight of goods transported", "allowing ports to close older docks"], "answer": 0, "explain": "B paragrafi aniq yozadi: 'moved the cost of handling from people to cranes'. Bu ishchi kuchi o'rniga texnika ishlatilganini bildiradi. Kema tezligi va yuk og'irligi umuman tilga olinmagan, eski doklarning yopilishi esa narxning pasayish sababi emas, natijasi."},
+        {"id": "q3", "type": "mcq", "skill": "ielts-reading", "prompt": "What happened to employment in the docks, according to paragraph C?", "options": ["There were fewer jobs, but crane operators were better paid", "All dockworkers lost their jobs permanently", "The number of dockworkers doubled", "Wages fell for everyone in the industry"], "answer": 0, "explain": "C paragrafi 'employment did not vanish; it shifted to fewer, better-paid crane operators' deydi: ish yo'qolmadi, lekin kamroq va yaxshi haq to'lanadigan operatorlarga o'tdi. 'All lost their jobs' va 'wages fell for everyone' matnga zid, ish soni ikki baravar oshgani haqida esa hech narsa yo'q."},
+        {"id": "q4", "type": "mcq", "skill": "ielts-reading", "prompt": "Why does the writer mention the strikes in paragraph C?", "options": ["To show that the change was resisted before it became normal", "To prove that unions were right about wages", "To explain why ports needed deeper berths", "To compare American and European docks"], "answer": 0, "explain": "Striklar paragrafning e'tiroz qismini tashkil qiladi: o'zgarishga qarshilik bo'lgan, lekin keyin ish shakli o'zgargan. Bu detalning vazifasi — qarshilikni ko'rsatish. Kasaba uyushmalarining haqligi, chuqur bandargohlar sababi yoki ikki qit'a taqqoslashi bu gapdan chiqmaydi."},
+        {"id": "q5", "type": "mcq", "skill": "ielts-reading", "prompt": "According to the economists in paragraph D, who benefited most?", "options": ["Consumers, because transport became a small part of prices", "Port owners, because berths became deeper", "Crane operators, because their wages rose", "Manufacturers, because labour became expensive"], "answer": 0, "explain": "D paragrafi 'the largest gain went to consumers' deydi, sababi esa transport xarajatining tovar narxida kichik ulushga aylangani. Port egalari va operatorlar boshqa paragraflarda tilga olinadi, lekin eng katta foyda ularga tegishli emas, ishchi kuchi arzonlashgani esa matnda aytilmagan."}
+      ]
+    },
+    {
+      "id": "ir-review",
+      "course": "ielts",
+      "section": "reading",
+      "skill": "ielts-reading",
+      "skillName": "Error review",
+      "skillAdvice": "Har xatoni toifaga ajratib yozing: joylashuv, paraphrase, word limit yoki grammatika.",
+      "stage": 4,
+      "order": 313,
+      "minutes": 15,
+      "title": "Xatolar tahlili: keyingi mockgacha nimalarni tuzatish kerak",
+      "subtitle": "To'rt xato toifasi, xato jurnali va har birini tuzatish yo'li",
+      "video": {
+        "title": "IELTS Reading: Reviewing Your Mistakes",
+        "query": "IELTS reading error analysis improve score"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Xatoni tahlil qilish tartibi",
+        "steps": [
+          {"label": "1-qadam", "text": "Har xato uchun matndagi dalil gapni toping va uni yoniga yozib qo'ying."},
+          {"label": "2-qadam", "text": "Xatoni toifaga ajrating: joylashuv, paraphrase, word limit yoki grammatika."},
+          {"label": "3-qadam", "text": "Toifaga mos tuzatish qoidasini bir gapda yozing."},
+          {"label": "4-qadam", "text": "Uch kundan keyin o'sha passage ni javoblarsiz qayta ishlang va qoidani qo'llang."}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Mockdan keyin faqat ballni ko'rish — eng katta vaqt isrofi. Ball sizga nima qilishni aytmaydi, xatoning sababi aytadi. Shuning uchun har bir noto'g'ri javob uchun matndagi dalilni topib, nima uchun xato bo'lganini bir gapda yozib qo'yish kerak. O'nta shunday yozuv keyingi mockda 2-3 ball farq qiladi."},
+        {"type": "h", "text": "To'rt xato toifasi"},
+        {"type": "list", "items": ["Joylashuv (locating): javob boshqa paragrafda edi, siz esa so'z uchragan joyda to'xtadingiz.", "Paraphrase: sinonim, inkor yoki miqyos o'zgarishini ko'rmadingiz.", "Word limit va shakl: uch so'z yozdingiz yoki matndagi shaklni o'zgartirdingiz.", "Grammatika: son, zamon yoki artikl mos kelmadi."]},
+        {"type": "p", "text": "Har toifaning o'z davosi bor. Joylashuv xatosi ko'p bo'lsa, skanerlashni mashq qiling: savol so'zining sinonimi bilan paragraf xaritasini tekshirish. Paraphrase xatosi ko'p bo'lsa, har kuni 10 ta sinonim juftini yozib boring va inkor gaplarga alohida e'tibor bering. Word limit xatosi bo'lsa, har javobdan keyin so'zlarni barmoq bilan sanash odatini qo'shing."},
+        {"type": "p", "text": "Grammatika xatosi eng oson tuzatiladi, chunki uni javobni yozgandan keyin darhol tekshirish mumkin. Gapni javob bilan birga o'qing: 'wolves was', 'one of the reason', 'in 1995 year' kabi birikmalar quloqqa notanish yangraydi. Agar gap yangramasa, javob shakli xato."},
+        {"type": "example", "title": "Xato jurnali", "lines": ["Savol 12, TFNG: men FALSE dedim, to'g'ri javob NOT GIVEN.", "Dalil: paragraf C, gap narx haqida umuman gapirmaydi.", "Toifa: paraphrase (inkor yo'q) → qoida: FALSE uchun qarama-qarshi dalil shart."]},
+        {"type": "wrong", "text": "Xato: xato javoblarni faqat to'g'ri javob bilan solishtirish va 'endi eslayman' deb o'ylash. Esda qolmaydi — yozib qo'yilgan qoida qoladi. Yana bir xato: bir kunda 50 ta xatoni tahlil qilish; 10 ta chuqur tahlil 50 ta yuzaki qarashdan foydali."},
+        {"type": "p", "text": "Uch kundan keyin o'sha passage ni javoblarni ko'rmasdan qayta ishlang. Agar xato takrorlansa, qoida hali o'zlashtirilmagan; takrorlanmasa, u ko'nikmaga aylangan. Bu oddiy tekshiruv sizga qaysi toifa ustida ishlashni aniq ko'rsatadi va behuda mashqdan qutqaradi."},
+        {"type": "tip", "text": "Keyingi mockdan oldin o'z xato jurnalingizdagi eng ko'p takrorlangan uchta toifani ikki daqiqada qayta o'qing. Bu qisqa takror imtihon paytida o'sha xatoni payqash imkoniyatini sezilarli oshiradi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "ielts-reading", "prompt": "A student searched paragraph A because the word 'cost' appeared there, but the answer was in paragraph D under 'expense'. Which category does this mistake belong to?", "options": ["Locating", "Word limit", "Grammar", "Paraphrase of negation"], "answer": 0, "explain": "Xato matnning noto'g'ri joyida qidirishdan kelib chiqqan: savol so'zi A da uchragan, lekin ma'no D da 'expense' bilan berilgan. Word limit va grammatika bu yerda umuman ishtirok etmaydi, inkor ham yo'q. Shuning uchun toifa — joylashuv."},
+        {"id": "q2", "type": "mcq", "skill": "ielts-reading", "prompt": "A student answered NOT GIVEN because she did not notice that 'rarely' contradicted the statement's 'often'. Which category is this?", "options": ["Paraphrase (degree and negation)", "Locating", "Word limit", "Grammar"], "answer": 0, "explain": "'Rarely' va 'often' qarama-qarshi darajani bildiradi, ya'ni matnda inkor dalil bor edi va javob FALSE bo'lishi kerak edi. O'quvchi sinonim va daraja o'zgarishini ko'rmagan, shuning uchun toifa — paraphrase. Joylashuv to'g'ri bo'lgan, faqat ma'no o'qilmagan."},
+        {"id": "q3", "type": "mcq", "skill": "ielts-reading", "prompt": "The instruction says NO MORE THAN TWO WORDS. The passage has 'years' and the student wrote 'the years'. Which category is this?", "options": ["Word limit and word form", "Locating", "Paraphrase", "Grammar of tense"], "answer": 0, "explain": "Javob matnda bor edi, lekin o'quvchi artikl qo'shib yuborgan: 'the years' uch so'z bo'lib limitdan chiqadi va matndagi shaklga ham mos kelmaydi. Bu joylashuv ham, paraphrase ham emas — toifa word limit va shakl. Yechim: javobni ko'chirishda hech narsa qo'shmaslik."},
+        {"id": "q4", "type": "mcq", "skill": "ielts-reading", "prompt": "A student wrote 'Wolf packs was absent for seventy years'. Which category and fix are correct?", "options": ["Grammar — the plural subject needs 'were', so read the sentence back before submitting", "Word limit — the answer is too long", "Locating — the answer is in the wrong paragraph", "Paraphrase — the student used a synonym"], "answer": 0, "explain": "'Wolf packs' ko'plik, shuning uchun 'were' kerak; o'quvchi birlik fe'l ishlatgan. Bu sof grammatika xatosi: so'zlar soni limitga sig'adi, javob joyi to'g'ri, sinonim ham ishlatilmagan. Davosi — javobni gap ichida qayta o'qib, son va zamonni tekshirish."},
+        {"id": "q5", "type": "mcq", "skill": "ielts-reading", "prompt": "Which habit best prevents repeated locating errors?", "options": ["Building a paragraph map with two-word topics before answering", "Memorising the passage word for word", "Answering the longest questions first", "Writing answers in capital letters"], "answer": 0, "explain": "Joylashuv xatosi paragraf mavzusini bilmaslikdan kelib chiqadi, shuning uchun har paragrafga ikki so'zli yorliq qo'yish eng samarali davo. Matnni yodlash imkonsiz va keraksiz, savol uzunligi joyni ko'rsatmaydi, katta harflar esa faqat imlo bilan bog'liq."}
+      ]
+    }
+  ]
+}

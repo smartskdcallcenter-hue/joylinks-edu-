@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Joylinks Edu — SAT va IELTS tayyorlov</title>
+  <meta name="description" content="SAT va IELTS uchun darslar, mock imtihonlar, tahlil va AI speaking suhbatdosh.">
+  <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+  <link rel="alternate icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/img/logo-192.png">
+  <link rel="stylesheet" href="/css/app.css?v=3">
+  <script src="https://telegram.org/js/telegram-web-app.js" defer></script>
+  <script>
+    try {
+      var t = localStorage.getItem("eduprep-theme");
+      if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div id="login" class="login-screen hidden">
+    <div class="login-card">
+      <div class="login-top">
+        <div class="brand brand-lg">
+          <span class="brand-mark"><img src="/img/logo-mark.svg" alt="Joylinks Edu"></span>
+          <span class="brand-text">Joylinks Edu<small>SAT &amp; IELTS</small></span>
+        </div>
+        <select class="lang-select" data-lang-select aria-label="Til"></select>
+      </div>
+      <h1>O'qishni boshlang</h1>
+      <p class="muted">Ismingizni kiriting — progress shu profilga saqlanadi. SAT va IELTS ikkalasi ham noldan boshlanadi.</p>
+      <form id="loginForm" class="stack">
+        <label class="field">
+          <span>Ism va familiya</span>
+          <input id="loginName" name="name" autocomplete="name" placeholder="Masalan: Ali Valiyev" maxlength="60" required>
+        </label>
+        <button class="btn primary lg" type="submit">Boshlash</button>
+        <p id="loginError" class="form-error hidden"></p>
+      </form>
+      <p class="tiny muted">Ma'lumotlar faqat shu kompyuterda (SQLite) saqlanadi. AI kaliti brauzeringizda qoladi.</p>
+    </div>
+  </div>
+
+  <div id="shell" class="shell hidden">
+    <aside id="sidebar" class="sidebar">
+      <a class="brand" href="#/home">
+        <span class="brand-mark"><img src="/img/logo-mark.svg" alt="Joylinks Edu"></span>
+        <span class="brand-text">Joylinks Edu<small>SAT &amp; IELTS</small></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#/home" data-nav="home"><span class="nav-ico" data-icon="home"></span>Bosh sahifa</a>
+        <a href="#/course/sat" data-nav="sat"><span class="nav-ico" data-icon="sat"></span>SAT</a>
+        <a href="#/course/ielts" data-nav="ielts"><span class="nav-ico" data-icon="ielts"></span>IELTS</a>
+        <a href="#/speaking" data-nav="speaking"><span class="nav-ico" data-icon="mic"></span>Speaking AI</a>
+        <a href="#/writing" data-nav="writing"><span class="nav-ico" data-icon="pen"></span>Writing</a>
+        <a href="#/vocabulary" data-nav="vocabulary"><span class="nav-ico" data-icon="sat"></span>Lug'at va sinonimlar</a>
+        <a href="#/questions" data-nav="questions"><span class="nav-ico" data-icon="pen"></span>Savollarim</a>
+        <a href="#/admin" data-nav="admin"><span class="nav-ico" data-icon="gear"></span>Admin panel</a>
+        <a href="#/progress" data-nav="progress"><span class="nav-ico" data-icon="chart"></span>Progress</a>
+        <a href="#/settings" data-nav="settings"><span class="nav-ico" data-icon="gear"></span>Sozlamalar</a>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="level-mini">
+          <div class="level-badge js-level-num">1</div>
+          <div>
+            <div class="level-title js-level-title">Boshlovchi</div>
+            <div class="level-xp js-level-xp">0 XP</div>
+          </div>
+        </div>
+        <div class="streak-mini"><span class="js-streak">0</span> kunlik seriya</div>
+        <button id="switchProfile" class="link-btn">Profilni almashtirish</button>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <button id="menuBtn" class="icon-btn" aria-label="Menyu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="topbar-title">
+          <span class="js-page-title">Bosh sahifa</span>
+          <span class="js-page-sub"></span>
+        </div>
+        <div class="topbar-right">
+          <select class="lang-select" data-lang-select aria-label="Til"></select>
+          <div class="music-controls" role="group" aria-label="Fon musiqasi">
+            <button id="musicBtn" class="btn ghost sm" type="button" aria-label="Fon musiqasi" aria-pressed="false">Musiqa</button>
+            <input id="musicVolume" type="range" min="0" max="100" value="15" aria-label="Musiqa balandligi">
+            <span id="musicTrack" class="music-track" aria-hidden="true"></span>
+          </div>
+          <button id="themeBtn" class="theme-btn" title="Mavzuni almashtirish" aria-label="Mavzuni almashtirish"></button>
+          <span class="pill js-mode-pill" title="AI sozlamalari">AI: zaxira rejim</span>
+          <span class="avatar js-avatar">?</span>
+        </div>
+      </header>
+      <main id="app" class="app"></main>
+      <nav id="tabbar" class="tabbar" aria-label="Menyu">
+        <a href="#/home" data-nav="home"><span class="tabbar-ico" data-icon="home"></span><span>Bosh sahifa</span></a>
+        <a href="#/course/sat" data-nav="sat"><span class="tabbar-ico" data-icon="sat"></span><span>SAT</span></a>
+        <a href="#/course/ielts" data-nav="ielts"><span class="tabbar-ico" data-icon="ielts"></span><span>IELTS</span></a>
+        <a href="#/speaking" data-nav="speaking"><span class="tabbar-ico" data-icon="mic"></span><span>Speaking AI</span></a>
+        <button type="button" id="tabMenu" aria-label="Menyu"><span class="tabbar-ico" data-icon="gear"></span><span>Menyu</span></button>
+      </nav>
+    </div>
+  </div>
+
+  <div id="toasts" class="toasts"></div>
+  <div id="modalRoot"></div>
+  <script type="module" src="/js/app.js?v=2"></script>
+</body>
+</html>

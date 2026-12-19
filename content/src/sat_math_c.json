@@ -1,0 +1,364 @@
+{
+  "lessons": [
+    {
+      "id": "satm-complex-numbers",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-complex",
+      "skillName": "Kompleks sonlar",
+      "skillAdvice": "Ko'paytirishda i² ni −1 ga almashtirishni unutmang; bo'lishda maxrajni qo'shma songa ko'paytiring.",
+      "stage": 3,
+      "order": 17,
+      "minutes": 15,
+      "title": "Kompleks sonlar",
+      "subtitle": "i, qo'shish, ko'paytirish va qo'shma son",
+      "video": {
+        "title": "Khan Academy: Introduction to complex numbers",
+        "query": "Khan Academy complex numbers SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Kompleks sonlarni qo'shish",
+        "steps": [
+          {"label": "1-qadam", "text": "Haqiqiy qismlarni alohida qo'shamiz.", "formula": "3 + 4 = 7"},
+          {"label": "2-qadam", "text": "Mavhum qismlarni alohida qo'shamiz.", "formula": "2i − 5i = −3i"},
+          {"label": "3-qadam", "text": "Natijani birlashtiramiz.", "formula": "7 − 3i"},
+          {"label": "4-qadam", "text": "Tekshiramiz: qismlar joyida qoldi.", "formula": "Re = 7, Im = −3"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Kompleks son a + bi ko'rinishida yoziladi, bunda a haqiqiy qism, b mavhum qism, i esa mavhum birlik: i = √(−1), ya'ni i² = −1. SAT'da kompleks sonlar asosan qo'shish, ko'paytirish, qo'shma son va i ning darajalari bo'yicha so'raladi. Bu amallar oddiy algebra qoidalariga bo'ysunadi, faqat i² ni −1 ga almashtirish kerak."},
+        {"type": "h", "text": "i ning darajalari qanday takrorlanadi?"},
+        {"type": "p", "text": "i ning darajalari to'rt qadamda takrorlanadi: i¹ = i, i² = −1, i³ = −i, i⁴ = 1, keyin yana i boshlanadi. Shuning uchun katta darajani hisoblash uchun ko'rsatkichni 4 ga bo'lib, qoldiqni olish kifoya. Masalan, i²⁰ da 20 to'rtga bo'linadi, qoldiq nol, demak natija 1. Bu qisqa yo'l imtihonda vaqtni sezilarli tejaydi."},
+        {"type": "formula", "text": "i² = −1;   i^(4k) = 1, i^(4k+1) = i, i^(4k+2) = −1, i^(4k+3) = −i;   (a + bi)(a − bi) = a² + b²"},
+        {"type": "list", "items": ["Qo'shishda haqiqiy va mavhum qismlarni alohida yig'ing.", "Ko'paytirishda oddiy qavslarni ochib, i² ni −1 ga almashtiring.", "Bo'lishda maxrajni qo'shma songa ko'paytiring.", "Darajada ko'rsatkichni 4 ga bo'lib qoldiqni oling."]},
+        {"type": "example", "title": "Misol: ko'paytirish", "lines": ["(3 + 2i)(1 − 4i)", "3 − 12i + 2i − 8i²", "3 − 10i + 8", "= 11 − 10i"]},
+        {"type": "p", "text": "Bo'lish amalida maxrajda i qolmasligi kerak: surat va maxrajni maxrajning qo'shma soniga ko'paytiramiz. Masalan, 1/(2 + i) ni (2 − i)/((2 + i)(2 − i)) = (2 − i)/5 ko'rinishida yozamiz. Maxrajdagi (a + bi)(a − bi) ko'paytma har doim a² + b² ga teng bo'ladi va bu haqiqiy son, shuning uchun i yo'qoladi."},
+        {"type": "wrong", "text": "Tipik xato: ko'paytirishda i² ni hisobga olmaslik, natijada −8i² o'rniga −8i deb yozish. Aslida i² = −1, shuning uchun −8i² = +8 bo'ladi. Yana bir xato: 2 + 3i va 4 + 5i ni qo'shganda 6 + 8i o'rniga 6 + 8 deb yozish — mavhum qism saqlanishi kerak."},
+        {"type": "tip", "text": "Javob variantlarida haqiqiy va mavhum qism alohida ko'rsatilgan bo'lsa, avval faqat haqiqiy qismni hisoblab, ikkita variantni darhol chiqarib tashlash mumkin. Bu murakkab ko'paytirishda vaqtni tejaydi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-complex", "prompt": "What is (3 + 2i) + (4 − 5i)?", "options": ["7 − 3i", "7 + 3i", "−1 − 3i", "7 − 7i"], "answer": 0, "explain": "Haqiqiy qismlar: 3 + 4 = 7. Mavhum qismlar: 2i − 5i = −3i. Natija 7 − 3i."},
+        {"id": "q2", "type": "gap", "skill": "sat-complex", "prompt": "What is the value of i²⁰?", "accepted": ["1"], "explain": "20 ni 4 ga bo'lsak qoldiq 0, demak i²⁰ = (i⁴)⁵ = 1⁵ = 1. Tekshirish: i⁴ = 1, shuning uchun har to'rt qadamda sikl qaytariladi."},
+        {"id": "q3", "type": "mcq", "skill": "sat-complex", "prompt": "What is (2 + i)(3 − i)?", "options": ["5 + i", "6 + i", "7 + i", "7 − i"], "answer": 2, "explain": "Yoyamiz: 6 − 2i + 3i − i² = 6 + i − (−1) = 7 + i. Bu yerda −i² = +1 bo'lishi hal qiluvchi qadam."},
+        {"id": "q4", "type": "mcq", "skill": "sat-complex", "prompt": "What is the conjugate of 4 − 3i?", "options": ["−4 − 3i", "4 + 3i", "3 + 4i", "−4 + 3i"], "answer": 1, "explain": "Qo'shma sonda faqat mavhum qismning ishorasi o'zgaradi: 4 − 3i → 4 + 3i. Ko'paytma (4 − 3i)(4 + 3i) = 16 + 9 = 25, haqiqiy son."},
+        {"id": "q5", "type": "gap", "skill": "sat-complex", "prompt": "What is the value of i³?", "accepted": ["-i", "−i"], "explain": "i³ = i²·i = (−1)·i = −i. Tekshirish: i⁴ = i³·i = (−i)·i = −i² = 1 ✓."}
+      ]
+    },
+    {
+      "id": "sat-math-6",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-geometry",
+      "skillName": "Geometriya: burchaklar va uchburchaklar",
+      "skillAdvice": "Har bir geometriya savolida chizma chizing va burchaklar yig'indisi 180° ekanini birinchi qadam sifatida ishlating.",
+      "stage": 3,
+      "order": 18,
+      "minutes": 16,
+      "title": "Burchaklar va uchburchaklar geometriyasi",
+      "subtitle": "Burchak qoidalari, Pifagor va o'xshashlik",
+      "video": {
+        "title": "Khan Academy: Angles and triangles",
+        "query": "Khan Academy triangle angles Pythagorean theorem SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Uchburchakning uchinchi burchagini topish",
+        "steps": [
+          {"label": "1-qadam", "text": "Burchaklar yig'indisi qoidasini yozamiz.", "formula": "45° + 65° + x = 180°"},
+          {"label": "2-qadam", "text": "Ma'lum burchaklarni qo'shamiz.", "formula": "110° + x = 180°"},
+          {"label": "3-qadam", "text": "180° dan ayiramiz.", "formula": "x = 70°"},
+          {"label": "4-qadam", "text": "Tekshiramiz: yig'indi 180° bo'lishi kerak.", "formula": "45 + 65 + 70 = 180 ✓"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Geometriya savollari SAT'da chizmasiz ham uchraydi, shuning uchun asosiy qoidalarni yodda saqlash kerak. Uchburchak ichki burchaklari yig'indisi 180°, to'g'ri burchak 90°, to'g'ri chiziqdagi qo'shni burchaklar yig'indisi ham 180°. Parallel chiziqlar va kesuvchi bilan hosil bo'lgan burchaklar juftlari teng yoki 180° gacha to'ldiruvchi bo'ladi."},
+        {"type": "h", "text": "Uchburchakning asosiy xossalari"},
+        {"type": "p", "text": "Teng yonli uchburchakda asosdagi burchaklar teng, teng tomonli uchburchakda esa barcha burchaklar 60°. Tashqi burchak o'ziga qo'shni bo'lmagan ikki ichki burchak yig'indisiga teng. To'g'ri burchakli uchburchakda Pifagor teoremasi a² + b² = c² o'rinli, bunda c gipotenuza. O'xshash uchburchaklarda mos tomonlar nisbati bir xil bo'ladi."},
+        {"type": "formula", "text": "a + b + c = 180°;   a² + b² = c²;   tashqi burchak = ikki uzoq ichki burchak yig'indisi"},
+        {"type": "list", "items": ["Chizma chizing va ma'lum burchaklarni belgilang.", "Uchburchakda uchinchi burchakni 180° dan ayirib toping.", "To'g'ri burchakli uchburchakda Pifagordan foydalaning.", "O'xshashlikda mos tomonlar nisbatini tenglashtiring."]},
+        {"type": "example", "title": "Misol", "lines": ["Uchburchak burchaklari 2x, 3x, 4x", "2x + 3x + 4x = 180°", "9x = 180  →  x = 20", "Burchaklar: 40°, 60°, 80°"]},
+        {"type": "p", "text": "Parallel chiziqlar bilan ishlaganda burchak juftlarini taniy olish muhim: mos burchaklar teng, almashinuvchi ichki burchaklar teng, bir tomonlama ichki burchaklar yig'indisi 180°. Vertikal burchaklar ham teng. Bu qoidalar bir necha qadamli burchak masalalarini bir qatorga qisqartiradi va chizmadagi ortiqcha ma'lumotlardan qutulishga yordam beradi."},
+        {"type": "wrong", "text": "Tipik xato: o'xshash uchburchaklarda tomonlar nisbatini noto'g'ri juftlashtirish, masalan AB ni EF bilan tenglashtirish. Mos tomonlar bir xil burchaklar qarshisida yotadi. Yana bir xato: Pifagorda gipotenuzani katet bilan almashtirish, natijada c² = a² − b² kabi noto'g'ri ifoda paydo bo'ladi."},
+        {"type": "tip", "text": "Burchak savollarida chizmani taxminan masshtabda chizing: ba'zan javob ko'z bilan ham ko'rinadi va faqat bitta variant mos keladi. Bu tekshirish usuli sifatida juda samarali."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-geometry", "prompt": "In a triangle, two angles measure 45° and 65°. What is the measure of the third angle?", "options": ["60°", "70°", "80°", "90°"], "answer": 1, "explain": "Uchburchak burchaklari yig'indisi 180°: x = 180 − 45 − 65 = 70°. Tekshirish: 45 + 65 + 70 = 180 ✓."},
+        {"id": "q2", "type": "gap", "skill": "sat-geometry", "prompt": "A right triangle has legs of length 6 and 8. What is the length of the hypotenuse?", "accepted": ["10"], "explain": "Pifagor teoremasi: c² = 6² + 8² = 36 + 64 = 100, demak c = 10. Bu 3-4-5 uchburchagining ikki barobari."},
+        {"id": "q3", "type": "mcq", "skill": "sat-geometry", "prompt": "Two parallel lines are cut by a transversal. One angle measures 115°. What is the measure of its alternate interior angle?", "options": ["65°", "75°", "115°", "125°"], "answer": 2, "explain": "Almashinuvchi ichki burchaklar teng, shuning uchun javob 115°. 65° esa 180° gacha to'ldiruvchi qo'shni burchak bo'lardi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-geometry", "prompt": "Triangle ABC is similar to triangle DEF, with AB = 6, DE = 9, and BC = 8. What is the length of EF?", "options": ["10", "11", "12", "14"], "answer": 2, "explain": "O'xshashlik koeffitsiyenti 9/6 = 1.5. Demak EF = 8 × 1.5 = 12. Tekshirish: 6/9 = 8/12 ✓."},
+        {"id": "q5", "type": "mcq", "skill": "sat-geometry", "prompt": "An exterior angle of a triangle measures 120°. One remote interior angle measures 45°. What is the measure of the other remote interior angle?", "options": ["45°", "60°", "75°", "85°"], "answer": 2, "explain": "Tashqi burchak ikki uzoq ichki burchak yig'indisiga teng: 120 = 45 + x, demak x = 75°. Uchinchi ichki burchak esa 60° bo'ladi."}
+      ]
+    },
+    {
+      "id": "satm-circles",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-circles",
+      "skillName": "Aylana",
+      "skillAdvice": "Sektor va yoyda θ/360 nisbatini qo'llang; aylana tenglamasida markaz ishoralarini teskari o'qing.",
+      "stage": 4,
+      "order": 19,
+      "minutes": 15,
+      "title": "Aylana: yoy, sektor va tenglama",
+      "subtitle": "Markaziy burchak, ichki chizilgan burchak va markaz",
+      "video": {
+        "title": "Khan Academy: Circles arc length and sector area",
+        "query": "Khan Academy circles arc length sector area SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Sektor yuzasini hisoblash",
+        "steps": [
+          {"label": "1-qadam", "text": "Sektor yuzasi formulasini tanlaymiz.", "formula": "S = (θ/360)·πr²"},
+          {"label": "2-qadam", "text": "Qiymatlarni qo'yamiz.", "formula": "(60/360)·π·6²"},
+          {"label": "3-qadam", "text": "Soddalashtiramiz.", "formula": "(1/6)·36π"},
+          {"label": "4-qadam", "text": "Natijani yozamiz.", "formula": "6π"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Aylana — markazdan teng uzoqlikdagi nuqtalar to'plami. Asosiy kattaliklar: radius r, diametr 2r, aylana uzunligi 2πr va yuza πr². SAT'da yoy uzunligi, sektor yuzasi, markaziy va ichki chizilgan burchaklar hamda aylana tenglamasi so'raladi, shuning uchun bu to'rt mavzuni birga o'zlashtirish kerak."},
+        {"type": "h", "text": "Yoy va sektor — aylananing qismi"},
+        {"type": "p", "text": "Markaziy burchak butun aylananing qaysi qismini ajratishini ko'rsatadi: θ/360 nisbati. Shu sabab yoy uzunligi (θ/360)·2πr, sektor yuzasi esa (θ/360)·πr² bo'ladi. Bu ikki formula bitta g'oyaga asoslanadi: qism butunga nisbatan proporsional. Agar burchak radianlarda berilsa, nisbat θ/(2π) ko'rinishida yoziladi."},
+        {"type": "formula", "text": "C = 2πr;   A = πr²;   yoy = (θ/360)·2πr;   sektor = (θ/360)·πr²"},
+        {"type": "list", "items": ["Markaziy burchakni 360° ga nisbatlang.", "Yoy uchun aylana uzunligini, sektor uchun yuzani ko'paytiring.", "Ichki chizilgan burchak markaziy burchakning yarmiga teng.", "Aylana tenglamasida markaz (h, k), radius r."]},
+        {"type": "example", "title": "Misol", "lines": ["r = 6, markaziy burchak 60°", "Yoy: (60/360)·12π = 2π", "Sektor: (60/360)·36π = 6π", "Tekshirish: 60° aylananing 1/6 qismi"]},
+        {"type": "p", "text": "Aylana tenglamasi (x − h)² + (y − k)² = r² ko'rinishida bo'ladi, bunda markaz (h, k). Qavs ichidagi ishoralarga e'tibor bering: (x + 3)² bo'lsa markazning x koordinatasi −3 bo'ladi. Radius esa o'ng tomondagi sonning kvadrat ildizi: r² = 16 bo'lsa r = 4, r emas 16. Tenglama kengaytirilgan ko'rinishda berilsa, avval uni to'liq kvadratga ajratish orqali standart shaklga keltirish kerak bo'ladi, aks holda markazni aniqlash ancha qiyinlashadi."},
+        {"type": "wrong", "text": "Tipik xato: sektor yuzasida 360 o'rniga 180 ishlatish yoki diametrni radius deb olish. Yana bir xato: (x − 3)² + (y + 2)² = 16 tenglamasida markazni (−3, 2) deb olish; to'g'ri markaz (3, −2)."},
+        {"type": "tip", "text": "Ichki chizilgan burchak savollarida burchak yoyning yarmiga tengligini eslang. Bu markaziy burchakni hisoblashdan ko'ra tezroq va kam xatoli yo'ldir."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-circles", "prompt": "A circle has a radius of 5. What is its area?", "options": ["5π", "10π", "25π", "50π"], "answer": 2, "explain": "A = πr² = π·5² = 25π. 10π esa aylana uzunligi bo'lardi, yuza emas."},
+        {"id": "q2", "type": "gap", "skill": "sat-circles", "prompt": "A circle has a circumference of 12π. What is its radius?", "accepted": ["6"], "explain": "C = 2πr, demak 2πr = 12π va r = 6. Tekshirish: 2π·6 = 12π ✓."},
+        {"id": "q3", "type": "mcq", "skill": "sat-circles", "prompt": "In a circle of radius 6, a sector has a central angle of 60°. What is the area of the sector?", "options": ["π", "3π", "6π", "12π"], "answer": 2, "explain": "(60/360)·π·6² = (1/6)·36π = 6π. Tekshirish: sektor butun yuzaning 1/6 qismi, 36π/6 = 6π ✓."},
+        {"id": "q4", "type": "mcq", "skill": "sat-circles", "prompt": "What is the center of the circle (x − 3)² + (y + 2)² = 16?", "options": ["(3, 2)", "(−3, 2)", "(3, −2)", "(−3, −2)"], "answer": 2, "explain": "Tenglama (x − h)² + (y − k)² = r² ko'rinishida; h = 3, k = −2, demak markaz (3, −2). Radius r = 4."},
+        {"id": "q5", "type": "mcq", "skill": "sat-circles", "prompt": "An inscribed angle intercepts an arc of 80°. What is the measure of the inscribed angle?", "options": ["40°", "80°", "100°", "160°"], "answer": 0, "explain": "Ichki chizilgan burchak yoyning yarmiga teng: 80/2 = 40°. Markaziy burchak esa 80° bo'lardi."}
+      ]
+    },
+    {
+      "id": "satm-area-volume",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-volume",
+      "skillName": "Yuza va hajm",
+      "skillAdvice": "Hajmda diametr berilsa avval radiusga aylantiring; konus va piramidada 1/3 ni unutmang.",
+      "stage": 4,
+      "order": 20,
+      "minutes": 15,
+      "title": "Yuza va hajm",
+      "subtitle": "Tekis shakllar, jismlar va o'xshashlik",
+      "video": {
+        "title": "Khan Academy: Volume and surface area",
+        "query": "Khan Academy volume cylinder cone sphere SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Silindr hajmini hisoblash",
+        "steps": [
+          {"label": "1-qadam", "text": "Hajm formulasini yozamiz.", "formula": "V = πr²h"},
+          {"label": "2-qadam", "text": "Asos yuzasini hisoblaymiz.", "formula": "π·3² = 9π"},
+          {"label": "3-qadam", "text": "Balandlikka ko'paytiramiz.", "formula": "9π·10"},
+          {"label": "4-qadam", "text": "Natijani yozamiz.", "formula": "V = 90π"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Yuza — tekis shakl egallagan joy, hajm — fazoviy jism egallagan joy. SAT'da to'rtburchak, uchburchak va trapetsiya yuzalari hamda prizma, silindr, konus va shar hajmlari so'raladi. Formulalar jadvali berilmaydi, shuning uchun ularni yodda saqlash va o'lchov birliklarini to'g'ri ishlatish kerak. Yuzani hisoblashda barcha o'lchamlar bir xil birlikda bo'lishi shart, aks holda natijani solishtirish mumkin emas."},
+        {"type": "h", "text": "Hajm formulalarining umumiy g'oyasi"},
+        {"type": "p", "text": "Prizma va silindr uchun hajm asos yuzasi ko'paytirilgan balandlikka teng. Piramida va konus uchun esa o'sha ko'paytmaning uchdan bir qismi olinadi, chunki uchli jismlar bir xil asos va balandlikdagi prizmaning aynan uchdan birini egallaydi. Shar hajmi (4/3)πr³, sirt yuzasi esa 4πr². Bu formulalarni birliklari bilan birga yozib o'rganish foydali. Sirt yuzasi va hajmni aralashtirmaslik uchun savol qaysi kattalikni so'rayotganini avval belgilab oling."},
+        {"type": "formula", "text": "V = Bh;   V(silindr) = πr²h;   V(konus) = (1/3)πr²h;   V(shar) = (4/3)πr³"},
+        {"type": "list", "items": ["Avval asos yuzasini hisoblang.", "Prizma va silindrda to'g'ridan-to'g'ri balandlikka ko'paytiring.", "Konus va piramidada uchdan birni unutmang.", "O'lchamlar k marta oshsa, yuza k², hajm k³ marta oshadi."]},
+        {"type": "example", "title": "Misol", "lines": ["Silindr: r = 3, h = 10", "Asos yuzasi: π·9 = 9π", "Hajm: 9π·10 = 90π", "Tekshirish: birliklar kubda, sm³"]},
+        {"type": "p", "text": "O'xshashlik qoidasi ko'pincha unutiladi: agar barcha o'lchamlar k marta oshsa, yuza k² marta, hajm k³ marta oshadi. Masalan, kubning qirrasi 2 marta oshsa, hajmi 8 marta ortadi. SAT'da bu qoida 'how many times larger' tipidagi savollarda tez-tez uchraydi va hajmni alohida hisoblamasdan javob berish imkonini beradi."},
+        {"type": "wrong", "text": "Tipik xato: silindr hajmida diametrni radius o'rniga qo'yish. Diametr berilgan bo'lsa, avval uni ikkiga bo'lish kerak. Yana bir xato: konus hajmida 1/3 ni unutish yoki sharning hajmini 4πr² bilan aralashtirish — ikkinchisi sirt yuzasi, hajm emas."},
+        {"type": "tip", "text": "Javob variantlarida π qatnashgan bo'lsa, javobni π koeffitsiyenti ko'rinishida qoldiring va variantlarni shu koeffitsiyent bo'yicha solishtiring. Bu hisoblashni soddalashtiradi va vaqtni tejaydi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-volume", "prompt": "What is the area of a triangle with base 10 and height 6?", "options": ["16", "30", "60", "120"], "answer": 1, "explain": "A = (1/2)·10·6 = 30. 60 esa ikkiga bo'lishni unutganda chiqadigan tipik noto'g'ri javob."},
+        {"id": "q2", "type": "gap", "skill": "sat-volume", "prompt": "A cylinder has radius 3 and height 10. Its volume is kπ. What is k?", "accepted": ["90", "90π", "90 pi"], "explain": "V = πr²h = π·9·10 = 90π, demak k = 90. Tekshirish: asos 9π, balandlik 10, ko'paytma 90π ✓."},
+        {"id": "q3", "type": "mcq", "skill": "sat-volume", "prompt": "A sphere has a radius of 3. What is its volume?", "options": ["9π", "18π", "27π", "36π"], "answer": 3, "explain": "V = (4/3)πr³ = (4/3)π·27 = 36π. Sirt yuzasi 4πr² = 36π bo'lardi, lekin savolda hajm so'ralgan."},
+        {"id": "q4", "type": "mcq", "skill": "sat-volume", "prompt": "A cube has a side length of 4. What is its surface area?", "options": ["16", "32", "64", "96"], "answer": 3, "explain": "Har bir yoq yuzasi 4² = 16, kublarda 6 ta yoq bor: 6·16 = 96. 64 esa hajm, sirt yuzasi emas."},
+        {"id": "q5", "type": "mcq", "skill": "sat-volume", "prompt": "If every dimension of a rectangular prism is doubled, its volume becomes how many times larger?", "options": ["2", "4", "6", "8"], "answer": 3, "explain": "Hajm k³ marta oshadi, bunda k = 2: 2³ = 8. Tekshirish: 1×2×3 = 6 hajmli jism 2×4×6 = 48 hajmga ega, 48/6 = 8 ✓."}
+      ]
+    },
+    {
+      "id": "satm-trigonometry",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-trigonometry",
+      "skillName": "To'g'ri burchakli uchburchak trigonometriyasi",
+      "skillAdvice": "SOH-CAH-TOA da burchakka tegib turgan tomon yopishgan, qarshisidagi tomon qarama-qarshi ekanini tekshiring.",
+      "stage": 4,
+      "order": 21,
+      "minutes": 16,
+      "title": "To'g'ri burchakli uchburchak trigonometriyasi",
+      "subtitle": "SOH-CAH-TOA va maxsus uchburchaklar",
+      "video": {
+        "title": "Khan Academy: Right triangle trigonometry",
+        "query": "Khan Academy right triangle trigonometry SOH CAH TOA SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Sinusni nisbatdan topish",
+        "steps": [
+          {"label": "1-qadam", "text": "Burchakni aniqlaymiz.", "formula": "θ = 30°"},
+          {"label": "2-qadam", "text": "Qarama-qarshi katetni topamiz.", "formula": "opposite = 5"},
+          {"label": "3-qadam", "text": "Gipotenuzani topamiz.", "formula": "hypotenuse = 10"},
+          {"label": "4-qadam", "text": "Nisbatni yozamiz.", "formula": "sin 30° = 5/10 = 0.5"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "To'g'ri burchakli uchburchakda trigonometrik nisbatlar tomonlar va o'tkir burchak orasidagi bog'lanishni beradi. Sinus — qarama-qarshi katetning gipotenuzaga nisbati, kosinus — yopishgan katetning gipotenuzaga nisbati, tangens — qarama-qarshi katetning yopishgan katetga nisbati. Bu uchta nisbat SOH-CAH-TOA qisqartmasi bilan yodlanadi. Nisbatlarni hisoblashda tomonlarning mutlaq uzunligi emas, ularning nisbati muhim ekanini unutmang — shuning uchun o'xshash uchburchaklarda bir xil burchakning sinusi o'zgarmaydi."},
+        {"type": "h", "text": "Maxsus uchburchaklar"},
+        {"type": "p", "text": "45-45-90 uchburchakda katetlar teng, gipotenuza esa katetdan √2 marta katta. 30-60-90 uchburchakda tomonlar nisbati 1 : √3 : 2 bo'ladi: eng qisqa katet 30° qarshisida, uzun katet 60° qarshisida, gipotenuza esa eng qisqa katetdan ikki marta katta. Bu nisbatlarni bilish kalkulyatorsiz hisoblash imkonini beradi."},
+        {"type": "formula", "text": "sin θ = qarama-qarshi / gipotenuza;   cos θ = yopishgan / gipotenuza;   tan θ = qarama-qarshi / yopishgan"},
+        {"type": "list", "items": ["Burchakka nisbatan qarama-qarshi va yopishgan katetlarni aniqlang.", "Kerakli nisbatni tanlang: SOH, CAH yoki TOA.", "Noma'lum tomonni nisbatdan ifodalang.", "O'tkir burchaklar uchun sin θ = cos(90° − θ)."]},
+        {"type": "example", "title": "Misol", "lines": ["30-60-90, gipotenuza 10", "Qisqa katet: 10/2 = 5", "Uzun katet: 5√3", "Tekshirish: 5² + (5√3)² = 25 + 75 = 100 ✓"]},
+        {"type": "p", "text": "Burchakni topish uchun teskari funksiyalar ishlatiladi, lekin SAT'da ko'pincha javob variantlari orasidan tanlash yetarli bo'ladi. Muhim ayniyat: sin²θ + cos²θ = 1, hamda o'tkir burchaklar uchun sin θ = cos(90° − θ). Ikkinchisi to'g'ri burchakli uchburchakda ikki o'tkir burchak yig'indisi 90° ekanidan kelib chiqadi."},
+        {"type": "wrong", "text": "Tipik xato: qarama-qarshi va yopishgan katetni aralashtirish. Burchakka tegib turgan tomon — yopishgan, uning qarshisidagi tomon — qarama-qarshi. Yana bir xato: 30-60-90 uchburchakda uzun katetni 2x deb olish; aslida gipotenuza 2x, uzun katet x√3."},
+        {"type": "tip", "text": "Nisbat savollarida javobni kasr ko'rinishida qoldirish mumkin, o'nlik kasrga aylantirish shart emas. Variantlar orasida 3/5 va 0.6 bir xil qiymat bo'lsa, savol qaysi shaklni so'rayotganiga qarang."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-trigonometry", "prompt": "In a right triangle, the side opposite angle θ has length 3 and the hypotenuse has length 5. What is sin θ?", "options": ["3/5", "4/5", "5/3", "3/4"], "answer": 0, "explain": "sin θ = qarama-qarshi / gipotenuza = 3/5. Yopishgan katet Pifagor bo'yicha 4 bo'ladi, shuning uchun cos θ = 4/5."},
+        {"id": "q2", "type": "gap", "skill": "sat-trigonometry", "prompt": "In a right triangle, sin θ = 4/5. What is cos θ?", "accepted": ["3/5", "0.6"], "explain": "sin²θ + cos²θ = 1, demak cos²θ = 1 − 16/25 = 9/25 va cos θ = 3/5 = 0.6. Bu 3-4-5 uchburchagi."},
+        {"id": "q3", "type": "mcq", "skill": "sat-trigonometry", "prompt": "In a 30°-60°-90° triangle, the hypotenuse is 10. What is the length of the side opposite the 60° angle?", "options": ["5", "5√3", "10√3", "10"], "answer": 1, "explain": "30° qarshisidagi qisqa katet 10/2 = 5, 60° qarshisidagi uzun katet 5√3. Tekshirish: 25 + 75 = 100 ✓."},
+        {"id": "q4", "type": "mcq", "skill": "sat-trigonometry", "prompt": "In a right triangle, tan θ = 3/4 and the side adjacent to θ has length 8. What is the length of the opposite side?", "options": ["4", "6", "8", "10"], "answer": 1, "explain": "tan θ = opposite/adjacent = 3/4. Demak opposite = (3/4)·8 = 6. Gipotenuza esa 10 bo'ladi (3-4-5 nisbati)."},
+        {"id": "q5", "type": "mcq", "skill": "sat-trigonometry", "prompt": "For an acute angle θ, sin θ = cos 40°. What is the value of θ?", "options": ["40°", "45°", "50°", "60°"], "answer": 2, "explain": "O'tkir burchaklar uchun sin θ = cos(90° − θ). Demak 90° − θ = 40°, ya'ni θ = 50°. Tekshirish: sin 50° = cos 40° ✓."}
+      ]
+    },
+    {
+      "id": "satm-radians",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-radians",
+      "skillName": "Radianlar va birlik aylana",
+      "skillAdvice": "Yoy uzunligida burchak radianlarda bo'lishi shart; 180° = π ekanini har doim yozib qo'ying.",
+      "stage": 4,
+      "order": 22,
+      "minutes": 15,
+      "title": "Radianlar va birlik aylana",
+      "subtitle": "Daraja almashtirish, yoy uzunligi va koordinatalar",
+      "video": {
+        "title": "Khan Academy: Radians and the unit circle",
+        "query": "Khan Academy radians unit circle SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Darajani radianga o'tkazish",
+        "steps": [
+          {"label": "1-qadam", "text": "Almashtirish koeffitsiyentini yozamiz.", "formula": "π / 180°"},
+          {"label": "2-qadam", "text": "Berilgan burchakka ko'paytiramiz.", "formula": "150° × π/180°"},
+          {"label": "3-qadam", "text": "Kasrni qisqartiramiz.", "formula": "150/180 = 5/6"},
+          {"label": "4-qadam", "text": "Natijani yozamiz.", "formula": "5π/6"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Radian — burchak o'lchovining tabiiy birligi: radius uzunligiga teng yoyni ajratadigan markaziy burchak bir radianga teng. To'liq aylana 2π radian, yarim aylana esa π radian bo'ladi, shuning uchun 180° = π radian. SAT'da daraja va radian orasidagi almashtirish, yoy uzunligi hamda birlik aylanadagi koordinatalar so'raladi. Daraja va radian o'rtasidagi bog'lanish trigonometrik tenglamalarni yechishda ham kerak bo'ladi, chunki funksiyalar ko'pincha radianlarda yoziladi."},
+        {"type": "h", "text": "Darajadan radianga qanday o'tiladi?"},
+        {"type": "p", "text": "Darajani radianga o'tkazish uchun qiymatni π/180° ga ko'paytiramiz, teskari yo'nalishda esa 180°/π ga ko'paytiramiz. Masalan, 150° × π/180° = 5π/6, chunki 150/180 = 5/6. Radianlarda yoy uzunligi s = rθ formulasi bilan topiladi, bunda θ albatta radianlarda berilishi shart."},
+        {"type": "formula", "text": "180° = π rad;   s = rθ (θ radianlarda);   birlik aylanada (x, y) = (cos θ, sin θ)"},
+        {"type": "list", "items": ["Darajani π/180° ga ko'paytirib radianga o'tkazing.", "Radianni 180°/π ga ko'paytirib darajaga qaytaring.", "Yoy uzunligida burchak radianlarda bo'lishi kerak.", "Birlik aylanada cos — x, sin — y koordinatasi."]},
+        {"type": "example", "title": "Misol", "lines": ["150° ni radianga o'tkazamiz", "150 × π/180 = 5π/6", "r = 4, θ = π/3 bo'lsa yoy: s = 4·π/3", "s = 4π/3"]},
+        {"type": "p", "text": "Birlik aylanada burchakning kosinusi x koordinatasi, sinusi y koordinatasi bo'ladi. Masalan, 0° da (1, 0), 90° da (0, 1), 180° da (−1, 0). Bu qiymatlarni bilish trigonometrik funksiyalarning ishoralarini tez aniqlashga yordam beradi: ikkinchi chorakda sinus musbat, kosinus manfiy."},
+        {"type": "wrong", "text": "Tipik xato: yoy uzunligi formulasida gradusdagi burchakni qo'yish. s = rθ da θ radianlarda bo'lishi kerak, aks holda natija noto'g'ri chiqadi. Yana bir xato: 150° ni 5π/6 o'rniga 5π/3 deb yozish — 150/180 ni qisqartirishda xato ketadi."},
+        {"type": "tip", "text": "Radian savollarida javob ko'pincha π bilan ifodalanadi, shuning uchun uni o'nlik kasrga aylantirmang. Variantlardagi koeffitsiyentlarni taqqoslash yetarli bo'ladi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-radians", "prompt": "What is 150° in radians?", "options": ["2π/3", "3π/4", "5π/6", "7π/6"], "answer": 2, "explain": "150 × π/180 = 5π/6. Tekshirish: 5π/6 × 180/π = 150° ✓."},
+        {"id": "q2", "type": "gap", "skill": "sat-radians", "prompt": "What is π/4 radians in degrees?", "accepted": ["45", "45°"], "explain": "π/4 × 180/π = 180/4 = 45°. Tekshirish: 45° = π/4 ✓."},
+        {"id": "q3", "type": "mcq", "skill": "sat-radians", "prompt": "On the unit circle, what is the value of sin(π/2)?", "options": ["0", "1/2", "1", "−1"], "answer": 2, "explain": "π/2 = 90°, birlik aylanada bu nuqta (0, 1). Sinus y koordinatasi, demak sin(π/2) = 1."},
+        {"id": "q4", "type": "mcq", "skill": "sat-radians", "prompt": "A circle has radius 4. What is the length of an arc with central angle π/3 radians?", "options": ["4π/3", "2π/3", "4π", "12π"], "answer": 0, "explain": "s = rθ = 4·π/3 = 4π/3. Burchak allaqachon radianlarda, shuning uchun qo'shimcha almashtirish kerak emas."},
+        {"id": "q5", "type": "mcq", "skill": "sat-radians", "prompt": "What is the value of cos(π)?", "options": ["−1", "0", "1/2", "1"], "answer": 0, "explain": "π = 180°, birlik aylanada nuqta (−1, 0). Kosinus x koordinatasi, demak cos π = −1."}
+      ]
+    },
+    {
+      "id": "sat-math-7",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-stats",
+      "skillName": "Statistika",
+      "skillAdvice": "Medianani saralashsiz hisoblamang; o'rtacha ekstremal qiymatga sezgir, mediana esa barqaror ekanini yodda tuting.",
+      "stage": 4,
+      "order": 23,
+      "minutes": 15,
+      "title": "Statistika: o'rta qiymat va tarqoqlik",
+      "subtitle": "Mean, mediana, range va standart chetlanish",
+      "video": {
+        "title": "Khan Academy: Mean median and standard deviation",
+        "query": "Khan Academy mean median standard deviation SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Medianani topish",
+        "steps": [
+          {"label": "1-qadam", "text": "Sonlarni o'sish tartibida saralaymiz.", "formula": "2, 4, 7, 9, 9"},
+          {"label": "2-qadam", "text": "O'rtadagi qiymatni tanlaymiz.", "formula": "7"},
+          {"label": "3-qadam", "text": "Ikki tomonda teng son borligini tekshiramiz.", "formula": "2 ta chapda, 2 ta o'ngda"},
+          {"label": "4-qadam", "text": "Javobni yozamiz.", "formula": "mediana = 7"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Statistika ma'lumotlar to'plamini bir nechta son bilan tavsiflaydi: o'rta arifmetik, mediana, moda va tarqoqlik o'lchovlari. SAT'da bu qiymatlarni hisoblash, ularning bir-biridan farqi va yangi ma'lumot qo'shilganda qanday o'zgarishi so'raladi. Ayniqsa mediana va o'rtacha orasidagi farqni tushunish muhim."},
+        {"type": "h", "text": "O'rtacha va mediana nimasi bilan farq qiladi?"},
+        {"type": "p", "text": "O'rtacha barcha qiymatlar yig'indisini ularning soniga bo'lish bilan topiladi, shuning uchun chetga chiqqan katta yoki kichik qiymat uni kuchli o'zgartiradi. Mediana — saralangan qatordagi o'rtadagi qiymat; agar sonlar juft bo'lsa, ikki o'rtadagi sonning o'rtachasi olinadi. Mediana ekstremal qiymatlarga deyarli sezgir emas, shuning uchun taqsimot qiyshaygan bo'lsa u ishonchliroq."},
+        {"type": "formula", "text": "mean = yig'indi / son;   mediana — saralangan qatordagi o'rtadagi qiymat;   range = max − min"},
+        {"type": "list", "items": ["Medianani topishdan oldin sonlarni o'sish tartibida saralang.", "Yig'indi = o'rtacha × sonlar soni.", "Standart chetlanish — qiymatlarning o'rtachadan o'rtacha uzoqligi.", "Barcha qiymatga bir xil son qo'shilsa, o'rtacha ham shuncha o'zgaradi."]},
+        {"type": "example", "title": "Misol", "lines": ["3, 7, 8, 10, 12", "Yig'indi 40, o'rtacha 8", "Mediana 8, range 9", "100 qo'shilsa: o'rtacha 21.67, mediana 8"]},
+        {"type": "p", "text": "Tarqoqlik o'lchovlari ma'lumotlarning qanchalik sochilganini ko'rsatadi. Standart chetlanish qanchalik katta bo'lsa, qiymatlar o'rtachadan shunchalik uzoq joylashgan. Agar har bir qiymatga bir xil son qo'shilsa, o'rtacha o'sha songa o'zgaradi, lekin standart chetlanish va range o'zgarmaydi, chunki masofalar saqlanadi. Bu qoida SAT'da tez-tez tekshiriladi."},
+        {"type": "wrong", "text": "Tipik xato: medianani saralashsiz hisoblash. 4, 9, 2, 7, 9 qatorida o'rtadagi son 9 emas, saralangandan keyin 7 bo'ladi. Yana bir xato: o'rtacha va yig'indini aralashtirish; o'rtacha 12 va 5 ta son bo'lsa, yig'indi 60 bo'ladi, o'rtacha emas."},
+        {"type": "tip", "text": "Yangi qiymat qo'shilganda mediana qanday o'zgarishini aniqlash uchun uni saralangan qatorga qo'ying va o'rtadagi o'rin siljishini kuzating. Bu ko'pincha hisoblashsiz ham javob berish imkonini beradi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-stats", "prompt": "What is the median of the data set 4, 9, 2, 7, 9?", "options": ["4", "7", "8", "9"], "answer": 1, "explain": "Avval saralaymiz: 2, 4, 7, 9, 9. O'rtadagi qiymat 7, demak mediana 7. O'rtacha esa 6.2 bo'lardi."},
+        {"id": "q2", "type": "gap", "skill": "sat-stats", "prompt": "The mean of five numbers is 12. What is their sum?", "accepted": ["60"], "explain": "Yig'indi = o'rtacha × son = 12 × 5 = 60. Tekshirish: 60/5 = 12 ✓."},
+        {"id": "q3", "type": "mcq", "skill": "sat-stats", "prompt": "A data set has mean 10 and standard deviation 2. Every value in the set is increased by 5. What are the new mean and standard deviation?", "options": ["15 and 2", "15 and 7", "10 and 2", "15 and 5"], "answer": 0, "explain": "Barcha qiymat 5 ga oshsa, o'rtacha ham 5 ga oshadi: 15. Masofalar o'rtachadan o'zgarmagani uchun standart chetlanish 2 bo'lib qoladi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-stats", "prompt": "Which measure of center is least affected by a single extreme outlier?", "options": ["Mean", "Median", "Range", "Sum"], "answer": 1, "explain": "Mediana faqat o'rtadagi o'ringa bog'liq, shuning uchun bitta juda katta yoki juda kichik qiymat uni deyarli o'zgartirmaydi. O'rtacha va yig'indi esa ekstremal qiymatdan kuchli ta'sirlanadi."},
+        {"id": "q5", "type": "mcq", "skill": "sat-stats", "prompt": "The mean of four numbers is 15. A fifth number, 30, is added. What is the new mean?", "options": ["16", "17", "18", "20"], "answer": 2, "explain": "Dastlabki yig'indi 4 × 15 = 60. Yangi yig'indi 60 + 30 = 90, sonlar soni 5, demak yangi o'rtacha 90/5 = 18."}
+      ]
+    },
+    {
+      "id": "satm-probability",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-probability",
+      "skillName": "Ehtimollik va ma'lumotlarni tahlil qilish",
+      "skillAdvice": "Shartli ehtimollikda maxraj butun guruh emas, shartda ko'rsatilgan guruh bo'lishini tekshiring.",
+      "stage": 4,
+      "order": 24,
+      "minutes": 15,
+      "title": "Ehtimollik va ma'lumotlarni tahlil qilish",
+      "subtitle": "Nisbat, to'ldiruvchi va ikki tomonlama jadvallar",
+      "video": {
+        "title": "Khan Academy: Probability and two-way tables",
+        "query": "Khan Academy probability two way tables SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Oddiy ehtimollikni hisoblash",
+        "steps": [
+          {"label": "1-qadam", "text": "Qulay natijalarni sanaymiz.", "formula": "3 ta ko'k shar"},
+          {"label": "2-qadam", "text": "Barcha natijalarni sanaymiz.", "formula": "5 + 3 + 2 = 10"},
+          {"label": "3-qadam", "text": "Nisbatni yozamiz.", "formula": "P = 3/10"},
+          {"label": "4-qadam", "text": "Tekshiramiz: 0 ≤ P ≤ 1.", "formula": "0.3 ✓"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Ehtimollik — qulay natijalar sonining barcha teng imkoniyatli natijalar soniga nisbati. Qiymat har doim 0 va 1 orasida bo'ladi, barcha natijalar ehtimolliklari yig'indisi esa 1 ga teng. SAT'da ehtimollik ko'pincha ikki tomonlama jadval, foizlar va 'nechta kutiladi' tipidagi savollar bilan birga keladi."},
+        {"type": "h", "text": "To'ldiruvchi va mustaqil hodisalar"},
+        {"type": "p", "text": "Hodisa ro'y bermaslik ehtimoli 1 minus hodisa ehtimoli: P(A emas) = 1 − P(A). Bu ko'pincha 'kamida bitta' savollarida vaqtni tejaydi. Mustaqil hodisalar uchun ikkalasining ham ro'y berish ehtimoli ko'paytiriladi: P(A va B) = P(A)·P(B). Bog'liq hodisalarda esa ikkinchi ehtimollik birinchi natijaga qarab o'zgaradi, masalan sharni qaytarmasdan olishda."},
+        {"type": "formula", "text": "P(A) = qulay natijalar / barcha natijalar;   P(A emas) = 1 − P(A);   P(A va B) = P(A)·P(B) (mustaqil)"},
+        {"type": "list", "items": ["Barcha natijalar sonini aniqlang.", "Qulay natijalarni sanang va nisbatni yozing.", "Jadvalda satr va ustun yig'indilarini tekshiring.", "Shartli ehtimollikda faqat berilgan guruh ichida sanang."]},
+        {"type": "example", "title": "Misol", "lines": ["5 qizil, 3 ko'k, 2 yashil shar", "Barcha shar: 5 + 3 + 2 = 10", "P(ko'k) = 3/10", "P(ko'k emas) = 7/10, yig'indi 1 ✓"]},
+        {"type": "p", "text": "Ikki tomonlama jadval savollarida avval jami sonlarni to'ldiring: har bir satr va ustun yig'indisi jadvalning umumiy soniga teng bo'lishi kerak. Shartli ehtimollik so'ralsa, maxraj butun jadval emas, balki shartda ko'rsatilgan guruh bo'ladi. Masalan, qizlar orasida matematikani yoqtiruvchilar so'ralsa, maxraj faqat qizlar soni bo'ladi."},
+        {"type": "wrong", "text": "Tipik xato: shartli ehtimollikda maxraj sifatida butun guruhni ishlatish. Matematikani yoqtiruvchilar orasida qizlar so'ralsa, maxraj barcha o'quvchilar emas, matematikani yoqtiruvchilar soni bo'ladi. Yana bir xato: mustaqil hodisalarda ehtimolliklarni qo'shish; ular ko'paytiriladi."},
+        {"type": "tip", "text": "Ehtimollik javobi har doim 0 va 1 orasida bo'lishi kerak. Agar hisobingiz 1 dan katta chiqsa, qulay va barcha natijalarni almashtirib yuborgansiz — bu bir soniyada xatoni aniqlaydi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-probability", "prompt": "A bag contains 5 red, 3 blue, and 2 green marbles. What is the probability of drawing a blue marble at random?", "options": ["1/5", "3/10", "1/2", "3/5"], "answer": 1, "explain": "Barcha sharlar: 5 + 3 + 2 = 10. Ko'k sharlar 3 ta, demak P = 3/10 = 0.3."},
+        {"id": "q2", "type": "gap", "skill": "sat-probability", "prompt": "A fair six-sided die is rolled once. What is the probability of rolling a number greater than 4? Write your answer as a fraction.", "accepted": ["1/3", "2/6"], "explain": "4 dan katta sonlar: 5 va 6, ya'ni 2 ta qulay natija. P = 2/6 = 1/3. 3/6 deb hisoblash 4 ni ham qo'shib yuborishdan kelib chiqadi."},
+        {"id": "q3", "type": "mcq", "skill": "sat-probability", "prompt": "In a class, 40% of the students are boys. 25% of the boys and 50% of the girls play chess. What percent of all students play chess?", "options": ["25%", "35%", "40%", "50%"], "answer": 2, "explain": "O'g'il bolalar ulushi: 0.40 × 0.25 = 0.10. Qizlar ulushi: 0.60 × 0.50 = 0.30. Jami 0.10 + 0.30 = 0.40, ya'ni 40%."},
+        {"id": "q4", "type": "mcq", "skill": "sat-probability", "prompt": "In a survey of 100 students, 60 like math, 45 like science, and 25 like both. How many students like neither subject?", "options": ["15", "20", "25", "40"], "answer": 1, "explain": "Kamida bittasini yoqtiruvchilar: 60 + 45 − 25 = 80. Demak hech birini yoqtirmaydiganlar: 100 − 80 = 20. 25 ni ikki marta sanamaslik uchun ayirish shart."},
+        {"id": "q5", "type": "mcq", "skill": "sat-probability", "prompt": "Two independent events have probabilities P(A) = 0.4 and P(B) = 0.5. What is the probability that both events occur?", "options": ["0.1", "0.2", "0.45", "0.9"], "answer": 1, "explain": "Mustaqil hodisalar uchun ehtimolliklar ko'paytiriladi: 0.4 × 0.5 = 0.2. 0.9 esa qo'shishdan chiqadigan tipik xato."}
+      ]
+    }
+  ]
+}

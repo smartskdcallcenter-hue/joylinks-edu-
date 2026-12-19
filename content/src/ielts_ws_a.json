@@ -1,0 +1,1874 @@
+{
+  "lessons": [
+    {
+      "id": "ielts-writing-1",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task1",
+      "skillName": "Writing Task 1",
+      "skillAdvice": "Task 1 da avval overview yozing, keyin raqamlarni ikki guruhga bo'lib taqqoslang.",
+      "stage": 2,
+      "order": 101,
+      "minutes": 18,
+      "title": "Writing Task 1: line graphs — trendni to'g'ri o'qish",
+      "subtitle": "Kirish, overview va davr bo'yicha taqqoslash",
+      "video": {
+        "title": "Line graph: overview va trend tili",
+        "query": "IELTS writing task 1 line graph overview strategy"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Line graph ishlash tartibi",
+        "steps": [
+          "Kirish: grafik nima haqida ekanini bir gapda paraphrase qiling.",
+          "Overview: 2-3 asosiy trendni raqamsiz yozing.",
+          "Tafsilot 1: davr boshi va eng yuqori chiziqlarni tasvirlang.",
+          "Tafsilot 2: kesishish nuqtasi va yakuniy holatni taqqoslang."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Line graph — IELTS Academic Task 1 da eng ko'p uchraydigan tur. Sizga 20 daqiqa va kamida 150 so'z kerak. Baholanadigan narsa — raqamlarni sanash emas, vaqt bo'ylab o'zgarishni (trendni) aniq tasvirlash. Grafikda 3-5 chiziq bo'lsa, hammasini bir xil batafsillikda yozish shart emas: ikkitasini asosiy, qolganini yordamchi qilib oling."
+        },
+        {
+          "type": "h",
+          "text": "To'rt qismli tuzilma"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Kirish (1 gap): grafik nimani, qaysi davrda va qaysi birlikda ko'rsatadi.",
+            "Overview (2 gap): umumiy yo'nalish va eng ko'zga tashlanadigan farq, raqamsiz.",
+            "Tafsilot 1: davr boshi, eng yuqori ko'rsatkich va barqaror o'sish.",
+            "Tafsilot 2: keskin o'zgarish, chiziqlar kesishgan nuqta va davr oxiri."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Overview nima uchun hal qiluvchi? Band 6 tavsifida overview bor, band 7 da esa u aniq (clear) bo'lishi talab qilinadi. Overview yozilmasa, Task Achievement odatda 5 dan oshmaydi, garchi grammatikangiz kuchli bo'lsa ham. Shuning uchun grafikni birinchi 60 soniyada o'qib, trendni bir gapda aytib oling, keyin tafsilotga o'ting."
+        },
+        {
+          "type": "example",
+          "title": "Weak → improved",
+          "lines": [
+            "Weak: The graph shows the number of cars. It went up and down.",
+            "Improved: Overall, car ownership rose steadily in all three countries, although the gap between them widened after 2005.",
+            "Nima o'zgardi: aniq yo'nalish (rose steadily), vaqt chegarasi (after 2005) va taqqoslash (gap widened) qo'shildi."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "O'sish: rose steadily, climbed, grew gradually, surged, peaked at.",
+            "Tushish: fell sharply, declined, plummeted, dipped slightly, bottomed out at.",
+            "Barqarorlik: remained stable, levelled off, plateaued, showed little change.",
+            "Tebranish: fluctuated, varied between X and Y."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Har bir yil uchun alohida gap yozish — natijada overview uchun joy qolmaydi.",
+            "Shaxsiy fikr qo'shish (I think this is good) — Task 1 faqat ma'lumotni tasvirlaydi.",
+            "Zamonni aralashtirish: o'tmishdagi davr uchun present ishlatish.",
+            "By 2020 kabi iboradan keyin noto'g'ri zamon tanlash: by 2020, the figure had risen."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Chiziqlar ko'p bo'lsa, ikkitasini nomma-nom yoritib, qolganlarini the remaining two countries followed a similar pattern deb yoping. Bu vaqtni tejaydi va matnni tanlab yozish (selecting) mezoniga mos qiladi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "A line graph shows two countries rising and two falling between 1990 and 2020. Which sentence works best as the overview?",
+          "options": [
+            "Overall, two countries saw steady growth while the other two declined, so the gap between the groups widened.",
+            "In 1990, Country A stood at 22% and Country B at 18%.",
+            "I think this trend is positive for everybody involved.",
+            "Country A rose in 1995, 1996, 1997 and 1998."
+          ],
+          "answer": 0,
+          "explain": "Overview umumiy naqshni beradi: ikki guruhning qarama-qarshi yo'nalishi va ular orasidagi farqning o'zgarishi. B bitta yilning raqami (tafsilot), C shaxsiy fikr (Task 1 da taqiqlanadi), D esa nuqtalarni sanash — bularning hech biri overview vazifasini bajarmaydi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "The sentence 'The figure quadrupled between 1990 and 2010' means the figure...",
+          "options": [
+            "became twice as large",
+            "became three times as large",
+            "became four times as large",
+            "fell by a quarter"
+          ],
+          "answer": 2,
+          "explain": "quadruple — to'rt barobar o'sish. doubled ikki barobar, tripled uch barobar, fell by a quarter esa 25% tushish; shuning uchun qolgan variantlar ma'noni buzadi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which verb best describes a sudden, very large fall?",
+          "options": [
+            "dipped slightly",
+            "plummeted",
+            "levelled off",
+            "crept up"
+          ],
+          "answer": 1,
+          "explain": "plummeted — keskin va katta tushish. dipped slightly kichik pasayish, levelled off barqarorlashish, crept up sekin ko'tarilish; uchtasi ham tezlik va hajmni noto'g'ri ko'rsatadi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Why should a Task 1 answer avoid reporting every single data point?",
+          "options": [
+            "Because examiners are not allowed to read numbers",
+            "Because it leaves no space for an overview and weakens Task Achievement",
+            "Because numbers make the essay too short",
+            "Because numbers are forbidden in Task 1"
+          ],
+          "answer": 1,
+          "explain": "Savol selecting and reporting the main features deb talab qiladi; barcha nuqtalarni sanash vaqtni yeb, overview va taqqoslashni siqib chiqaradi. Raqamlar taqiqlanmagan (D noto'g'ri), examiners raqamlarni o'qiydi (A noto'g'ri), va raqamlar matnni qisqartirmaydi (C noto'g'ri)."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task1",
+          "prompt": "Complete the sentence with a suitable verb: By 2020, the number of users ______ to 80%.",
+          "accepted": [
+            "had risen",
+            "had climbed",
+            "had grown",
+            "had increased",
+            "rose",
+            "increased",
+            "climbed",
+            "grew"
+          ],
+          "explain": "By + o'tmishdagi vaqt bilan past perfect (had risen) eng aniq variant; past simple ham qabul qilinadi. rise/climb fe'llari to predlogi bilan keladi, shuning uchun rose to 80% deb yoziladi."
+        }
+      ]
+    },
+    {
+      "id": "iw-bar-charts",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task1",
+      "skillName": "Writing Task 1",
+      "skillAdvice": "Bar chartda eng katta farqni toping va ikki kategoriyani juftlab taqqoslang.",
+      "stage": 2,
+      "order": 102,
+      "minutes": 17,
+      "title": "Writing Task 1: bar charts — guruhlar orasidagi farq",
+      "subtitle": "Taqqoslash tili va eng katta farqni topish",
+      "video": {
+        "title": "Bar chart: guruhlarni taqqoslash",
+        "query": "IELTS writing task 1 bar chart comparison language"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Bar chart ishlash tartibi",
+        "steps": [
+          "O'qlarni o'qing: kategoriyalar va o'lchov birligi.",
+          "Overview: eng yuqori va eng past guruhni aniqlang.",
+          "Tafsilot: kategoriyalarni juftlab taqqoslang.",
+          "Yakun: naqsh yoki istisno haqida bir gap yozing."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Bar chart ikki xil bo'ladi: statik (bitta yil yoki bitta vaqt kesimi) va dinamik (ikki yil yoki bir necha davr). Statik chartda asosiy ish — taqqoslash, dinamik chartda esa taqqoslash va o'zgarish. Savolni o'qigan zahoti qaysi tur ekanini aniqlang, chunki bu fe'l zamonini va butun tuzilmani belgilaydi."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Statik: the highest, the lowest, twice as high as, accounted for 30%.",
+            "Dinamik: rose from 20% to 45%, fell slightly, remained unchanged.",
+            "Ko'p kategoriya: eng katta uchtasini birinchi paragrafda, qolganini ikkinchisida yoriting.",
+            "Ikki guruh (masalan, erkaklar va ayollar): har paragrafda bir guruhni emas, balki kategoriyalarni taqqoslang."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Kirish gapini savoldan ko'chirmang. Savol The bar chart below shows the amount of money spent on leisure activities by men and women in 2019 bo'lsa, kirish quyidagicha bo'ladi: The bar chart compares how much men and women spent on six leisure activities in 2019. Bu yerda shows → compares, amount of money spent → how much ... spent kabi paraphrase bor."
+        },
+        {
+          "type": "example",
+          "title": "Overview namunasi",
+          "lines": [
+            "Overall, men spent more on sport and cars, whereas women allocated the largest share of their budget to clothing and holidays.",
+            "Bu gap ikkita asosiy naqshni bitta jumlada beradi va hech qanday aniq raqam ishlatmaydi."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Taqqoslash shablonlari",
+          "lines": [
+            "X was almost three times as high as Y.",
+            "While A accounted for 35%, B stood at just 12%.",
+            "The difference between the two groups was most pronounced in sport.",
+            "Spending on food was the only category where the two groups were roughly equal."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Weak → improved misoli. Weak: Men spent 300 dollars. Women spent 150 dollars. Improved: Men spent twice as much as women on sport, 300 dollars compared with 150. Ikkinchi variantda nisbat (twice as much as) va aniq taqqoslash tuzilmasi (compared with) bor, shuning uchun u bir gapda ikki barobar ko'proq ma'lumot beradi va yuqori band talabiga mos keladi."
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Bitta yil ko'rsatilgan chartda increased yoki rose ishlatish — o'zgarish yo'q.",
+            "O'qni e'tiborsiz qoldirib, foizni son deb yozish (45% emas, 45).",
+            "more va most ni aralashtirish: more than 40% (taqqoslash), the most popular (eng yuqori).",
+            "Har bir ustunni alohida gapda sanash — natijada taqqoslash yo'qoladi."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Kategoriyalar 8-10 ta bo'lsa, ularning hammasini nomma-nom yozmang. Uchtasini ajratib ko'rsatib, qolganini the remaining categories each accounted for under 10% deb jamlang — bu tanlab yozish mezonini bajaradi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "A bar chart shows data for a single year only. Which verb form fits the description?",
+          "options": [
+            "rose steadily",
+            "accounted for",
+            "had risen",
+            "will increase"
+          ],
+          "answer": 1,
+          "explain": "Bitta vaqt kesimida o'zgarish yo'q, faqat ulush bor: X accounted for 30%. rose steadily va had risen o'zgarishni ko'rsatadi (bu yerda ma'lumot yo'q), will increase esa kelajak haqida — chartda bunday ma'lumot berilmagan."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Group A is 60% and Group B is 20%. Which sentence is correct?",
+          "options": [
+            "Group A was three times as high as Group B.",
+            "Group A was three times more than Group B.",
+            "Group A was 3% higher than Group B.",
+            "Group A was as three times high as Group B."
+          ],
+          "answer": 0,
+          "explain": "as ... as tuzilmasi nisbatni to'g'ri beradi: three times as high as. B da more than noto'g'ri o'lchov bilan qo'shilgan, C farqni 3% deb ko'rsatib ma'noni buzadi, D esa so'z tartibi buzilgan (as three times high as)."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which sentence is the strongest overview for a chart comparing male and female spending?",
+          "options": [
+            "Men spent 300 dollars on sport and 120 on clothing.",
+            "Overall, men spent more on sport and transport, while women spent more on clothing and holidays.",
+            "I was surprised that men spent so much on cars.",
+            "The chart has six categories and two groups."
+          ],
+          "answer": 1,
+          "explain": "Overview ikkala guruhning umumiy naqshini raqamsiz taqqoslaydi. A faqat bitta guruhning raqamlari (tafsilot), C shaxsiy munosabat, D esa chartni tavsiflaydi, lekin naqsh aytmaydi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "The chart has ten categories. What is the best approach?",
+          "options": [
+            "Describe all ten categories in the order they appear.",
+            "Group the largest categories together and summarise the rest.",
+            "Ignore the data and describe the chart design.",
+            "Write only about the smallest category."
+          ],
+          "answer": 1,
+          "explain": "Task 1 tanlab yozishni talab qiladi: eng katta kategoriyalarni guruhlab, qolganini umumlashtirish kerak. A vaqtni yo'qotadi va taqqoslashsiz ro'yxatga aylanadi, C umuman ma'lumot bermaydi, D faqat bitta detalga yopishib qoladi."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task1",
+          "prompt": "Complete with one verb: While men spent most on cars, women ______ the largest share of their budget to clothing.",
+          "accepted": [
+            "allocated",
+            "devoted",
+            "gave",
+            "spent"
+          ],
+          "explain": "allocate/devote ... to tuzilmasi ulushni taqsimlashni bildiradi va while bilan boshlangan qarama-qarshilik gapiga mos keladi. spent ham mumkin (spent ... on), lekin bu yerda to predlogi bilan allocated eng tabiiy variant."
+        }
+      ]
+    },
+    {
+      "id": "iw-pie-charts",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task1",
+      "skillName": "Writing Task 1",
+      "skillAdvice": "Pie chartda ulushlarni foizda emas, proportion tili bilan taqqoslang.",
+      "stage": 2,
+      "order": 103,
+      "minutes": 16,
+      "title": "Writing Task 1: pie charts — ulush va proportion",
+      "subtitle": "Foizlarni guruhlash va o'zgarishni ko'rsatish",
+      "video": {
+        "title": "Pie chart: ulushlar tilini ishlatish",
+        "query": "IELTS writing task 1 pie chart proportions language"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Pie chart ishlash tartibi",
+        "steps": [
+          "Doiralar sonini aniqlang: bir yil yoki ikki yil.",
+          "Overview: eng katta va eng kichik sektorlarni ayting.",
+          "Tafsilot: sektorlarni foizda guruhlab taqqoslang.",
+          "O'zgarish bo'lsa: qaysi ulush o'sgan yoki tushganini yozing."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Pie chart butunning (100%) bo'linishini ko'rsatadi, shuning uchun bu yerda asosiy til — ulush: proportion, share, percentage, accounted for, made up, constituted. Agar doira ikki yil uchun berilgan bo'lsa, vazifa ikki barobar: ulushlarni taqqoslash va ularning o'zgarishini ko'rsatish. Sektorlar yig'indisi 100% bo'lishi kerak, ba'zan esa other yoki miscellaneous sektori qolgan qismni yopadi."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Kirish: nima ulushi, qaysi yil yoki yillar, qaysi guruh (masalan, household expenditure).",
+            "Overview: dominant sektor, eng kichik sektor va umumiy o'zgarish yo'nalishi.",
+            "Tafsilot 1: eng katta ikki-uch sektor foizlari bilan.",
+            "Tafsilot 2: kichik sektorlar va ikki yil orasidagi farq."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Kirish va overview",
+          "lines": [
+            "The pie charts compare household expenditure in 2000 and 2020.",
+            "Overall, food and housing together accounted for over half of all spending in both years, although the share of food declined noticeably."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Foiz va foiz punkti farqini bilish shart. rose by 5% — 5 foizga o'sdi (nisbiy o'sish). rose by 5 percentage points — 5 punktga o'sdi (mutlaq farq). Masalan, ulush 20% dan 25% ga chiqsa, u 5 percentage points ga oshgan, lekin 25% ga (nisbatan) o'sgan. Bu farqni to'g'ri ishlatish Lexical Resource va Task Achievementda aniqlik beradi."
+        },
+        {
+          "type": "example",
+          "title": "Ulushni ifodalash",
+          "lines": [
+            "X accounted for just under a third of total spending.",
+            "The share of Y almost doubled, from 12% to 23%.",
+            "Together, the two smallest categories made up less than a fifth.",
+            "Housing remained the second largest item, at roughly a quarter of the total."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Weak → improved. Weak: Food was 40% and it is big. Improved: Food remained the largest category, accounting for 40% of expenditure, although this was 10 percentage points lower than in 2000. Ikkinchi gapda uch elementi bor: mavqe (largest), aniq ulush (40%) va vaqt bo'yicha taqqoslash (10 percentage points lower). Aynan shu uchtasi pie chart javobining yuqori band shartidir."
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "percent va percentage points ni aralashtirish.",
+            "Har bir sektorni sanab chiqib, umumiy naqshni aytmaslik.",
+            "amount ni odamlar soni haqida ishlatish — people soni uchun number kerak.",
+            "Ikki doirani alohida tasvirlab, ular orasidagi farqni aytmaslik."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Aniq raqam bo'lmagan sektorlar uchun just under, just over, roughly, approximately, around kabi so'zlarni ishlating. Bu grammatikani ham, lug'atni ham boyitadi va taxminiy o'qishni tabiiy ko'rsatadi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "A share rises from 20% to 25%. Which statement is accurate?",
+          "options": [
+            "It rose by 5 percentage points.",
+            "It rose by 25 percentage points.",
+            "It doubled.",
+            "It fell by a quarter."
+          ],
+          "answer": 0,
+          "explain": "25 − 20 = 5, ya'ni 5 percentage points. 25 percentage points bo'lishi uchun ulush 45% ga chiqishi kerak edi, doubled bo'lishi uchun 40% bo'lishi kerak, fell esa umuman qarama-qarshi ma'no beradi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which sentence best describes a share moving from 12% to 23%?",
+          "options": [
+            "The share almost doubled.",
+            "The share more than tripled.",
+            "The share remained stable.",
+            "The share fell to a fifth."
+          ],
+          "answer": 0,
+          "explain": "12% dan 23% ga o'sish deyarli ikki barobar (almost doubled). Tripled bo'lishi uchun 36% kerak, remained stable o'zgarishsizlikni bildiradi, fell esa yo'nalishni teskari ko'rsatadi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which phrase is most appropriate for a pie chart?",
+          "options": [
+            "accounted for 30% of total expenditure",
+            "increased sharply to 30% next year",
+            "was three times higher than last decade",
+            "had 30% more people than"
+          ],
+          "answer": 0,
+          "explain": "Pie chart ulushni ko'rsatadi, shuning uchun accounted for ... of total eng mos tuzilma. B kelajak haqida ma'lumot qo'shadi, C solishtirish uchun aniq referens bermaydi, D esa noto'g'ri o'lchov (people) bilan bog'langan."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Why is listing every sector a weak strategy?",
+          "options": [
+            "Because it produces no overall pattern or comparison",
+            "Because pie charts never show more than four sectors",
+            "Because percentages cannot be described in words",
+            "Because examiners prefer essays without numbers"
+          ],
+          "answer": 0,
+          "explain": "Ro'yxatda naqsh va taqqoslash yo'qoladi, Task Achievement esa aynan shularni talab qiladi. B noto'g'ri (sektorlar ko'p bo'lishi mumkin), C noto'g'ri (foizlarni so'z bilan berish mumkin), D noto'g'ri (raqamlar kerak, lekin tanlab)."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task1",
+          "prompt": "Complete with a suitable verb phrase: The two smallest categories ______ less than a fifth of total spending.",
+          "accepted": [
+            "made up",
+            "accounted for",
+            "constituted",
+            "represented",
+            "formed"
+          ],
+          "explain": "Ulushni bildiruvchi tuzilmalar: make up, account for, constitute, represent. Ular foiz yoki kasr bilan birga ishlatiladi (less than a fifth), shuning uchun gapdagi ma'noga to'liq mos keladi."
+        }
+      ]
+    },
+    {
+      "id": "iw-tables",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task1",
+      "skillName": "Writing Task 1",
+      "skillAdvice": "Jadvalda hamma raqamni ko'chirmang — 6-8 asosiy raqamni guruhlab taqqoslang.",
+      "stage": 2,
+      "order": 104,
+      "minutes": 18,
+      "title": "Writing Task 1: tables — raqamlar ichidan naqsh topish",
+      "subtitle": "Guruhlash, solishtirish va eng muhim qatorlarni tanlash",
+      "video": {
+        "title": "Table: ma'lumotni guruhlash",
+        "query": "IELTS writing task 1 table group data strategy"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Jadval bilan ishlash",
+        "steps": [
+          "Qator va ustunlarni o'qing: kategoriya, davr, birlik.",
+          "Eng yuqori va eng past qiymatlarni belgilang.",
+          "Ma'lumotni ikki guruhga bo'ling.",
+          "Overview'da naqshni, tafsilotda dalilni yozing."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Jadval eng quruq ko'rinadigan tur: unda trend chizig'i ham, sektor ham yo'q, faqat raqamlar bor. Aynan shu sababli ko'pchilik jadvalni satrma-satr ko'chiradi va past band oladi. Baholash mezonida selecting and reporting the main features deyilgan — siz tanlaydigan, guruhlaydigan va taqqoslaydigan hisobot yozishingiz kerak, jadvalning nusxasini emas."
+        },
+        {
+          "type": "list",
+          "items": [
+            "30 soniya ichida eng katta va eng kichik qiymatlarni belgilang.",
+            "Qatorlarni guruhlang: yuqori ko'rsatkichli davlatlar va past ko'rsatkichlilar.",
+            "Ustunlar orasidagi farqni hisoblang: ikki barobar, uchdan bir, 10 punkt.",
+            "Har bir tafsilot paragrafiga bitta guruh va bitta taqqoslash bering."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Jadvalda vaqt ko'rsatilgan bo'lsa, o'zgarishni ham yozish kerak, lekin bu o'zgarishni har bir qator uchun alohida aytish shart emas. Ikki davr berilganda eng katta o'sish va eng kichik o'sishni tanlang, qolganini bir jumlada jamlang. Bu yondashuv vaqtni tejaydi va matnga tahliliy ohang beradi."
+        },
+        {
+          "type": "example",
+          "title": "Kirish va overview",
+          "lines": [
+            "The table compares average weekly spending on four categories in five countries in 2020.",
+            "Overall, Country A recorded the highest figure in three of the four categories, while Country E consistently spent the least."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Raqam bilan ishlash iboralari",
+          "lines": [
+            "just over half / just under a third / roughly one in five",
+            "three times the figure for Country C",
+            "the second highest / the lowest of the five countries",
+            "Spending in Country B was marginally above that of Country D."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Weak → improved. Weak: The table has many numbers. Country A is 500, Country B is 300, Country C is 200. Improved: Spending in Country A (500 dollars) was more than double that of Country C (200 dollars), and it exceeded every other country in the table. Ikkinchi variantda uch raqamdan faqat ikkitasi qolgan, lekin ulardan nisbat (more than double) va mavqe (exceeded every other) chiqarilgan — bu tahlil, ko'chirish emas."
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Jadvaldagi barcha raqamlarni ketma-ket ko'chirish.",
+            "O'lchov birligini tashlab ketish: dollar, kilogramm, foiz.",
+            "most high kabi noto'g'ri shakllar (to'g'risi: the highest).",
+            "Ikki davr borligini payqamay, faqat bitta davrni tasvirlash."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Jadvalda 12 dan ortiq raqam bo'lsa, faqat 6-8 tasini yozing. Qolganini the remaining countries recorded figures below 200 deb yoping — bu qisqa, aniq va to'liq javob bo'ladi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "What does 'selecting and reporting the main features' require in a table task?",
+          "options": [
+            "Choosing key figures and grouping them into patterns",
+            "Copying every row in the original order",
+            "Describing the table's design and colours",
+            "Adding your opinion about the figures"
+          ],
+          "answer": 0,
+          "explain": "selecting so'zi tanlashni, main features esa naqshni bildiradi: asosiy raqamlar guruhlanadi. B ko'chirish (tanlash yo'q), C jadval mazmunini emas, dizaynni tasvirlaydi, D esa Task 1 da taqiqlangan shaxsiy fikr."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Country A spent 500 and Country C spent 200. Which sentence is best?",
+          "options": [
+            "Country A spent more than double what Country C spent.",
+            "Country A spent 300 more than Country C, which is a big difference.",
+            "Country A spent two times more higher than Country C.",
+            "Country A and Country C spent different amounts."
+          ],
+          "answer": 0,
+          "explain": "more than double aniq nisbat beradi va grammatik jihatdan to'g'ri. B faqat ayirmani aytadi (nisbatni emas) va noaniq baho qo'shadi, C grammatik xato (two times more higher), D esa mazmunsiz umumiy gap."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Why is a row-by-row description weak in Task 1?",
+          "options": [
+            "It hides the overall pattern and leaves no room for comparison",
+            "It always exceeds the word limit",
+            "It uses too many linking words",
+            "It cannot include any numbers"
+          ],
+          "answer": 0,
+          "explain": "Satrma-satr yozuvda naqsh va taqqoslash ko'rinmaydi, Task Achievement esa shularni baholaydi. So'z limitidan oshish shart emas (B), bog'lovchilar ko'paymaydi (C), raqamlar esa aksincha ko'p bo'ladi (D)."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which sentence reports the table accurately and with good style?",
+          "options": [
+            "Country E spent the least in every category, at under 150 dollars each week.",
+            "Country E is the less spending country in all categories.",
+            "Country E spent less, and this is because salaries are lower.",
+            "Country E spent 149, 132, 145 and 98 dollars respectively."
+          ],
+          "answer": 0,
+          "explain": "A mavqe (the least) va o'lchovni (dollars each week) bir gapda aniq beradi. B grammatik xato (the less spending country), C sabab izohlaydi (Task 1 da kerak emas), D esa ko'chirish — naqsh yo'q."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task1",
+          "prompt": "Complete: Spending in Country A was more than ______ that of Country C.",
+          "accepted": [
+            "double",
+            "twice"
+          ],
+          "explain": "more than double that of va more than twice that of — ikkalasi ham 500 va 200 kabi nisbatni to'g'ri ifodalaydi. that of oldingi otni (spending) takrorlamaslik uchun ishlatiladi va akademik uslubni saqlaydi."
+        }
+      ]
+    },
+    {
+      "id": "iw-process-diagrams",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task1",
+      "skillName": "Writing Task 1",
+      "skillAdvice": "Process diagramda passiv qurilma va ketma-ketlik bog'lovchilaridan foydalaning.",
+      "stage": 2,
+      "order": 105,
+      "minutes": 18,
+      "title": "Writing Task 1: process diagrams — bosqichlarni aniq tasvirlash",
+      "subtitle": "Passiv, ketma-ketlik va vaqt bog'lovchilari",
+      "video": {
+        "title": "Process diagram: passiv va ketma-ketlik",
+        "query": "IELTS writing task 1 process diagram passive voice overview"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Process tasvirlash tartibi",
+        "steps": [
+          "Bosqichlar sonini sanang va boshi bilan oxirini belgilang.",
+          "Overview: necha bosqich, nima bilan boshlanadi va tugaydi.",
+          "Har bosqichni present simple passivda yozing.",
+          "Yakuniy mahsulot yoki natijani ayting."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Process diagramda trend ham, raqam ham yo'q — jarayon bor. Shuning uchun fe'l zamoni deyarli har doim present simple, ko'pincha passiv: is collected, are transported, is then heated. Passiv nima uchun kerak? Chunki diagrammada kim bajarayotgani ko'rsatilmaydi; muhimi harakat va materialning o'zgarishi."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Kirish: qanday jarayon va qanday mahsulot (yoki qanday xizmat).",
+            "Overview: bosqichlar soni, boshlanish nuqtasi va yakuniy natija.",
+            "Tafsilot 1: jarayonning birinchi yarmi, ketma-ketlik bilan.",
+            "Tafsilot 2: ikkinchi yarmi va yakuniy mahsulot."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ketma-ketlik bog'lovchilarini bir xil qilib tashlamang. First, next, then, after that, subsequently, at this stage, once ..., finally — bularning hammasini aralashtirib ishlating. Ayniqsa once + present perfect tuzilmasi yuqori band uchun foydali: Once the mixture has been heated, it is poured into moulds. Bu yerda birinchi harakat tugagach, ikkinchisi boshlanishi aniq ko'rsatilgan."
+        },
+        {
+          "type": "example",
+          "title": "Tipik bosqich gaplari",
+          "lines": [
+            "First, the raw materials are loaded onto a conveyor belt.",
+            "The mixture is then heated to 200 degrees and stirred for ten minutes.",
+            "Once it has cooled, the product is cut into standard blocks.",
+            "Finally, the finished items are packaged and delivered to retailers."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Aktorsiz passiv: workers collect → is collected.",
+            "then ni har gapda takrorlamang: subsequently, at the next stage, after this.",
+            "Bosqichlarni birlashtiring: the process continues with ..., at which point ...",
+            "Natijani ayting: this results in ..., producing ..., which is then ..."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Weak → improved. Weak: First people take the milk. Then they put it in a machine. Then it becomes hot. Improved: First, the milk is collected from farms and transported to a processing plant, where it is pasteurised at a high temperature. Ikkinchi variantda passiv (is collected, is transported), aniq joy (processing plant) va sabab-natija (where it is pasteurised) bor; natijada matn akademik hisobotga aylanadi."
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Har bir bosqichni then bilan boshlash — matn mexanik ko'rinadi.",
+            "Kelasi zamon ishlatish (will be heated) — jarayon umumiy tavsiflanadi.",
+            "Diagrammada yo'q ma'lumot qo'shish: narx, sabab, foyda.",
+            "Bosqichlarni tashlab ketish yoki tartibini almashtirish."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Diagrammada yozuv kam bo'lsa, umumiy otlardan foydalaning: the material, the liquid, the components, the finished product. Bu noaniqlikni emas, balki diagrammadagi ma'lumot chegarasini hurmat qilishni ko'rsatadi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which grammatical form dominates a process description?",
+          "options": [
+            "Present simple passive",
+            "Past perfect continuous",
+            "Future perfect",
+            "Second conditional"
+          ],
+          "answer": 0,
+          "explain": "Jarayon umumiy tartibda takrorlanadi va bajaruvchi ko'rsatilmaydi, shuning uchun present simple passive (is heated, are packed) asosiy shakl. B, C va D vaqt yoki shart ma'nosini qo'shib, diagrammada bo'lmagan ma'lumot beradi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which sentence is the best overview for an eight-stage process?",
+          "options": [
+            "Overall, the process comprises eight main stages, from the collection of raw materials to the delivery of the finished product.",
+            "First, the materials are collected, and then they are washed.",
+            "The diagram has eight boxes and several arrows.",
+            "In my opinion, this process is efficient and cheap."
+          ],
+          "answer": 0,
+          "explain": "Overview bosqichlar sonini va umumiy yo'nalishni (boshidan oxirigacha) beradi. B faqat birinchi bosqich (tafsilot), C diagramma dizaynini tasvirlaydi, D esa Task 1 da ruxsat etilmagan shaxsiy baho."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Choose the correct passive sentence.",
+          "options": [
+            "The mixture is then heated in a large container.",
+            "The mixture then heats itself in a large container.",
+            "The mixture is then heat in a large container.",
+            "The mixture then is heating by a large container."
+          ],
+          "answer": 0,
+          "explain": "is + past participle (heated) to'g'ri passiv shakl. B o'z-o'zidan qizishini bildirib ma'noni o'zgartiradi, C da participle o'rniga infinitiv qo'yilgan, D da noto'g'ri shakl va by bilan xato bog'lanish bor."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "What should you avoid adding to a process description?",
+          "options": [
+            "Reasons why each stage exists or how much it costs",
+            "The number of stages",
+            "The final product",
+            "Sequencing words"
+          ],
+          "answer": 0,
+          "explain": "Diagrammada sabab va narx ko'rsatilmagan bo'lsa, ularni o'ylab topish Task Achievementni buzadi. Bosqichlar soni, yakuniy mahsulot va ketma-ketlik so'zlari esa aynan kerakli elementlar."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task1",
+          "prompt": "Complete with a correct passive form: Once the bricks have been dried, they ______ in a kiln at a very high temperature.",
+          "accepted": [
+            "are fired",
+            "are baked",
+            "are heated",
+            "are burnt"
+          ],
+          "explain": "they + are + past participle — present simple passiv. Once ... have been dried birinchi bosqich tugaganini bildiradi, keyingi bosqich esa umumiy jarayon sifatida present simple passivda beriladi."
+        }
+      ]
+    },
+    {
+      "id": "iw-maps",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task1",
+      "skillName": "Writing Task 1",
+      "skillAdvice": "Xaritada shimol-janub yo'nalishini va o'zgarish fe'llarini ishlating.",
+      "stage": 2,
+      "order": 106,
+      "minutes": 17,
+      "title": "Writing Task 1: maps — qanday o'zgarganini tasvirlash",
+      "subtitle": "Joylashuv tili va o'zgarish fe'llari",
+      "video": {
+        "title": "Map: joylashuv va o'zgarish tili",
+        "query": "IELTS writing task 1 map changes vocabulary"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Map savolini yechish",
+        "steps": [
+          "Ikki xaritani yonma-yon qo'ying va farqlarni belgilang.",
+          "Overview: o'zgarishning umumiy turi (sanoat, turar joy, yo'l).",
+          "Tafsilot: shimoliy va janubiy qismlarni alohida yozing.",
+          "Yangi qurilgan va yo'qolgan obyektlarni ayting."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Map savolida odatda ikki xarita beriladi: birinchi holat va keyingi holat, ba'zan esa bitta reja va uni qanday o'zgartirish mumkinligi so'raladi. Asosiy vazifa — o'zgarishlarni fazoviy tartibda, ya'ni joy bo'yicha izchil tasvirlash. Bu turda raqam yo'q, shuning uchun baho asosan lug'at aniqligi va mantiqiy tartibga bog'liq."
+        },
+        {
+          "type": "list",
+          "items": [
+            "in the north of, to the east of, along the river, on the coast",
+            "opposite the station, next to the car park, at the southern edge",
+            "on the site of the old factory, where the barn used to stand",
+            "the area to the left of the bridge (lekin xaritada shimol-janub afzal)"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "O'zgarish fe'llari passivda ishlatiladi, chunki kim qurgani muhim emas: was demolished, was replaced by, was converted into, was extended, was constructed, was removed. Ba'zan there is / there are tuzilmasi ham kerak: There were no shops in 1990, whereas today there is a small shopping centre near the bridge. Ikki tuzilmani aralashtirish matnni tabiiy qiladi."
+        },
+        {
+          "type": "example",
+          "title": "Overview namunasi",
+          "lines": [
+            "Overall, the village became considerably more built-up: the farmland in the south was replaced by housing, and a new road was built across the river.",
+            "Diqqat qiling: raqam yo'q, lekin o'zgarishning yo'nalishi va ikki asosiy detal bor."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "1-paragraf: birinchi xaritaning umumiy holati va yo'qolgan obyektlar.",
+            "2-paragraf: yangi obyektlar va ularning joylashuvi.",
+            "Vaqt izchilligi: o'tmish (was) → hozir (is) yoki kelasi (will be).",
+            "Har paragrafda kamida bitta joylashuv iborasi bo'lsin."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Weak → improved. Weak: The map changed a lot. There is a new building. Improved: The farmland that once covered the southern half of the village has been replaced by a housing estate, and a school now stands where the old barn used to be. Ikkinchi variantda aniq hudud (southern half), o'zgarish fe'li (has been replaced by) va eski-yangi qiyos (now stands where ... used to be) bor."
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "on the left / on the right ishlatish — xaritada north, south, east, west aniqroq.",
+            "Obyektlarni sanash, lekin umumiy naqshni aytmaslik.",
+            "O'tmish va hozirgi zamonni bir gapda asossiz aralashtirish.",
+            "was built o'rniga is build yoki was build kabi shakl xatolari."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Xaritada shimol yuqorida deb qabul qiling. Agar ko'rsatkich bo'lmasa, north–south va east–west iboralarini ishlating; bu examiner uchun aniq va professional ko'rinadi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which sentence is the best overview for a map showing farmland turned into housing?",
+          "options": [
+            "Overall, the area changed from agricultural land into a residential district, while the road network stayed almost the same.",
+            "In 1990 there was a farm in the north-east corner of the map.",
+            "The map is divided into four squares by two roads.",
+            "I think the new housing estate looks much better than the farm."
+          ],
+          "answer": 0,
+          "explain": "Overview umumiy o'zgarish turini (agricultural → residential) va barqaror qolgan elementni (roads) aytadi. B bitta detal, C faqat xarita tuzilishi, D esa shaxsiy baho — Task 1 da bunga o'rin yo'q."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "The sentence 'The old factory was replaced by a car park' means that...",
+          "options": [
+            "the factory was removed and a car park was built in its place",
+            "the factory was expanded to include a car park",
+            "the car park was demolished to build a factory",
+            "the factory and the car park existed side by side"
+          ],
+          "answer": 0,
+          "explain": "replace A with B / A was replaced by B — A yo'qolib, uning o'rniga B qurilganini bildiradi. B kengaytirishni, C teskari yo'nalishni, D esa bir vaqtda mavjudlikni anglatadi — uchtasi ham noto'g'ri."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which phrase locates a building most precisely in a map description?",
+          "options": [
+            "to the north of the bridge",
+            "somewhere near the middle",
+            "on the left side",
+            "in a nice place"
+          ],
+          "answer": 0,
+          "explain": "to the north of aniq yo'nalish va referensni beradi. B noaniq, C o'quvchining qarashiga bog'liq (xaritada shimol-janub afzal), D esa baho — joylashuv emas."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which tense pattern is correct for a before-and-after map?",
+          "options": [
+            "past simple for the first map, present simple for the second",
+            "present simple for both maps",
+            "future simple for both maps",
+            "past perfect for the first map, future for the second"
+          ],
+          "answer": 0,
+          "explain": "Birinchi xarita o'tmishni (was, stood), ikkinchisi hozirgi holatni (is, stands) ko'rsatadi — shu izchillik kerak. B ikki davrni ajratmaydi, C kelajak haqida ma'lumot qo'shadi, D esa ortiqcha murakkab va noto'g'ri zamon tanlovi."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task1",
+          "prompt": "Complete with a suitable passive verb: The old factory ______ and a shopping centre was built on the site.",
+          "accepted": [
+            "was demolished",
+            "was knocked down",
+            "was pulled down",
+            "was destroyed"
+          ],
+          "explain": "Bino yo'qolganini bildirish uchun was demolished / was knocked down eng tabiiy. destroyed urush yoki ofat ma'nosini qo'shishi mumkin, shuning uchun demolished va knocked down afzal variantlar."
+        }
+      ]
+    },
+    {
+      "id": "iw-overview",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task1",
+      "skillName": "Writing Task 1",
+      "skillAdvice": "Overview — Task 1 ning eng qimmat qismi: ikki gapda umumiy naqshni raqamsiz yozing.",
+      "stage": 2,
+      "order": 107,
+      "minutes": 16,
+      "title": "Task 1 overview: eng qimmatli ikki gap",
+      "subtitle": "Umumiy trendni raqamsiz va aniq aytish",
+      "video": {
+        "title": "Overview: qanday yoziladi",
+        "query": "IELTS writing task 1 overview band 7 examples"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Overview yozish tartibi",
+        "steps": [
+          "Ma'lumot turini aniqlang: trend, taqqoslash, jarayon yoki xarita.",
+          "Eng katta o'zgarish yoki farqni toping.",
+          "Ikki gapda umumiy naqshni yozing.",
+          "Tafsilot paragraflarida dalil keltiring."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Overview — Task 1 inshosining yuragi. Band tavsiflarida aynan shu qism alohida tilga olinadi: band 6 uchun overview mavjudligi, band 7 uchun esa uning aniqligi talab qilinadi. Amaliyotda bu shuni bildiradi: agar inshoda umumiy naqsh bir-ikki gapda aytilmasa, grammatikangiz qanchalik kuchli bo'lmasin, Task Achievement 5 atrofida qoladi."
+        },
+        {
+          "type": "h",
+          "text": "Overview nimadan iborat"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Umumiy yo'nalish: o'sish, tushish, barqarorlik yoki aralash holat.",
+            "Eng ko'zga tashlanadigan farq: qaysi guruh yetakchi, qaysi biri orqada.",
+            "Istisno yoki kutilmagan detal: bitta chiziq qarama-qarshi harakat qilishi.",
+            "Jarayon va xaritada: bosqichlar soni, boshlanish va yakun, o'zgarish turi."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Joylashuvi odatda ikkinchi paragraf: kirish gapidan keyin, tafsilotlardan oldin. Overviewni Overall, yoki In general, bilan boshlang — bu examiner uchun signal: mana umumiy xulosa. Keyin although, while yoki whereas bilan kontrast qo'shsangiz, ikki gapda ikki qatlamli ma'lumot berasiz. Bu uslub band 7 dagi clear overview talabiga to'liq mos keladi."
+        },
+        {
+          "type": "example",
+          "title": "Yaxshi overview namunalari",
+          "lines": [
+            "Overall, visitor numbers rose in every region except one, with the most marked growth occurring in the final five years.",
+            "Overall, the two maps show a shift from farmland to residential use, while the road network remained largely unchanged.",
+            "Overall, the process involves both manual and mechanical stages, and the only waste product is recycled."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Overviewni topish uchun uch savol bering: nima o'zgardi, qaysi biri eng katta yoki eng kichik, va naqsh bir xilmi yoki qarama-qarshimi. Uch javobni bitta gapga birlashtirsangiz, overview tayyor. Masalan, savollar javobi quyidagicha bo'lsin: hamma o'sdi, eng katta o'sish oxirgi besh yilda, farq qisqardi. Shundan Overall, all categories grew, most sharply after 2015, so the gap between them narrowed degan gap chiqadi."
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Overviewni butunlay tashlab ketish — eng qimmat xato.",
+            "Overviewda barcha raqamlarni sanash: bu tafsilot, xulosa emas.",
+            "Overview o'rniga shaxsiy fikr yozish (I think this is a positive trend).",
+            "Overviewni xulosa deb atab, faqat oxiriga qo'yish — u yerda ham bo'ladi, lekin tafsilotdan oldin turishi kerak."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Tekshirish usuli: overviewni o'qigan odam grafikni ko'rmasa ham, umumiy holatni tasavvur qila oladimi? Agar javob yo'q bo'lsa, gap hali tafsilot darajasida qolgan."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which sentence is a clear overview?",
+          "options": [
+            "Overall, sales grew in all four regions, but the gap between the strongest and weakest narrowed after 2010.",
+            "Sales in Region A were 120 in 2010 and 300 in 2020.",
+            "The chart contains four lines and two axes.",
+            "I believe sales will continue to grow in the future."
+          ],
+          "answer": 0,
+          "explain": "A umumiy naqshni (barcha regionlarda o'sish) va muhim tafsilotni (farqning qisqarishi) raqamsiz beradi. B bitta detal, C diagramma tuzilishi, D esa Task 1 da taqiqlangan bashorat va shaxsiy fikr."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Where should the overview normally appear?",
+          "options": [
+            "After the introduction and before the detail paragraphs",
+            "Only in the final sentence of the essay",
+            "In the title",
+            "It should be omitted to save words"
+          ],
+          "answer": 0,
+          "explain": "Overview kirishdan keyin, tafsilotdan oldin turadi — shunda matn mantiqiy bo'ladi: mavzu, umumiy naqsh, dalillar. Oxiriga qo'yish mumkin, lekin tafsilotdan keyin o'quvchi yo'nalishni yo'qotadi; sarlavhada yoki umuman yo'q bo'lsa, Task Achievement tushadi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Why is 'Overall, sales were 120 in 2010 and 300 in 2020' a weak overview?",
+          "options": [
+            "It reports numbers instead of describing the overall pattern",
+            "It is too long",
+            "It uses the wrong tense",
+            "It repeats the introduction word for word"
+          ],
+          "answer": 0,
+          "explain": "Overview naqshni aytishi kerak, alohida raqamlarni emas; bu gap tafsilot vazifasini bajaradi va umumiy xulosa bermaydi. Uzunlik (B) muammo emas, zamon (C) to'g'ri, kirishni takrorlash (D) esa bu yerda kuzatilmaydi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "According to band descriptors, what distinguishes a band 7 overview from a band 6 one?",
+          "options": [
+            "It is clear and covers the main trends, differences or stages",
+            "It contains more numbers",
+            "It is placed at the end of the essay",
+            "It includes the writer's opinion"
+          ],
+          "answer": 0,
+          "explain": "Band 7 aniq (clear) overview talab qiladi: asosiy trend, farq yoki bosqichlar qamrab olinadi. Raqamlar ko'paytirish (B), joylashuv (C) yoki shaxsiy fikr (D) bandni ko'tarmaydi — aksincha, oxirgi ikkisi Task Achievementni buzadi."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task1",
+          "prompt": "Complete the overview with a suitable verb: Overall, the figures ______ in all four countries, although the gap between them narrowed.",
+          "accepted": [
+            "rose",
+            "increased",
+            "grew",
+            "climbed",
+            "went up"
+          ],
+          "explain": "although bilan boshlangan kontrast o'sishni talab qiladi, shuning uchun rose/increased/grew mos. fell yoki declined qo'yilsa, gapning ikkinchi qismi (farqning qisqarishi) mantiqan ziddiyatga tushadi."
+        }
+      ]
+    },
+    {
+      "id": "iw-comparison-language",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task1",
+      "skillName": "Writing Task 1",
+      "skillAdvice": "Har tafsilot paragrafida kamida bitta nisbat jumlasi (twice as high as, half that of) yozing.",
+      "stage": 2,
+      "order": 108,
+      "minutes": 16,
+      "title": "Task 1: taqqoslash tili — bir xil fikrni aniq aytish",
+      "subtitle": "twice as high, compared with, whereas va boshqalar",
+      "video": {
+        "title": "Taqqoslash tuzilmalari",
+        "query": "IELTS writing task 1 comparison structures grammar"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Taqqoslashni qurish",
+        "steps": [
+          "Ikkita aniq qiymatni tanlang.",
+          "Nisbatni hisoblang: ikki barobar, uchdan bir, yarmi.",
+          "Mos tuzilmani tanlang.",
+          "Gapni tekshiring: as ... as, than, that of."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Task 1 topshirig'ida make comparisons where relevant deb yozilgan, ya'ni taqqoslash ixtiyoriy emas. Baholovchi tafsilot paragraflarida ma'lumotlar orasidagi bog'lanishni ko'rishni xohlaydi. Agar siz faqat raqamlarni sanasangiz, matn hisobotga emas, ro'yxatga o'xshaydi. Buning ustiga bir xil X is bigger than Y tuzilmasini takrorlash Lexical Resource va Grammatical Range bo'yicha ham ballni ushlab turadi."
+        },
+        {
+          "type": "h",
+          "text": "Asosiy tuzilmalar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nisbat: X was twice as high as Y. / X was three times higher than Y.",
+            "O'zgarish: Compared with 2010, the figure for X had doubled by 2020.",
+            "Kontrast: While X rose sharply, Y remained almost unchanged.",
+            "Daraja: X was the second most popular choice, after Y.",
+            "Nozik farq: The proportion of X was slightly lower than that of Y."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Bir ma'lumot, to'rt xil gap",
+          "lines": [
+            "X was twice as high as Y (60% compared with 30%).",
+            "The figure for X was double that of Y.",
+            "Y accounted for exactly half the share of X.",
+            "While X reached 60%, Y stood at only 30%."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Grammatik tuzoqlar ko'p uchraydi. twice as high as — to'g'ri, twice higher than — noto'g'ri. more than double fe'l vazifasida ishlaydi (the figure more than doubled), double esa sifat yoki ot bo'lishi mumkin (double the figure). Shuningdek than ni tushirib qoldirmang va the same like emas, the same as deb yozing. Bu mayda xatolar band 6 va 7 orasidagi farqni ko'pincha hal qiladi."
+        },
+        {
+          "type": "p",
+          "text": "Foiz va punkt farqini ham aniq tuting. rose by 10% — 10 foizga o'sdi; rose to 10% — 10% ga yetdi; 10 percentage points — mutlaq farq. Weak → improved misoli: Weak: In 2000 A was 20 and B was 40. A is smaller. Improved: In 2000, the figure for A was exactly half that of B, and this ratio remained stable for the next decade. Ikkinchi variantda nisbat (half that of) va vaqt bo'yicha kuzatuv (remained stable) bor."
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "more better, more easier kabi ikki marta taqqoslash.",
+            "increased of 20% — to'g'risi increased by 20%.",
+            "compare to va compare with ni aralashtirish: Task 1 da compared with xavfsiz.",
+            "Taqqoslash ob'ekti noaniq: higher than last year — nisbatan nimadan yuqori ekani ko'rsatilmagan."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Har bir tafsilot paragrafida kamida bitta nisbat jumlasi bo'lsin: twice as / half / three times / the same as. Bu bitta odat Task 1 bandingizni izchil ravishda yarim ballga ko'tarishi mumkin."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which sentence is grammatically correct?",
+          "options": [
+            "X was twice as high as Y.",
+            "X was twice higher than Y.",
+            "X was as twice high as Y.",
+            "X was more higher than Y."
+          ],
+          "answer": 0,
+          "explain": "twice as high as — standart nisbat tuzilmasi. B da twice va comparative birga noto'g'ri qo'shilgan, C da so'z tartibi buzilgan, D da ikki marta taqqoslash (more + higher) ishlatilgan."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "What is the difference between 'rose by 10%' and 'rose to 10%'?",
+          "options": [
+            "by shows the size of the increase; to shows the final level",
+            "by shows the final level; to shows the size of the increase",
+            "They mean exactly the same thing",
+            "by is used only with money; to only with percentages"
+          ],
+          "answer": 0,
+          "explain": "rose by 10% o'sish hajmini (10% ga), rose to 10% esa yakuniy ko'rsatkichni (10% gacha) bildiradi. B teskari izoh, C ma'nolarni tenglashtiradi, D esa predloglarni noto'g'ri cheklaydi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which connector best expresses contrast between two trends?",
+          "options": [
+            "whereas",
+            "therefore",
+            "in addition",
+            "for instance"
+          ],
+          "answer": 0,
+          "explain": "whereas ikki qarama-qarshi trendni bog'laydi (X rose, whereas Y fell). therefore natija, in addition qo'shish, for instance misol bildiradi — ular kontrast vazifasini bajarmaydi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "What does 'exactly half that of B' mean?",
+          "options": [
+            "The figure is 50% of B's figure",
+            "The figure is 50% higher than B's",
+            "The figure is twice B's figure",
+            "The figure is equal to B's figure"
+          ],
+          "answer": 0,
+          "explain": "half that of B — B ning yarmi, ya'ni 50%. 50% higher o'sishni, twice ikki barobarni, equal esa tenglikni bildiradi; uchtasi ham bu tuzilma ma'nosiga zid."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which sentence uses comparison most precisely?",
+          "options": [
+            "The figure for A was slightly lower than that of B.",
+            "A was lower.",
+            "A was more lower than B.",
+            "A and B were different."
+          ],
+          "answer": 0,
+          "explain": "A aniq subyekt (the figure for A), yo'nalish (slightly lower) va referensni (that of B) beradi. B nimadan past ekanini aytmaydi, C grammatik xato, D esa mazmunsiz umumiy gap."
+        }
+      ]
+    },
+    {
+      "id": "iw-task1-mistakes",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task1",
+      "skillName": "Writing Task 1",
+      "skillAdvice": "Yozgandan keyin 3 daqiqa ajratib, faqat texnik xatolar ro'yxati bo'yicha tekshiring.",
+      "stage": 2,
+      "order": 109,
+      "minutes": 15,
+      "title": "Task 1: eng qimmat xatolar",
+      "subtitle": "Ballni tushiruvchi odatlarni yo'q qilish",
+      "video": {
+        "title": "Task 1: tipik xatolar tahlili",
+        "query": "IELTS writing task 1 common mistakes band 6"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Xatolarni tuzatish tartibi",
+        "steps": [
+          "Xatoni aniqlang va uning sababini toping.",
+          "Tuzatilgan versiyani yozing.",
+          "Ro'yxat bo'yicha butun inshoni tekshiring.",
+          "Keyingi safar uchun bitta odatni tanlang."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Ko'p o'quvchilar ingliz tilini yaxshi biladi, lekin Task 1 dan 5.5 oladi. Sabab ko'pincha til emas, texnika: overview yo'q, raqamlar tasodifiy tanlangan, shaxsiy fikr qo'shilgan yoki savol so'zma-so'z ko'chirilgan. Bu xatolar bir xil takrorlanadi, demak ularni ro'yxat shaklida yodda tutish va yozuv oxirida tekshirish mumkin."
+        },
+        {
+          "type": "h",
+          "text": "Eng qimmat o'nta xato"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Overview yo'qligi — Task Achievement uchun eng katta yo'qotish.",
+            "150 so'zdan kam yozish — avtomatik jarima.",
+            "Shaxsiy fikr yoki sabab izohlash (I think, because people like it).",
+            "Barcha raqamlarni ketma-ket sanash.",
+            "Noto'g'ri zamon: o'tmishdagi davr uchun present ishlatish.",
+            "O'lchov birligini tashlab ketish (%, $, kg).",
+            "increase fe'lini noto'g'ri bog'lash: increased of emas, increased by.",
+            "Overview o'rniga xulosa yozish va tafsilotni birinchi o'ringa qo'yish.",
+            "Savolni so'zma-so'z ko'chirish.",
+            "So'z sonini sun'iy ko'paytirish uchun keraksiz gaplar qo'shish."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Savolni ko'chirish eng ko'p uchraydigan odat. The chart below shows the number of tourists visiting three cities ni aynan takrorlash hech qanday ball qo'shmaydi, chunki examiner buni savolning nusxasi deb biladi. Paraphrase qiling: The chart illustrates how many tourists visited three coastal cities between 2005 and 2015. Bu yerda shows → illustrates, number of tourists → how many tourists, visiting → visited kabi o'zgarishlar bor."
+        },
+        {
+          "type": "example",
+          "title": "Weak → improved",
+          "lines": [
+            "Weak: The chart below shows the number of tourists. I think tourism is important because it brings money.",
+            "Improved: The chart illustrates how many tourists visited three coastal cities between 2005 and 2015, with figures rising in all three.",
+            "Sabab: paraphrase qilindi, shaxsiy fikr olib tashlandi va davr aniq ko'rsatildi."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Yana bir jiddiy xato — so'z sonini sun'iy ko'paytirish. Ba'zilar 150 ga yetish uchun umumiy gaplar qo'shadi: This is a very interesting chart which shows many things. Bunday gaplar Coherence va Task Achievementni yaxshilamaydi, aksincha, matnning fokusini yo'qotadi. Yaxshiroq yo'l — tafsilotni chuqurlashtirish: bitta qo'shimcha taqqoslash yoki istisno haqida gap yozish."
+        },
+        {
+          "type": "h",
+          "text": "Tekshiruv ro'yxati"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Overview bormi va u raqamsizmi?",
+            "So'z soni 150 dan oshdimi?",
+            "Barcha raqamlar to'g'ri birlikda va izchil zamonda?",
+            "Har bir paragrafda kamida bitta taqqoslash bormi?",
+            "Shaxsiy fikr, sabab yoki bashorat yo'qmi?"
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Imtihonda yozishni tugatgach, 3 daqiqa ajratib faqat shu ro'yxat bo'yicha tekshiring. Bu odat odatda yarim ball qo'shadi, chunki xatolarning aksariyati mazmunda emas, e'tiborsizlikda."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which error damages a Task 1 answer most seriously?",
+          "options": [
+            "Missing the overview",
+            "Using the past simple",
+            "Writing 180 words",
+            "Including three comparisons"
+          ],
+          "answer": 0,
+          "explain": "Overview yo'qligi Task Achievementni to'g'ridan-to'g'ri cheklaydi, chunki band tavsifida u alohida talab. Past simple (B) ko'pincha to'g'ri, 180 so'z (C) norma, uchta taqqoslash (D) esa aksincha yaxshi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "Which sentence should NOT appear in a Task 1 report?",
+          "options": [
+            "I think tourism is important because it brings money to the region.",
+            "Overall, visitor numbers rose in all three cities.",
+            "The figure for City A more than doubled.",
+            "By 2015, City C had overtaken City B."
+          ],
+          "answer": 0,
+          "explain": "Task 1 faqat ma'lumotni tasvirlaydi; shaxsiy fikr va sabab izohi Task 2 uchun. B, C, D esa aynan kerakli elementlar: overview, o'zgarish va kesishuv nuqtasi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "The prompt says: The chart below shows the number of visitors to three museums. Which opening paraphrases it best?",
+          "options": [
+            "The chart illustrates how many people visited three museums over the given period.",
+            "The chart below shows the number of visitors to three museums.",
+            "This chart is about visitors and museums, which is interesting.",
+            "I will describe the chart below about museum visitors."
+          ],
+          "answer": 0,
+          "explain": "A savol mazmunini saqlab, so'zlarni almashtiradi (shows → illustrates, number of visitors → how many people visited). B so'zma-so'z nusxa, C mazmunsiz baho, D esa paraphrase emas, metagaplash."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task1",
+          "prompt": "What is wrong with 'The number of visitors increased 20%'?",
+          "options": [
+            "The preposition by is missing before the figure",
+            "The verb should be in the passive",
+            "Percentages cannot follow increase",
+            "The subject should be plural"
+          ],
+          "answer": 0,
+          "explain": "increase by 20% — o'sish hajmi by bilan beriladi, shuning uchun increased by 20% to'g'ri. increase o'timsiz fe'l sifatida passiv talab qilmaydi (B), foizlar bilan bemalol keladi (C), subject esa number bo'lib singular qoladi (D)."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task1",
+          "prompt": "Complete the opening with one verb: The graph ______ the proportion of households with internet access in four countries.",
+          "accepted": [
+            "illustrates",
+            "shows",
+            "compares",
+            "depicts",
+            "presents"
+          ],
+          "explain": "illustrates, shows, compares, depicts — barchasi Task 1 kirishida tabiiy. compares ayniqsa ikki guruh yoki davr bo'lsa mos, chunki taqqoslash vazifasini ham bildiradi."
+        }
+      ]
+    },
+    {
+      "id": "ielts-writing-2",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task2",
+      "skillName": "Writing Task 2",
+      "skillAdvice": "Kirishda pozitsiyani ayting, ikkita asosiy fikrni alohida paragrafda yoriting, xulosada takrorlang.",
+      "stage": 3,
+      "order": 110,
+      "minutes": 20,
+      "title": "Writing Task 2: opinion essays — 4 paragraf tuzilmasi",
+      "subtitle": "Thesis, asosiy paragraflar va xulosa",
+      "video": {
+        "title": "Opinion essay tuzilmasi",
+        "query": "IELTS writing task 2 opinion essay structure band 7"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Opinion essay rejasi",
+        "steps": [
+          "Savolni tahlil qiling: nima so'ralmoqda?",
+          "Pozitsiyani tanlang va uni bir gapda yozing.",
+          "Ikki asosiy fikr va ikki misol rejalashtiring.",
+          "Xulosada pozitsiyani takrorlang."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Opinion essay — agree/disagree va to what extent savollari. Bu eng ko'p uchraydigan tur va u 40 daqiqa, kamida 250 so'z talab qiladi. Baho to'rt mezonda qo'yiladi: Task Response, Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy. Birinchi mezon eng ko'p e'tibordan chetda qoladi, chunki odamlar chiroyli gaplar yozishga urinib, savolga to'liq javob berishni unutadi."
+        },
+        {
+          "type": "h",
+          "text": "To'rt paragraf tuzilmasi"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Kirish: mavzuni paraphrase qiling va aniq pozitsiya bildiring.",
+            "1-asosiy paragraf: birinchi sabab + tushuntirish + misol.",
+            "2-asosiy paragraf: ikkinchi sabab + tushuntirish + misol.",
+            "Xulosa: ikki gapda pozitsiyani va sabablarni jamlang."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pozitsiya (thesis) kirishning oxirgi gapi bo'lishi shart emas, lekin u yerda bo'lsa examiner darhol yo'nalishni ko'radi. I largely agree that ... because ... and ... kabi formulani ishlating. To what extent savolida qisman rozilik ham to'g'ri javob: I agree with the principle, although I would add one condition. Muhimi — tanlagan chizig'ingizni butun insho davomida saqlash."
+        },
+        {
+          "type": "example",
+          "title": "Thesis namunalari",
+          "lines": [
+            "I largely agree that university education should be free, since equal access benefits both individuals and the economy.",
+            "While I accept that remote work suits some professions, I believe it harms young employees who need direct mentorship.",
+            "In my view, the drawbacks of congestion charging are temporary, whereas its environmental benefits are long-lasting."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Har bir asosiy paragraf PEEL sxemasida quriladi: Point (birinchi gap — paragrafning xulosasi), Explain (nega shunday), Example (aniq holat), Link (fikrni thesisga qaytarish). Weak → improved misoli: Weak: I agree because it is good for people and the country. Improved: I agree with the proposal, mainly because free public transport would reduce congestion: when commuters leave their cars at home, city centres become cleaner and quieter. Ikkinchi variantda fikr, sabab va natija bir zanjirda."
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Kirishda pozitsiya yo'q, faqat mavzu tavsifi.",
+            "Ikkala asosiy paragraf bir xil fikrni takrorlaydi.",
+            "Misollar juda umumiy: for example, many people think so.",
+            "Xulosada butunlay yangi g'oya chiqadi.",
+            "Savolning bir qismiga (masalan, yoshlar haqidagi qismga) javob berilmaydi."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Imtihonda birinchi 5 daqiqani rejaga sarflang: ikki fikr va ikki misolni qog'ozga yozing. Bu vaqtni tejaydi, chunki yozish paytida nima aytishni o'ylab qolmaysiz va insho izchil bo'ladi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "What is the minimum word count for Task 2?",
+          "options": [
+            "150",
+            "200",
+            "250",
+            "300"
+          ],
+          "answer": 2,
+          "explain": "Task 2 kamida 250 so'z. 150 — Task 1 chegarasi, 200 va 300 esa talab emas; 250 dan kam yozish Task Response bo'yicha jarimaga olib keladi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which introduction states a clear position?",
+          "options": [
+            "While free tuition has costs, I believe access to education should not depend on family income.",
+            "This essay will discuss the advantages and disadvantages of free tuition.",
+            "Free tuition is a topic that many people discuss today.",
+            "Some people agree and some people disagree about free tuition."
+          ],
+          "answer": 0,
+          "explain": "A aniq pozitsiya beradi (I believe ... should not depend on income) va cheklovni tan oladi. B faqat reja, C mavzuni aytadi, D esa ikki tomonni sanab, o'z fikrini bildirmaydi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "In the PEEL structure, what does the second E stand for?",
+          "options": [
+            "Explain the reason behind the point",
+            "Evaluate the examiner's opinion",
+            "Establish a new topic",
+            "End the paragraph with a question"
+          ],
+          "answer": 0,
+          "explain": "PEEL = Point, Explain, Example, Link; ikkinchi E izoh, ya'ni sababni ochib berish. Yangi mavzu boshlash (C) paragraf birligini buzadi, savol bilan tugatish (D) esa akademik uslubga mos emas."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "In a 'to what extent do you agree or disagree?' essay, what must you do?",
+          "options": [
+            "State a position and maintain it throughout",
+            "Present both sides without any position",
+            "Write only about the opposing view",
+            "Change your position in the conclusion"
+          ],
+          "answer": 0,
+          "explain": "Bu savol pozitsiyani talab qiladi va u kirishdan xulosagacha izchil bo'lishi kerak. B pozitsiyasizlik, C bir tomonlama javob, D esa qarama-qarshilik — uchtasi ham Task Response ni tushiradi."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which example sentence is the weakest?",
+          "options": [
+            "For example, many people think it is good.",
+            "For instance, in Finland, students pay no tuition fees and enrolment among low-income families is comparatively high.",
+            "A case in point is Singapore, where graduates repay part of their fees through income-based contributions.",
+            "In Germany, almost all public universities charge no tuition, which has kept participation high."
+          ],
+          "answer": 0,
+          "explain": "A umumiy va tekshirib bo'lmaydigan da'vo, hech qanday dalil bermaydi. B, C, D aniq joy va mexanizm ko'rsatadi, shuning uchun ular fikrni kuchaytiradi."
+        }
+      ]
+    },
+    {
+      "id": "iw-discussion-essays",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task2",
+      "skillName": "Writing Task 2",
+      "skillAdvice": "Ikkala fikrni adolatli yoriting, keyin qaysi biri kuchliroq ekanini aniq ayting.",
+      "stage": 3,
+      "order": 111,
+      "minutes": 20,
+      "title": "Task 2: discuss both views — ikkala tomonni adolatli yoritish",
+      "subtitle": "Neytral ohang, so'ng aniq pozitsiya",
+      "video": {
+        "title": "Discuss both views strategiyasi",
+        "query": "IELTS writing task 2 discuss both views and give your opinion"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Discussion essay rejasi",
+        "steps": [
+          "Birinchi fikrning eng kuchli dalilini yozing.",
+          "Ikkinchi fikrning eng kuchli dalilini yozing.",
+          "O'z pozitsiyangizni asoslang.",
+          "Xulosada qaysi tomon ustunligini ayting."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Discuss both views and give your own opinion topshirig'ida uchta talab bor: birinchi fikr, ikkinchi fikr va shaxsiy xulosa. Har biri alohida baholanadi. Ko'p o'quvchilar ikki fikrni yozib, o'z pozitsiyasini aytishni unutadi yoki aksincha, faqat o'z fikrini yozib, ikkinchi tomonni bir gap bilan o'tkazib yuboradi. Ikkalasi ham Task Response bo'yicha ball yo'qotadi."
+        },
+        {
+          "type": "h",
+          "text": "Ikki ishlaydigan strategiya"
+        },
+        {
+          "type": "list",
+          "items": [
+            "4 paragraf: kirish + 1-fikr + 2-fikr + o'z fikringiz jamlangan xulosa.",
+            "5 paragraf: kirish + 1-fikr + 2-fikr + o'z fikringiz + xulosa.",
+            "Boshlovchilar uchun 4 paragraf soddaroq, lekin xulosada pozitsiya aniq va asoslangan bo'lishi kerak.",
+            "Har bir fikr paragrafida o'sha fikr tarafdorlarining eng kuchli dalilini bering."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fikrlarni kiritish tili",
+          "lines": [
+            "Those who support this view argue that ...",
+            "On the other hand, opponents claim that ...",
+            "A further consideration for critics is ...",
+            "In my view, the second argument is more convincing, because ..."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pozitsiyani faqat xulosada aytish yetarli emas: kirishda ham qisqa signal bering. While both arguments have merit, I side with the former degan gap examiner uchun yo'nalish belgilaydi va keyingi paragraflarni shu yo'nalishda yozishingizni ta'minlaydi. Xulosada esa nima uchun aynan shu tomon ustun ekanini bir sabab bilan mustahkamlang. Neytral ohangni saqlash ham muhim: ikkala tomonni o'z tarafdorlari tilida tasvirlang — supporters, critics, economists, campaigners kabi so'zlar fikrni egasiga bog'laydi va matnga akademik ohang beradi. Qarama-qarshi fikrni haddan tashqari zaif ko'rsatish (straw man) esa xato: examiner buni tanlab yozish deb baholaydi."
+        },
+        {
+          "type": "example",
+          "title": "Weak → improved",
+          "lines": [
+            "Weak: Some people think A. Other people think B. I think A is better.",
+            "Improved: Supporters of the first view point to lower costs, whereas critics emphasise the loss of local jobs; on balance, I find the economic argument more persuasive."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Faqat bir tomonga yozish va ikkinchisini bir gapda o'tkazish.",
+            "O'z fikrini umuman aytmaslik.",
+            "Ikkinchi fikrni ataylab zaif ko'rsatish.",
+            "Xulosada uchinchi, butunlay yangi fikr qo'shish."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Har bir fikr paragrafini shu fikr tarafdori bo'lib yozing — o'z bahoingizni keyingi paragrafga yoki xulosaga qoldiring. Bu adolatli tahlil taassurotini beradi va yuqori band uchun muhim."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "How many requirements does 'discuss both views and give your own opinion' contain?",
+          "options": [
+            "Two",
+            "Three",
+            "One",
+            "Four"
+          ],
+          "answer": 1,
+          "explain": "Uch talab: birinchi fikr, ikkinchi fikr va shaxsiy fikr. Ikkita deb hisoblash (A) odatda shaxsiy pozitsiyani unutishga olib keladi, bitta (C) esa faqat bir tomonni yozish xatosiga."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Where should your own opinion appear?",
+          "options": [
+            "In the introduction as a signal and again in the conclusion",
+            "Only in the title",
+            "Nowhere, because the essay must stay neutral",
+            "Only in the second body paragraph"
+          ],
+          "answer": 0,
+          "explain": "Pozitsiya kirishda qisqa signal sifatida, xulosada esa asoslangan holda takrorlanadi. Sarlavhada (B) bo'lmaydi, neytrallik (C) talab qilinmagan, faqat bitta paragrafda (D) qolsa, insho izchilligi buziladi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which phrase introduces the opposing view most appropriately?",
+          "options": [
+            "Critics argue that the policy would harm small businesses.",
+            "I personally hate this policy.",
+            "Everybody knows the policy is wrong.",
+            "The policy is bad, bad, bad."
+          ],
+          "answer": 0,
+          "explain": "Critics argue that ... fikrni egasiga bog'laydi va neytral ohangni saqlaydi. B shaxsiy hissiyot, C asossiz umumlashma, D esa takroriy va akademik bo'lmagan baho."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "What most weakens a discussion essay?",
+          "options": [
+            "Presenting the second view as obviously foolish",
+            "Using two body paragraphs for the two views",
+            "Referring to supporters and critics",
+            "Stating an opinion in the conclusion"
+          ],
+          "answer": 0,
+          "explain": "Ikkinchi fikrni sun'iy zaif ko'rsatish tahlilni bir tomonlama qiladi va Task Response ni tushiradi. Ikki paragraf (B), tarafdorlar tilini ishlatish (C) va xulosada pozitsiya (D) esa aksincha to'g'ri amaliyot."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which thesis best fits a discussion essay?",
+          "options": [
+            "While the first view has merit, I believe the second is more convincing because it considers long-term costs.",
+            "Both views are equally good and equally bad.",
+            "I will discuss both views in this essay.",
+            "The first view is completely wrong."
+          ],
+          "answer": 0,
+          "explain": "A ikkala tomonni tan oladi va aniq pozitsiyani sabab bilan beradi. B noaniq muvozanat, C faqat reja (pozitsiya yo'q), D esa ikkinchi fikrni umuman hisobga olmaydi."
+        }
+      ]
+    },
+    {
+      "id": "iw-advantages-disadvantages",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task2",
+      "skillName": "Writing Task 2",
+      "skillAdvice": "Savol outweigh deb so'rasa, xulosada albatta qaysi tomon ustunligini ayting.",
+      "stage": 3,
+      "order": 112,
+      "minutes": 19,
+      "title": "Task 2: advantages va disadvantages",
+      "subtitle": "Savol hukm so'rasa, javob ham hukm bo'lsin",
+      "video": {
+        "title": "Advantages/disadvantages insho",
+        "query": "IELTS writing task 2 advantages disadvantages outweigh essay"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Ikki savol turini farqlash",
+        "steps": [
+          "Savolda outweigh so'zi bormi?",
+          "Ikki afzallik va ikki kamchilik yozing.",
+          "Qaysi tomon og'irroq ekanini asoslang.",
+          "Xulosada aniq hukm chiqaring."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Bu turda savol ikki xil shaklda keladi. Birinchisi: What are the advantages and disadvantages? — bu muvozanatli tavsif talab qiladi. Ikkinchisi: Do the advantages outweigh the disadvantages? — bu yerda hukm chiqarish majburiy. Savolni noto'g'ri o'qish eng qimmat xato: outweigh so'ralganda ikkala tomonni sanab, xulosada hech narsa demaslik Task Response ni 5 atrofida ushlab turadi."
+        },
+        {
+          "type": "h",
+          "text": "Ikki savol turiga ikki tuzilma"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Muvozanat versiyasi: kirish + afzalliklar + kamchiliklar + qisqa xulosa.",
+            "Outweigh versiyasi: kirish (pozitsiya bilan) + kuchli tomon + zaif tomon + nima uchun biri ustun + xulosa.",
+            "Har ikkisida ham har bir fikrga izoh va misol kerak.",
+            "Outweigh inshosida ikkinchi paragraf oxirida taqqoslash jumlasi bo'lsin."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fikrni kiritish va baholash tili",
+          "lines": [
+            "The main benefit is that ...",
+            "A further advantage is ...",
+            "However, this comes at a cost: ...",
+            "On balance, the benefits clearly outweigh the drawbacks, since ..."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Outweigh mantiqi ro'yxat emas, solishtirish. Masalan, masofadan ishlash haqida: Although remote work reduces office costs, its main drawback — weaker teamwork — is less serious than the daily commuting time it saves. Bu gapda ikkala tomon bor, lekin ular bir-biriga nisbatan tortilgan, ya'ni hukm asoslangan. Baholash lug'ati ham shu hukmni ko'rsatadi: significant, minor, long-term, short-term, outweighed by, far more important than, a price worth paying. Bu so'zlarni o'lchov bilan birga ishlating, aks holda ular bo'sh da'vo bo'lib qoladi: significant benefit deb yozgach, nima uchun significant ekanini bir gapda tushuntiring."
+        },
+        {
+          "type": "example",
+          "title": "Weak → improved",
+          "lines": [
+            "Weak: There are many advantages and disadvantages. Advantages are good.",
+            "Improved: The advantages, particularly lower costs and greater flexibility, are substantial, but they are partly offset by the risk of isolation among employees."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Outweigh so'ralganda ham hukm chiqarmaslik.",
+            "Faqat bitta tomonni yozish.",
+            "advantage va benefit so'zlarini bir xil o'rinda takrorlab, lug'atni qashshoqlashtirish.",
+            "Misolsiz, umumiy gaplar bilan qolish."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Outweigh inshosida ikkinchi asosiy paragrafning oxiriga This drawback matters less than ... deb boshlanadigan bitta jumla qo'shing. Bu bitta jumla hukmni aniq ko'rsatadi va xulosani tabiiy qiladi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "What is the key difference between the two question types?",
+          "options": [
+            "One asks for a balanced description, the other requires a judgement",
+            "One needs 150 words, the other 250",
+            "One is about advantages only, the other about disadvantages only",
+            "One allows personal examples, the other forbids them"
+          ],
+          "answer": 0,
+          "explain": "advantages and disadvantages so'raganda muvozanat yetarli, outweigh so'raganda esa hukm majburiy. So'z soni ikkalasida ham 250 (B), ikkala turda ham ikki tomon yoritiladi (C), shaxsiy misollar esa taqiqlanmagan (D)."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which thesis answers 'Do the advantages outweigh the disadvantages?'",
+          "options": [
+            "Although remote work can weaken teamwork, I believe its benefits for employees outweigh this drawback.",
+            "Remote work has both advantages and disadvantages.",
+            "This essay will describe remote work.",
+            "Remote work is a modern phenomenon that many people discuss."
+          ],
+          "answer": 0,
+          "explain": "A kamchilikni tan oladi va hukm chiqaradi (benefits outweigh). B muvozanatni aytadi, lekin hukm yo'q, C va D esa mavzuni tavsiflaydi, xolos."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which word signals an explicit judgement?",
+          "options": [
+            "outweigh",
+            "include",
+            "consist",
+            "mention"
+          ],
+          "answer": 0,
+          "explain": "outweigh ikki tomonni tortib, qaysi biri og'irroq ekanini bildiradi — hukm belgisi. include, consist, mention esa faqat tarkib yoki aytib o'tishni bildiradi, baho bermaydi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "An essay lists three benefits and three drawbacks but never compares them, although the question asks 'outweigh'. What is the main problem?",
+          "options": [
+            "It fails to answer the question because no judgement is made",
+            "It uses too many examples",
+            "It is written in the wrong tense",
+            "It repeats the same vocabulary"
+          ],
+          "answer": 0,
+          "explain": "Savol hukm so'raydi, insho esa faqat ro'yxat beradi — Task Response bajarilmagan. Misollar ko'pligi (B) o'zi xato emas, zamon (C) va lug'at takrori (D) ikkinchi darajali masalalar."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task2",
+          "prompt": "Complete the conclusion: On balance, the benefits ______ the drawbacks, particularly in the long term.",
+          "accepted": [
+            "outweigh",
+            "exceed",
+            "are greater than",
+            "surpass"
+          ],
+          "explain": "outweigh eng aniq va tabiiy variant; exceed va are greater than ham ma'no jihatdan to'g'ri. particularly in the long term iborasi hukmni vaqt chegarasi bilan mustahkamlaydi."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1352 @@
+{
+  "passages": [
+    {
+      "id": "rb-01",
+      "title": "The return of urban bees",
+      "passage": "Urban beekeeping has moved from a hobby to a small industry. In Greater London the number of registered hives rose from roughly 1,600 in 2010 to more than 5,000 by 2019, and Paris, Berlin and New York report similar growth. Rooftop apiaries now appear on office buildings and hotels. Supporters call them a simple way to pollinate gardens and to give residents contact with nature. Registration, however, remains voluntary, so the true number of hives in any city is unknown.\n\nThe ecological objection is competition. A single hive may contain 50,000 honeybees, and honeybees are generalist feeders that will visit almost any flower in bloom. City centres produce a limited quantity of nectar. When thousands of colonies are added to one district, that supply is divided among more mouths. Dr Helena Marsh, an ecologist at Birkbeck College, found that managed honeybees took close to 70 per cent of the nectar available in three London parks during July. Wild species, many of which are specialists depending on a narrow range of plants, cannot easily switch to another food source.\n\nDisease is a second concern. Hives are frequently transported between sites, to orchards for pollination contracts and then back to the city, and this movement can carry pathogens into wild populations that have no resistance to them. The evidence is suggestive rather than conclusive. Few cities count their wild bees, and almost none test them for infection, so a decline caused by disease would be difficult to distinguish from one caused by lost habitat or by a cold spring.\n\nA middle path is now emerging. Rather than licensing more hives, several councils pay residents to plant bee-friendly flowers on balconies and roadside verges, and to build ‘bee hotels’ — bundles of hollow stems where solitary bees can nest. Marsh argues that the real question is not whether cities should have bees but which bees cities should be designed for. A rooftop hive, she notes, is easy to photograph; a flower-rich pavement is harder to notice and considerably more useful.",
+      "questions": [
+        {
+          "id": "rb01q1",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Registration of urban hives in London is compulsory.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "Matnda: “Registration, however, remains voluntary, so the true number of hives in any city is unknown.” Bu majburiylikka (compulsory) zid, demak False."
+        },
+        {
+          "id": "rb01q2",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Managed honeybees collected nearly 70 per cent of the nectar in three London parks in July.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “managed honeybees took close to 70 per cent of the nectar available in three London parks during July” — bu gapda aytilgan, demak True."
+        },
+        {
+          "id": "rb01q3",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Rooftop hives produce honey of better quality than rural hives.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "Matnda shahar asalarilarining asal sifati haqida hech qanday ma'lumot yo'q — “Rooftop apiaries now appear on office buildings” deyilgan, xolos. Demak Not Given."
+        },
+        {
+          "id": "rb01q4",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "It is easy to separate a decline in wild bees caused by disease from one caused by lost habitat.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "Matn: “a decline caused by disease would be difficult to distinguish from one caused by lost habitat” — bu savol fikriga qarama-qarshi, demak False."
+        },
+        {
+          "id": "rb01q5",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What is the main ecological objection to urban hives?",
+          "options": [
+            "Honeybees compete with wild bees for a limited supply of nectar.",
+            "Honeybees attack residents in city parks.",
+            "Hives make city centres too warm in summer.",
+            "Beekeeping courses are too expensive for residents."
+          ],
+          "answer": 0,
+          "explain": "Ikkinchi paragraf: “The ecological objection is competition... that supply is divided among many more mouths.” Ya'ni asosiy xavotir — ozuqa uchun raqobat."
+        },
+        {
+          "id": "rb01q6",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "Why are specialist wild bees particularly at risk?",
+          "options": [
+            "They are larger than honeybees and need more food.",
+            "They live only in rural farmland.",
+            "They cannot survive in warm city centres.",
+            "They depend on a narrow range of plants and cannot easily change food source."
+          ],
+          "answer": 3,
+          "explain": "Matn: “Wild species, many of which are specialists depending on a narrow range of plants, cannot easily switch to another food source.”"
+        },
+        {
+          "id": "rb01q7",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What are several councils doing instead of licensing more hives?",
+          "options": [
+            "Moving existing hives to orchards outside the city.",
+            "Testing wild bees for infection every year.",
+            "Paying residents to plant flowers and build nesting sites for solitary bees.",
+            "Banning beekeeping inside the city boundary."
+          ],
+          "answer": 2,
+          "explain": "Oxirgi paragraf: “Rather than licensing more hives, several councils pay residents to plant bee-friendly flowers... and to build ‘bee hotels’.”"
+        },
+        {
+          "id": "rb01q8",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "In Greater London the number of registered hives rose from about 1,600 in 2010 to more than ______ by 2019. (ONE NUMBER)",
+          "accepted": [
+            "5,000",
+            "5000",
+            "five thousand"
+          ],
+          "explain": "Matn: “rose from roughly 1,600 in 2010 to more than 5,000 by 2019”."
+        },
+        {
+          "id": "rb01q9",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Residents are encouraged to build ______, bundles of hollow stems where solitary bees can nest. (TWO WORDS)",
+          "accepted": [
+            "bee hotels",
+            "bee hotel",
+            "hotels",
+            "hotel"
+          ],
+          "explain": "Matn: “build ‘bee hotels’ — bundles of hollow stems where solitary bees can nest”."
+        },
+        {
+          "id": "rb01q10",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Moving hives between sites can carry ______ into wild bee populations. (ONE WORD)",
+          "accepted": [
+            "pathogens",
+            "pathogen",
+            "disease",
+            "diseases"
+          ],
+          "explain": "Matn: “this movement can carry pathogens into wild populations that have no resistance to them”."
+        }
+      ]
+    },
+    {
+      "id": "rb-02",
+      "title": "How habits really form",
+      "passage": "Ask how long it takes to form a habit and the answer will be twenty-one days. The figure comes from Maxwell Maltz, a plastic surgeon who published Psycho-Cybernetics in 1960. Maltz noticed that patients needed about three weeks to stop noticing a changed nose or scar, and suggested the same period applied to other adjustments. The number was a clinical impression, repeated until it gained the authority of a research finding. No controlled study had tested it.\n\nThe first serious attempt came in 2009, when Phillippa Lally and colleagues at University College London followed 96 volunteers for twelve weeks. Each chose one new behaviour — a piece of fruit at lunch, a short run — and repeated it daily in the same situation. Volunteers rated how automatic the behaviour felt, and the team estimated when it reached automaticity. The average was 66 days, but individual times ranged from 18 to 254. Missing a single opportunity, the researchers found, did not significantly damage the process.\n\nWendy Wood, a psychologist at the University of Southern California, explains why context matters. In diary studies she found that about 43 per cent of daily actions are performed in the same place at the same time, triggered by what came before rather than by a conscious decision. A habit is a link between a cue and an action, and the cue is usually the environment. This is why people who move house often lose routines that seemed secure, and why resolutions made in an unfamiliar setting rarely survive the return home.\n\nThe practical advice that follows is modest. Peter Gollwitzer's research on ‘implementation intentions’ suggests that people who specify when and where they will act are considerably more likely to do so; a meta-analysis of 94 studies put the effect at d = 0.65. It is better to attach a new behaviour to an existing one — after brushing my teeth, I will floss — than to rely on motivation. Small and repeated beats ambitious and occasional, and a lapse is data rather than failure.",
+      "questions": [
+        {
+          "id": "rb02q1",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Maltz's twenty-one-day figure was based on a controlled experiment.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "Matn: “The number was a clinical impression... No controlled study had tested it.” Demak False."
+        },
+        {
+          "id": "rb02q2",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "In Lally's study, the average time to automaticity was 66 days.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “The average was 66 days, but individual times ranged from 18 to 254.”"
+        },
+        {
+          "id": "rb02q3",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Missing one opportunity significantly slowed the formation of a habit in Lally's study.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "Matn: “Missing a single opportunity, the researchers found, did not significantly damage the process.” Savol esa aksi — demak False."
+        },
+        {
+          "id": "rb02q4",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Gollwitzer's meta-analysis included only university students.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "Matnda faqat “a meta-analysis of 94 studies” deyilgan; ishtirokchilar kimligi haqida gap yo'q. Demak Not Given."
+        },
+        {
+          "id": "rb02q5",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "Where did the twenty-one-day claim originally come from?",
+          "options": [
+            "A twelve-week study of 96 volunteers.",
+            "A survey of magazine readers in the 1950s.",
+            "An experiment on flossing and tooth brushing.",
+            "A surgeon's observation of how long patients took to adjust to a changed appearance."
+          ],
+          "answer": 3,
+          "explain": "Birinchi paragraf: “Maltz noticed that patients needed roughly three weeks to stop noticing a changed nose or a new scar.”"
+        },
+        {
+          "id": "rb02q6",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "According to Wood, why do people often lose their routines after moving house?",
+          "options": [
+            "They have less free time during the move.",
+            "They are unable to remember the old routine.",
+            "The environmental cues that trigger the behaviour have changed.",
+            "They become more motivated to start new habits."
+          ],
+          "answer": 2,
+          "explain": "Uchinchi paragraf: “a link between a cue and an action, and the cue is usually the environment. This is why people who move house often lose routines”."
+        },
+        {
+          "id": "rb02q7",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What does Gollwitzer's research suggest is most helpful?",
+          "options": [
+            "Choosing several new behaviours at the same time.",
+            "Deciding in advance when and where the action will happen.",
+            "Waiting until motivation is strong before starting.",
+            "Rewarding yourself after every attempt."
+          ],
+          "answer": 1,
+          "explain": "Oxirgi paragraf: “people who specify when and where they will act are considerably more likely to do so”."
+        },
+        {
+          "id": "rb02q8",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Lally's participants needed ______ days on average to reach automaticity. (ONE NUMBER)",
+          "accepted": [
+            "66",
+            "sixty-six",
+            "sixty six"
+          ],
+          "explain": "Matn: “The average was 66 days.”"
+        },
+        {
+          "id": "rb02q9",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Maxwell Maltz worked as a ______ surgeon. (ONE WORD)",
+          "accepted": [
+            "plastic"
+          ],
+          "explain": "Matn: “Maxwell Maltz, a plastic surgeon who published Psycho-Cybernetics in 1960”."
+        },
+        {
+          "id": "rb02q10",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Gollwitzer's technique is known as ______ intentions. (ONE WORD)",
+          "accepted": [
+            "implementation"
+          ],
+          "explain": "Matn: “Peter Gollwitzer's research on ‘implementation intentions’ suggests...”."
+        }
+      ]
+    },
+    {
+      "id": "rb-03",
+      "title": "Rebuilding Utrecht Centraal",
+      "passage": "Utrecht Centraal is the busiest station in the Netherlands, handling around 88 million passengers a year before the pandemic. Between 2003 and 2016 it was rebuilt in a project that planners openly called a twenty-year effort, although construction was phased so that trains never stopped running. The result is not a larger version of the old station but a different kind of building: a glass hall roughly the length of two football pitches, with two entrances, one facing the historic centre and one facing a new business district.\n\nThe design brief asked for a station that would work as a public space rather than a waiting room. Benthem Crouwel Architects, working with the landscape studio West 8, removed the conventional back door: both sides of the building are treated as fronts, so passengers arriving from the newer side are not made to feel like second-class travellers. Beneath the square, a three-storey bicycle park holds 12,500 machines, with digital signs showing free spaces and a travelator that carries cyclists up to platform level.\n\nNot every decision has been praised. The hall contains more than 80 shops and eateries, and critics argue that commercial space has taken priority over circulation. Walks between modes have grown longer: a passenger arriving by tram may walk 400 metres to a distant platform, and the signs, though clear, cannot shorten the distance. Others complain that the glass roof makes the hall uncomfortably hot in July and that the wind between the platforms is fierce.\n\nThe project's defenders reply that a station of this size must pay for itself, and that retail income helped justify the investment in public space. Costs, however, rose: the final bill exceeded the original estimate by a wide margin, a fact the transport ministry published only after the opening. What has travelled abroad is the idea rather than the budget. Planners in other Dutch cities, and in Britain, now describe stations as ‘city gateways’, a phrase that Utrecht made respectable.",
+      "questions": [
+        {
+          "id": "rb03q1",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Train services were suspended while the station was rebuilt.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "Matn: “construction was phased so that trains never stopped running” — savol esa to'xtatilganini aytadi, demak False."
+        },
+        {
+          "id": "rb03q2",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "The rebuilt station has an entrance on each side of the building.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “two entrances, one facing the historic centre and one facing a new business district”, hamda “both sides of the building are treated as fronts”."
+        },
+        {
+          "id": "rb03q3",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "The completed project cost more than had originally been estimated.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “the final bill exceeded the original estimate by a wide margin”."
+        },
+        {
+          "id": "rb03q4",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Most passengers arrive at Utrecht Centraal by bicycle.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "Matnda faqat “a three-storey bicycle park holds 12,500 machines” deyilgan — bu sig‘im, yo‘lovchilarning ulushi emas; velosipedda keluvchilar foizi haqida gap yo‘q. Demak Not Given."
+        },
+        {
+          "id": "rb03q5",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What is distinctive about the layout of the rebuilt station?",
+          "options": [
+            "The shops are located on the upper floors only.",
+            "The bicycle park is inside the main hall.",
+            "Both sides are designed as main fronts rather than one front and one back.",
+            "It has a single entrance leading directly to the platforms."
+          ],
+          "answer": 2,
+          "explain": "Ikkinchi paragraf: “removed the conventional back door: both sides of the building are treated as fronts”."
+        },
+        {
+          "id": "rb03q6",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What criticism of the station does the passage mention?",
+          "options": [
+            "The bicycle park is too small for demand.",
+            "Commercial space has been favoured and walking distances are long.",
+            "The platforms are too narrow for modern trains.",
+            "There are not enough shops for passengers."
+          ],
+          "answer": 1,
+          "explain": "Uchinchi paragraf: “critics argue that commercial space has taken priority over circulation” va “may walk 400 metres to a distant platform”."
+        },
+        {
+          "id": "rb03q7",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "How were trains able to keep running during the work?",
+          "options": [
+            "Construction was carried out in phases.",
+            "A temporary station was built outside the city.",
+            "Only one platform was closed at a time.",
+            "Passengers used buses for the whole period."
+          ],
+          "answer": 0,
+          "explain": "Birinchi paragraf: “construction was phased so that trains never stopped running”. 'Only one platform' varianti matnda yo'q."
+        },
+        {
+          "id": "rb03q8",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "The three-storey bicycle park provides space for ______ bicycles. (ONE NUMBER)",
+          "accepted": [
+            "12,500",
+            "12500",
+            "twelve thousand five hundred"
+          ],
+          "explain": "Matn: “a three-storey bicycle park holds 12,500 machines”."
+        },
+        {
+          "id": "rb03q9",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "The station hall was designed by ______ Architects. (TWO WORDS)",
+          "accepted": [
+            "Benthem Crouwel",
+            "benthem crouwel"
+          ],
+          "explain": "Matn: “Benthem Crouwel Architects, working with the landscape studio West 8”."
+        },
+        {
+          "id": "rb03q10",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "A passenger arriving by tram may have to walk up to ______ metres to a platform. (ONE NUMBER)",
+          "accepted": [
+            "400",
+            "four hundred"
+          ],
+          "explain": "Matn: “a passenger arriving by tram may walk 400 metres to a distant platform”."
+        }
+      ]
+    },
+    {
+      "id": "rb-04",
+      "title": "Mapping the deep ocean floor",
+      "passage": "The ocean covers 71 per cent of the planet, yet its floor is less well mapped than the surface of Mars. The Seabed 2030 project, a collaboration between research institutes and navies, estimates that only about a quarter of the seafloor has been measured at a resolution of a few hundred metres. The rest is inferred from satellite gravity data, which can suggest the shape of mountains but cannot show a shipwreck or a hydrothermal chimney. Better maps matter for cable routes, tsunami models and the licensing of seabed mining.\n\nHuman presence at depth has always been rare. In 1960 Jacques Piccard and Don Walsh took the bathyscaphe Trieste to the bottom of Challenger Deep in the western Pacific, about 10,935 metres down, and stayed for twenty minutes. The submersible Alvin, launched in 1964, has since made more than 5,000 dives, though for decades it could reach only 4,500 metres; a 2022 upgrade raised that limit to 6,500. Today most work is done by remotely operated vehicles, whose pilots remain on ships, and by autonomous gliders that map for weeks without human contact.\n\nThe great scientific surprise came in 1977, when geologists on the Galápagos Rift found hydrothermal vents surrounded by dense communities of tubeworms, clams and shrimp. These animals live on bacteria that produce food by chemosynthesis, using hydrogen sulphide rather than sunlight. The discovery rewrote assumptions about where life can begin, and it encouraged astronomers to consider ice-covered moons as plausible hosts of biology.\n\nExploration remains expensive and unevenly distributed. A single research cruise may cost $50,000 a day, and the countries that fund deep-sea science are largely the same countries that hold exploration contracts. Critics argue that knowledge is being gathered by the industries most likely to disturb what is found. Others reply that a mapped ocean is more likely to be protected than an unknown one, and that the alternative to regulated exploration is unregulated extraction.",
+      "questions": [
+        {
+          "id": "rb04q1",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "More than half of the seafloor has been mapped at high resolution.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "Matn: “only about a quarter of the seafloor has been measured at a resolution of a few hundred metres” — yarmidan ko'p emas, demak False."
+        },
+        {
+          "id": "rb04q2",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "The Trieste reached the bottom of Challenger Deep in 1960.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “In 1960 Jacques Piccard and Don Walsh took the bathyscaphe Trieste to the bottom of Challenger Deep”."
+        },
+        {
+          "id": "rb04q3",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "The 1977 discovery showed that deep-sea animals depend on sunlight for food.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "Matn: “bacteria that produce food by chemosynthesis, using hydrogen sulphide rather than sunlight” — savol fikri rad etiladi, demak False."
+        },
+        {
+          "id": "rb04q4",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Commercial deep-sea mining began in 2025.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "Matnda faqat “the licensing of seabed mining” va “regulated exploration” tilga olingan; qazib olish boshlangan sana haqida gap yo'q. Demak Not Given."
+        },
+        {
+          "id": "rb04q5",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "Why is satellite data not enough to map the seafloor?",
+          "options": [
+            "It is too expensive for research institutes.",
+            "It cannot reveal small objects such as shipwrecks or vents.",
+            "It is only available for the Atlantic Ocean.",
+            "It measures temperature rather than depth."
+          ],
+          "answer": 1,
+          "explain": "Birinchi paragraf: “can suggest the shape of mountains but cannot show a shipwreck or a hydrothermal chimney”."
+        },
+        {
+          "id": "rb04q6",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "Why were the hydrothermal vents scientifically important?",
+          "options": [
+            "They showed that life can exist without sunlight.",
+            "They proved that the ocean floor is flat.",
+            "They provided the first samples of deep-sea water.",
+            "They explained why the seafloor is poorly mapped."
+          ],
+          "answer": 0,
+          "explain": "Uchinchi paragraf: “produce food by chemosynthesis, using hydrogen sulphide rather than sunlight... rewrote assumptions about where life can begin”."
+        },
+        {
+          "id": "rb04q7",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What criticism of deep-sea exploration is mentioned in the final paragraph?",
+          "options": [
+            "Research cruises produce too little scientific data.",
+            "Astronomers receive more funding than oceanographers.",
+            "Autonomous gliders are unreliable in deep water.",
+            "The knowledge is gathered mainly by industries that may later damage the seabed."
+          ],
+          "answer": 3,
+          "explain": "Oxirgi paragraf: “knowledge is being gathered by the industries most likely to disturb what is found”."
+        },
+        {
+          "id": "rb04q8",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Challenger Deep lies about ______ metres below the surface. (ONE NUMBER)",
+          "accepted": [
+            "10,935",
+            "10935",
+            "ten thousand nine hundred and thirty-five"
+          ],
+          "explain": "Matn: “about 10,935 metres down”."
+        },
+        {
+          "id": "rb04q9",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "At the vents, bacteria produce food by ______. (ONE WORD)",
+          "accepted": [
+            "chemosynthesis"
+          ],
+          "explain": "Matn: “bacteria that produce food by chemosynthesis”."
+        },
+        {
+          "id": "rb04q10",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "A single research cruise may cost $______ a day. (ONE NUMBER)",
+          "accepted": [
+            "50,000",
+            "50000",
+            "fifty thousand"
+          ],
+          "explain": "Matn: “A single research cruise may cost $50,000 a day”."
+        }
+      ]
+    },
+    {
+      "id": "rb-05",
+      "title": "What decides success in language learning",
+      "passage": "Adults are often told that the window for learning a language closes at puberty. The claim rests on the critical period hypothesis, proposed by Eric Lenneberg in 1967, and on a much-cited study by Jacqueline Johnson and Elissa Newport. They tested Korean and Chinese immigrants who had arrived in the United States at different ages and found a steady decline in grammatical accuracy among those who began before about seventeen, with little further decline afterwards. The pattern is real, but its interpretation is disputed: older arrivals also receive less input and are more self-conscious when speaking.\n\nPronunciation shows the strongest age effect. Learners who arrive as children usually end with accents indistinguishable from native speakers, while those who begin after adolescence rarely do — though some adults, particularly those with intensive training and high motivation, achieve near-native speech. Grammar is less tidy. Some adults master complex structures that children acquire slowly, especially when they can read about them and practise them deliberately.\n\nInput matters more than age in many accounts. Paul Nation's work on vocabulary suggests that understanding a novel comfortably requires knowledge of 8,000 to 9,000 word families, while everyday conversation needs 6,000 to 7,000. The most frequent 1,000 words cover about 85 per cent of an ordinary text, which sounds generous until one notices that the remaining 15 per cent carries most of the meaning. Reading graded texts gradually widens that base; memorising isolated lists rarely does.\n\nWhat distinguishes successful learners is not talent but routine. Retrieval practice — testing yourself rather than re-reading — produces stronger retention, and spacing reviews at increasing intervals exploits the way memory fades. Twenty minutes a day for a year beats three hours on a Sunday. The evidence is unglamorous and consistent: frequency, retrieval and meaningful use explain more of the variation between learners than any aptitude test has managed to.",
+      "questions": [
+        {
+          "id": "rb05q1",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Johnson and Newport found a steady decline in grammatical accuracy among learners who began before about seventeen.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “found a steady decline in grammatical accuracy among those who began before about seventeen”."
+        },
+        {
+          "id": "rb05q2",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "No adult learner can achieve near-native pronunciation.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "Matn: “some adults, particularly those with intensive training and high motivation, achieve near-native speech” — savolga zid, demak False."
+        },
+        {
+          "id": "rb05q3",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Testing yourself is more effective for retention than re-reading the same material.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “Retrieval practice — testing yourself rather than re-reading — produces stronger retention”."
+        },
+        {
+          "id": "rb05q4",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Learning a second language raises general intelligence in adults.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "Matnda intellekt yoki IQ haqida hech qanday ma'lumot berilmagan; faqat “aptitude test” tilga olingan. Demak Not Given."
+        },
+        {
+          "id": "rb05q5",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What does the passage say about the critical period hypothesis?",
+          "options": [
+            "The evidence is strongest for pronunciation and weaker for grammar.",
+            "It has been completely disproved by recent research.",
+            "It applies equally to grammar and vocabulary.",
+            "It was first proposed by Johnson and Newport."
+          ],
+          "answer": 0,
+          "explain": "Ikkinchi paragraf: “Pronunciation shows the strongest age effect” va “Grammar is less tidy”, ya'ni dalillar talaffuzda kuchliroq."
+        },
+        {
+          "id": "rb05q6",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "According to Paul Nation, how much vocabulary is needed to read a novel comfortably?",
+          "options": [
+            "1,000 word families",
+            "6,000 to 7,000 word families",
+            "About 15,000 word families",
+            "8,000 to 9,000 word families"
+          ],
+          "answer": 3,
+          "explain": "Uchinchi paragraf: “understanding a novel comfortably requires knowledge of 8,000 to 9,000 word families”."
+        },
+        {
+          "id": "rb05q7",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What, according to the final paragraph, best explains differences between learners?",
+          "options": [
+            "The number of vocabulary lists memorised.",
+            "Performance on standard aptitude tests.",
+            "Regular retrieval and meaningful use rather than natural talent.",
+            "The age at which formal study begins."
+          ],
+          "answer": 2,
+          "explain": "Oxirgi paragraf: “frequency, retrieval and meaningful use explain more of the variation between learners than any aptitude test”."
+        },
+        {
+          "id": "rb05q8",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Everyday conversation requires knowledge of 6,000 to 7,000 word ______. (ONE WORD)",
+          "accepted": [
+            "families",
+            "family"
+          ],
+          "explain": "Matn: “everyday conversation needs 6,000 to 7,000 [word families]”; atama “word families” deb berilgan."
+        },
+        {
+          "id": "rb05q9",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "The most frequent 1,000 words cover about ______ per cent of an ordinary text. (ONE NUMBER)",
+          "accepted": [
+            "85",
+            "eighty-five",
+            "eighty five"
+          ],
+          "explain": "Matn: “The most frequent 1,000 words cover about 85 per cent of an ordinary text”."
+        },
+        {
+          "id": "rb05q10",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Reviewing material at increasing intervals is known as ______ practice. (ONE WORD)",
+          "accepted": [
+            "spaced",
+            "spacing"
+          ],
+          "explain": "Matn: “spacing reviews at increasing intervals exploits the way memory fades” — bu usul spaced practice deb ataladi."
+        }
+      ]
+    },
+    {
+      "id": "rb-06",
+      "title": "Storing the wind",
+      "passage": "A grid built for coal and gas assumes that supply can be turned up when demand rises. Wind and solar invert that logic: their output follows the weather, and the sun sets while households are cooking. In California the resulting ‘duck curve’ — a deep midday trough in net demand followed by a steep evening climb — is now a design problem rather than a curiosity. Storage is the obvious answer, and it has become one of the fastest-growing parts of the electricity system.\n\nLithium-ion batteries dominate new installations, largely because their cost fell by roughly 90 per cent between 2010 and 2020. A typical grid battery discharges for about four hours, enough to shift solar power into the evening peak. The Hornsdale facility in South Australia, with 129 megawatt-hours of capacity, showed that a battery can respond to a network fault in milliseconds and can earn money from several markets at once. Four hours, however, is short. A windless week, or a cloudy month, needs something else.\n\nPumped hydro still provides about 90 per cent of installed storage capacity worldwide. Water is lifted to a high reservoir when power is cheap and released through turbines when it is scarce; round-trip efficiency is around 75 per cent, and a plant can last for decades. Its limitation is geography. The scheme needs two reservoirs at different heights and a willing community, and the best sites in Europe are largely taken.\n\nFor longer periods, engineers look to hydrogen, compressed air and thermal stores. Hydrogen can be made in summer and burned in winter, but converting electricity to hydrogen and back returns only 30 to 40 per cent of the original energy, against 85 to 90 per cent for a battery. Efficiency is not everything: a cheap tank of gas can sit unused for months, which a battery cannot do without cost. The emerging view is that grids will use several technologies, each matched to a different duration.",
+      "questions": [
+        {
+          "id": "rb06q1",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Pumped hydro provides about 90 per cent of installed storage capacity worldwide.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “Pumped hydro still provides about 90 per cent of installed storage capacity worldwide”."
+        },
+        {
+          "id": "rb06q2",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "The cost of lithium-ion batteries fell by roughly 90 per cent between 2010 and 2020.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “their cost fell by roughly 90 per cent between 2010 and 2020”."
+        },
+        {
+          "id": "rb06q3",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "A hydrogen store returns a larger share of its energy than a battery.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "Matn: vodorod “returns only 30 to 40 per cent... against 85 to 90 per cent for a battery” — demak False."
+        },
+        {
+          "id": "rb06q4",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Most new grid batteries are installed in private homes.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "Matn: “Lithium-ion batteries dominate new installations” — faqat elektr tarmog‘i miqyosidagi qurilmalar muhokama qilingan, uy batareyalari haqida ma’lumot yo‘q. Demak Not Given."
+        },
+        {
+          "id": "rb06q5",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "Why does a modern grid need large-scale storage?",
+          "options": [
+            "Coal stations can no longer be switched off at night.",
+            "Electricity cannot be transported over long distances.",
+            "Households consume more power in the middle of the day.",
+            "Wind and solar output does not match the timing of demand."
+          ],
+          "answer": 3,
+          "explain": "Birinchi paragraf: “their output follows the weather, and the sun sets while households are cooking”."
+        },
+        {
+          "id": "rb06q6",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What is the main limitation of lithium-ion grid batteries?",
+          "options": [
+            "They are too heavy to install on the grid.",
+            "They lose all their charge within a week.",
+            "They can discharge for only about four hours.",
+            "They cannot respond quickly to network faults."
+          ],
+          "answer": 2,
+          "explain": "Ikkinchi paragraf: “A typical grid battery discharges for about four hours... Four hours, however, is short.”"
+        },
+        {
+          "id": "rb06q7",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "Why might hydrogen be used for storage despite its low efficiency?",
+          "options": [
+            "It requires no investment in new infrastructure.",
+            "It can be stored for long periods at low cost.",
+            "It produces no greenhouse gases when burned.",
+            "It can be converted back to electricity instantly."
+          ],
+          "answer": 1,
+          "explain": "Oxirgi paragraf: “a cheap tank of gas can sit unused for months, which a battery cannot do without cost”."
+        },
+        {
+          "id": "rb06q8",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "The Hornsdale battery has a capacity of ______ megawatt-hours. (ONE NUMBER)",
+          "accepted": [
+            "129",
+            "one hundred and twenty-nine"
+          ],
+          "explain": "Matn: “The Hornsdale facility in South Australia, with 129 megawatt-hours of capacity”."
+        },
+        {
+          "id": "rb06q9",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "A typical grid battery discharges for about ______ hours. (ONE WORD)",
+          "accepted": [
+            "four",
+            "4"
+          ],
+          "explain": "Matn: “A typical grid battery discharges for about four hours”."
+        },
+        {
+          "id": "rb06q10",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Hydrogen round-trip efficiency is only about 30 to ______ per cent. (ONE NUMBER)",
+          "accepted": [
+            "40",
+            "forty"
+          ],
+          "explain": "Matn: “returns only 30 to 40 per cent of the original energy”."
+        }
+      ]
+    },
+    {
+      "id": "rb-07",
+      "title": "The price of a museum ticket",
+      "passage": "In December 2001 the British Museum abolished admission charges. Visitor numbers roughly doubled within a year, to about 4.6 million, and reached 6.2 million in 2019. The decision was political as much as economic: free entry was presented as a right of citizenship, and the Treasury replaced the lost ticket income with grant. The Louvre, by contrast, charges around €17 and welcomed 8.9 million people in 2019, more than any other museum in the world. The Metropolitan Museum in New York charges $30 for out-of-state adults.\n\nThe economics behind these choices are awkward. Museums are labour-intensive: a gallery needs guards, conservators and curators, and those wages rise with the wider economy while productivity barely moves. Economists William Baumol and William Bowen described this as the ‘cost disease’ of the performing arts, and museums suffer from it in the same way. Ticket income therefore covers a shrinking share of costs; the rest comes from sponsors, shops, cafés and, above all, public or private endowment.\n\nBlockbuster exhibitions are the standard remedy. A single touring show can attract hundreds of thousands of paying visitors, sell catalogues and give sponsors a reason to renew. Yet the model is fragile. Loans are expensive, insurance is prohibitive, and a show that fails to draw crowds leaves a deficit. Research on free museums suggests that shops and cafés rarely recover more than a fraction of the ticket revenue forgone, though they do increase dwell time and repeat visits.\n\nThe result is a quiet divergence. Large museums in wealthy cities can afford free entry, blockbusters and expansion; smaller regional museums, which hold much of the material and serve poorer populations, cut opening hours. Several countries now experiment with mixed models — free permanent collections, charged special exhibitions — which preserves access while capturing some willingness to pay. Whether that balance survives the next recession is the question curators avoid in public.",
+      "questions": [
+        {
+          "id": "rb07q1",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "The British Museum has charged no admission fee since 2001.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “In December 2001 the British Museum abolished admission charges”."
+        },
+        {
+          "id": "rb07q2",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Shops and cafés in free museums usually recover most of the lost ticket income.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "Matn: “shops and cafés rarely recover more than a fraction of the ticket revenue forgone” — savolga zid, demak False."
+        },
+        {
+          "id": "rb07q3",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "In 2019 the Louvre attracted more visitors than the British Museum.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: Britaniya muzeyi 2019-yilda 6.2 million, Luvr esa “8.9 million people in 2019”, ya'ni ko'proq."
+        },
+        {
+          "id": "rb07q4",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Donations to British museums increased after admission charges were abolished.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "Matnda xayriya (donations) hajmi haqida ma'lumot yo'q; faqat “the Treasury replaced the lost ticket income with grant” deyilgan. Demak Not Given."
+        },
+        {
+          "id": "rb07q5",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What does the ‘cost disease’ describe?",
+          "options": [
+            "Visitor numbers fall when ticket prices are increased.",
+            "Insurance for borrowed objects becomes more expensive each year.",
+            "Wages rise with the wider economy while productivity hardly changes, so costs outgrow income.",
+            "Museums spend too much money on temporary exhibitions."
+          ],
+          "answer": 2,
+          "explain": "Ikkinchi paragraf: “those wages rise with the wider economy while productivity barely moves”."
+        },
+        {
+          "id": "rb07q6",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "Why is the blockbuster model described as fragile?",
+          "options": [
+            "Sponsors refuse to support permanent collections.",
+            "Loans and insurance are costly, and a poorly attended show loses money.",
+            "Few museums are allowed to borrow famous objects.",
+            "Catalogues are no longer profitable to produce."
+          ],
+          "answer": 1,
+          "explain": "Uchinchi paragraf: “Loans are expensive, insurance is prohibitive, and a show that fails to draw crowds leaves a deficit”."
+        },
+        {
+          "id": "rb07q7",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What is the mixed model adopted in several countries?",
+          "options": [
+            "Free permanent collections with charges for special exhibitions.",
+            "Free entry for citizens and charges for foreign visitors.",
+            "Charging only on weekends and public holidays.",
+            "Free entry for one year, then a compulsory membership."
+          ],
+          "answer": 0,
+          "explain": "Oxirgi paragraf: “free permanent collections, charged special exhibitions”."
+        },
+        {
+          "id": "rb07q8",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "In 2019 the Louvre received ______ million visitors. (ONE NUMBER)",
+          "accepted": [
+            "8.9",
+            "8,9"
+          ],
+          "explain": "Matn: “welcomed 8.9 million people in 2019”."
+        },
+        {
+          "id": "rb07q9",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "The Metropolitan Museum charges out-of-state adults $______. (ONE NUMBER)",
+          "accepted": [
+            "30",
+            "thirty"
+          ],
+          "explain": "Matn: “The Metropolitan Museum in New York charges $30 for out-of-state adults”."
+        },
+        {
+          "id": "rb07q10",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Baumol and Bowen called the problem the ______ disease. (ONE WORD)",
+          "accepted": [
+            "cost"
+          ],
+          "explain": "Matn: “described this as the ‘cost disease’ of the performing arts”."
+        }
+      ]
+    },
+    {
+      "id": "rb-08",
+      "title": "What remote work did to the office",
+      "passage": "Before 2020, working from home was a minority arrangement, concentrated among the self-employed and a few technology firms. By 2023, according to the Stanford economist Nicholas Bloom, roughly 30 per cent of paid days in the United States were worked at home, and hybrid schedules of two or three office days had become normal in professional services. The change was abrupt, but the research question is old: does distance from the office change what people produce?\n\nThe best-known experiment was run by Bloom and colleagues at Ctrip, a Chinese travel company, in 2010. Volunteers in a call centre were randomly assigned to work from home or in the office for nine months. Home workers completed 13 per cent more calls, largely because they took fewer breaks and had quieter surroundings, and they quit at less than half the previous rate. The company later extended the option to the whole department.\n\nPromotion was a different story. In a follow-up study of the same firm, home workers were about half as likely to be promoted as colleagues who remained in the office, despite equal output. The researchers attribute this to ‘proximity bias’: managers reward people they see, and informal contact carries information that reports do not. A separate analysis by Microsoft of its own employees found that collaboration networks became more siloed after the shift to remote work, with fewer ties between teams.\n\nFor employers the calculation now involves property as much as productivity. Firms that shrink their offices save rent but lose the ability to bring everyone together; firms that keep space face the cost of half-empty floors. Bloom's estimate, based on surveys of thousands of firms, is that hybrid working will settle at about 25 per cent of days at home in the long run — lower than the pandemic peak and far above the level before 2020.",
+      "questions": [
+        {
+          "id": "rb08q1",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "In the Ctrip experiment, home workers handled 13 per cent more calls.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “Home workers completed 13 per cent more calls”."
+        },
+        {
+          "id": "rb08q2",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Home workers in the follow-up study were promoted at the same rate as office workers.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "Matn: “home workers were about half as likely to be promoted as colleagues who remained in the office” — demak bir xil emas, False."
+        },
+        {
+          "id": "rb08q3",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Microsoft found that collaboration between different teams decreased after remote work began.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “networks became more siloed after the shift to remote work, with fewer ties between teams”."
+        },
+        {
+          "id": "rb08q4",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Remote work has reduced house prices in city centres.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "Matn: “Firms that shrink their offices save rent but lose the ability to bring everyone together” — gap ofis ijarasi haqida, uy-joy narxi haqida emas. Demak Not Given."
+        },
+        {
+          "id": "rb08q5",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "How was the Ctrip experiment organised?",
+          "options": [
+            "Two companies were compared with each other.",
+            "Volunteers were randomly assigned to home or office work.",
+            "All staff worked from home for nine months.",
+            "Managers chose which employees could stay at home."
+          ],
+          "answer": 1,
+          "explain": "Ikkinchi paragraf: “Volunteers in a call centre were randomly assigned to work from home or in the office for nine months”."
+        },
+        {
+          "id": "rb08q6",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "Why were home workers less likely to be promoted?",
+          "options": [
+            "Managers tend to reward employees whose work they can see.",
+            "Their output was lower than that of office workers.",
+            "They refused extra responsibilities.",
+            "They had less experience than their colleagues."
+          ],
+          "answer": 0,
+          "explain": "Uchinchi paragraf: “‘proximity bias’: managers reward people they see”."
+        },
+        {
+          "id": "rb08q7",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What does Bloom predict for the long term?",
+          "options": [
+            "Most employees will return to the office full time.",
+            "Companies will abandon hybrid schedules entirely.",
+            "Home working will rise above the pandemic peak.",
+            "About a quarter of working days will be spent at home."
+          ],
+          "answer": 3,
+          "explain": "Oxirgi paragraf: “hybrid working will settle at about 25 per cent of days at home in the long run”."
+        },
+        {
+          "id": "rb08q8",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Home workers completed ______ per cent more calls. (ONE NUMBER)",
+          "accepted": [
+            "13",
+            "thirteen"
+          ],
+          "explain": "Matn: “Home workers completed 13 per cent more calls”."
+        },
+        {
+          "id": "rb08q9",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Researchers call the tendency to favour employees who are visible in the office ______ bias. (ONE WORD)",
+          "accepted": [
+            "proximity"
+          ],
+          "explain": "Matn: “The researchers attribute this to ‘proximity bias’”."
+        },
+        {
+          "id": "rb08q10",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Bloom expects about ______ per cent of days to be worked at home in the long run. (ONE NUMBER)",
+          "accepted": [
+            "25",
+            "twenty-five",
+            "twenty five"
+          ],
+          "explain": "Matn: “will settle at about 25 per cent of days at home in the long run”."
+        }
+      ]
+    },
+    {
+      "id": "rb-09",
+      "title": "Sleep, biology and the school bell",
+      "passage": "Secondary schools begin early for reasons that have nothing to do with teenagers. Bus timetables, sports fixtures and parental work patterns shaped the 7:50 bell, and the schedule has proved remarkably durable. Biology, however, does not co-operate. At puberty the release of melatonin, the hormone that signals darkness, shifts later by up to two hours, so a fifteen-year-old who is wide awake at eleven in the evening is behaving normally rather than badly.\n\nThe American Academy of Pediatrics reviewed the evidence in 2014 and recommended that secondary schools start no earlier than 8:30. Its report noted that adolescents need eight to ten hours of sleep and that early starts produce a chronic shortfall, with consequences for mood, attendance and learning. The recommendation was not universally welcomed. Districts pointed to the cost of redrawing bus routes, which often serve several schools with one fleet, and coaches objected that a later dismissal would cut practice time.\n\nSeattle provided an unusually clean test. In 2016 the district moved high-school start times from 7:50 to 8:45. Researchers at the University of Washington, led by Gideon Dunster and Horacio de la Iglesia, compared students before and after, using wrist monitors rather than self-reports. Median sleep increased by 34 minutes, and grades in a compulsory biology course rose by 4.5 per cent. Attendance improved slightly, and the improvement was largest among students who had previously been late most often.\n\nLater starts are not a complete solution. Students in the Seattle study still averaged about seven and a half hours, below the recommended range, and those with long commutes gained least. Nor does a later bell help if homework and part-time jobs push bedtime back. The evidence nonetheless suggests that the cheapest intervention available to a district may be a change to the timetable rather than a new programme.",
+      "questions": [
+        {
+          "id": "rb09q1",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "At puberty, the release of melatonin shifts to a later time in the evening.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “At puberty the release of melatonin... shifts later by up to two hours”."
+        },
+        {
+          "id": "rb09q2",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "After the change, Seattle students were sleeping within the recommended range.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "Matn: “Students in the Seattle study still averaged about seven and a half hours, below the recommended range.” Savol esa ular tavsiya etilgan me’yorda uxlaganini aytadi — demak False."
+        },
+        {
+          "id": "rb09q3",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Grades in a compulsory biology course improved after the start time changed.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “grades in a compulsory biology course rose by 4.5 per cent”."
+        },
+        {
+          "id": "rb09q4",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Schools in Finland start later than schools in Korea.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "Matn: “recommended that secondary schools start no earlier than 8:30” — AQSh tavsiyasi berilgan, Finlyandiya yoki Koreya maktablari taqqoslanmagan. Demak Not Given."
+        },
+        {
+          "id": "rb09q5",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "Why do teenagers naturally go to sleep later?",
+          "options": [
+            "The timing of melatonin release shifts at puberty.",
+            "They need fewer hours of sleep than children.",
+            "School homework keeps them awake.",
+            "They are less sensitive to light than adults."
+          ],
+          "answer": 0,
+          "explain": "Birinchi paragraf: “the release of melatonin... shifts later by up to two hours”."
+        },
+        {
+          "id": "rb09q6",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What was the main practical objection to later start times?",
+          "options": [
+            "Teachers refused to work later in the afternoon.",
+            "Parents wanted schools to finish before midday.",
+            "Students would lose time for part-time jobs.",
+            "Bus routes would have to be redrawn at a cost, and sports practice would be shortened."
+          ],
+          "answer": 3,
+          "explain": "Ikkinchi paragraf: “cost of redrawing bus routes... coaches objected that a later dismissal would cut practice time”."
+        },
+        {
+          "id": "rb09q7",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What did the Seattle study measure?",
+          "options": [
+            "The number of late arrivals at three schools.",
+            "Exam results over five academic years.",
+            "Sleep with wrist monitors before and after the change.",
+            "Students' opinions collected through questionnaires."
+          ],
+          "answer": 2,
+          "explain": "Uchinchi paragraf: “compared students before and after, using wrist monitors rather than self-reports”."
+        },
+        {
+          "id": "rb09q8",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "The American Academy of Pediatrics recommends that secondary schools start no earlier than ______. (ONE NUMBER)",
+          "accepted": [
+            "8:30",
+            "8.30",
+            "8:30 a.m.",
+            "8.30 a.m."
+          ],
+          "explain": "Matn: “recommended that secondary schools start no earlier than 8:30”."
+        },
+        {
+          "id": "rb09q9",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Seattle students gained a median of ______ minutes of sleep. (ONE NUMBER)",
+          "accepted": [
+            "34",
+            "thirty-four",
+            "thirty four"
+          ],
+          "explain": "Matn: “Median sleep increased by 34 minutes”."
+        },
+        {
+          "id": "rb09q10",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "The hormone whose release shifts at puberty is ______. (ONE WORD)",
+          "accepted": [
+            "melatonin"
+          ],
+          "explain": "Matn: “the release of melatonin, the hormone that signals darkness”."
+        }
+      ]
+    },
+    {
+      "id": "rb-10",
+      "title": "The arithmetic of food waste",
+      "passage": "Roughly a third of the food produced for human consumption is never eaten. The United Nations Environment Programme's Food Waste Index, published in 2024, put the figure for 2022 at 1.05 billion tonnes, about 19 per cent of the food available to consumers, and noted that the total had barely changed since its previous survey. Food that is grown, shipped, cooled and then discarded carries its emissions with it: loss and waste account for between 8 and 10 per cent of global greenhouse gases, roughly five times those of aviation.\n\nMost of the waste happens close to the kitchen. In countries where data are reliable, households generate about 60 per cent of the total, with food service and retail sharing the remainder. The causes are mundane: oversized portions, bulk promotions, and a fridge in which the older vegetables are invisible. Date labels compound the problem. Except for infant formula, ‘best before’ dates indicate quality rather than safety, yet surveys repeatedly show that consumers treat them as instructions to discard.\n\nPolicy has begun to respond. France passed a law in 2016 requiring supermarkets above a certain size to donate edible unsold food to charities rather than destroy it, and to make donation simpler by improving tax receipts. Japan reduced waste partly by changing a tax rule that had discouraged businesses from giving surplus food away. In Britain, the charity WRAP worked with retailers to remove ‘display until’ labels and to standardise portion sizes, and reported a fall in household waste of about 15 per cent over five years.\n\nMeasurement remains the weak point. Definitions differ — is a potato peel waste or compost? — and household surveys rely on self-reports that understate what is thrown away. Without consistent measurement, targets such as halving waste by 2030 are difficult to verify, and governments can claim progress that the bins do not confirm.",
+      "questions": [
+        {
+          "id": "rb10q1",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "About 19 per cent of food available to consumers was wasted in 2022.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “put the figure for 2022 at 1.05 billion tonnes, about 19 per cent of the food available to consumers”."
+        },
+        {
+          "id": "rb10q2",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "In countries with reliable data, households produce about 60 per cent of food waste.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "Matn: “households generate about 60 per cent of the total”."
+        },
+        {
+          "id": "rb10q3",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Most ‘best before’ dates are based on tests of food safety.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "Matn: “‘best before’ dates indicate quality rather than safety” — demak xavfsizlik testlari emas, False."
+        },
+        {
+          "id": "rb10q4",
+          "type": "tfng",
+          "skill": "ielts-tfng",
+          "prompt": "Consumers in Denmark waste less food than consumers in France.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "Matn: “France passed a law in 2016 requiring supermarkets above a certain size to donate edible unsold food” — Daniya bilan hech qanday taqqoslash yo‘q. Demak Not Given."
+        },
+        {
+          "id": "rb10q5",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "Why do date labels increase food waste?",
+          "options": [
+            "Labels are printed in the wrong language in many countries.",
+            "Supermarkets remove labels before selling products.",
+            "Most labels show a date that has already passed.",
+            "Consumers confuse an indicator of quality with a warning about safety."
+          ],
+          "answer": 3,
+          "explain": "Ikkinchi paragraf: “indicate quality rather than safety, yet surveys repeatedly show that consumers treat them as instructions to discard”."
+        },
+        {
+          "id": "rb10q6",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "What did the French law of 2016 require?",
+          "options": [
+            "Restaurants must publish the weight of food they throw away.",
+            "Manufacturers must print a safety date on every product.",
+            "Large supermarkets must donate edible unsold food to charities.",
+            "Supermarkets must sell all food at a discount before closing."
+          ],
+          "answer": 2,
+          "explain": "Uchinchi paragraf: “requiring supermarkets above a certain size to donate edible unsold food to charities”."
+        },
+        {
+          "id": "rb10q7",
+          "type": "mcq",
+          "skill": "ielts-reading",
+          "prompt": "Why are targets such as halving waste by 2030 hard to verify?",
+          "options": [
+            "The United Nations has not agreed on a target.",
+            "Definitions vary and household figures come from self-reports.",
+            "Governments refuse to publish any waste statistics.",
+            "Most waste is produced by restaurants, which are not counted."
+          ],
+          "answer": 1,
+          "explain": "Oxirgi paragraf: “Definitions differ... household surveys rely on self-reports that understate what is thrown away”."
+        },
+        {
+          "id": "rb10q8",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "In 2022 about ______ billion tonnes of food were wasted. (ONE NUMBER)",
+          "accepted": [
+            "1.05",
+            "1,05"
+          ],
+          "explain": "Matn: “put the figure for 2022 at 1.05 billion tonnes”."
+        },
+        {
+          "id": "rb10q9",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "Food loss and waste produce between 8 and ______ per cent of global greenhouse gases. (ONE NUMBER)",
+          "accepted": [
+            "10",
+            "ten"
+          ],
+          "explain": "Matn: “loss and waste account for between 8 and 10 per cent of global greenhouse gases”."
+        },
+        {
+          "id": "rb10q10",
+          "type": "gap",
+          "skill": "ielts-reading",
+          "prompt": "France requires large supermarkets to ______ edible unsold food to charities. (ONE WORD)",
+          "accepted": [
+            "donate",
+            "give"
+          ],
+          "explain": "Matn: “requiring supermarkets above a certain size to donate edible unsold food to charities”."
+        }
+      ]
+    }
+  ]
+}

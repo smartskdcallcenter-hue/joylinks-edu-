@@ -1,0 +1,364 @@
+{
+  "lessons": [
+    {
+      "id": "sat-math-1",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-linear",
+      "skillName": "Chiziqli tenglamalar",
+      "skillAdvice": "Tenglamani soddalashtirib, noma'lumni bir tomonga yig'ing va har qadamdan keyin javobni o'rniga qo'yib tekshiring.",
+      "stage": 1,
+      "order": 1,
+      "minutes": 15,
+      "title": "Chiziqli tenglamalarni yechish",
+      "subtitle": "Bir qadamli va ko'p qadamli tenglamalar",
+      "video": {
+        "title": "Khan Academy: Solving linear equations",
+        "query": "Khan Academy solving linear equations SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Tenglamani qadam-baqadam yechish",
+        "steps": [
+          {"label": "1-qadam", "text": "Qavsni ochamiz va o'xshash hadlarni ixchamlaymiz.", "formula": "5(x − 2) = 3x + 4"},
+          {"label": "2-qadam", "text": "x li hadlarni chapga, sonlarni o'ngga yig'amiz.", "formula": "5x − 10 = 3x + 4"},
+          {"label": "3-qadam", "text": "Ikkala tomondan 3x va 10 ni olib tashlaymiz.", "formula": "2x = 14"},
+          {"label": "4-qadam", "text": "Koeffitsiyentga bo'lamiz va tekshiramiz.", "formula": "x = 7"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Chiziqli tenglama — o'zgaruvchisi faqat birinchi darajada qatnashadigan tenglama, ya'ni ax + b = c ko'rinishidagi tenglik. Digital SAT Math'ning algebra qismida bunday tenglamalar eng ko'p uchraydigan savol turi hisoblanadi, shuning uchun ularni xatosiz va tez yechish butun modul uchun vaqt zaxirasini yaratadi. Maqsad bitta: noma'lumni (odatda x) tenglikning bir tomonida yakka holda qoldirish."},
+        {"type": "h", "text": "Nega ikkala tomonga bir xil amal qo'llanadi?"},
+        {"type": "p", "text": "Tenglikni tarozu deb tasavvur qiling: ikki pallaga bir xil og'irlik qo'shsangiz yoki ikkalasidan bir xil og'irlik olsangiz, muvozanat buzilmaydi. Shu sabab tenglamaning chap va o'ng tomoniga bir xil sonni qo'shish, ayirish, ko'paytirish yoki nolga teng bo'lmagan songa bo'lish mumkin. Har bir bunday amal tenglamani soddalashtiradi, ammo yechimlar to'plamini o'zgartirmaydi — matematikada bu ekvivalent almashtirish deyiladi. Aynan shu xususiyat tufayli tenglamani qadamma-qadam yechish mumkin."},
+        {"type": "formula", "text": "ax + b = c  →  ax = c − b  →  x = (c − b) / a    (a ≠ 0)"},
+        {"type": "list", "items": ["Qavslarni ochib, o'xshash hadlarni ixchamlang.", "Kasrlar bo'lsa, barcha hadni umumiy maxrajga ko'paytiring.", "x li hadlarni chapga, erkin sonlarni o'ngga yig'ing.", "Koeffitsiyentga bo'ling va javobni tenglamaga qo'yib tekshiring."]},
+        {"type": "example", "title": "To'liq yechilgan misol", "lines": ["5(x − 2) = 3x + 4", "5x − 10 = 3x + 4", "5x − 3x = 4 + 10", "2x = 14  →  x = 7", "Tekshirish: 5(7 − 2) = 25 va 3·7 + 4 = 25 ✓"]},
+        {"type": "p", "text": "So'zli masalalarda avval o'zgaruvchini aniq e'lon qiling: masalan, m — yurilgan millar soni. Keyin matndagi har bir gapni matematik amalga aylantiring: boshlang'ich to'lov qo'shiladigan son, har bir mil uchun to'lov esa koeffitsiyent bo'ladi. Javobni topgach savolni qayta o'qing, chunki ba'zan x emas, 2x yoki x + 3 so'raladi."},
+        {"type": "wrong", "text": "Tipik xato: qavs oldidagi manfiy ishorani unutish. −2(x − 3) = −2x + 6 bo'ladi, −2x − 6 emas. Ikkinchi keng tarqalgan xato — hadni tenglikning narigi tomoniga o'tkazganda ishorasini o'zgartirmaslik."},
+        {"type": "tip", "text": "Vaqtni tejash uchun katta kasrlardan qoching: ikkala tomonni maxrajlarning eng kichik umumiy karralisiga ko'paytirish odatda eng qisqa yo'l. Javob variantlari berilgan bo'lsa, ularni tenglamaga qo'yib sinash ham ba'zan bir necha soniyada to'g'ri javobni beradi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-linear", "prompt": "If 3x + 5 = 20, what is the value of x?", "options": ["3", "5", "6", "15"], "answer": 1, "explain": "Avval 5 ni o'ng tomonga o'tkazamiz: 3x = 20 − 5 = 15. Keyin ikkala tomonni 3 ga bo'lamiz: x = 5. Tekshirish: 3·5 + 5 = 20 ✓."},
+        {"id": "q2", "type": "gap", "skill": "sat-linear", "prompt": "Solve for x: 2x − 7 = 11. x = ______", "accepted": ["9"], "explain": "2x = 11 + 7 = 18, demak x = 9. Tekshirish: 2·9 − 7 = 11 ✓."},
+        {"id": "q3", "type": "mcq", "skill": "sat-linear", "prompt": "If 4(x − 3) = 2x + 6, what is the value of x?", "options": ["3", "6", "9", "12"], "answer": 2, "explain": "Qavsni ochamiz: 4x − 12 = 2x + 6. x li hadlarni chapga yig'amiz: 2x = 18, demak x = 9. Tekshirish: 4(9 − 3) = 24 va 2·9 + 6 = 24 ✓."},
+        {"id": "q4", "type": "mcq", "skill": "sat-linear", "prompt": "A taxi charges a flat fee of $3 plus $2 for each mile. A ride costs $17. How many miles was the ride?", "options": ["5", "6", "7", "8"], "answer": 2, "explain": "Tenglama: 3 + 2m = 17. Undan 2m = 14, demak m = 7 mil. Tekshirish: 3 + 2·7 = 17 ✓."},
+        {"id": "q5", "type": "gap", "skill": "sat-linear", "prompt": "If 5 − 2x = 11, what is the value of x?", "accepted": ["-3", "−3"], "explain": "Ikkala tomondan 5 ni ayiramiz: −2x = 6. Keyin −2 ga bo'lamiz: x = −3. Tekshirish: 5 − 2(−3) = 5 + 6 = 11 ✓."}
+      ]
+    },
+    {
+      "id": "satm-inequalities",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-inequalities",
+      "skillName": "Tengsizliklar",
+      "skillAdvice": "Manfiy songa ko'paytirganda yoki bo'lganda tengsizlik belgisini ag'darishni unutmang — bu eng ko'p uchraydigan xato.",
+      "stage": 1,
+      "order": 2,
+      "minutes": 14,
+      "title": "Tengsizliklarni yechish",
+      "subtitle": "Belgilar, intervallar va so'zli masalalar",
+      "video": {
+        "title": "Khan Academy: Solving inequalities",
+        "query": "Khan Academy solving inequalities SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Manfiy koeffitsiyentli tengsizlik",
+        "steps": [
+          {"label": "1-qadam", "text": "Tengsizlikni yozamiz.", "formula": "−2x + 9 > 3"},
+          {"label": "2-qadam", "text": "9 ni o'ng tomonga o'tkazamiz.", "formula": "−2x > −6"},
+          {"label": "3-qadam", "text": "−2 ga bo'lamiz va belgini ag'daramiz.", "formula": "x < 3"},
+          {"label": "4-qadam", "text": "Chegara atrofidagi sonlar bilan tekshiramiz.", "formula": "x = 0 ✓, x = 5 ✗"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Tengsizlik — ikki ifodaning teng emasligini bildiruvchi munosabat: kichik, katta, kichik yoki teng, katta yoki teng. SAT'da tengsizliklar ko'pincha kamida, ko'pi bilan, chegaradan oshmaydi kabi so'zli masalalarda hamda yechimlar to'plamini tanlash savollarida uchraydi. Bu yerda javob bitta son emas, balki sonlar to'plami, ya'ni interval bo'ladi."},
+        {"type": "h", "text": "Asosiy qoida va uning sababi"},
+        {"type": "p", "text": "Tengsizlikning ikki tomoniga bir xil sonni qo'shish yoki ayirish yo'nalishni o'zgartirmaydi. Lekin manfiy songa ko'paytirsangiz yoki bo'lsangiz, tartib teskari bo'ladi: 2 < 5, ammo ikkala tomonni −1 ga ko'paytirsak −2 > −5. Sababi sonlar o'qida: manfiy songa ko'paytirish barcha nuqtalarni nol atrofida aylantiradi va chap-o'ng joylashuv almashadi. Shuning uchun belgini almashtirishni unutmaslik kerak."},
+        {"type": "formula", "text": "a < b ⇒ a + c < b + c;   a < b, c > 0 ⇒ ac < bc;   a < b, c < 0 ⇒ ac > bc"},
+        {"type": "list", "items": ["Yechimni sonlar o'qida ko'rsating: bo'sh doira qat'iy belgi uchun, to'ldirilgan doira ≤ va ≥ uchun.", "Qo'sh tengsizlikda har uch qismga bir xil amalni qo'llang.", "Manfiy songa bo'lganda yoki ko'paytirganda belgini ag'daring.", "So'zli masalada kamida so'zi ≥, ko'pi bilan so'zi ≤ ekanini yozib oling."]},
+        {"type": "example", "title": "Misol: koeffitsiyent manfiy", "lines": ["−3x + 7 ≥ 1", "−3x ≥ −6", "x ≤ 2   (ishora ag'darildi)", "Tekshirish: x = 0 → 7 ≥ 1 ✓; x = 3 → −2 ≥ 1 ✗"]},
+        {"type": "p", "text": "Javobni tekshirishning eng ishonchli yo'li — chegaradan bitta son va undan tashqaridagi bitta sonni olib, dastlabki tengsizlikka qo'yish. Agar ikkalasi ham to'g'ri chiqsa, belgi xato ag'darilgan bo'ladi. SAT'da variantlar ko'pincha sonlar o'qidagi interval bilan beriladi, shuning uchun chegarani aniqlashning o'zi ko'pincha yetarli bo'ladi."},
+        {"type": "wrong", "text": "Tipik xato: −3x ≥ −6 dan x ≥ 2 deb yozish. Manfiy songa bo'lganda belgi ag'darilishi shart, to'g'ri javob x ≤ 2. Yana bir xato — kamida 90 ball shartini qat'iy katta belgisi bilan yozish; kamida so'zi 90 ni ham qabul qiladi, shuning uchun ≥ ishlatiladi."},
+        {"type": "tip", "text": "Vaqt tejash: tengsizlikni tenglama kabi yeching, oxirida faqat belgini tekshiring. Javob variantlari orasida chegara soni bo'lsa, uni qo'yib ko'rish bir zumda to'g'ri variantni ajratadi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-inequalities", "prompt": "If −2x + 9 > 3, which of the following must be true?", "options": ["x < 3", "x > 3", "x < −3", "x > −3"], "answer": 0, "explain": "Avval 9 ni o'ngga o'tkazamiz: −2x > −6. Keyin −2 ga bo'lamiz va belgini ag'daramiz: x < 3. Tekshirish: x = 0 → 9 > 3 ✓."},
+        {"id": "q2", "type": "mcq", "skill": "sat-inequalities", "prompt": "Which of the following is a solution to 4x − 5 ≤ 11?", "options": ["5", "4", "6", "8"], "answer": 1, "explain": "4x ≤ 16, demak x ≤ 4. Variantlar orasida faqat 4 bu shartni qanoatlantiradi; 5, 6, 8 esa 4 dan katta."},
+        {"id": "q3", "type": "gap", "skill": "sat-inequalities", "prompt": "Solve for x: 3(x − 2) < 12. Write your answer as an inequality.", "accepted": ["x<6", "x < 6", "x< 6", "x <6"], "explain": "Qavsni ochamiz: 3x − 6 < 12. So'ng 6 ni o'ngga o'tkazamiz: 3x < 18, demak x < 6. Musbat 3 ga bo'lingani uchun belgi o'zgarmaydi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-inequalities", "prompt": "A student's first two test scores are 84 and 88. What is the lowest third score that gives an average of at least 90?", "options": ["92", "96", "98", "100"], "answer": 2, "explain": "O'rtacha kamida 90 bo'lishi kerak: (84 + 88 + s)/3 ≥ 90. Demak 172 + s ≥ 270, s ≥ 98. Eng kichik butun ball 98."},
+        {"id": "q5", "type": "mcq", "skill": "sat-inequalities", "prompt": "If −1 ≤ 2x + 3 ≤ 7, which of the following describes all possible values of x?", "options": ["−2 ≤ x ≤ 2", "−1 ≤ x ≤ 3", "2 ≤ x ≤ 4", "−2 ≤ x ≤ 4"], "answer": 0, "explain": "Har uch qismdan 3 ni ayiramiz: −4 ≤ 2x ≤ 4. Keyin 2 ga bo'lamiz: −2 ≤ x ≤ 2. Tekshirish: x = 0 → 3, u [−1, 7] ichida ✓."}
+      ]
+    },
+    {
+      "id": "satm-absolute-value",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-absolute-value",
+      "skillName": "Absolyut qiymat",
+      "skillAdvice": "Absolyut qiymatli tenglamada ikkala holatni ham yozing va har bir yechimni dastlabki tenglamaga qo'yib tekshiring.",
+      "stage": 1,
+      "order": 3,
+      "minutes": 15,
+      "title": "Absolyut qiymatli tenglamalar",
+      "subtitle": "Masofa talqini va ikki holat qoidasi",
+      "video": {
+        "title": "Khan Academy: Solving absolute value equations",
+        "query": "Khan Academy absolute value equations SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Absolyut qiymatli tenglamani yechish",
+        "steps": [
+          {"label": "1-qadam", "text": "Absolyut qiymatni bir tomonda yakka qoldiramiz.", "formula": "|2x − 5| = 11"},
+          {"label": "2-qadam", "text": "Musbat holat uchun tenglama yozamiz.", "formula": "2x − 5 = 11  →  x = 8"},
+          {"label": "3-qadam", "text": "Manfiy holat uchun tenglama yozamiz.", "formula": "2x − 5 = −11  →  x = −3"},
+          {"label": "4-qadam", "text": "Ikkala yechimni tekshiramiz.", "formula": "|11| = 11 ✓, |−11| = 11 ✓"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Absolyut qiymat sonning noldan masofasini bildiradi, shuning uchun u hech qachon manfiy bo'lmaydi: |−5| = 5 va |5| = 5. |x − 4| ifodasi esa x bilan 4 orasidagi masofani bildiradi. Bu talqin SAT'da tenglamani tez tushunishga yordam beradi: |x − 4| = 7 degani 4 dan 7 birlik uzoqlikdagi barcha sonlarni topish demakdir."},
+        {"type": "h", "text": "Ikki holat qoidasi"},
+        {"type": "p", "text": "|A| = c tenglamani yechish uchun ichidagi ifoda c ga yoki −c ga teng bo'lishi mumkin, chunki ikkala sonning ham absolyut qiymati bir xil. Shu sabab bitta absolyut qiymatli tenglama odatda ikkita yechim beradi. Agar c manfiy bo'lsa, yechim yo'q, chunki masofa manfiy bo'la olmaydi. c = 0 bo'lsa, faqat bitta yechim bo'ladi, chunki nolga teng masofa faqat bitta nuqtada uchraydi."},
+        {"type": "formula", "text": "|ax + b| = c, c > 0  →  ax + b = c  yoki  ax + b = −c;   c < 0 → yechim yo'q"},
+        {"type": "list", "items": ["Avval absolyut qiymatni bir tomonda yakka qoldiring.", "Ichidagi ifodani c va −c ga tenglashtirib ikki tenglama yozing.", "Har bir yechimni dastlabki tenglamaga qo'yib tekshiring.", "Masofa masalalarida |x − h| = d shaklini o'zingiz tuzing."]},
+        {"type": "example", "title": "Misol", "lines": ["|2x − 5| = 11", "2x − 5 = 11  →  x = 8", "2x − 5 = −11  →  x = −3", "Tekshirish: |16 − 5| = 11 ✓ va |−6 − 5| = 11 ✓"]},
+        {"type": "p", "text": "Absolyut qiymat funksiyasining grafigi V shaklida bo'ladi, uchi esa ichidagi ifoda nolga teng bo'lgan nuqtada joylashadi. Masalan, y = |x − 3| grafigining uchi (3, 0) nuqtada. Grafik savollarida bu minimal qiymatni topishni osonlashtiradi, chunki absolyut qiymat hech qachon manfiy bo'lmagani uchun eng kichik qiymat nolga teng bo'ladi."},
+        {"type": "wrong", "text": "Tipik xato: |ax + b| = c dan faqat ax + b = c ni yozib, ikkinchi holatni tashlab ketish. Yana bir xato — |x + 5| = 3 ni yechganda x = −2 va x = 8 deb olish; aslida x + 5 = −3 bo'lsa x = −8 bo'ladi, ya'ni yechimlar −8 va −2."},
+        {"type": "tip", "text": "Tenglama |x − h| = d ko'rinishida bo'lsa, javobni darhol h ± d deb yozish mumkin. SAT'da barcha yechimlar yig'indisi so'ralsa, bu holda yig'indi 2h bo'ladi — bu tezkor tekshirish usuli."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-absolute-value", "prompt": "If |x − 4| = 7, what are the possible values of x?", "options": ["−3 and 11", "3 and 11", "−11 and 3", "4 and 7"], "answer": 0, "explain": "x − 4 = 7 → x = 11; x − 4 = −7 → x = −3. Tekshirish: |11 − 4| = 7 ✓ va |−3 − 4| = 7 ✓."},
+        {"id": "q2", "type": "mcq", "skill": "sat-absolute-value", "prompt": "How many solutions does the equation |3x + 6| = −2 have?", "options": ["0", "1", "2", "Infinitely many"], "answer": 0, "explain": "Absolyut qiymat hech qachon manfiy bo'lmaydi, shuning uchun manfiy songa tenglama yechimga ega emas. Javob 0."},
+        {"id": "q3", "type": "gap", "skill": "sat-absolute-value", "prompt": "If |2x + 1| = 9, what is the positive value of x?", "accepted": ["4"], "explain": "2x + 1 = 9 → x = 4; 2x + 1 = −9 → x = −5. Musbat yechim 4. Tekshirish: |9| = 9 ✓."},
+        {"id": "q4", "type": "mcq", "skill": "sat-absolute-value", "prompt": "If |x + 5| = 3, what is the sum of all solutions?", "options": ["−10", "−8", "−2", "10"], "answer": 0, "explain": "x + 5 = 3 → x = −2; x + 5 = −3 → x = −8. Yig'indi: −2 + (−8) = −10. Bu 2h qoidasi bilan ham mos: h = −5, 2h = −10."},
+        {"id": "q5", "type": "mcq", "skill": "sat-absolute-value", "prompt": "The distance between x and 6 on the number line is 2.5. Which equation represents this statement?", "options": ["|x − 6| = 2.5", "|x + 6| = 2.5", "|x − 2.5| = 6", "|6x| = 2.5"], "answer": 0, "explain": "Ikki nuqta orasidagi masofa ularning ayirmasining absolyut qiymati bilan yoziladi: |x − 6| = 2.5. Bu tenglamaning yechimlari 3.5 va 8.5, ikkalasi ham 6 dan 2.5 birlik uzoqda."}
+      ]
+    },
+    {
+      "id": "sat-math-4",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-systems",
+      "skillName": "Tenglamalar sistemasi",
+      "skillAdvice": "Koeffitsiyentlar mos bo'lsa elimination, biri 1 yoki −1 bo'lsa substitution tanlang; topilgan juftlikni ikkala tenglamaga qo'yib tekshiring.",
+      "stage": 1,
+      "order": 4,
+      "minutes": 15,
+      "title": "Tenglamalar sistemasi",
+      "subtitle": "Substitution, elimination va yechimlar soni",
+      "video": {
+        "title": "Khan Academy: Systems of equations",
+        "query": "Khan Academy systems of equations SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Sistemani substitution bilan yechish",
+        "steps": [
+          {"label": "1-qadam", "text": "Ikkinchi tenglamadan x ni ifodalaymiz.", "formula": "x = y + 1"},
+          {"label": "2-qadam", "text": "Birinchi tenglamaga qo'yamiz.", "formula": "2(y + 1) + 3y = 12"},
+          {"label": "3-qadam", "text": "Soddalashtirib y ni topamiz.", "formula": "5y = 10  →  y = 2"},
+          {"label": "4-qadam", "text": "x ni hisoblab, juftlikni tekshiramiz.", "formula": "x = 3; (3, 2)"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Tenglamalar sistemasi — bir vaqtda bajarilishi kerak bo'lgan ikki yoki undan ortiq tenglama. Yechim ikkala tenglamani ham qanoatlantiradigan (x, y) juftlikdir, grafikda esa bu ikki chiziqning kesishish nuqtasidir. SAT'da sistemalar algebraik yo'l bilan ham, grafik talqin orqali ham so'raladi, shuning uchun ikkala qarashni ham bilish foydali."},
+        {"type": "h", "text": "Ikki asosiy usul"},
+        {"type": "p", "text": "Substitution usulida bir tenglamadan bitta o'zgaruvchini ifodalab, ikkinchi tenglamaga qo'yamiz — bu koeffitsiyentlardan biri 1 yoki −1 bo'lganda juda qulay. Elimination usulida tenglamalarni qo'shish yoki ayirish orqali bitta o'zgaruvchini yo'qotamiz — koeffitsiyentlar mos kelsa bu eng tez yo'l. Ikkala usul ham bir xil natija beradi, tanlov faqat qulaylik masalasidir."},
+        {"type": "formula", "text": "a₁x + b₁y = c₁ va a₂x + b₂y = c₂;  koeffitsiyentlar proporsional bo'lmasa — bitta yechim"},
+        {"type": "list", "items": ["Koeffitsiyentlar qarama-qarshi bo'lsa, tenglamalarni qo'shing.", "Koeffitsiyentlar bir xil bo'lsa, ayiring.", "Hech biri mos kelmasa, bitta tenglamani kerakli songa ko'paytiring.", "Topilgan qiymatni ikkinchi tenglamaga qo'yib tekshiring."]},
+        {"type": "example", "title": "Misol", "lines": ["2x + 3y = 12", "x − y = 1  →  x = y + 1", "2(y + 1) + 3y = 12  →  5y = 10  →  y = 2", "x = 3; tekshirish: 2·3 + 3·2 = 12 ✓"]},
+        {"type": "p", "text": "Grafik talqini ham muhim: ikki chiziq parallel bo'lsa, ya'ni slope lar bir xil, interceptlar har xil bo'lsa, kesishish nuqtasi yo'q va yechim ham yo'q. Chiziqlar ustma-ust tushsa, cheksiz ko'p yechim mavjud. SAT'da k ning qanday qiymatida sistemaning yechimi yo'qligi so'raladigan savollar aynan koeffitsiyentlar nisbatiga asoslanadi."},
+        {"type": "wrong", "text": "Tipik xato: elimination paytida butun tenglamani emas, faqat bitta hadni ko'paytirish. Tenglamani 2 ga ko'paytirsangiz, o'ng tomondagi son ham ikki barobar bo'lishi kerak. Yana bir xato — topilgan x ni tekshirmasdan javob sifatida yozish, holbuki savolda y so'ralgan bo'lishi mumkin."},
+        {"type": "tip", "text": "Savol x + y ning qiymatini so'rasa, alohida x va y ni topish shart emas: ba'zan tenglamalarni qo'shish yoki ayirish orqali to'g'ridan-to'g'ri kerakli ifodaga erishiladi. Bu bir necha qadamni tejaydi va arifmetik xatoni kamaytiradi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-systems", "prompt": "If x + y = 7 and x − y = 3, what is the value of x?", "options": ["2", "3", "5", "7"], "answer": 2, "explain": "Tenglamalarni qo'shamiz: 2x = 10, demak x = 5. Unda y = 2. Tekshirish: 5 + 2 = 7 ✓ va 5 − 2 = 3 ✓."},
+        {"id": "q2", "type": "gap", "skill": "sat-systems", "prompt": "In the system 3x + 2y = 16 and x = 2y, what is the value of y?", "accepted": ["2"], "explain": "x = 2y ni birinchi tenglamaga qo'yamiz: 3(2y) + 2y = 16, ya'ni 8y = 16, demak y = 2. Unda x = 4. Tekshirish: 12 + 4 = 16 ✓."},
+        {"id": "q3", "type": "mcq", "skill": "sat-systems", "prompt": "How many solutions does the system 2x + 3y = 12 and 4x + 6y = 30 have?", "options": ["No solution", "Exactly one", "Exactly two", "Infinitely many"], "answer": 0, "explain": "Ikkinchi tenglama birinchisining 2 barobari bo'lishi kerak edi: 2·12 = 24, lekin 30 berilgan. Chiziqlar parallel, kesishmaydi, shuning uchun yechim yo'q."},
+        {"id": "q4", "type": "mcq", "skill": "sat-systems", "prompt": "A theater sold 200 tickets. Adult tickets cost $10 and child tickets cost $6, and total sales were $1600. How many adult tickets were sold?", "options": ["80", "90", "100", "120"], "answer": 2, "explain": "a + c = 200 va 10a + 6c = 1600. Birinchi tenglamani 6 ga ko'paytirib ayiramiz: 4a = 400, demak a = 100. Tekshirish: 100·10 + 100·6 = 1600 ✓."},
+        {"id": "q5", "type": "mcq", "skill": "sat-systems", "prompt": "The system x + 2y = 10 and 2x + 4y = k has infinitely many solutions. What is the value of k?", "options": ["5", "10", "20", "40"], "answer": 2, "explain": "Cheksiz ko'p yechim uchun tenglamalar proporsional bo'lishi kerak. Ikkinchi tenglama birinchisining 2 barobari: 2·10 = 20, demak k = 20."}
+      ]
+    },
+    {
+      "id": "satm-slope-lines",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-slope",
+      "skillName": "Qiyalik va to'g'ri chiziq",
+      "skillAdvice": "Slope ni hisoblashda nuqtalar tartibini bir xil saqlang va parallel uchun teng slope, perpendikulyar uchun ko'paytma −1 ekanini yodda tuting.",
+      "stage": 1,
+      "order": 5,
+      "minutes": 14,
+      "title": "Qiyalik va to'g'ri chiziq tenglamalari",
+      "subtitle": "Slope, intercept va parallel chiziqlar",
+      "video": {
+        "title": "Khan Academy: Slope of a line",
+        "query": "Khan Academy slope of a line SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Ikki nuqtadan chiziq tenglamasini tuzish",
+        "steps": [
+          {"label": "1-qadam", "text": "Berilgan nuqtalarni yozamiz.", "formula": "(2, 3) va (6, 11)"},
+          {"label": "2-qadam", "text": "Rise va run ni hisoblaymiz.", "formula": "rise = 8, run = 4"},
+          {"label": "3-qadam", "text": "Slope ni topamiz.", "formula": "m = 8/4 = 2"},
+          {"label": "4-qadam", "text": "Nuqta-qiyalik formasidan tenglama yozamiz.", "formula": "y − 3 = 2(x − 2)  →  y = 2x − 1"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Slope, ya'ni qiyalik, chiziqning qanchalik tik ko'tarilishini ko'rsatadi: x bir birlikka oshganda y qancha o'zgaradi. Ikki nuqta orqali slope y₂ − y₁ ni x₂ − x₁ ga bo'lish bilan topiladi. SAT'da slope chiziq tenglamasida, grafikda, jadvalda va so'zli masalalarda uchraydi, shuning uchun uni turli ko'rinishlarda taniy olish kerak."},
+        {"type": "h", "text": "Slope nimani anglatadi?"},
+        {"type": "p", "text": "Musbat slope da chiziq o'ngga ko'tariladi, manfiy slope da o'ngga tushadi. Slope nolga teng bo'lsa chiziq gorizontal, slope aniqlanmagan bo'lsa vertikal bo'ladi. So'zli masalada slope o'zgarish tezligini bildiradi: masalan, har soat uchun 5 dollar — slope 5. y = mx + b ko'rinishida m slope, b esa y o'qini kesish nuqtasi, ya'ni x = 0 bo'lgandagi boshlang'ich qiymat."},
+        {"type": "formula", "text": "m = (y₂ − y₁) / (x₂ − x₁);   y = mx + b;   y − y₁ = m(x − x₁)"},
+        {"type": "list", "items": ["Ikki nuqtadan slope: yuqoridagi ayirmani pastdagiga bo'ling, tartibni aralashtirmang.", "Tenglamadan slope: y ni yakka qoldirib, x oldidagi koeffitsiyentni oling.", "Parallel chiziqlar bir xil slope ga ega.", "Perpendikulyar chiziqlar slope larining ko'paytmasi −1 ga teng."]},
+        {"type": "example", "title": "Misol", "lines": ["(2, 3) va (6, 11) nuqtalar", "m = (11 − 3)/(6 − 2) = 8/4 = 2", "y − 3 = 2(x − 2)  →  y = 2x − 1", "Tekshirish: x = 6 → y = 11 ✓"]},
+        {"type": "p", "text": "Grafikdan slope ni topishda rise over run qoidasidan foydalaning: chap nuqtadan o'ng nuqtaga qancha yuqoriga ko'tarilishni va qancha o'ngga siljishni sanang. Agar chiziq pastga tushayotgan bo'lsa, rise manfiy bo'ladi. Jadval berilgan bo'lsa, x bir xil qadam bilan oshsa, y ning o'zgarishini shu qadamga bo'lish kifoya."},
+        {"type": "wrong", "text": "Tipik xato: slope ni hisoblashda nuqtalar tartibini aralashtirish, masalan (y₂ − y₁)/(x₁ − x₂) yozish — natijaning ishorasi teskari chiqadi. Ikkinchi xato: 2x + 3y = 6 tenglamada slope ni 2 deb olish; avval y = −(2/3)x + 2 ko'rinishiga keltirish kerak, to'g'ri slope −2/3."},
+        {"type": "tip", "text": "Perpendikulyar chiziq kerak bo'lsa, slope ni ag'daring va ishorasini o'zgartiring: 3/4 → −4/3. Bu amalni bir soniyada bajarishni mashq qiling, chunki SAT'da bunday savollar tez-tez uchraydi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-slope", "prompt": "What is the slope of the line that passes through (1, 2) and (5, 10)?", "options": ["1/2", "2", "4", "8"], "answer": 1, "explain": "m = (10 − 2)/(5 − 1) = 8/4 = 2. Tekshirish: x 1 birlikka oshganda y 2 birlikka oshadi."},
+        {"id": "q2", "type": "gap", "skill": "sat-slope", "prompt": "A line passes through (0, 4) and (3, 10). What is the slope of the line?", "accepted": ["2"], "explain": "m = (10 − 4)/(3 − 0) = 6/3 = 2. (0, 4) nuqta y o'qini kesish nuqtasi, shuning uchun tenglama y = 2x + 4."},
+        {"id": "q3", "type": "mcq", "skill": "sat-slope", "prompt": "Which equation represents the line perpendicular to y = 2x + 5 that passes through (0, 1)?", "options": ["y = 2x + 1", "y = −2x + 1", "y = −(1/2)x + 1", "y = (1/2)x + 1"], "answer": 2, "explain": "Perpendikulyar slope: 2 ning teskari va qarama-qarshi qiymati −1/2. (0, 1) nuqtada b = 1, demak y = −(1/2)x + 1."},
+        {"id": "q4", "type": "mcq", "skill": "sat-slope", "prompt": "A line passes through (2, −1) and has slope 3. What is the value of y on this line when x = 4?", "options": ["3", "5", "6", "7"], "answer": 1, "explain": "y = −1 + 3(4 − 2) = −1 + 6 = 5. Tenglamani yozsak: y = 3x − 7, x = 4 da y = 5."},
+        {"id": "q5", "type": "gap", "skill": "sat-slope", "prompt": "What is the slope of the line 4x + 2y = 10?", "accepted": ["-2", "−2"], "explain": "y ni yakka qoldiramiz: 2y = −4x + 10, y = −2x + 5. Slope −2. Tekshirish: x 1 ga oshsa y 2 ga kamayadi."}
+      ]
+    },
+    {
+      "id": "sat-math-3",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-linear-functions",
+      "skillName": "Chiziqli funksiyalar",
+      "skillAdvice": "f(x) yozuvini f · x deb o'qimang; f(a) = b berilganda x = a ni qo'yib, f(a) so'ralganda esa tenglamani yeching.",
+      "stage": 1,
+      "order": 6,
+      "minutes": 15,
+      "title": "Chiziqli funksiyalar va grafiklar",
+      "subtitle": "Funksiya yozuvi, jadval va model",
+      "video": {
+        "title": "Khan Academy: Linear functions and graphs",
+        "query": "Khan Academy linear functions graphs SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Funksiya qiymatini hisoblash",
+        "steps": [
+          {"label": "1-qadam", "text": "Funksiya qoidasini yozamiz.", "formula": "f(x) = 3x − 4"},
+          {"label": "2-qadam", "text": "x = 5 ni o'rniga qo'yamiz.", "formula": "f(5) = 3·5 − 4"},
+          {"label": "3-qadam", "text": "Hisoblaymiz.", "formula": "f(5) = 11"},
+          {"label": "4-qadam", "text": "Teskari yo'nalishda tekshiramiz.", "formula": "f(8) = 20"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Funksiya — har bir kirish qiymatiga (x) aniq bitta chiqish qiymatini (f(x)) mos qo'yadigan qoida. Chiziqli funksiya f(x) = mx + b ko'rinishida bo'lib, uning grafigi to'g'ri chiziqdir. SAT'da funksiya yozuvidagi savollar, jadvallar va real hayot modeli, masalan taksi narxi, ko'rinishida keladi."},
+        {"type": "h", "text": "Funksiya yozuvini qanday o'qish kerak"},
+        {"type": "p", "text": "f(5) = 11 degani x = 5 bo'lganda funksiyaning qiymati 11 degani, ya'ni (5, 11) nuqta grafikda yotadi. f(a) = 19 esa teskari savol: qaysi x da funksiya 19 ga teng? Bu holda tenglamani yechamiz. Funksiya yozuvini ko'paytirish bilan aralashtirmang: f(x) degani f ni x ga ko'paytirish emas, balki f qoidasini x ga qo'llash demakdir."},
+        {"type": "formula", "text": "f(x) = mx + b;   o'rtacha o'zgarish tezligi = (f(x₂) − f(x₁)) / (x₂ − x₁)"},
+        {"type": "list", "items": ["f(3) so'ralsa, x o'rniga 3 ni qo'ying va hisoblang.", "f(a) = 12 so'ralsa, tenglamani yechib a ni toping.", "Jadvalda slope ni har bir qatordagi o'zgarishlardan toping.", "b — boshlang'ich qiymat, ya'ni x = 0 dagi natija."]},
+        {"type": "example", "title": "Misol", "lines": ["f(x) = 3x − 4", "f(5) = 3·5 − 4 = 11", "f(x) = 20 → 3x − 4 = 20 → x = 8", "Tekshirish: f(8) = 24 − 4 = 20 ✓"]},
+        {"type": "p", "text": "Jadval bilan berilgan chiziqli funksiyada o'zgarish tezligi doimiy bo'ladi. Masalan, x 1 dan 3 ga oshganda f 5 dan 11 ga oshsa, slope (11 − 5)/(3 − 1) = 3 bo'ladi. Bu slope ni bilib, jadvalda ko'rsatilmagan istalgan qiymatni topish mumkin, jumladan x = 0 dagi boshlang'ich qiymatni ham."},
+        {"type": "wrong", "text": "Tipik xato: f(2) = 5 va f(4) = 9 bo'lsa, slope ni 9/4 deb hisoblash. To'g'ri hisob (9 − 5)/(4 − 2) = 2. Yana bir xato: f(x + 1) ni f(x) + 1 deb hisoblash — funksiya chiziqli bo'lsa bu tasodifan to'g'ri chiqishi mumkin, lekin umumiy holda bunday qoida mavjud emas."},
+        {"type": "tip", "text": "Model savollarida har bir sonning ma'nosini ayting: slope — birlik uchun o'zgarish, b — boshlang'ich miqdor. SAT variantlarida aynan shu ikki talqin almashtirilib beriladi, shuning uchun savolni diqqat bilan o'qing."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-linear-functions", "prompt": "If f(x) = 3x − 4, what is the value of f(5)?", "options": ["7", "11", "15", "19"], "answer": 1, "explain": "x o'rniga 5 qo'yamiz: f(5) = 3·5 − 4 = 15 − 4 = 11."},
+        {"id": "q2", "type": "gap", "skill": "sat-linear-functions", "prompt": "If f(x) = 2x + 7 and f(a) = 19, what is the value of a?", "accepted": ["6"], "explain": "2a + 7 = 19 → 2a = 12 → a = 6. Tekshirish: f(6) = 12 + 7 = 19 ✓."},
+        {"id": "q3", "type": "mcq", "skill": "sat-linear-functions", "prompt": "The function g(x) = 12 + 0.5x gives the cost in dollars of a taxi ride of x miles. What does the number 12 represent?", "options": ["The cost per mile", "The base fee before any miles", "The number of miles driven", "The total cost of the ride"], "answer": 1, "explain": "x = 0 bo'lganda g(0) = 12, ya'ni bu boshlang'ich to'lov. 0.5 esa har bir mil uchun qo'shiladigan narx."},
+        {"id": "q4", "type": "mcq", "skill": "sat-linear-functions", "prompt": "The linear function f satisfies f(2) = 7 and f(6) = 19. What is f(0)?", "options": ["1", "3", "4", "7"], "answer": 0, "explain": "Slope: (19 − 7)/(6 − 2) = 12/4 = 3. f(0) = f(2) − 3·2 = 7 − 6 = 1. Tenglamani yozsak f(x) = 3x + 1."},
+        {"id": "q5", "type": "mcq", "skill": "sat-linear-functions", "prompt": "A line y = f(x) passes through (0, −2) and (4, 6). What is f(2)?", "options": ["1", "2", "3", "4"], "answer": 1, "explain": "Slope: (6 − (−2))/4 = 8/4 = 2. Boshlang'ich qiymat −2, demak f(x) = 2x − 2 va f(2) = 4 − 2 = 2."}
+      ]
+    },
+    {
+      "id": "sat-math-2",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-percent-ratio",
+      "skillName": "Foiz va nisbatlar",
+      "skillAdvice": "Ketma-ket foizlarni qo'shmang, ko'paytiring; foiz o'zgarishida maxraj doim eski qiymat bo'ladi.",
+      "stage": 2,
+      "order": 7,
+      "minutes": 15,
+      "title": "Foiz, nisbat va proporsiya",
+      "subtitle": "O'sish, chegirma va teskari masalalar",
+      "video": {
+        "title": "Khan Academy: Percent problems",
+        "query": "Khan Academy percent increase decrease SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Ketma-ket foiz o'zgarishi",
+        "steps": [
+          {"label": "1-qadam", "text": "Foizni o'nlik kasrga aylantiramiz.", "formula": "25% = 0.25"},
+          {"label": "2-qadam", "text": "O'sish koeffitsiyentini yozamiz.", "formula": "1 + 0.25 = 1.25"},
+          {"label": "3-qadam", "text": "Asl narxga ko'paytiramiz.", "formula": "80 × 1.25 = 100"},
+          {"label": "4-qadam", "text": "Keyin 20% chegirmani qo'llaymiz.", "formula": "100 × 0.80 = 80"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Foiz yuzdan bir qism degani, shuning uchun 15% = 0.15 va 100% = 1. SAT'da foiz savollari uch xil ko'rinishda keladi: sonning foizini topish, foiz o'zgarishini hisoblash va foiz berilganda asl qiymatni tiklash. Har uchala holatda ham foizni o'nlik kasrga aylantirish eng ishonchli birinchi qadamdir."},
+        {"type": "h", "text": "Uch asosiy formula"},
+        {"type": "p", "text": "Birinchi formula qism = foiz × butun. Ikkinchisi o'zgarishni foizda ifodalaydi: yangi minus eski, bo'lingan eski, ko'paytirilgan 100%. Uchinchisi esa ko'paytirish koeffitsiyenti: 25% o'sish uchun 1.25, 20% kamayish uchun 0.80. Bu uchinchi ko'rinish ketma-ket foizlar uchun eng qulay, chunki ularni shunchaki ko'paytirish mumkin."},
+        {"type": "formula", "text": "qism = foiz × butun;   %o'zgarish = (yangi − eski) / eski × 100;   yangi = eski × (1 ± r)"},
+        {"type": "list", "items": ["Foizni o'nlik kasrga aylantiring: 7% = 0.07.", "O'sishda 1 + r, kamayishda 1 − r ko'paytiruvchisini ishlating.", "Ketma-ket foizlarni ko'paytiring, qo'shmang.", "Ning so'zi ko'paytirishni, foizga ko'p so'zi qo'shishni bildiradi."]},
+        {"type": "example", "title": "Misol: ikki bosqichli o'zgarish", "lines": ["Narx $80, avval 25% oshdi: 80 × 1.25 = 100", "Keyin 20% arzonlashdi: 100 × 0.80 = 80", "Umumiy koeffitsiyent: 1.25 × 0.80 = 1.00", "Demak narx aynan asl holatiga qaytdi"]},
+        {"type": "p", "text": "Teskari masalada chegirmadan keyingi narx berilgan bo'lsa, tenglamani teskari yo'nalishda yozamiz: 0.8 × eski = 64, demak eski = 80. Bu yerda 64 ga 20% qo'shish xato bo'ladi, chunki chegirma asl narxdan olingan, 64 dan emas. Nisbat masalalarida esa qismlarni 3x va 5x kabi bitta o'zgaruvchi orqali belgilash eng tez yo'ldir."},
+        {"type": "wrong", "text": "Tipik xato: 20% o'sish va 20% kamayishni qo'shib, o'zgarish yo'q degan xulosaga kelish — aslida natija 96%, ya'ni 4% kamayish bo'ladi. Ikkinchi xato: foiz o'zgarishida maxraj sifatida yangi qiymatni ishlatish; maxraj doim eski, ya'ni asl qiymat bo'lishi kerak."},
+        {"type": "tip", "text": "SAT'da foiz savollari ko'pincha 30 soniyada yechiladi, agar ko'paytiruvchi usulini qo'llasangiz. Javob variantlari orasida 4% kamayish va 96% kabi tuzoqlar bo'ladi, shuning uchun savol aynan nimani so'rayotganini belgilab oling."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-percent-ratio", "prompt": "What is 15% of 80?", "options": ["8", "10", "12", "15"], "answer": 2, "explain": "0.15 × 80 = 12. Tekshirish: 80 ning 10% i 8, 5% i 4, yig'indi 12."},
+        {"id": "q2", "type": "mcq", "skill": "sat-percent-ratio", "prompt": "A shirt's price increases from $40 to $50. What is the percent increase?", "options": ["10%", "20%", "25%", "40%"], "answer": 2, "explain": "(50 − 40)/40 × 100 = 10/40 × 100 = 25%. Maxraj eski narx 40, yangi narx emas."},
+        {"id": "q3", "type": "gap", "skill": "sat-percent-ratio", "prompt": "After a 20% discount, a jacket costs $64. What was the original price, in dollars?", "accepted": ["80", "$80"], "explain": "0.8 × eski = 64, demak eski = 64 / 0.8 = 80. Tekshirish: 80 ning 20% i 16, 80 − 16 = 64 ✓."},
+        {"id": "q4", "type": "mcq", "skill": "sat-percent-ratio", "prompt": "The ratio of boys to girls in a class is 3:5. If there are 24 boys, how many girls are there?", "options": ["32", "36", "40", "45"], "answer": 2, "explain": "3 qism = 24, demak 1 qism = 8. Qizlar 5 qism: 5 × 8 = 40. Tekshirish: 24:40 = 3:5 ✓."},
+        {"id": "q5", "type": "mcq", "skill": "sat-percent-ratio", "prompt": "A quantity increases by 20% and then decreases by 20%. The final value is what percent of the original value?", "options": ["96%", "100%", "104%", "120%"], "answer": 0, "explain": "1.20 × 0.80 = 0.96, ya'ni 96%. Demak natija asl qiymatdan 4% kam."}
+      ]
+    },
+    {
+      "id": "satm-rates",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-rates",
+      "skillName": "Tezlik va birlik almashtirish",
+      "skillAdvice": "Birliklarni yozib boring va birgalikdagi ishda vaqtlarni emas, tezliklarni qo'shing.",
+      "stage": 2,
+      "order": 8,
+      "minutes": 14,
+      "title": "Tezlik, unumdorlik va birlik almashtirish",
+      "subtitle": "Rate masalalari va dimensional analysis",
+      "video": {
+        "title": "Khan Academy: Rate conversion and unit rates",
+        "query": "Khan Academy unit rates unit conversion SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Mil/soat ni fut/soniyaga o'tkazish",
+        "steps": [
+          {"label": "1-qadam", "text": "Berilgan tezlikni yozamiz.", "formula": "45 mil/soat"},
+          {"label": "2-qadam", "text": "Millarni futga aylantiramiz.", "formula": "45 × 5280 = 237600 fut"},
+          {"label": "3-qadam", "text": "Soatni soniyaga aylantiramiz.", "formula": "1 soat = 3600 soniya"},
+          {"label": "4-qadam", "text": "Bo'lib natijani topamiz.", "formula": "237600 / 3600 = 66 fut/s"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Rate, ya'ni tezlik yoki unum, bir miqdorning boshqa miqdorga nisbatidir: mil/soat, dona/daqiqa, dollar/kilogramm. SAT'da rate savollari ikki shaklda keladi: oddiy unit rate hisoblash va birlik almashtirish. Ikkalasida ham o'lchov birliklarini yozib borish xatolarni keskin kamaytiradi."},
+        {"type": "h", "text": "Birlik almashtirishning ishonchli usuli"},
+        {"type": "p", "text": "Dimensional analysis deb ataladigan usulda har bir almashtirishni kasr ko'rinishida yozamiz va kerakli birliklar qisqarib ketadi. Masalan, mil/soat ni fut/soniyaga o'tkazish uchun 5280 fut / 1 mil va 1 soat / 3600 soniya kasrlarini ko'paytiramiz. Bu usulda xato qilish deyarli imkonsiz, chunki noto'g'ri birlik qisqarmay qoladi va xato darhol ko'rinadi."},
+        {"type": "formula", "text": "rate = amount / time;   masofa = tezlik × vaqt;   1 km = 1000 m;   1 soat = 3600 s"},
+        {"type": "list", "items": ["Avval qaysi birlikdan qaysi birlikka o'tayotganingizni yozing.", "Har bir almashtirishni kasr shaklida tuzing.", "Kerakli birliklar qisqarishini tekshiring.", "Birgalikdagi ishda rate larni qo'shing: 1/6 + 1/3."]},
+        {"type": "example", "title": "Misol: birlik almashtirish", "lines": ["45 mil/soat → fut/soniya", "45 × 5280 fut / 3600 soniya", "= 237600 / 3600 = 66 fut/soniya", "Tekshirish: 66 × 3600 = 237600 fut = 45 mil ✓"]},
+        {"type": "p", "text": "Birgalikda ishlash masalalarida har bir ishchining unumdorligini qo'shish kerak: agar A ishni 6 soatda, B 3 soatda bajarsa, ularning tezliklari 1/6 va 1/3 ish/soat bo'ladi. Yig'indi 1/2 ish/soat, demak butun ish 2 soatda bajariladi. Bu yerda vaqtlarni qo'shish, ya'ni 6 + 3 = 9 deb hisoblash eng ko'p uchraydigan xatodir."},
+        {"type": "wrong", "text": "Tipik xato: birliklarni aralashtirish — daqiqani soatga aylantirmasdan hisoblash. Masalan, 12 bet/daqiqa va 1.5 soat berilsa, 1.5 ni 90 daqiqaga aylantirish shart. Yana bir xato: birgalikdagi ishda vaqtlarni qo'shish; to'g'ri yo'l tezliklarni qo'shishdir."},
+        {"type": "tip", "text": "Javob variantlarida o'lchov birligi yozilgan bo'lsa, avval o'sha birlikka e'tibor bering: ba'zan hisob to'g'ri, lekin birlik boshqa bo'lgani uchun variant noto'g'ri bo'ladi. Bu bir soniyada bitta variantni chiqarib tashlash imkonini beradi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-rates", "prompt": "A car travels 150 miles in 3 hours. What is its average speed in miles per hour?", "options": ["45", "50", "55", "60"], "answer": 1, "explain": "rate = masofa / vaqt = 150 / 3 = 50 mil/soat. Tekshirish: 50 × 3 = 150 ✓."},
+        {"id": "q2", "type": "gap", "skill": "sat-rates", "prompt": "A machine produces 240 bottles in 8 minutes. How many bottles does it produce per minute?", "accepted": ["30"], "explain": "240 / 8 = 30 dona daqiqada. Tekshirish: 30 × 8 = 240 ✓."},
+        {"id": "q3", "type": "mcq", "skill": "sat-rates", "prompt": "How many centimeters are in 2.5 meters?", "options": ["25", "250", "2500", "0.025"], "answer": 1, "explain": "1 metr = 100 santimetr, demak 2.5 × 100 = 250 sm. Birliklar qisqarishini tekshiring: m × (sm/m) = sm."},
+        {"id": "q4", "type": "mcq", "skill": "sat-rates", "prompt": "Pipe A can fill a tank in 6 hours and pipe B can fill it in 3 hours. Working together, how long will they take?", "options": ["1.5 hours", "2 hours", "2.5 hours", "4.5 hours"], "answer": 1, "explain": "Tezliklar: 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2 tank/soat. Demak to'liq tank 2 soatda to'ladi. Vaqtlarni qo'shish (9 soat) xato bo'lardi."},
+        {"id": "q5", "type": "mcq", "skill": "sat-rates", "prompt": "A printer prints 12 pages per minute. How many pages does it print in 1.5 hours?", "options": ["720", "900", "1080", "1200"], "answer": 2, "explain": "1.5 soat = 90 daqiqa. 12 × 90 = 1080 bet. Soatni daqiqaga aylantirmasdan 12 × 1.5 = 18 deb hisoblash tipik xatodir."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Maxfiy ma'lumotlar va lokal bazalar
+.env
+bot/.env
+data/
+
+# Katta yoki vaqtinchalik fayllar
+tools/bin/
+tools/.cache/
+.deploy-bundle/
+.deploy-bundle.tar.gz
+
+# Taqdimot va skrinshotlar
+presentation/

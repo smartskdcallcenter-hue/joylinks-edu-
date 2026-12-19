@@ -1,0 +1,1604 @@
+{
+  "groups": [
+    {
+      "id": "rwb-01",
+      "title": "Urban bees",
+      "passage": "City rooftops were once considered hostile ground for pollinators, ___ several surveys now suggest the opposite. In Berlin, researchers comparing rooftop hives with nearby farmland found that urban colonies collected pollen from a wider range of plants and produced comparable amounts of honey. The reason is largely botanical: gardens, balconies and railway embankments flower in overlapping waves, while a single field of rapeseed blooms for only a few weeks and then goes bare. Cities also stay warmer in early spring, giving bees an earlier start. The picture is not entirely favourable, however. Hive density in some districts has risen faster than forage can support, and managed honeybees can outcompete wild solitary species for the same flowers. Researchers therefore argue that urban beekeeping should be planned like any other form of livestock farming, with limits on hive numbers and a priority on planting rather than simply adding more boxes to roofs.",
+      "skill": "sat-mainidea",
+      "skillName": "Asosiy fikr",
+      "questions": [
+        {
+          "id": "rwb01q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Shahar sharoiti asalarilar uchun butunlay yaroqsiz, shuning uchun shaharda asalari boqishni taqiqlash kerak.",
+            "Berlin tadqiqoti shahar asalarilari qishloq asalarilariga qaraganda ancha ko'proq asal ishlab chiqarishini isbotladi.",
+            "Shahar muhiti ko'p turlarga oziq beradi, ammo uyalar sonini cheklash va o'simlik ekishni rejalashtirish zarur.",
+            "Asalarilar uchun eng muhim omil shaharning qishloqqa qaraganda iliqroq bo'lishidir."
+          ],
+          "answer": 2,
+          "explain": "Matn shahar muhitining afzalliklarini sanaydi, so'ng “The picture is not entirely favourable, however” deb cheklovni kiritadi va “limited on hive numbers and a priority on planting” degan xulosaga keladi."
+        },
+        {
+          "id": "rwb01q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Tadqiqotchilar shahar asalarilari uchun oziq manbai xilma-xil bo'lishini qanday izohlaydilar?",
+          "options": [
+            "Shaharda pestitsidlar umuman ishlatilmaydi.",
+            "Bog'lar, balkonlar va temir yo'l yoqalari turli vaqtlarda gullaydi, shu sababli oziq uzluksiz bo'ladi.",
+            "Shahar asalarilari qishloq asalarilariga qaraganda ancha uzoqqa uchadi.",
+            "Shaharda faqat bitta o'simlik turi ko'p miqdorda ekiladi."
+          ],
+          "answer": 1,
+          "explain": "Matnda sabab “largely botanical” deb ataladi: “gardens, balconies and railway embankments flower in overlapping waves”, qishloqda esa “a single field of rapeseed blooms for only a few weeks”."
+        },
+        {
+          "id": "rwb01q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Matnga ko'ra, bir tumanda uyalar soni gul manbasidan tezroq o'ssa, qanday oqibat bo'lishi mumkin?",
+          "options": [
+            "Asal sifati avtomatik ravishda oshadi.",
+            "Qishloq asalarilari shaharga ko'chib keladi.",
+            "Hech qanday ta'sir bo'lmaydi, chunki shahar iliqroq.",
+            "Asalarilar oziq uchun raqobatlashadi va yovvoyi turlar zarar ko'rishi mumkin."
+          ],
+          "answer": 3,
+          "explain": "“Hive density in some districts has risen faster than forage can support, and managed honeybees can outcompete wild solitary species for the same flowers” — bu aynan oziq yetishmasligi va raqobat oqibatini ko'rsatadi."
+        },
+        {
+          "id": "rwb01q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“City rooftops were once considered hostile ground for pollinators” — hostile so'zi qaysi ma'noga yaqin?",
+          "options": [
+            "Gullarga boy",
+            "Yashash uchun noqulay, mos kelmaydigan",
+            "Himoyalangan",
+            "Notanish"
+          ],
+          "answer": 1,
+          "explain": "Gap shahar tomlari ilgari pollinatorlar uchun yaroqsiz deb hisoblanganini aytadi, keyin “several surveys now suggest the opposite” deb fikr o'zgaradi; demak hostile — noqulay, mos kelmaydigan."
+        },
+        {
+          "id": "rwb01q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "“The picture is not entirely favourable, however.” gapining matndagi vazifasi nima?",
+          "options": [
+            "Oldingi fikrni yangi misol bilan tasdiqlaydi.",
+            "Tadqiqot metodini tushuntiradi.",
+            "Ijobiy ma'lumotdan so'ng cheklovni kiritadi.",
+            "Matnning asosiy savolini qo'yadi."
+          ],
+          "answer": 2,
+          "explain": "Gapdan oldin shaharning afzalliklari (keng oziq, iliqlik) aytilgan, gapdan keyin esa “hive density ... risen faster than forage can support” kabi salbiy tomon keladi — vazifasi cheklovni kiritish."
+        },
+        {
+          "id": "rwb01q6",
+          "type": "mcq",
+          "skill": "sat-transitions",
+          "prompt": "Quyidagi gapdagi bo'sh joyni to'ldiring: “City rooftops were once considered hostile ground for pollinators, ___ several surveys now suggest the opposite.”",
+          "options": [
+            "yet",
+            "therefore",
+            "since",
+            "for example"
+          ],
+          "answer": 0,
+          "explain": "Birinchi qismdagi eski qarash va ikkinchi qismdagi yangi topilmalar bir-biriga zid, shuning uchun qarama-qarshilik bog'lovchisi “yet” mos keladi."
+        }
+      ]
+    },
+    {
+      "id": "rwb-02",
+      "title": "The Antikythera mechanism",
+      "passage": "In 1901 sponge divers working off the Greek island of Antikythera brought up a lump of corroded bronze from a Roman shipwreck. For decades the object sat in a museum storeroom, dismissed as a curiosity. Then, in the 1970s, X-ray imaging revealed that the lump contained at least thirty interlocking gearwheels, and later study of the inscriptions showed what they were for. The device modelled the movements of the sun and moon, predicted eclipses and tracked a four-year cycle of athletic games. Nothing of comparable mechanical complexity survives from the ancient world; ___, the next known devices with similar gearing appear in medieval Europe, more than a thousand years later. Scholars still disagree about who built it: some point to the astronomer Hipparchus and to Rhodes, a centre of mechanical craft, while others argue for Syracuse and the tradition of Archimedes. What is no longer in doubt is that the instrument was not a toy. Its accuracy presupposed centuries of accumulated observation.",
+      "skill": "sat-detail",
+      "skillName": "Tafsilot",
+      "questions": [
+        {
+          "id": "rwb02q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Antikythera kemasi oddiy savdo kemasi bo'lib, yukida faqat bronza buyumlar bo'lgan.",
+            "Antikythera mexanizmi qadimgi dunyoda ilg'or tishli astronomik qurilmalar mavjud bo'lganini ko'rsatadi.",
+            "Olimlar qurilmani kim yasaganini allaqachon aniq belgilab bo'lishdi.",
+            "Qurilma faqat sport musobaqalari kalendarini hisoblagan."
+          ],
+          "answer": 1,
+          "explain": "Matn qurilmaning tishli g'ildiraklari va astronomik vazifalarini tasvirlab, “Nothing of comparable mechanical complexity survives from the ancient world” deb uning noyobligini ta'kidlaydi."
+        },
+        {
+          "id": "rwb02q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Rentgen tekshiruvi nimani ochib berdi?",
+          "options": [
+            "Kema qoldiqlari orasida oltin tangalar borligini.",
+            "Qurilma O'rta yer dengizining boshqa qismida ishlab chiqarilganini.",
+            "Qurilma ichida kamida o'ttizta bir-biriga bog'langan tishli g'ildirak borligini.",
+            "Yozuvlar yunon tilida emasligini."
+          ],
+          "answer": 2,
+          "explain": "Matnda aniq aytiladi: “X-ray imaging revealed that the lump contained at least thirty interlocking gearwheels”."
+        },
+        {
+          "id": "rwb02q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "“more than a thousand years later” ma'lumotidan qanday xulosa chiqarish mumkin?",
+          "options": [
+            "Shunga o'xshash murakkab mexanizmlar keyingi ming yil davomida ma'lum bo'lmagan, ya'ni bilim uzilishga uchragan.",
+            "O'rta asr muhandislari Antikythera qurilmasini ko'chirib olgan.",
+            "Qurilmaning o'zi O'rta asrda yasalgan.",
+            "Qadimgi dunyoda tishli g'ildiraklar umuman ishlatilmagan."
+          ],
+          "answer": 0,
+          "explain": "Matn “the next known devices with similar gearing appear in medieval Europe” deydi, ya'ni orada ming yillik bo'shliq bor — bu bilim uzilishini ko'rsatadi."
+        },
+        {
+          "id": "rwb02q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“dismissed as a curiosity” birikmasida dismissed so'zi nimani bildiradi?",
+          "options": [
+            "Ehtiyotkorlik bilan o'rganilgan",
+            "Muzeyda namoyish etilgan",
+            "Qayta tiklangan",
+            "Ahamiyatsiz deb hisoblanib, e'tibordan chetda qoldirilgan"
+          ],
+          "answer": 3,
+          "explain": "Buyum “sat in a museum storeroom” va faqat 1970-yillarda o'rganilgan; demak uni ahamiyatsiz deb hisoblashgan."
+        },
+        {
+          "id": "rwb02q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "“What is no longer in doubt is that the instrument was not a toy.” gapining vazifasi nima?",
+          "options": [
+            "Ilmiy bahsni yakunlab, qurilmaning jiddiy maqsadini tasdiqlaydi.",
+            "Qurilmaning qanday ishlashini batafsil tushuntiradi.",
+            "Olimlar o'rtasidagi kelishmovchilikni kuchaytiradi.",
+            "Matnning boshidagi da'voni rad etadi."
+          ],
+          "answer": 0,
+          "explain": "Gap “Scholars still disagree” degan bahsdan keyin keladi va “Its accuracy presupposed centuries of accumulated observation” bilan qurilmaning ilmiy ahamiyatini tasdiqlaydi."
+        },
+        {
+          "id": "rwb02q6",
+          "type": "mcq",
+          "skill": "sat-transitions",
+          "prompt": "Quyidagi gapdagi bo'sh joyni to'ldiring: “Nothing of comparable mechanical complexity survives from the ancient world; ___, the next known devices with similar gearing appear in medieval Europe.”",
+          "options": [
+            "indeed",
+            "therefore",
+            "unless",
+            "for example"
+          ],
+          "answer": 0,
+          "explain": "Ikkinchi qism birinchi fikrni kuchaytiradi: shunga o'xshash qurilmalar faqat ming yil keyin paydo bo'lgan. Bu qo'shimcha tasdiq, shuning uchun “indeed” mos."
+        },
+        {
+          "id": "rwb02q7",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Olimlar o'rtasidagi kelishmovchilik nimaga oid?",
+          "options": [
+            "Qurilma qaysi materialdan yasalganiga",
+            "Qurilma qanday ishlashiga",
+            "Qurilmani kim va qayerda yasaganiga",
+            "Qurilmaning og'irligiga"
+          ],
+          "answer": 2,
+          "explain": "Matn “Scholars still disagree about who built it” deydi va Rodos (Gipparx) hamda Sirakuza (Arximed an'anasi) variantlarini keltiradi."
+        }
+      ]
+    },
+    {
+      "id": "rwb-03",
+      "title": "Sleep and the sorting of memory",
+      "passage": "For a long time sleep was treated as a passive state in which the brain simply switched off. Recordings of electrical activity changed that view. During deep sleep the brain replays sequences of activity that were laid down during the day, strengthening some connections and weakening others. In one experiment, volunteers who learned a list of word pairs in the evening recalled them better after a full night's sleep than after an equal period of wakefulness, and the advantage was largest for the pairs they had found hardest. Sleep also appears to reorganise rather than merely preserve: participants who slept were more likely to extract a general rule hidden in the material, even when they could not remember every item. The practical implication is uncomfortable for students who cut sleep before exams. Reviewing material late at night may feel productive, but the consolidation that makes knowledge durable happens mostly while the lights are out.",
+      "skill": "sat-inference",
+      "skillName": "Xulosa chiqarish",
+      "questions": [
+        {
+          "id": "rwb03q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Uyqu — miya butunlay o'chadigan passiv holat.",
+            "Uyqu xotirani mustahkamlaydi va materialni qayta tashkil etadi, shuning uchun imtihon oldidan uyquni qisqartirish zararli.",
+            "Kechqurun yodlangan so'z juftlari ertalab yaxshi eslanadi, chunki ertalab miya tetik bo'ladi.",
+            "Uyqu faqat eng oson materialni saqlab qoladi."
+          ],
+          "answer": 1,
+          "explain": "Matn uyquni “replays ... strengthening some connections” deb ta'riflaydi va “the consolidation that makes knowledge durable happens mostly while the lights are out” deb xulosa qiladi."
+        },
+        {
+          "id": "rwb03q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Tajribada qaysi material bo'yicha uyquning afzalligi eng katta bo'lgan?",
+          "options": [
+            "Eng qiyin deb topilgan juftliklar bo'yicha.",
+            "Eng oson juftliklar bo'yicha.",
+            "Barcha juftliklar bo'yicha bir xil.",
+            "Faqat raqamlar bo'yicha."
+          ],
+          "answer": 0,
+          "explain": "Matnda aynan shunday deyiladi: “the advantage was largest for the pairs they had found hardest”."
+        },
+        {
+          "id": "rwb03q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Talaba kechasi bilan yodlab, faqat ikki soat uxlasa, matnga ko'ra nima bo'lishi ehtimoli yuqori?",
+          "options": [
+            "U materialni uyqudan keyin ham to'liq saqlab qoladi.",
+            "U materialni umuman o'zlashtirmaydi.",
+            "Bilimning mustahkamlanishi zaif bo'ladi, chunki konsolidatsiya asosan uyquda sodir bo'ladi.",
+            "U yashirin umumiy qoidani tezroq topadi."
+          ],
+          "answer": 2,
+          "explain": "Muallif “students who cut sleep before exams” haqida ogohlantiradi: “the consolidation that makes knowledge durable happens mostly while the lights are out”."
+        },
+        {
+          "id": "rwb03q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“the consolidation that makes knowledge durable” — consolidation so'zining ma'nosi nima?",
+          "options": [
+            "Yo'qotish",
+            "Tekshirish",
+            "Taqsimlash",
+            "Mustahkamlash, barqaror holga keltirish"
+          ],
+          "answer": 3,
+          "explain": "Kontekstda gap bilimni “durable” (uzoq saqlanadigan) qilish haqida; consolidation — mustahkamlash jarayoni."
+        },
+        {
+          "id": "rwb03q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "“The practical implication is uncomfortable for students who cut sleep before exams.” gapining vazifasi nima?",
+          "options": [
+            "Tadqiqot natijalarini kundalik xulq-atvorga bog'laydi.",
+            "Yangi tajriba metodini tasvirlaydi.",
+            "Oldingi nazariyani rad etadi.",
+            "Matn mavzusini butunlay o'zgartiradi."
+          ],
+          "answer": 0,
+          "explain": "Bu gapdan keyin “Reviewing material late at night may feel productive” degan amaliy maslahat keladi — ya'ni nazariy topilma kundalik odatga bog'lanadi."
+        },
+        {
+          "id": "rwb03q6",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Nega muallif uyqu shunchaki saqlash emas, balki qayta tashkil etish ekanini aytadi?",
+          "options": [
+            "Chunki uxlagan ishtirokchilar har bir elementni eslay olmasalar ham, materialdagi yashirin umumiy qoidani topishga ko'proq moyil bo'lgan.",
+            "Chunki ular ko'proq so'z yodlagan.",
+            "Chunki ular tezroq uxlab qolgan.",
+            "Chunki uyqu miyani butunlay o'chiradi."
+          ],
+          "answer": 0,
+          "explain": "Matn “Sleep also appears to reorganise rather than merely preserve” deb aytadi va dalil sifatida “more likely to extract a general rule hidden in the material, even when they could not remember every item”ni keltiradi."
+        }
+      ]
+    },
+    {
+      "id": "rwb-04",
+      "title": "Fire on the prairie",
+      "passage": "Before European settlement, tallgrass prairie covered much of the American Midwest. Today less than one per cent of it remains, and most remnants survive on railway strips and old cemeteries. Restoring prairie is harder than simply sowing native seed: the grasses establish slowly, and without disturbance they are shaded out by shrubs within a decade. Ecologists therefore reintroduce fire. Burning in late spring removes dead litter, returns nutrients to the soil and destroys the seedlings of invading trees, while deep-rooted prairie plants survive because their growing points sit below the surface. The practice is not without critics. Smoke affects asthma sufferers, and burns near towns require careful scheduling. Managers now divide reserves into small blocks and burn one block at a time, so that insects and small mammals always have unburnt ground to retreat to. The result is a patchwork landscape, closer to the unpredictable pattern that lightning once created.",
+      "skill": "sat-structure",
+      "skillName": "Matn tuzilishi",
+      "questions": [
+        {
+          "id": "rwb04q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Dasht o'tloqlarini tiklash uchun faqat mahalliy urug' ekish yetarli.",
+            "Yong'in dasht uchun zararli, shuning uchun uni butunlay to'xtatish kerak.",
+            "Dashtni tiklash uchun rejali yondirish zarur, ammo yondirish ham cheklovlar va ehtiyot choralarini talab qiladi.",
+            "Dasht o'tloqlari AQShda hali ham katta maydonni egallaydi."
+          ],
+          "answer": 2,
+          "explain": "Matn “Ecologists therefore reintroduce fire” deb yechimni beradi, so'ng “The practice is not without critics” va kichik bo'laklarga bo'lib yondirish kabi choralarni muhokama qiladi."
+        },
+        {
+          "id": "rwb04q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Nega yong'in chuqur ildizli dasht o'simliklariga zarar yetkazmaydi?",
+          "options": [
+            "Chunki ular qishda gullaydi.",
+            "Chunki ularning o'sish nuqtalari yer ostida joylashgan.",
+            "Chunki ular juda tez o'sadi.",
+            "Chunki yong'in faqat daraxtlarni yoqadi."
+          ],
+          "answer": 1,
+          "explain": "Matnda sabab aniq ko'rsatilgan: “deep-rooted prairie plants survive because their growing points sit below the surface”."
+        },
+        {
+          "id": "rwb04q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Agar qo'riqxona uzoq vaqt yondirilmasa, matnga ko'ra nima yuz beradi?",
+          "options": [
+            "Chuqur ildizli dasht o'simliklari butalar soyasida qolib siqib chiqariladi.",
+            "Dasht o'simliklari tezroq tarqaladi.",
+            "Yong'inga ehtiyoj butunlay yo'qoladi.",
+            "Hayvonlar soni keskin ko'payadi."
+          ],
+          "answer": 0,
+          "explain": "“Without disturbance they are shaded out by shrubs within a decade” — demak yondirish bo'lmasa, butalar dasht o'simliklarini bosib ketadi."
+        },
+        {
+          "id": "rwb04q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“returns nutrients to the soil” — nutrients so'zining ma'nosi nima?",
+          "options": [
+            "Zararkunandalar",
+            "Urug'lar",
+            "Oziq moddalar",
+            "Namlik"
+          ],
+          "answer": 2,
+          "explain": "Gap kuygan o'simlik qoldiqlari tuproqqa nimani qaytarishi haqida; nutrients — o'simlik uchun oziq moddalar."
+        },
+        {
+          "id": "rwb04q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "Matnning umumiy tuzilishi qanday?",
+          "options": [
+            "Muammo tasvirlanadi, keyin yechim va uning cheklovlari muhokama qiladi.",
+            "Ikki qarama-qarshi nazariya taqqoslanib, biri tanlanadi.",
+            "Voqealar qat'iy xronologik tartibda aytiladi.",
+            "Savol beriladi va javobsiz qoldiriladi."
+          ],
+          "answer": 0,
+          "explain": "Avval dashtning yo'qolishi (“less than one per cent of it remains”), keyin yondirish yechimi, so'ng “The practice is not without critics” va yumshatuvchi choralar keladi."
+        },
+        {
+          "id": "rwb04q6",
+          "type": "mcq",
+          "skill": "sat-grammar",
+          "prompt": "Quyidagi gapdagi bo'sh joyni to'ldiring: “Burning in late spring removes dead litter, returns nutrients to the soil and ___ the seedlings of invading trees.”",
+          "options": [
+            "destroy",
+            "destroying",
+            "destroys",
+            "to destroy"
+          ],
+          "answer": 2,
+          "explain": "Bir xil ega (Burning) uchun uchta fe'l ketma-ket keladi: removes, returns va destroys — shuning uchun uchinchi fe'l ham -s qo'shimchali bo'lishi kerak."
+        },
+        {
+          "id": "rwb04q7",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Nega menejerlar bir vaqtda faqat bitta bo'lakni yondiradi?",
+          "options": [
+            "Yong'in tezroq tugashi uchun.",
+            "Hasharotlar va mayda sutemizuvchilarga yonmagan yer qolishi uchun.",
+            "Xarajatni kamaytirish uchun.",
+            "Tuproqni nam saqlash uchun."
+          ],
+          "answer": 1,
+          "explain": "Matnda maqsad aniq: “so that insects and small mammals always have unburnt ground to retreat to”."
+        }
+      ]
+    },
+    {
+      "id": "rwb-05",
+      "title": "The price of blue",
+      "passage": "Blue is so common in modern life that it is easy to forget how rare it once was in European painting. The pigment ultramarine was ground from lapis lazuli, a stone found in only a few mountains of what is now Afghanistan, and a single ounce could cost more than a skilled craftsman earned in a year. Contracts from fourteenth-century Italy show that patrons often supplied the pigment themselves and specified exactly where it was to be used; artists who wasted it could be fined. Because of its price, ultramarine was reserved for the most important passages, such as the Virgin's robe or the sky in a small panel, while cheaper azurite stood in for it elsewhere. Cheaper still was indigo, extracted from plants, but it faded. Synthetic ultramarine, developed in 1826 by a French chemist working for a prize, collapsed the price within a decade and helped make blue an ordinary colour of ordinary clothing. What had been a declaration of wealth became a matter of course.",
+      "skill": "sat-detail",
+      "skillName": "Tafsilot",
+      "questions": [
+        {
+          "id": "rwb05q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Moviy rang O'rta asr Yevropasida umuman ishlatilmagan.",
+            "Moviy rangning qadr-qimmati lapis lazuli narxiga bog'liq bo'lgan; sintetik bo'yoq paydo bo'lgach, u oddiy rangga aylandi.",
+            "Faqat sintetik ultramarin rassomlarga moviy rang bergan.",
+            "Indigo ultramarindan qimmatroq bo'lgan."
+          ],
+          "answer": 1,
+          "explain": "Matn ultramarinning qimmatligini va 1826-yildagi sintetik versiya “collapsed the price within a decade” ekanini ko'rsatib, “What had been a declaration of wealth became a matter of course” deb yakunlaydi."
+        },
+        {
+          "id": "rwb05q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "XIV asr Italiya shartnomalari nimani ko'rsatadi?",
+          "options": [
+            "Rassomlar bo'yoqni o'zlari ishlab chiqargan.",
+            "Mijozlar hech qachon bo'yoq narxini bilmagan.",
+            "Moviy rang faqat portretlarda ishlatilgan.",
+            "Mijozlar bo'yoqni o'zlari yetkazib bergan va qayerda ishlatilishini aniq belgilagan."
+          ],
+          "answer": 3,
+          "explain": "Matn: “patrons often supplied the pigment themselves and specified exactly where it was to be used; artists who wasted it could be fined”."
+        },
+        {
+          "id": "rwb05q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Nega ultramarin eng muhim joylarda ishlatilgan?",
+          "options": [
+            "Chunki u juda qimmat edi va uni tejash kerak edi.",
+            "Chunki u boshqa bo'yoqlarga qaraganda tez quridi.",
+            "Chunki u faqat diniy marosimlarda ruxsat etilgan.",
+            "Chunki u eng yorqin rang edi."
+          ],
+          "answer": 0,
+          "explain": "Matn “Because of its price, ultramarine was reserved for the most important passages” deydi; qimmatligi uni tejashni taqozo qilgan."
+        },
+        {
+          "id": "rwb05q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“collapsed the price within a decade” — collapsed so'zi bu yerda nimani bildiradi?",
+          "options": [
+            "Narxni oshirdi",
+            "Narxni barqaror qildi",
+            "Narxni keskin tushirdi",
+            "Narxni belgiladi"
+          ],
+          "answer": 2,
+          "explain": "Kontekst: sintetik ultramarin paydo bo'lgach, moviy rang “an ordinary colour of ordinary clothing”ga aylangan — demak narx keskin tushgan."
+        },
+        {
+          "id": "rwb05q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "“What had been a declaration of wealth became a matter of course.” gapining vazifasi nima?",
+          "options": [
+            "Yangi bo'yoq tayyorlash usulini tushuntiradi.",
+            "O'zgarishni umumlashtirib, moviy rangning ma'nosi qanday almashganini ko'rsatadi.",
+            "Matnning boshidagi fikrni rad etadi.",
+            "Rassomlar ro'yxatini beradi."
+          ],
+          "answer": 1,
+          "explain": "Gap matn oxirida kelib, “declaration of wealth” (qimmat, hashamat belgisi) va “matter of course” (oddiy hol) qarama-qarshiligi orqali butun o'zgarishni jamlaydi."
+        },
+        {
+          "id": "rwb05q6",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Agar rassom azuritni ultramarin o'rniga ishlatgan bo'lsa, matnga ko'ra bu nimani ko'rsatishi mumkin?",
+          "options": [
+            "Rassom moviy rangni umuman yoqtirmagan.",
+            "Rassom lapis lazuli koniga ega bo'lgan.",
+            "Rang muhim bo'lmagan joyda arzonroq material ishlatilgan.",
+            "Asar XIV asrdan keyin yaratilgan."
+          ],
+          "answer": 2,
+          "explain": "“Cheaper azurite stood in for it elsewhere” — ya'ni muhim bo'lmagan joylarda arzonroq bo'yoq ishlatilgan."
+        }
+      ]
+    },
+    {
+      "id": "rwb-06",
+      "title": "Cheap sensors, louder citizens",
+      "passage": "For years, urban air quality was measured by a handful of official monitoring stations, each costing more than a family car. That limited detail: a city might be judged clean on the basis of one reading taken in a park. Low-cost sensors changed the arithmetic. A unit the size of a paperback now sells for the price of a dinner, and thousands of them can be mounted on lamp posts, school roofs and bicycles. The data they produce are noisier than official measurements and must be corrected against a reference instrument. ___ their sheer number allows researchers to see differences between streets that a single station could never detect, and community groups have used such maps to press for changes at specific junctions. Regulators, wary of lawsuits, have been slower to accept the numbers, arguing that a dense network of imperfect sensors is still not a legal instrument. The argument is less about accuracy than about who is allowed to describe the air.",
+      "skill": "sat-mainidea",
+      "skillName": "Asosiy fikr",
+      "questions": [
+        {
+          "id": "rwb06q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Rasmiy monitoring stansiyalari eng arzon va eng aniq usul bo'lib qolmoqda.",
+            "Arzon sensorlar tarmog'i havoni kuzatishni ko'pchilikka ochib berdi, ammo rasmiylar ularni huquqiy asos sifatida tan olishga shoshilmayapti.",
+            "Havo sifati faqat bog'larda o'lchanishi kerak.",
+            "Sensorlar rasmiy o'lchovlardan ancha aniq, shuning uchun stansiyalar kerak emas."
+          ],
+          "answer": 1,
+          "explain": "Matn arzon sensorlarning imkoniyatlarini (“thousands of them can be mounted”) va rasmiylarning ehtiyotkorligini (“wary of lawsuits”) qarama-qarshi qo'yib, “who is allowed to describe the air” degan masalaga olib keladi."
+        },
+        {
+          "id": "rwb06q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Matnga ko'ra, arzon sensorning o'lchami va narxi qanday?",
+          "options": [
+            "Kitobcha kattaligida va bir kechki ovqat narxida.",
+            "Mashina kattaligida va uy narxida.",
+            "Telefon kattaligida va juda arzon.",
+            "Rasmiy stansiya bilan bir xil."
+          ],
+          "answer": 0,
+          "explain": "Matn: “A unit the size of a paperback now sells for the price of a dinner”."
+        },
+        {
+          "id": "rwb06q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Nega tartibga soluvchi idoralar sensor ma'lumotlarini darhol qabul qilmayapti?",
+          "options": [
+            "Chunki sensorlar juda qimmat.",
+            "Chunki sensorlar umuman ishlamaydi.",
+            "Chunki ular ko'proq ma'lumot olishni xohlamaydi.",
+            "Chunki noaniqroq o'lchovlar sudda rasmiy asbob sifatida tan olinmaydi."
+          ],
+          "answer": 3,
+          "explain": "Matn “a dense network of imperfect sensors is still not a legal instrument” deb izohlaydi, ya'ni masala huquqiy maqomda."
+        },
+        {
+          "id": "rwb06q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“Regulators, wary of lawsuits” — wary so'zining ma'nosi nima?",
+          "options": [
+            "Ishonchli",
+            "Ehtiyotkor, xavotirli",
+            "Befarq",
+            "G'azablangan"
+          ],
+          "answer": 1,
+          "explain": "Ular sud da'volaridan qo'rqib, ma'lumotlarni darhol qabul qilmayapti — wary ehtiyotkorlikni bildiradi."
+        },
+        {
+          "id": "rwb06q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "“The argument is less about accuracy than about who is allowed to describe the air.” gapining vazifasi nima?",
+          "options": [
+            "Sensorlarning texnik xatolarini sanaydi.",
+            "Butunlay yangi mavzuga o'tadi.",
+            "Bahsning asl mohiyatini — vakolat va nazorat masalasini — umumlashtiradi.",
+            "Rasmiy stansiyalarni himoya qiladi."
+          ],
+          "answer": 2,
+          "explain": "Gap matn oxirida kelib, avvalgi texnik bahsni (“noisier ... must be corrected”) vakolat masalasiga ko'chiradi."
+        },
+        {
+          "id": "rwb06q6",
+          "type": "mcq",
+          "skill": "sat-transitions",
+          "prompt": "Quyidagi gapdagi bo'sh joyni to'ldiring: “The data they produce are noisier than official measurements and must be corrected against a reference instrument. ___ their sheer number allows researchers to see differences between streets that a single station could never detect.”",
+          "options": [
+            "Yet",
+            "Thus",
+            "Since",
+            "Likewise"
+          ],
+          "answer": 0,
+          "explain": "Birinchi gap kamchilikni (noisier), ikkinchi gap afzallikni (sheer number) aytadi — qarama-qarshilik, shuning uchun “Yet”."
+        },
+        {
+          "id": "rwb06q7",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Sensorlar ishlab chiqargan ma'lumotlar bilan nima qilish kerak?",
+          "options": [
+            "Ularni to'g'ridan-to'g'ri qonuniy o'lchov sifatida ishlatish.",
+            "Ularni e'tiborsiz qoldirish.",
+            "Ularni faqat maktablarda o'rnatish.",
+            "Ularni rasmiy etalon asbobga nisbatan tuzatish."
+          ],
+          "answer": 3,
+          "explain": "Matn: “must be corrected against a reference instrument”."
+        }
+      ]
+    },
+    {
+      "id": "rwb-07",
+      "title": "Notes by hand, notes by keyboard",
+      "passage": "Lectures and classrooms increasingly assume that students will type their notes. The assumption is reasonable, since typing is faster and produces neater records, but speed has a cost. In a series of experiments, students who typed notes recorded more words than those who wrote by hand, yet remembered less a week later. The likely explanation is that longhand is too slow to capture a lecture verbatim, so writers must summarise, select and rephrase, and those acts of compression seem to strengthen memory. Typists, able to transcribe almost everything, were less likely to think about what mattered. The finding should not be read as an argument for banning laptops. The handwriting advantage disappeared when typists were instructed to avoid transcription and to write in their own words. What matters, in other words, is not the tool but the mental work the tool encourages, and that can be designed for in either medium.",
+      "skill": "sat-inference",
+      "skillName": "Xulosa chiqarish",
+      "questions": [
+        {
+          "id": "rwb07q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Noutbukda yozish har doim qo'lda yozishdan yaxshiroq.",
+            "Qo'lda yozishni taqiqlash kerak, chunki u juda sekin.",
+            "Muhimi vosita emas, vosita undaydigan aqliy ish; uni ikkala usulda ham ta'minlash mumkin.",
+            "Tez yozish xotirani har doim yaxshilaydi."
+          ],
+          "answer": 2,
+          "explain": "Matn “What matters, in other words, is not the tool but the mental work the tool encourages, and that can be designed for in either medium” deb yakunlaydi."
+        },
+        {
+          "id": "rwb07q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Tajribalarda noutbukda yozgan talabalar haqida nima aniqlangan?",
+          "options": [
+            "Ular kamroq so'z yozib, ko'proq eslab qolishgan.",
+            "Ular ko'proq so'z yozgan, ammo bir haftadan keyin kamroq eslab qolishgan.",
+            "Ular qo'lda yozuvchilar bilan bir xil eslab qolishgan.",
+            "Ular umuman eslay olmagan."
+          ],
+          "answer": 1,
+          "explain": "Matn: “students who typed notes recorded more words than those who wrote by hand, yet remembered less a week later”."
+        },
+        {
+          "id": "rwb07q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Agar noutbukda yozayotgan talaba so'zma-so'z ko'chirmasdan, o'z so'zlari bilan qisqa yozsa, nima bo'lishi mumkin?",
+          "options": [
+            "Uning eslab qolishi qo'lda yozuvchinikiga yaqinlashadi, chunki materialni qayta ishlash saqlanadi.",
+            "U hech narsa eslay olmaydi.",
+            "U qo'lda yozuvchidan ancha yaxshi eslaydi.",
+            "U yozishni butunlay tashlaydi."
+          ],
+          "answer": 0,
+          "explain": "“The handwriting advantage disappeared when typists were instructed to avoid transcription and to write in their own words” — demak farq vositada emas, qayta ishlashda."
+        },
+        {
+          "id": "rwb07q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“too slow to capture a lecture verbatim” — verbatim so'zining ma'nosi nima?",
+          "options": [
+            "Qisqartirib",
+            "Tushunib",
+            "Tanlab",
+            "So'zma-so'z, aynan"
+          ],
+          "answer": 3,
+          "explain": "Gap qo'lda yozish ma'ruzani to'liq ko'chirish uchun juda sekin ekanini aytadi; verbatim — aynan, so'zma-so'z."
+        },
+        {
+          "id": "rwb07q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "“The finding should not be read as an argument for banning laptops.” gapining vazifasi nima?",
+          "options": [
+            "Tadqiqot natijasini umumlashtiradi.",
+            "Xulosani haddan tashqari umumlashtirishdan saqlaydi va keyingi tushuntirishga yo'l ochadi.",
+            "Qo'lda yozishning afzalligini rad etadi.",
+            "Yangi tadqiqotni taklif qiladi."
+          ],
+          "answer": 1,
+          "explain": "Gapdan keyin “The handwriting advantage disappeared when typists were instructed...” degan shart keladi — ya'ni muallif natijani cheklab, noziklashtiradi."
+        },
+        {
+          "id": "rwb07q6",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Nega qo'lda yozish xotirani yaxshilaydi?",
+          "options": [
+            "Chunki qo'l harakati xotirani jismonan mustahkamlaydi.",
+            "Chunki qo'lda yozilgan yozuv chiroyliroq bo'ladi.",
+            "Chunki sekin yozish odamni muhim narsani tanlash, qisqartirish va qayta ifodalashga majbur qiladi.",
+            "Chunki qo'lda yozuvchilar ko'proq uxlaydi."
+          ],
+          "answer": 2,
+          "explain": "“longhand is too slow to capture a lecture verbatim, so writers must summarise, select and rephrase, and those acts of compression seem to strengthen memory”."
+        }
+      ]
+    },
+    {
+      "id": "rwb-08",
+      "title": "Charging for the centre",
+      "passage": "Charging drivers to enter a crowded city centre is an idea that economists have long favoured and politicians have long feared. Stockholm introduced such a charge in 2006, after a seven-month trial, and traffic across the cordon fell by roughly twenty per cent; the effect persisted for years rather than fading as drivers adjusted. London's scheme produced smaller but similar reductions, along with faster bus journeys. Critics predicted economic damage, yet retail sales in central Stockholm changed little, and the revenue funded public transport improvements that made the alternative to driving more attractive. Support also grew after the trial: a measure that seemed intrusive in principle felt normal once residents had lived with it. The design details matter enormously. Charges set too low change nothing; exemptions for delivery vehicles can empty the streets of cars while filling them with vans; and money that disappears into a general budget rather than into transport erodes public trust. A congestion charge, in short, is a design problem before it is a political one.",
+      "skill": "sat-mainidea",
+      "skillName": "Asosiy fikr",
+      "questions": [
+        {
+          "id": "rwb08q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Kongestiya to'lovi har doim iqtisodiy zarar keltiradi.",
+            "Kongestiya to'lovi tirbandlikni kamaytirishi mumkin, ammo muvaffaqiyati birinchi navbatda dizayn detallariga bog'liq.",
+            "Stokgolm tajribasi muvaffaqiyatsiz tugagan.",
+            "To'lov faqat siyosatchilar uchun foydali."
+          ],
+          "answer": 1,
+          "explain": "Matn Stokgolm va London natijalarini ijobiy baholaydi, so'ng “The design details matter enormously” va “is a design problem before it is a political one” degan xulosaga keladi."
+        },
+        {
+          "id": "rwb08q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Stokgolmdagi to'lovdan keyin tirbandlik qanday o'zgargan?",
+          "options": [
+            "O'n foizga oshgan.",
+            "O'zgarmagan.",
+            "Butunlay yo'qolgan.",
+            "Taxminan yigirma foizga kamaygan va bu ta'sir yillar davomida saqlangan."
+          ],
+          "answer": 3,
+          "explain": "Matn: “traffic across the cordon fell by roughly twenty per cent; the effect persisted for years”."
+        },
+        {
+          "id": "rwb08q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Nega aholi orasida to'lovni qo'llab-quvvatlash tajribadan keyin oshgan?",
+          "options": [
+            "Chunki odamlar chora bilan yashab ko'rgach, uni odatiy hol deb qabul qilishgan.",
+            "Chunki to'lov bekor qilingan.",
+            "Chunki chakana savdo keskin o'sgan.",
+            "Chunki yoqilg'i narxi tushgan."
+          ],
+          "answer": 0,
+          "explain": "“a measure that seemed intrusive in principle felt normal once residents had lived with it” — tajriba uni normaga aylantirgan."
+        },
+        {
+          "id": "rwb08q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“a measure that seemed intrusive in principle” — intrusive so'zining ma'nosi nima?",
+          "options": [
+            "Foydali",
+            "Arzon",
+            "Shaxsiy hayotga aralashuvchi, noqulay",
+            "Majburiy bo'lmagan"
+          ],
+          "answer": 2,
+          "explain": "Gap “seemed intrusive in principle felt normal” qarama-qarshiligi orqali qurilgan: avval noqulay tuyulgan chora keyin odatiy bo'lgan."
+        },
+        {
+          "id": "rwb08q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "“A congestion charge, in short, is a design problem before it is a political one.” gapining vazifasi nima?",
+          "options": [
+            "Matnning boshidagi misolni takrorlaydi.",
+            "Asosiy xulosani jamlab, muhokama markazini dizaynga ko'chiradi.",
+            "Yangi statistika keltiradi.",
+            "To'lovni butunlay rad etadi."
+          ],
+          "answer": 1,
+          "explain": "“in short” iborasi xulosa bildiradi; gapdan oldin “Charges set too low... exemptions... erodes public trust” kabi dizayn muammolari sanalgan."
+        },
+        {
+          "id": "rwb08q6",
+          "type": "mcq",
+          "skill": "sat-grammar",
+          "prompt": "Quyidagi gapdagi bo'sh joyni to'ldiring: “Stockholm introduced such a charge in 2006, and traffic across the cordon fell by roughly twenty per cent; the effect ___ for years rather than fading as drivers adjusted.”",
+          "options": [
+            "persisted",
+            "persisting",
+            "has persisted",
+            "persist"
+          ],
+          "answer": 0,
+          "explain": "Nuqta-verguldan keyingi mustaqil bo'lakda o'tgan zamondagi “fell” bilan bir xil zamon kerak, shuning uchun “persisted”. “has persisted” hozirgi natija bo'lib, tarixiy hikoya zamoniga mos kelmaydi."
+        },
+        {
+          "id": "rwb08q7",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Qaysi istisno ko'chani mashinalardan bo'shatib, uni furgonlar bilan to'ldirishi mumkin?",
+          "options": [
+            "Poyezdlar uchun imtiyozlar",
+            "Velosipedchilar uchun bepul yo'l",
+            "Yetkazib berish transporti uchun istisnolar",
+            "Kechki chegirma"
+          ],
+          "answer": 2,
+          "explain": "Matn: “exemptions for delivery vehicles can empty the streets of cars while filling them with vans”."
+        }
+      ]
+    },
+    {
+      "id": "rwb-09",
+      "title": "Finding the sun through cloud",
+      "passage": "Medieval Icelandic sagas describe sailors finding the sun's position even when the sky was overcast, using a stone called a sunstone. Historians long treated the detail as literary invention. Then physicists noticed that a crystal of calcite splits light into two beams whose relative brightness depends on the angle at which light enters it; rotate the crystal until the beams match, and the direction of the sun can be found through cloud, because the skylight itself is polarised. In 2013 a replica instrument and a calcite crystal were tested on a ship in Arctic waters. Within a few degrees, the crystal located the sun on days when the disc was invisible. The experiment does not prove that medieval sailors used such stones, nor that the sagas were describing a real practice, but it shows that the method works with materials a Norse navigator could have obtained. A detail dismissed as fiction became, at least, a technical possibility.",
+      "skill": "sat-inference",
+      "skillName": "Xulosa chiqarish",
+      "questions": [
+        {
+          "id": "rwb09q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Tajriba sagalardagi quyosh toshi yordamida navigatsiya qilish texnik jihatdan mumkinligini ko'rsatdi, ammo bu amalda ishlatilganini isbotlamaydi.",
+            "Sagalar butunlay uydirma bo'lib, ularda hech qanday haqiqat yo'q.",
+            "Kaltsit kristalli faqat bulutsiz havoda ishlaydi.",
+            "Vikinglar quyosh toshini Amerikaga olib borgan."
+          ],
+          "answer": 0,
+          "explain": "Matn “The experiment does not prove that medieval sailors used such stones ... but it shows that the method works” deb aniq chegaralaydi."
+        },
+        {
+          "id": "rwb09q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Kaltsit kristalli yorug'likni qanday o'zgartiradi?",
+          "options": [
+            "Uni butunlay yutadi.",
+            "Uni faqat qizil rangga aylantiradi.",
+            "Uni ikki nurga ajratadi, ularning nisbiy yorqinligi yorug'lik kirish burchagiga bog'liq.",
+            "Uni kuchaytiradi."
+          ],
+          "answer": 2,
+          "explain": "Matn: “calcite splits light into two beams whose relative brightness depends on the angle at which light enters it”."
+        },
+        {
+          "id": "rwb09q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Nega 2013-yilgi tajriba sagalardagi amaliyot isbotlangan deb hisoblash uchun yetarli emas?",
+          "options": [
+            "Chunki tajriba quruqlikda o'tkazilgan.",
+            "Chunki u faqat usulning mumkinligini ko'rsatadi, sagalar haqiqiy amaliyotni tasvirlaganini emas.",
+            "Chunki hech qanday kristall topilmagan.",
+            "Chunki kemada hech kim navigatsiya qilmagan."
+          ],
+          "answer": 1,
+          "explain": "Muallifning o'zi cheklovni qo'yadi: “does not prove that medieval sailors used such stones, nor that the sagas were describing a real practice”."
+        },
+        {
+          "id": "rwb09q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“treated the detail as literary invention” — bu yerda invention so'zi nimani bildiradi?",
+          "options": [
+            "Yangi qurilma",
+            "Ilmiy kashfiyot",
+            "Patent",
+            "To'qima, uydirma"
+          ],
+          "answer": 3,
+          "explain": "Gap tarixchilar sagadagi ma'lumotni jiddiy qabul qilmaganini aytadi; “literary invention” — adabiy uydirma."
+        },
+        {
+          "id": "rwb09q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "“A detail dismissed as fiction became, at least, a technical possibility.” gapining vazifasi nima?",
+          "options": [
+            "Tadqiqot metodini tanqid qiladi.",
+            "Fikrning uydirmadan texnik imkoniyatga o'tishini umumlashtiradi.",
+            "Yangi savol beradi.",
+            "Sagalarni tarixiy manba sifatida butunlay rad etadi."
+          ],
+          "answer": 1,
+          "explain": "Gap matnning boshidagi “treated the detail as literary invention” holatini oxirgi “technical possibility” bilan bog'lab, butun o'zgarishni jamlaydi."
+        },
+        {
+          "id": "rwb09q6",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "2013-yilgi sinov qayerda va qanday sharoitda o'tkazilgan?",
+          "options": [
+            "Arktika suvlarida, quyosh diski ko'rinmaydigan kunlarda.",
+            "Sahroda, quyoshli havoda.",
+            "Laboratoriyada, sun'iy yorug'likda.",
+            "Okeanda, tunda."
+          ],
+          "answer": 0,
+          "explain": "Matn: “tested on a ship in Arctic waters ... the crystal located the sun on days when the disc was invisible”."
+        }
+      ]
+    },
+    {
+      "id": "rwb-10",
+      "title": "Seeds in the permafrost",
+      "passage": "On a mountainside in the Norwegian archipelago of Svalbard, a tunnel leads into a sandstone chamber kept at minus eighteen degrees Celsius. Inside are shelves of sealed boxes containing seeds: more than a million samples, representing thousands of crop varieties and their wild relatives. The vault is not a museum. Its purpose is to hold duplicates of seeds stored in ordinary gene banks, so that a collection lost to war, fire or failed refrigeration can be rebuilt. Permafrost keeps the chamber cold even if the power fails, and the site sits far above sea level and far from most hazards. ___ the vault cannot replace the collections it backs up. Seeds are alive; they must be periodically grown out, harvested and refreshed, work that only an active gene bank can do. The facility is therefore best understood as insurance rather than a farm, a last resort that is valuable precisely because it is almost never used.",
+      "skill": "sat-mainidea",
+      "skillName": "Asosiy fikr",
+      "questions": [
+        {
+          "id": "rwb10q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Svalbard ombori dunyodagi barcha urug'larni saqlaydigan yagona joy.",
+            "Ombor urug'larni sotish uchun mo'ljallangan tijorat loyihasi.",
+            "Svalbard ombori oddiy gen banklarining zaxira nusxasini saqlaydigan sug'urta vazifasini bajaradi, lekin ularning o'rnini bosa olmaydi.",
+            "Permafrost urug'larni saqlash uchun zararli."
+          ],
+          "answer": 2,
+          "explain": "Matn ombor maqsadini “hold duplicates of seeds stored in ordinary gene banks” deb tushuntiradi va “best understood as insurance rather than a farm” deb yakunlaydi."
+        },
+        {
+          "id": "rwb10q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Nega elektr uzilsa ham ombor sovuq qoladi?",
+          "options": [
+            "Chunki zaxira generatorlar ishlaydi.",
+            "Chunki kamera permafrost ichida va tabiiy sovuqdan foydalanadi.",
+            "Chunki urug'lar o'z-o'zidan sovuq hosil qiladi.",
+            "Chunki ombor suv ostida joylashgan."
+          ],
+          "answer": 1,
+          "explain": "Matn: “Permafrost keeps the chamber cold even if the power fails”."
+        },
+        {
+          "id": "rwb10q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Nega ombor faol gen banklarining o'rnini bosa olmaydi?",
+          "options": [
+            "Chunki urug'lar juda qimmat.",
+            "Chunki ombor juda kichik.",
+            "Chunki urug'lar sotib yuboriladi.",
+            "Chunki urug'lar tirik: ularni vaqti-vaqti bilan ekib, hosil olib, yangilash kerak."
+          ],
+          "answer": 3,
+          "explain": "“Seeds are alive; they must be periodically grown out, harvested and refreshed, work that only an active gene bank can do.”"
+        },
+        {
+          "id": "rwb10q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“best understood as insurance rather than a farm” — bu taqqoslash nimani bildiradi?",
+          "options": [
+            "Ombor favqulodda holat uchun zaxira, doimiy ishlab chiqarish joyi emas.",
+            "Ombor qishloq xo'jaligi uchun asosiy manba.",
+            "Ombor sug'urta kompaniyasiga tegishli.",
+            "Ombor urug'larni sug'urtalash xizmatini sotadi."
+          ],
+          "answer": 0,
+          "explain": "Matn omborni “a last resort that is valuable precisely because it is almost never used” deb izohlaydi — ya'ni u favqulodda zaxira."
+        },
+        {
+          "id": "rwb10q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "“The vault is not a museum.” gapining vazifasi nima?",
+          "options": [
+            "Ombor tarixini tushuntiradi.",
+            "Ombor dizaynini maqtaydi.",
+            "Keng tarqalgan noto'g'ri tasavvurni tuzatib, haqiqiy maqsadni tushuntiradi.",
+            "Ombor joylashuvini tavsiflaydi."
+          ],
+          "answer": 2,
+          "explain": "Gapdan keyin “Its purpose is to hold duplicates of seeds...” degan haqiqiy maqsad keladi, ya'ni gap noto'g'ri tasavvurni rad etadi."
+        },
+        {
+          "id": "rwb10q6",
+          "type": "mcq",
+          "skill": "sat-transitions",
+          "prompt": "Quyidagi gapdagi bo'sh joyni to'ldiring: “Permafrost keeps the chamber cold even if the power fails, and the site sits far above sea level. ___ the vault cannot replace the collections it backs up.”",
+          "options": [
+            "However",
+            "Therefore",
+            "Likewise",
+            "For instance"
+          ],
+          "answer": 0,
+          "explain": "Birinchi qism omborning mustahkamligini, ikkinchisi uning cheklanganligini aytadi — qarama-qarshilik, shuning uchun “However”."
+        },
+        {
+          "id": "rwb10q7",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Omborning asosiy maqsadi nima?",
+          "options": [
+            "Yangi navlarni yaratish.",
+            "Urush, yong'in yoki sovutish nosozligi tufayli yo'qolgan kolleksiyalarni qayta tiklash uchun nusxalarni saqlash.",
+            "Urug'larni tadqiqotchilarga sotish.",
+            "Sayyohlar uchun muzey yaratish."
+          ],
+          "answer": 1,
+          "explain": "Matn: “so that a collection lost to war, fire or failed refrigeration can be rebuilt”."
+        }
+      ]
+    },
+    {
+      "id": "rwb-11",
+      "title": "Folding a stent",
+      "passage": "A vascular stent is a small mesh tube inserted into a narrowed artery to keep it open. Early stents were rigid, and placing one in a leg artery, where the vessel bends at the knee, often ended in fracture. Engineers found an unlikely model in paper folding. A pattern known as the waterbomb, used in Japanese origami for centuries, folds into a compact cylinder and opens into a wider one without stretching the material, because the deformation is carried by creases rather than by the sheet itself. Stents cut with this pattern can be threaded through a catheter, expanded at the target and then flexed repeatedly without cracking. Clinical trials are still small and short, and a folded stent is harder to manufacture than a laser-cut tube. The principle, though, has spread beyond medicine: the same crease patterns are being tested in deployable antennas and in shelters that must pack flat and stand up without tools.",
+      "skill": "sat-detail",
+      "skillName": "Tafsilot",
+      "questions": [
+        {
+          "id": "rwb11q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Qog'oz buklash faqat san'at bo'lib, tibbiyotda qo'llanilmaydi.",
+            "Origami naqshlari muhandislik muammolarini hal qilishga yordam beradi; tibbiy qo'llanish istiqbolli, ammo hali to'liq tasdiqlanmagan.",
+            "Qattiq stentlar har doim buklanadigan stentlardan yaxshiroq ishlaydi.",
+            "Yapon origamisi faqat antennalarda ishlatiladi."
+          ],
+          "answer": 1,
+          "explain": "Matn buklanadigan stent yechimini tasvirlaydi, “Clinical trials are still small and short” deb cheklaydi va prinsip tibbiyotdan tashqariga ham tarqalganini aytadi."
+        },
+        {
+          "id": "rwb11q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Waterbomb naqshining asosiy xususiyati nima?",
+          "options": [
+            "Materialni cho'zadi.",
+            "Faqat qog'ozda ishlaydi.",
+            "Metallni eritib yuboradi.",
+            "Buklanish hisobiga tor silindrdan kengroq silindrga ochiladi, material cho'zilmaydi."
+          ],
+          "answer": 3,
+          "explain": "Matn: “folds into a compact cylinder and opens into a wider one without stretching the material, because the deformation is carried by creases”."
+        },
+        {
+          "id": "rwb11q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Nega qattiq stentlar tizza atrofidagi arteriyada tez-tez sinadi?",
+          "options": [
+            "Chunki tomir bukiladi va qattiq material takroriy egilishga chidamaydi.",
+            "Chunki qon bosimi juda past bo'ladi.",
+            "Chunki stent juda yengil.",
+            "Chunki tomir juda keng."
+          ],
+          "answer": 0,
+          "explain": "Matn “Early stents were rigid, and placing one in a leg artery, where the vessel bends at the knee, often ended in fracture” deydi."
+        },
+        {
+          "id": "rwb11q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“Engineers found an unlikely model in paper folding” — unlikely so'zining ma'nosi nima?",
+          "options": [
+            "Mantiqiy",
+            "Qimmat",
+            "Kutilmagan, g'alati tuyuladigan",
+            "An'anaviy"
+          ],
+          "answer": 2,
+          "explain": "Qog'oz buklash tibbiy asbob uchun kutilmagan manba; shuning uchun unlikely — kutilmagan."
+        },
+        {
+          "id": "rwb11q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "“The principle, though, has spread beyond medicine” gapidan keyingi ma'lumotning vazifasi nima?",
+          "options": [
+            "Tibbiy natijalarni rad etadi.",
+            "Prinsipning tibbiyotdan tashqarida ham qo'llanishini ko'rsatib, mavzuni kengaytiradi.",
+            "Yangi klinik sinov natijalarini beradi.",
+            "Origami tarixini batafsil tushuntiradi."
+          ],
+          "answer": 1,
+          "explain": "Gapdan keyin “deployable antennas and ... shelters” misollari keladi — bu prinsipning boshqa sohalarga tarqalganini ko'rsatadi."
+        },
+        {
+          "id": "rwb11q6",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Matnga ko'ra, buklanadigan stentlar nega hali keng qo'llanilmayapti?",
+          "options": [
+            "Chunki ular umuman ishlamaydi.",
+            "Chunki shifokorlar origami texnikasini bilmaydi.",
+            "Chunki ular juda arzon.",
+            "Chunki klinik sinovlar kichik va qisqa, ishlab chiqarish esa lazer bilan kesilgan naydan qiyinroq."
+          ],
+          "answer": 3,
+          "explain": "Matn: “Clinical trials are still small and short, and a folded stent is harder to manufacture than a laser-cut tube”."
+        }
+      ]
+    },
+    {
+      "id": "rwb-12",
+      "title": "The cart that had to be taught",
+      "passage": "In 1936 an American grocery owner named Sylvan Goldman noticed that customers stopped shopping when their hand-held baskets grew heavy. His solution was a folding frame on wheels with two baskets stacked one above the other. Shoppers ignored it for months. The problem, Goldman concluded, was not the device but its meaning: carrying a basket was what one did in a shop, and a cart looked like something for the elderly or the infirm. He therefore hired models to push the carts around his stores and ___ them to appear to enjoy it. Within a few years the cart was standard equipment, and the same logic, that customers must be shown a new behaviour before they will adopt it, has been applied to self-service shelves, automatic doors and mobile payment. Goldman's carts also changed what shops could sell. A basket limits a purchase to what one person can carry; a cart limits it to what a car can hold.",
+      "skill": "sat-inference",
+      "skillName": "Xulosa chiqarish",
+      "questions": [
+        {
+          "id": "rwb12q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Goldman ixtiro qilgan arava darhol muvaffaqiyat qozongan.",
+            "Xaridorlar aravani faqat arzonligi uchun qabul qilishgan.",
+            "Yangi xulq-atvor qabul qilinishi uchun uning ijtimoiy ma'nosi o'zgarishi kerak edi; arava keyinchalik savdo hajmini ham o'zgartirdi.",
+            "Savatlar aravalardan har jihatdan qulayroq bo'lgan."
+          ],
+          "answer": 2,
+          "explain": "Matn arava “for months” e'tiborsiz qolganini, keyin ma'nosi o'zgarganini va “Goldman's carts also changed what shops could sell” deb ta'sirini ko'rsatadi."
+        },
+        {
+          "id": "rwb12q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Goldman arava sotilmasligining sababi sifatida nimani aniqladi?",
+          "options": [
+            "Arava juda qimmat edi.",
+            "Arava zaif yoki kasallarga mo'ljallangan narsa degan tasavvur.",
+            "Do'konlar juda kichik edi.",
+            "Aravalar juda og'ir edi."
+          ],
+          "answer": 1,
+          "explain": "Matn: “The problem ... was not the device but its meaning ... a cart looked like something for the elderly or the infirm”."
+        },
+        {
+          "id": "rwb12q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Nega Goldman modellarni yollab, ularga aravalardan zavqlangandek ko'rinishni buyurgan?",
+          "options": [
+            "Ular aravalarni texnik tekshirishlari kerak edi.",
+            "Ular reklama rolikida suratga tushishgan.",
+            "Ular xaridorlarga yuk ko'tarishda yordam berishgan.",
+            "U yangi xulq-atvorni ko'rsatib, uni odatiy va maqbul ko'rinishga keltirmoqchi bo'lgan."
+          ],
+          "answer": 3,
+          "explain": "Matn muammo “its meaning”da ekanini aytadi; modellar orqali arava “for the elderly or the infirm” degan ma'nodan chiqarilgan."
+        },
+        {
+          "id": "rwb12q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“something for the elderly or the infirm” — infirm so'zining ma'nosi nima?",
+          "options": [
+            "Zaif, kasalligi bor",
+            "Boylari yetgan",
+            "Mashhur",
+            "Tejamkor"
+          ],
+          "answer": 0,
+          "explain": "infirm “elderly” bilan birga kelib, jismonan zaif, kasal ma'nosini beradi."
+        },
+        {
+          "id": "rwb12q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "“Goldman's carts also changed what shops could sell.” gapining vazifasi nima?",
+          "options": [
+            "Oldingi fikrni rad etadi.",
+            "Asosiy mavzuga qo'shimcha natijani kiritadi.",
+            "Butun matnni xulosa qiladi.",
+            "Yangi savol beradi."
+          ],
+          "answer": 1,
+          "explain": "“also” so'zi qo'shimcha fikr bildiradi; gapdan keyin savat va arava imkoniyatlari taqqoslanadi."
+        },
+        {
+          "id": "rwb12q6",
+          "type": "mcq",
+          "skill": "sat-grammar",
+          "prompt": "Quyidagi gapdagi bo'sh joyni to'ldiring: “He therefore hired models to push the carts around his stores and ___ them to appear to enjoy it.”",
+          "options": [
+            "paid",
+            "paying",
+            "to pay",
+            "pay"
+          ],
+          "answer": 0,
+          "explain": "“hired ... and ___” — bir xil o'tgan zamon fe'llari bog'langan, shuning uchun “paid” bo'lishi kerak."
+        },
+        {
+          "id": "rwb12q7",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Savat va arava imkoniyatlari qanday taqqoslanadi?",
+          "options": [
+            "Savat hech qanday cheklov qo'ymaydi, arava esa cheklaydi.",
+            "Ikkalasi ham bir xil hajmni beradi.",
+            "Savat bir kishi ko'tara oladigan narsa bilan cheklaydi, arava esa mashina sig'adigan hajm bilan.",
+            "Arava faqat bitta mahsulot uchun mo'ljallangan."
+          ],
+          "answer": 2,
+          "explain": "Matn: “A basket limits a purchase to what one person can carry; a cart limits it to what a car can hold”."
+        }
+      ]
+    },
+    {
+      "id": "rwb-13",
+      "title": "Shade and the uneven city",
+      "passage": "Summer heat kills more people in cities than any other weather event, and the danger is not evenly distributed. Neighbourhoods with few trees can be several degrees warmer than leafy ones a few streets away, because asphalt and concrete absorb sunlight during the day and release it at night. A study of eighty cities estimated that increasing tree cover in residential areas by a modest amount would reduce heat-related deaths substantially, with the largest benefit in the poorest districts, which tend to have the least shade. Planting, however, is slower than the problem. A young tree provides little canopy for a decade, and trees need water and care that strapped municipal budgets rarely guarantee. Some cities have therefore combined planting with short-term measures: painting roofs white, opening air-conditioned public buildings at night and checking on elderly residents. Shade is the goal, but shade takes time, and heat does not wait.",
+      "skill": "sat-mainidea",
+      "skillName": "Asosiy fikr",
+      "questions": [
+        {
+          "id": "rwb13q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Daraxt soyasi issiqdan o'limni kamaytiradi, ayniqsa kambag'al tumanlarda, lekin u sekin shakllanadi, shuning uchun qisqa muddatli choralar ham zarur.",
+            "Issiq faqat boy tumanlarga ta'sir qiladi.",
+            "Oq tom yopish daraxt ekishdan har doim yaxshiroq.",
+            "Shaharlarda issiqdan o'lim umuman qayd etilmaydi."
+          ],
+          "answer": 0,
+          "explain": "Matn daraxtning foydasini (“would reduce heat-related deaths substantially”), sekinligini (“A young tree provides little canopy for a decade”) va qisqa muddatli choralarni birlashtiradi."
+        },
+        {
+          "id": "rwb13q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Nega daraxti kam tumanlar issiqroq bo'ladi?",
+          "options": [
+            "Chunki ularda kam odam yashaydi.",
+            "Chunki ular dengizga yaqin.",
+            "Chunki asfalt va beton quyosh nurini yutib, kechasi qaytaradi.",
+            "Chunki ularda ko'p suv bor."
+          ],
+          "answer": 2,
+          "explain": "Matn: “because asphalt and concrete absorb sunlight during the day and release it at night”."
+        },
+        {
+          "id": "rwb13q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Nega daraxt ekishdan eng katta foyda eng kambag'al tumanlarga tegadi?",
+          "options": [
+            "Chunki ularda daraxtlar tezroq o'sadi.",
+            "Chunki ularda soya eng kam, issiqlik ta'siri esa eng katta.",
+            "Chunki ularda aholi kam.",
+            "Chunki ular shahar markazida joylashgan."
+          ],
+          "answer": 1,
+          "explain": "Matn “with the largest benefit in the poorest districts, which tend to have the least shade” deydi."
+        },
+        {
+          "id": "rwb13q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“strapped municipal budgets” — strapped so'zining ma'nosi nima?",
+          "options": [
+            "Katta",
+            "Shaffof",
+            "Yangi",
+            "Mablag'i yetishmaydigan, cheklangan"
+          ],
+          "answer": 3,
+          "explain": "Gap daraxtlarga suv va parvarish kerakligini, ammo byudjetlar buni “rarely guarantee” qilishini aytadi — ya'ni mablag' cheklangan."
+        },
+        {
+          "id": "rwb13q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "“Shade is the goal, but shade takes time, and heat does not wait.” gapining vazifasi nima?",
+          "options": [
+            "Yangi statistika keltiradi.",
+            "Maqsad va vaqt o'rtasidagi ziddiyatni jamlab, shoshilinchlikni bildiradi.",
+            "Daraxt ekishni butunlay rad etadi.",
+            "Matnning boshidagi savolga qaytadi."
+          ],
+          "answer": 1,
+          "explain": "Gap matn oxirida kelib, “shade takes time” va “heat does not wait” qarama-qarshiligi orqali asosiy keskinlikni jamlaydi."
+        },
+        {
+          "id": "rwb13q6",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Qisqa muddatli choralar sifatida nima sanab o'tilgan?",
+          "options": [
+            "Faqat daraxt ekish",
+            "Faqat konditsioner sotib olish",
+            "Tomlarni oq bo'yash, tunda salqin jamoat binolarini ochish va keksalarni tekshirish",
+            "Shahar markazini mashinalar uchun yopish"
+          ],
+          "answer": 2,
+          "explain": "Matn: “painting roofs white, opening air-conditioned public buildings at night and checking on elderly residents”."
+        }
+      ]
+    },
+    {
+      "id": "rwb-14",
+      "title": "The library as shelter",
+      "passage": "During a heat wave in 2021, a library system in a mid-sized American city recorded something unusual: visits rose by half, and many of the extra visitors stayed for hours without borrowing anything. Staff began to describe the buildings as cooling centres, a role for which they had never been funded. The service is not only about temperature. A library offers water, toilets, seats, wifi and, crucially, no obligation to buy anything, conditions that few other indoor public spaces provide. ___ the arrangement strains institutions designed for quiet study. Branches lack showers, medical staff and the training to help people in crisis, and long stays can crowd out ordinary users. Some systems have responded by hiring social workers and extending hours; others have been told to stop advertising themselves as shelters, for fear of liability. The deeper question is whether a society that relies on libraries for shelter has decided to fund shelter, or has merely found a building that was already open.",
+      "skill": "sat-structure",
+      "skillName": "Matn tuzilishi",
+      "questions": [
+        {
+          "id": "rwb14q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Kutubxonalar faqat kitob berish uchun kerak.",
+            "Kutubxonalar issiq to'lqinida boshpana vazifasini bajaryapti, ammo bu rol moliyalashtirilmagan va muassasalarni qiyin ahvolga soladi.",
+            "Kutubxonalarni yopish kerak, chunki ular boshpana emas.",
+            "Issiq to'lqin faqat kutubxonalarga ta'sir qiladi."
+          ],
+          "answer": 1,
+          "explain": "Matn “a role for which they had never been funded” va “the arrangement strains institutions designed for quiet study” deb asosiy muammoni ko'rsatadi."
+        },
+        {
+          "id": "rwb14q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "2021-yil issiq to'lqinida kutubxona tizimi qanday o'zgarish qayd etdi?",
+          "options": [
+            "Kitob berish ikki baravar oshdi.",
+            "Tashriflar o'zgarmadi.",
+            "Tashriflar yarim baravar oshdi va ko'pchilik hech narsa olmasdan uzoq qoldi.",
+            "Kutubxona butunlay yopildi."
+          ],
+          "answer": 2,
+          "explain": "Matn: “visits rose by half, and many of the extra visitors stayed for hours without borrowing anything”."
+        },
+        {
+          "id": "rwb14q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Nega “hech narsa sotib olish majburiyati yo'qligi” muhim deb ta'kidlanadi?",
+          "options": [
+            "Chunki pulsiz odamlar ham ichkariga kirib, salqinlashishi mumkin.",
+            "Chunki kutubxona arzon kitob sotadi.",
+            "Chunki bu davlat talabi.",
+            "Chunki bu tashrif vaqtini qisqartiradi."
+          ],
+          "answer": 0,
+          "explain": "Matn bu shartni “water, toilets, seats, wifi” bilan birga sanaydi va “few other indoor public spaces provide” deb qo'shimcha qiladi — ya'ni kirish uchun to'lov talab qilinmaydi."
+        },
+        {
+          "id": "rwb14q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“the arrangement strains institutions designed for quiet study” — strains so'zining ma'nosi nima?",
+          "options": [
+            "Mustahkamlaydi",
+            "Kengaytiradi",
+            "Moliyalashtiradi",
+            "Zo'riqtiradi, qiyinlashtiradi"
+          ],
+          "answer": 3,
+          "explain": "Keyingi gap sababni beradi: “Branches lack showers, medical staff and the training...”, ya'ni bu vazifa muassasani zo'riqtiradi."
+        },
+        {
+          "id": "rwb14q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "Matnning oxirgi savoli qanday vazifani bajaradi?",
+          "options": [
+            "Amaliy maslahat beradi.",
+            "Siyosat savolini ko'tarib, matnni kengroq masala bilan bog'laydi.",
+            "Statistikani takrorlaydi.",
+            "Kutubxona xodimlarini tanqid qiladi."
+          ],
+          "answer": 1,
+          "explain": "Savol “has decided to fund shelter, or has merely found a building that was already open” deb aniq holatdan umumiy siyosat masalasiga chiqadi."
+        },
+        {
+          "id": "rwb14q6",
+          "type": "mcq",
+          "skill": "sat-transitions",
+          "prompt": "Quyidagi gapdagi bo'sh joyni to'ldiring: “A library offers water, toilets, seats, wifi and, crucially, no obligation to buy anything. ___ the arrangement strains institutions designed for quiet study.”",
+          "options": [
+            "Yet",
+            "Thus",
+            "Because",
+            "Similarly"
+          ],
+          "answer": 0,
+          "explain": "Birinchi qism afzallikni, ikkinchi qism qiyinchilikni aytadi — qarama-qarshilik, shuning uchun “Yet”."
+        },
+        {
+          "id": "rwb14q7",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Ba'zi kutubxona tizimlari qanday javob choralarini ko'rgan?",
+          "options": [
+            "Kutubxonalarni butunlay yopgan.",
+            "Faqat kitob berishni to'xtatgan.",
+            "Ijtimoiy xodimlar yollagan va ish vaqtini uzaytirgan, boshqalari esa boshpana deb e'lon qilishni to'xtatgan.",
+            "Kirishni pullik qilgan."
+          ],
+          "answer": 2,
+          "explain": "Matn: “Some systems have responded by hiring social workers and extending hours; others have been told to stop advertising themselves as shelters”."
+        }
+      ]
+    },
+    {
+      "id": "rwb-15",
+      "title": "Three scripts on one stone",
+      "passage": "The Rosetta Stone is a slab of granodiorite inscribed in 196 BC with a decree issued by a council of priests. Its importance lies not in the text, which is bureaucratic, but in the fact that the same decree appears three times: in hieroglyphs, in a cursive script used for everyday documents and in Greek. Scholars could read Greek. The stone therefore offered a way into a writing system that had been silent for more than a thousand years. The breakthrough came from recognising that hieroglyphs were not purely symbolic. A French scholar, Jean-François Champollion, compared the cartouches, oval frames around royal names, with the Greek names in the same text and argued that the signs recorded sounds. His letter of 1822 is usually treated as the moment Egyptian writing became readable. The stone itself was never a key in any physical sense; it was a bilingual sample, and its value depended on the patience of people who had no idea whether the puzzle could be solved at all.",
+      "skill": "sat-detail",
+      "skillName": "Tafsilot",
+      "questions": [
+        {
+          "id": "rwb15q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Rosetta toshi o'z matni bilan emas, bir xil farmonning uch xil yozuvda berilgani bilan qimmatli bo'ldi va bu misr yozuvini o'qishga yo'l ochdi.",
+            "Rosetta toshi faqat yunon tilidagi farmonni saqlaydi.",
+            "Toshning qiymati uning kattaligi va mustahkamligidadir.",
+            "Champollion toshni topgan."
+          ],
+          "answer": 0,
+          "explain": "Matn “Its importance lies not in the text ... but in the fact that the same decree appears three times” deydi va shu asosda o'qish yo'li ochilganini tushuntiradi."
+        },
+        {
+          "id": "rwb15q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Toshda qanday uch yozuv bor?",
+          "options": [
+            "Lotin, arab va yunon.",
+            "Iyeroglif, kundalik hujjatlar uchun ishlatilgan kursiv yozuv va yunon tili.",
+            "Iyeroglif, lotin va kopt.",
+            "Faqat iyeroglif va yunon."
+          ],
+          "answer": 1,
+          "explain": "Matn: “in hieroglyphs, in a cursive script used for everyday documents and in Greek”."
+        },
+        {
+          "id": "rwb15q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Nega kartushlar tadqiqotchilarga yordam berdi?",
+          "options": [
+            "Chunki ular oltin bilan bezatilgan.",
+            "Chunki ular eng qadimgi yozuv edi.",
+            "Chunki ular faqat sonlarni ko'rsatgan.",
+            "Chunki ular shoh nomlarini o'rab turgan va ularni bir matndagi yunon nomlari bilan taqqoslash mumkin edi."
+          ],
+          "answer": 3,
+          "explain": "Matn: “compared the cartouches, oval frames around royal names, with the Greek names in the same text”."
+        },
+        {
+          "id": "rwb15q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“a writing system that had been silent for more than a thousand years” — silent so'zi bu yerda nimani bildiradi?",
+          "options": [
+            "Ovozsiz, jismonan tovush chiqarmaydigan",
+            "Sirlangan",
+            "O'qilmay, ishlatilmay qolgan",
+            "Qisqa"
+          ],
+          "answer": 2,
+          "explain": "Gap yozuv tizimi haqida; “silent” bu yerda hech kim o'qiy olmagan, ya'ni o'qilmay qolgan ma'nosida."
+        },
+        {
+          "id": "rwb15q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "“The stone itself was never a key in any physical sense” gapining vazifasi nima?",
+          "options": [
+            "Toshning vaznini tushuntiradi.",
+            "“Kalit” metaforasini tuzatib, topilmaning o'zi emas, olimlarning mehnati hal qiluvchi bo'lganini ta'kidlaydi.",
+            "Champollionning xatosini ko'rsatadi.",
+            "Yunon tilining ahamiyatini rad etadi."
+          ],
+          "answer": 1,
+          "explain": "Gap “it was a bilingual sample, and its value depended on the patience of people” deb davom etadi — ya'ni muallif metaforani aniqlashtiradi."
+        },
+        {
+          "id": "rwb15q6",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Agar toshda yunoncha variant bo'lmaganida, nima bo'lardi?",
+          "options": [
+            "Tosh baribir bir xil qimmatli bo'lardi.",
+            "Iyerogliflar osonroq o'qilardi.",
+            "Tosh muzeyga tushmasdi.",
+            "Olimlarda tanish tilga tayangan boshlang'ich nuqta bo'lmasdi, shuning uchun o'qish ancha qiyinlashardi."
+          ],
+          "answer": 3,
+          "explain": "Matn “Scholars could read Greek. The stone therefore offered a way into a writing system...” deydi — yunoncha matn butun imkoniyatning asosi bo'lgan."
+        }
+      ]
+    },
+    {
+      "id": "rwb-16",
+      "title": "Why city birds sing higher",
+      "passage": "City noise is not random. Traffic produces a low, steady rumble that masks sounds in the same frequency range, and birds that sing in that range are the ones most affected. Comparisons of urban and rural populations of the same species ___ found a consistent pattern: city birds sing higher. In great tits, the shift is measurable within a few years of a road being built, which is too fast for evolution by selection to explain, so the change is probably a flexible adjustment rather than an inherited one. Some studies suggest the higher songs travel better through traffic noise; others note that birds in noisy areas simply sing louder, and that pitch rises as a by-product of effort. Both mechanisms may operate. What is clear is that the acoustic environment shapes behaviour, and that a species unable to adjust may quietly disappear from the loudest parts of its range.",
+      "skill": "sat-inference",
+      "skillName": "Xulosa chiqarish",
+      "questions": [
+        {
+          "id": "rwb16q1",
+          "type": "mcq",
+          "skill": "sat-mainidea",
+          "prompt": "Matnning asosiy fikri qaysi?",
+          "options": [
+            "Shahar shovqini qushlarga umuman ta'sir qilmaydi.",
+            "Qushlar faqat past ovozda sayraydi.",
+            "Shahar shovqini qushlarning sayrash balandligini o'zgartiradi; bu o'zgarish moslashuvchan bo'lishi mumkin, moslasha olmagan turlar esa shovqinli hududlardan yo'qolishi mumkin.",
+            "Qushlar ovozini faqat irsiy yo'l bilan o'zgartiradi."
+          ],
+          "answer": 2,
+          "explain": "Matn “city birds sing higher”, “a flexible adjustment rather than an inherited one” va “a species unable to adjust may quietly disappear” degan fikrlarni birlashtiradi."
+        },
+        {
+          "id": "rwb16q2",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Katta jayralarda balandlik o'zgarishi qancha vaqt ichida kuzatiladi?",
+          "options": [
+            "Yo'l qurilgandan keyin bir necha yil ichida.",
+            "Bir asrdan keyin.",
+            "Bir kunda.",
+            "Hech qachon kuzatilmaydi."
+          ],
+          "answer": 0,
+          "explain": "Matn: “the shift is measurable within a few years of a road being built”."
+        },
+        {
+          "id": "rwb16q3",
+          "type": "mcq",
+          "skill": "sat-inference",
+          "prompt": "Nega muallif bu o'zgarishni tabiiy tanlanish bilan izohlamaydi?",
+          "options": [
+            "Chunki qushlar juda uzoq yashaydi.",
+            "Chunki shovqin juda kuchli.",
+            "Chunki qushlar ko'chib ketmaydi.",
+            "Chunki o'zgarish juda tez — bir necha yil ichida — sodir bo'ladi, bu evolyutsiya uchun juda qisqa muddat."
+          ],
+          "answer": 3,
+          "explain": "“which is too fast for evolution by selection to explain, so the change is probably a flexible adjustment” — tezlik evolyutsiyani istisno qiladi."
+        },
+        {
+          "id": "rwb16q4",
+          "type": "mcq",
+          "skill": "sat-vocab",
+          "prompt": "“a low, steady rumble that masks sounds in the same frequency range” — masks so'zining ma'nosi nima?",
+          "options": [
+            "Kuchaytiradi",
+            "Bosib ketadi, eshitilmaydigan qiladi",
+            "Yozib oladi",
+            "Takrorlaydi"
+          ],
+          "answer": 1,
+          "explain": "Kontekst: past chastotali shovqin “birds that sing in that range are the ones most affected” — ya'ni tovushlarni bosib ketadi."
+        },
+        {
+          "id": "rwb16q5",
+          "type": "mcq",
+          "skill": "sat-structure",
+          "prompt": "“Both mechanisms may operate.” gapining vazifasi nima?",
+          "options": [
+            "Birinchi tushuntirishni rad etadi.",
+            "Yangi tadqiqotni taklif qiladi.",
+            "Raqobatlashuvchi ikkita tushuntirishni ham e'tirof etib, munozarani yumshatadi.",
+            "Matnning xulosasini beradi."
+          ],
+          "answer": 2,
+          "explain": "Gapdan oldin ikki variant keltiriladi: “Some studies suggest ... others note ...”; gap ikkalasini ham mumkin deb e'tirof etadi."
+        },
+        {
+          "id": "rwb16q6",
+          "type": "mcq",
+          "skill": "sat-grammar",
+          "prompt": "Quyidagi gapdagi bo'sh joyni to'ldiring: “Comparisons of urban and rural populations of the same species ___ found a consistent pattern: city birds sing higher.”",
+          "options": [
+            "have",
+            "has",
+            "having",
+            "is"
+          ],
+          "answer": 0,
+          "explain": "Ega — “Comparisons” (ko'plik), shuning uchun “have found”. “of urban and rural populations” — qo'shimcha aniqlovchi, egani o'zgartirmaydi."
+        },
+        {
+          "id": "rwb16q7",
+          "type": "mcq",
+          "skill": "sat-detail",
+          "prompt": "Matnda qanday ikki mexanizm keltiriladi?",
+          "options": [
+            "Qushlarning ko'chishi va uya qurishi.",
+            "Balandroq sayrash shovqin orqali yaxshiroq o'tadi; qushlar shunchaki balandroq sayraydi va ohang kuchaygan harakat natijasida ko'tariladi.",
+            "Oziq miqdori va harorat.",
+            "Yomg'ir va shamol."
+          ],
+          "answer": 1,
+          "explain": "Matn: “the higher songs travel better through traffic noise; others note that birds in noisy areas simply sing louder, and that pitch rises as a by-product of effort”."
+        }
+      ]
+    }
+  ]
+}

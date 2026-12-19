@@ -1,0 +1,1110 @@
+{
+  "scripts": [
+    {
+      "id": "lb-01",
+      "title": "Hotel booking",
+      "part": 1,
+      "script": "Good evening, the Riverside Hotel. How can I help?\nHello, I'd like to book a double room for three nights, arriving on Friday the twelfth of May.\nCertainly. That's ninety-five pounds a night... sorry, I'm looking at last year's list. It's eighty-nine pounds, and breakfast is included.\nDoes that cover parking?\nParking is six pounds a day, but it's free if you book online.\nI'll book online, then.\nCould I take your name?\nDaniel Bennett.\nIs that one T?\nNo, two Ts: B-E-N-N-E-T-T.\nThank you. And a contact number?\n07700 900 412.\nWe can offer room 214, which faces the street. Room 241 at the back is quieter, so I'd recommend that one.\nYes, 241, please.\nCheck-in opens at two o'clock.\nPerfect, see you Friday.",
+      "questions": [
+        {
+          "id": "lb01q1",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The guest will stay for ______ nights.",
+          "accepted": ["three", "3"],
+          "explain": "Skriptda \"for three nights\" deyilgan, ya'ni mehmon uch kecha qoladi."
+        },
+        {
+          "id": "lb01q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What is the price per night?",
+          "options": ["89 pounds", "95 pounds", "6 pounds", "80 pounds"],
+          "answer": 0,
+          "explain": "\"It's eighty-nine pounds\" - bir kecha 89 funt; 95 funt eski narx sifatida birinchi aytilgan (tuzoq)."
+        },
+        {
+          "id": "lb01q3",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The guest's surname is ______.",
+          "accepted": ["Bennett", "bennett"],
+          "explain": "\"Daniel Bennett... two Ts: B-E-N-N-E-T-T\" - familiya Bennett."
+        },
+        {
+          "id": "lb01q4",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The receptionist recommends room ______.",
+          "accepted": ["241"],
+          "explain": "\"Room 241 at the back is quieter, so I'd recommend that one\" - tavsiya etilgan xona 241; 214 chalg'ituvchi raqam."
+        },
+        {
+          "id": "lb01q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "How much does parking cost per day if the guest does not book online?",
+          "options": ["Six pounds", "Free", "Twelve pounds", "Nine pounds"],
+          "answer": 0,
+          "explain": "\"Parking is six pounds a day, but it's free if you book online\" - onlayn band qilmasa, kuniga 6 funt."
+        },
+        {
+          "id": "lb01q6",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Check-in opens at ______ o'clock.",
+          "accepted": ["two", "2"],
+          "explain": "\"Check-in opens at two o'clock\" - ro'yxatdan o'tish soat ikkida boshlanadi."
+        },
+        {
+          "id": "lb01q7",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What is included in the room price?",
+          "options": ["Breakfast", "Parking", "Dinner", "Airport transfer"],
+          "answer": 0,
+          "explain": "\"It's eighty-nine pounds, and breakfast is included\" - nonushta narxga kiradi."
+        },
+        {
+          "id": "lb01q8",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The last three digits of the phone number are ______.",
+          "accepted": ["412"],
+          "explain": "\"07700 900 412\" - telefon raqamining oxirgi uch raqami 412."
+        },
+        {
+          "id": "lb01q9",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The guest arrives on ______.",
+          "accepted": ["Friday", "friday"],
+          "explain": "\"arriving on Friday the twelfth of May\" - kelish kuni juma."
+        },
+        {
+          "id": "lb01q10",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Why does the receptionist prefer room 241?",
+          "options": ["It is quieter", "It is larger", "It is cheaper", "It has a view"],
+          "answer": 0,
+          "explain": "\"Room 241 at the back is quieter\" - orqa tomondagi xona tinchroq."
+        }
+      ]
+    },
+    {
+      "id": "lb-02",
+      "title": "Campus registration",
+      "part": 1,
+      "script": "Hello, is this the student registration office?\nYes, how can I help?\nI'm starting the Business Diploma next month and I need to register.\nCertainly. Your student number is S4702... sorry, S4708. Please write that down carefully.\nThanks. Is there a registration fee?\nThere is: ninety pounds, and it covers your first library card.\nI thought it was a hundred and twenty.\nThat's for full degree students.\nRight. When does enrolment close?\nOn the twenty-sixth of August, though international students must register by the nineteenth.\nI'm local.\nThen the twenty-sixth is fine.\nWhere do I go?\nBuilding C, room 12, on the ground floor. Not Building D, that's for exams.\nDo I need photos?\nYes, two passport photos and your identity card. Orientation is on the second of September at ten in the morning.",
+      "questions": [
+        {
+          "id": "lb02q1",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The student's number is ______.",
+          "accepted": ["S4708", "s4708"],
+          "explain": "\"Your student number is S4702... sorry, S4708\" - to'g'ri raqam S4708; S4702 tuzoq."
+        },
+        {
+          "id": "lb02q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "How much is the registration fee?",
+          "options": ["90 pounds", "120 pounds", "19 pounds", "26 pounds"],
+          "answer": 0,
+          "explain": "\"ninety pounds\" - ro'yxatdan o'tish to'lovi 90 funt; 120 funt to'liq bakalavriat talabalari uchun."
+        },
+        {
+          "id": "lb02q3",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Local students must enrol by ______ August.",
+          "accepted": ["26", "26th", "twenty-sixth", "twenty sixth"],
+          "explain": "\"On the twenty-sixth of August\" - mahalliy talabalar 26-avgustgacha ro'yxatdan o'tadi."
+        },
+        {
+          "id": "lb02q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Which building should the student go to?",
+          "options": ["Building C", "Building D", "Building B", "Building A"],
+          "answer": 0,
+          "explain": "\"Building C, room 12... Not Building D\" - C binosi; D binosi imtihonlar uchun."
+        },
+        {
+          "id": "lb02q5",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The office is in room ______.",
+          "accepted": ["12", "twelve"],
+          "explain": "\"room 12, on the ground floor\" - xona 12, birinchi qavatda."
+        },
+        {
+          "id": "lb02q6",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Students must bring ______ passport photos.",
+          "accepted": ["two", "2"],
+          "explain": "\"two passport photos and your identity card\" - ikkita pasport fotosurati."
+        },
+        {
+          "id": "lb02q7",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What time does orientation start?",
+          "options": ["10 a.m.", "9 a.m.", "2 p.m.", "12 p.m."],
+          "answer": 0,
+          "explain": "\"Orientation is on the second of September at ten in the morning\" - soat 10:00 da."
+        },
+        {
+          "id": "lb02q8",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The student is enrolling on the ______ Diploma.",
+          "accepted": ["Business", "business"],
+          "explain": "\"I'm starting the Business Diploma next month\" - Business diplomiga yozilmoqda."
+        },
+        {
+          "id": "lb02q9",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What does the registration fee cover?",
+          "options": ["A library card", "Textbooks", "Parking", "Exam entry"],
+          "answer": 0,
+          "explain": "\"it covers your first library card\" - to'lov birinchi kutubxona kartasini qoplaydi."
+        },
+        {
+          "id": "lb02q10",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Orientation is on ______ September.",
+          "accepted": ["2", "2nd", "second"],
+          "explain": "\"Orientation is on the second of September\" - 2-sentabr."
+        }
+      ]
+    },
+    {
+      "id": "lb-03",
+      "title": "Old Town walking tour",
+      "part": 2,
+      "script": "Good morning, everyone, and welcome to the Old Town walking tour. I'm your guide, Tomas. Before we set off, a few practical points. We'll meet back at the fountain... actually, no, the fountain is being repaired, so we'll finish at the clock tower instead. The tower, please, not the cathedral steps. The tour lasts about ninety minutes, not the forty-five printed in your leaflets, because we've added the market. We'll walk roughly two kilometres at a gentle pace, so trainers are ideal. There are two short breaks, and toilets are available at the museum cafe halfway round. Today's group is limited to eighteen people, so please stay together. Photography is allowed everywhere except inside the chapel. If you get lost, my mobile number is on the back of your ticket. Right, follow me to the bridge.",
+      "questions": [
+        {
+          "id": "lb03q1",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The guide's name is ______.",
+          "accepted": ["Tomas", "tomas"],
+          "explain": "\"I'm your guide, Tomas\" - gidning ismi Tomas."
+        },
+        {
+          "id": "lb03q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Where will the tour finish?",
+          "options": ["At the clock tower", "At the fountain", "At the cathedral steps", "At the museum cafe"],
+          "answer": 0,
+          "explain": "\"we'll finish at the clock tower instead\" - sayohat soat minorasida tugaydi; favvora ta'mirlanmoqda."
+        },
+        {
+          "id": "lb03q3",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The tour lasts about ______ minutes.",
+          "accepted": ["90", "ninety"],
+          "explain": "\"The tour lasts about ninety minutes\" - davomiyligi 90 daqiqa; leafletdagi 45 eski ma'lumot."
+        },
+        {
+          "id": "lb03q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What is today's group limit?",
+          "options": ["18 people", "8 people", "45 people", "90 people"],
+          "answer": 0,
+          "explain": "\"limited to eighteen people today\" - bugungi guruh 18 kishi."
+        },
+        {
+          "id": "lb03q5",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The walk is about ______ kilometres.",
+          "accepted": ["2", "two"],
+          "explain": "\"We'll walk roughly two kilometres\" - marshrut taxminan 2 kilometr."
+        },
+        {
+          "id": "lb03q6",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Where are the toilets?",
+          "options": ["At the museum cafe", "At the clock tower", "At the bridge", "At the chapel"],
+          "answer": 0,
+          "explain": "\"toilets are available at the museum cafe halfway round\" - muzey kafesida."
+        },
+        {
+          "id": "lb03q7",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Photography is not allowed inside the ______.",
+          "accepted": ["chapel"],
+          "explain": "\"Photography is allowed everywhere except inside the chapel\" - chapel ichida rasm olish taqiqlangan."
+        },
+        {
+          "id": "lb03q8",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The guide recommends wearing ______.",
+          "accepted": ["trainers"],
+          "explain": "\"so trainers are ideal\" - krossovka kiyish tavsiya etiladi."
+        },
+        {
+          "id": "lb03q9",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "There are ______ short breaks.",
+          "accepted": ["two", "2"],
+          "explain": "\"There are two short breaks\" - ikkita qisqa tanaffus bor."
+        },
+        {
+          "id": "lb03q10",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Why does the tour last longer than the leaflet says?",
+          "options": ["The market was added", "The fountain is closed", "There are more people", "The weather is good"],
+          "answer": 0,
+          "explain": "\"because we've added the market\" - bozor qo'shilgani uchun davomiylik oshgan."
+        }
+      ]
+    },
+    {
+      "id": "lb-04",
+      "title": "Gym membership",
+      "part": 1,
+      "script": "Hi, I'm calling about membership at the Northgate Gym.\nSure. Standard membership is forty pounds a month, and there's a joining fee of fifty pounds... though if you sign up before the thirtieth, we waive that completely.\nGood to know. Is there a contract?\nTwelve months, but you can freeze it for up to two months if you're ill or travelling.\nWhat about classes?\nThey're included, except spin, which is four pounds a session.\nWhen is the beginners' yoga class?\nTuesday at quarter past six... sorry, quarter to seven. It moved last week.\nAnd the pool?\nIt's closed for cleaning until the fifth of March. The sauna is still open.\nDo I need to book?\nYes, through the app, at least two hours ahead.\nI'll come in on Saturday.\nBring photo ID and your bank details.",
+      "questions": [
+        {
+          "id": "lb04q1",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The standard membership costs ______ pounds a month.",
+          "accepted": ["40", "forty"],
+          "explain": "\"Standard membership is forty pounds a month\" - oyiga 40 funt."
+        },
+        {
+          "id": "lb04q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What happens to the joining fee if you sign up before the thirtieth?",
+          "options": ["It is waived", "It doubles", "It becomes 40 pounds", "It is refunded after a year"],
+          "answer": 0,
+          "explain": "\"if you sign up before the thirtieth, we waive that completely\" - kirish to'lovi butunlay bekor qilinadi."
+        },
+        {
+          "id": "lb04q3",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The contract lasts ______ months.",
+          "accepted": ["12", "twelve"],
+          "explain": "\"Twelve months\" - shartnoma 12 oyga tuziladi."
+        },
+        {
+          "id": "lb04q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Which class costs extra?",
+          "options": ["Spin", "Yoga", "Pilates", "Swimming"],
+          "answer": 0,
+          "explain": "\"They're included, except spin, which is four pounds a session\" - barcha darslar kiradi, faqat spin pullik."
+        },
+        {
+          "id": "lb04q5",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The beginners' yoga class starts at ______.",
+          "accepted": ["6:45", "6.45", "quarter to seven", "six forty-five"],
+          "explain": "\"quarter past six... sorry, quarter to seven\" - to'g'ri vaqt 6:45; 6:15 tuzoq."
+        },
+        {
+          "id": "lb04q6",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The pool is closed until ______ March.",
+          "accepted": ["5", "5th", "fifth"],
+          "explain": "\"closed for cleaning until the fifth of March\" - basseyn 5-martgacha yopiq."
+        },
+        {
+          "id": "lb04q7",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "How far ahead must you book a class?",
+          "options": ["Two hours", "Twenty-four hours", "Thirty minutes", "One day"],
+          "answer": 0,
+          "explain": "\"through the app, at least two hours ahead\" - kamida 2 soat oldin band qilish kerak."
+        },
+        {
+          "id": "lb04q8",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Membership can be frozen for up to ______ months.",
+          "accepted": ["2", "two"],
+          "explain": "\"freeze it for up to two months\" - 2 oygacha muzlatish mumkin."
+        },
+        {
+          "id": "lb04q9",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Spin costs ______ pounds per session.",
+          "accepted": ["4", "four"],
+          "explain": "\"spin, which is four pounds a session\" - spin darsi 4 funt."
+        },
+        {
+          "id": "lb04q10",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What should the caller bring on Saturday?",
+          "options": ["Photo ID and bank details", "A swimming costume", "A signed contract", "Nothing"],
+          "answer": 0,
+          "explain": "\"Bring photo ID and your bank details\" - fotosuratli ID va bank ma'lumotlari kerak."
+        }
+      ]
+    },
+    {
+      "id": "lb-05",
+      "title": "Library opening changes",
+      "part": 2,
+      "script": "Good afternoon, this is an announcement for all library users. From next Monday, the Central Library will open at half past eight instead of nine, and it will close at eight in the evening on weekdays. On Saturdays we close at five, as before, and we are now open on Sundays from eleven until four. Please note one change: the library will no longer close on Wednesdays for staff training. The study room on the second floor can be booked for a maximum of three hours per person per day, and bookings open forty-eight hours in advance. Our children's reading club moves from Thursday to Friday at four o'clock. Borrowing limits stay at twelve items, but DVDs are now limited to four. Returns can be left in the outside box after hours. Lost cards cost three pounds to replace.",
+      "questions": [
+        {
+          "id": "lb05q1",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "On weekdays the library opens at ______.",
+          "accepted": ["8:30", "8.30", "half past eight"],
+          "explain": "\"will open at half past eight instead of nine\" - ish kunlari 8:30 da ochiladi."
+        },
+        {
+          "id": "lb05q2",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "On weekdays the library closes at ______ in the evening.",
+          "accepted": ["8", "eight"],
+          "explain": "\"close at eight in the evening on weekdays\" - kechqurun 8 da yopiladi."
+        },
+        {
+          "id": "lb05q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What are the Sunday opening hours?",
+          "options": ["11 a.m. to 4 p.m.", "9 a.m. to 5 p.m.", "8 a.m. to 8 p.m.", "Closed all day"],
+          "answer": 0,
+          "explain": "\"open on Sundays from eleven until four\" - yakshanba 11:00 dan 16:00 gacha."
+        },
+        {
+          "id": "lb05q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "On which day will the library no longer close for staff training?",
+          "options": ["Wednesday", "Monday", "Friday", "Sunday"],
+          "answer": 0,
+          "explain": "\"will no longer close on Wednesdays for staff training\" - chorshanba kuni endi yopilmaydi."
+        },
+        {
+          "id": "lb05q5",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The study room can be booked for up to ______ hours a day.",
+          "accepted": ["3", "three"],
+          "explain": "\"a maximum of three hours per person per day\" - kuniga 3 soatgacha."
+        },
+        {
+          "id": "lb05q6",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Bookings open ______ hours in advance.",
+          "accepted": ["48", "forty-eight", "forty eight"],
+          "explain": "\"bookings open forty-eight hours in advance\" - 48 soat oldin band qilish mumkin."
+        },
+        {
+          "id": "lb05q7",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The children's reading club is now on ______.",
+          "accepted": ["Friday", "friday"],
+          "explain": "\"moves from Thursday to Friday at four o'clock\" - to'garak juma kuniga o'tdi."
+        },
+        {
+          "id": "lb05q8",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What is the borrowing limit?",
+          "options": ["12 items", "4 items", "3 items", "48 items"],
+          "answer": 0,
+          "explain": "\"Borrowing limits stay at twelve items\" - limit 12 ta."
+        },
+        {
+          "id": "lb05q9",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Borrowers may take ______ DVDs at a time.",
+          "accepted": ["4", "four"],
+          "explain": "\"DVDs are now limited to four\" - bir martada 4 ta DVD."
+        },
+        {
+          "id": "lb05q10",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "How much does a replacement card cost?",
+          "options": ["3 pounds", "12 pounds", "4 pounds", "Nothing"],
+          "answer": 0,
+          "explain": "\"Lost cards cost three pounds to replace\" - yo'qolgan karta uchun 3 funt."
+        }
+      ]
+    },
+    {
+      "id": "lb-06",
+      "title": "Museum visit briefing",
+      "part": 2,
+      "script": "Welcome to the Harlow Museum. Tickets are fourteen pounds, but students pay eleven, and under-fives come in free. The main exhibition, about ancient Egypt, is in room 3... I do apologise, room 5, at the top of the stairs. It closes at half past four, so I would start there. The cafe on the ground floor stops serving hot food at three, though drinks are available until closing at five. Guided talks take place at eleven and two, and they last twenty-five minutes. There is a lift beside the shop, but the east stairs are closed for painting. Finally, large bags must go in the lockers, which cost one pound and are refundable. Photography without flash is fine, but tripods are not. If you have questions, my colleague Ruth at the desk can help.",
+      "questions": [
+        {
+          "id": "lb06q1",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Students pay ______ pounds for a ticket.",
+          "accepted": ["11", "eleven"],
+          "explain": "\"students pay eleven\" - talabalar uchun chipta 11 funt."
+        },
+        {
+          "id": "lb06q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "How much do under-fives pay?",
+          "options": ["Nothing", "11 pounds", "14 pounds", "1 pound"],
+          "answer": 0,
+          "explain": "\"under-fives come in free\" - 5 yoshgacha bo'lganlar bepul."
+        },
+        {
+          "id": "lb06q3",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The Egypt exhibition is in room ______.",
+          "accepted": ["5", "five"],
+          "explain": "\"room 3... I do apologise, room 5\" - to'g'ri xona 5; 3 chalg'ituvchi raqam."
+        },
+        {
+          "id": "lb06q4",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The exhibition closes at ______.",
+          "accepted": ["4:30", "4.30", "half past four"],
+          "explain": "\"It closes at half past four\" - ko'rgazma 16:30 da yopiladi."
+        },
+        {
+          "id": "lb06q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "When does the cafe stop serving hot food?",
+          "options": ["3 p.m.", "4:30 p.m.", "5 p.m.", "11 a.m."],
+          "answer": 0,
+          "explain": "\"stops serving hot food at three\" - issiq taom soat 15:00 da tugaydi."
+        },
+        {
+          "id": "lb06q6",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Guided talks last ______ minutes.",
+          "accepted": ["25", "twenty-five", "twenty five"],
+          "explain": "\"they last twenty-five minutes\" - ekskursiya suhbatlari 25 daqiqa."
+        },
+        {
+          "id": "lb06q7",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Which stairs are closed?",
+          "options": ["The east stairs", "The west stairs", "The main stairs", "All stairs"],
+          "answer": 0,
+          "explain": "\"the east stairs are closed for painting\" - sharqiy zinapoya bo'yash uchun yopiq."
+        },
+        {
+          "id": "lb06q8",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Lockers cost ______ pound and are refundable.",
+          "accepted": ["1", "one"],
+          "explain": "\"which cost one pound and are refundable\" - shkaf 1 funt va pul qaytariladi."
+        },
+        {
+          "id": "lb06q9",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What is the rule about photography?",
+          "options": ["No flash and no tripods", "No photography at all", "Flash is allowed", "Tripods are provided"],
+          "answer": 0,
+          "explain": "\"Photography without flash is fine, but tripods are not\" - flashsiz mumkin, shtativ taqiqlangan."
+        },
+        {
+          "id": "lb06q10",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The colleague at the desk is called ______.",
+          "accepted": ["Ruth", "ruth"],
+          "explain": "\"my colleague Ruth at the desk\" - stoldagi hamkasbi Rut."
+        }
+      ]
+    },
+    {
+      "id": "lb-07",
+      "title": "River clean-up volunteering",
+      "part": 2,
+      "script": "Thank you for coming to the Green Rivers volunteer evening. I'm Priya, the volunteer coordinator. Most of our river clean-up shifts run for three hours, usually from half past eight until half past eleven, though the leaflet says four hours, and I'm afraid that is out of date. We meet at the boathouse on Mill Lane, not the main office on Bridge Street. We provide gloves, bags and a safety briefing, but you must bring waterproof boots and a refillable water bottle. Groups are capped at fifteen volunteers so that everyone gets a task. Last year we collected two hundred and forty kilos of rubbish, and we hope to beat that. The next clean-up is on Sunday the seventh of June. Training is not required, but anyone under sixteen needs a signed form from a parent. Tea and biscuits are free afterwards.",
+      "questions": [
+        {
+          "id": "lb07q1",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "A clean-up shift lasts ______ hours.",
+          "accepted": ["3", "three"],
+          "explain": "\"shifts run for three hours\" - smena 3 soat davom etadi."
+        },
+        {
+          "id": "lb07q2",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Shifts usually start at ______.",
+          "accepted": ["8:30", "8.30", "half past eight"],
+          "explain": "\"usually from half past eight until half past eleven\" - smena 8:30 da boshlanadi."
+        },
+        {
+          "id": "lb07q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Where do volunteers meet?",
+          "options": ["At the boathouse on Mill Lane", "At the main office on Bridge Street", "At the town hall", "At the railway station"],
+          "answer": 0,
+          "explain": "\"We meet at the boathouse on Mill Lane, not the main office on Bridge Street\" - qayiqxonada uchrashiladi."
+        },
+        {
+          "id": "lb07q4",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Groups are limited to ______ volunteers.",
+          "accepted": ["15", "fifteen"],
+          "explain": "\"Groups are capped at fifteen volunteers\" - guruh 15 kishi bilan cheklangan."
+        },
+        {
+          "id": "lb07q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "How much rubbish was collected last year?",
+          "options": ["240 kilos", "214 kilos", "15 kilos", "7 kilos"],
+          "answer": 0,
+          "explain": "\"we collected two hundred and forty kilos of rubbish\" - o'tgan yili 240 kg chiqindi yig'ilgan."
+        },
+        {
+          "id": "lb07q6",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The next clean-up is on ______ June.",
+          "accepted": ["7", "7th", "seventh"],
+          "explain": "\"Sunday the seventh of June\" - keyingi tozalash 7-iyun."
+        },
+        {
+          "id": "lb07q7",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What must volunteers bring?",
+          "options": ["Waterproof boots and a water bottle", "Gloves and bags", "A signed form", "Tea and biscuits"],
+          "answer": 0,
+          "explain": "\"you must bring waterproof boots and a refillable water bottle\" - qo'lqop va paketlar tashkilotchilar tomonidan beriladi."
+        },
+        {
+          "id": "lb07q8",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Volunteers under ______ need a parent's signature.",
+          "accepted": ["16", "sixteen"],
+          "explain": "\"anyone under sixteen needs a signed form from a parent\" - 16 yoshgacha ota-ona imzosi kerak."
+        },
+        {
+          "id": "lb07q9",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The coordinator is called ______.",
+          "accepted": ["Priya", "priya"],
+          "explain": "\"I'm Priya, the volunteer coordinator\" - koordinatorning ismi Priya."
+        },
+        {
+          "id": "lb07q10",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What is out of date in the leaflet?",
+          "options": ["The shift length", "The meeting place", "The date", "The group size"],
+          "answer": 0,
+          "explain": "\"though the leaflet says four hours, and I'm afraid that is out of date\" - leafletdagi davomiylik eskirgan."
+        }
+      ]
+    },
+    {
+      "id": "lb-08",
+      "title": "Flat viewing",
+      "part": 1,
+      "script": "Hello, I'm ringing about the flat on Carter Road.\nAh yes, the two-bedroom on the second floor. The rent is eight hundred and fifty a month... sorry, eight hundred and twenty-five; the landlord reduced it last week.\nDoes that include bills?\nWater is included, but electricity and gas are separate, about sixty pounds a month in winter.\nWhat about the deposit?\nFive weeks' rent, so roughly nine hundred and fifty pounds.\nIs it furnished?\nPartly: there's a sofa, a table and a wardrobe, but no bed.\nWhen can I move in?\nThe first of October. The current tenants leave on the twenty-eighth of September.\nIs there parking?\nOne allocated space, number fourteen, behind the building.\nAnd pets?\nCats are allowed, but dogs are not.\nI'll view it on Thursday at half past five.",
+      "questions": [
+        {
+          "id": "lb08q1",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The rent is ______ pounds a month.",
+          "accepted": ["825", "eight hundred and twenty-five", "eight hundred and twenty five"],
+          "explain": "\"eight hundred and twenty-five; the landlord reduced it\" - ijara 825 funt; 850 funt tuzoq."
+        },
+        {
+          "id": "lb08q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Which bill is included in the rent?",
+          "options": ["Water", "Electricity", "Gas", "Internet"],
+          "answer": 0,
+          "explain": "\"Water is included, but electricity and gas are separate\" - faqat suv kiradi."
+        },
+        {
+          "id": "lb08q3",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Electricity and gas cost about ______ pounds a month in winter.",
+          "accepted": ["60", "sixty"],
+          "explain": "\"about sixty pounds a month in winter\" - qishda taxminan 60 funt."
+        },
+        {
+          "id": "lb08q4",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The deposit is ______ weeks' rent.",
+          "accepted": ["5", "five"],
+          "explain": "\"Five weeks' rent\" - depozit 5 haftalik ijaraga teng."
+        },
+        {
+          "id": "lb08q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Which item of furniture is missing?",
+          "options": ["A bed", "A sofa", "A table", "A wardrobe"],
+          "answer": 0,
+          "explain": "\"there's a sofa, a table and a wardrobe, but no bed\" - karavot yo'q."
+        },
+        {
+          "id": "lb08q6",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The tenant can move in on ______ October.",
+          "accepted": ["1", "1st", "first"],
+          "explain": "\"The first of October\" - 1-oktabrdan ko'chib kirish mumkin."
+        },
+        {
+          "id": "lb08q7",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The parking space is number ______.",
+          "accepted": ["14", "fourteen"],
+          "explain": "\"One allocated space, number fourteen\" - to'xtash joyi 14-raqam."
+        },
+        {
+          "id": "lb08q8",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Which pets are allowed?",
+          "options": ["Cats only", "Dogs only", "Cats and dogs", "No pets"],
+          "answer": 0,
+          "explain": "\"Cats are allowed, but dogs are not\" - faqat mushuklarga ruxsat."
+        },
+        {
+          "id": "lb08q9",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The viewing is on ______.",
+          "accepted": ["Thursday", "thursday"],
+          "explain": "\"I'll view it on Thursday at half past five\" - ko'rish payshanba kuni."
+        },
+        {
+          "id": "lb08q10",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "When do the current tenants leave?",
+          "options": ["28 September", "1 October", "28 October", "14 September"],
+          "answer": 0,
+          "explain": "\"The current tenants leave on the twenty-eighth of September\" - hozirgi ijarachilar 28-sentabrda chiqadi."
+        }
+      ]
+    },
+    {
+      "id": "lb-09",
+      "title": "Urban trees and city cooling",
+      "part": 4,
+      "script": "Today I'll examine how urban trees cool cities. A popular claim is that street trees lower summer temperatures by five degrees, but recent measurements put the realistic figure closer to two degrees at peak afternoon heat. The effect depends on canopy cover. Neighbourhoods with more than thirty per cent canopy were on average three degrees cooler than those with less than ten per cent. Interestingly, crown shape mattered more than leaf size, because broad crowns shade paving, and shaded paving releases much less stored heat at night. Maintenance is the main cost: a young street tree needs about forty litres of water a week for two summers. Melbourne's tree survey, often said to date from the nineteen nineties, actually began in nineteen eighty-four, and the city now values its canopy at roughly two hundred and eighty million dollars.",
+      "questions": [
+        {
+          "id": "lb09q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What cooling effect do recent measurements suggest?",
+          "options": ["About 2 degrees", "About 5 degrees", "About 3 degrees", "About 10 degrees"],
+          "answer": 0,
+          "explain": "\"closer to two degrees at peak afternoon heat\" - taxminan 2 daraja; 5 daraja ommaviy fikr (tuzoq)."
+        },
+        {
+          "id": "lb09q2",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Neighbourhoods with more than ______ per cent canopy were cooler.",
+          "accepted": ["30", "thirty"],
+          "explain": "\"more than thirty per cent canopy\" - 30 foizdan ko'p soyabonli hududlar."
+        },
+        {
+          "id": "lb09q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "How much cooler were those neighbourhoods on average?",
+          "options": ["3 degrees", "2 degrees", "5 degrees", "10 degrees"],
+          "answer": 0,
+          "explain": "\"were on average three degrees cooler\" - o'rtacha 3 daraja salqinroq."
+        },
+        {
+          "id": "lb09q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What mattered more than leaf size?",
+          "options": ["Crown shape", "Trunk height", "Tree age", "Root depth"],
+          "answer": 0,
+          "explain": "\"crown shape mattered more than leaf size\" - toj shakli muhimroq."
+        },
+        {
+          "id": "lb09q5",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "A young street tree needs about ______ litres of water a week.",
+          "accepted": ["40", "forty"],
+          "explain": "\"about forty litres of water a week\" - haftasiga 40 litr suv."
+        },
+        {
+          "id": "lb09q6",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "This watering is needed for the first ______ summers.",
+          "accepted": ["2", "two"],
+          "explain": "\"for two summers\" - dastlabki 2 yoz davomida."
+        },
+        {
+          "id": "lb09q7",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Melbourne's tree survey began in ______.",
+          "accepted": ["1984", "nineteen eighty-four", "nineteen eighty four"],
+          "explain": "\"actually began in nineteen eighty-four\" - tadqiqot 1984-yilda boshlangan; 1990s tuzoq."
+        },
+        {
+          "id": "lb09q8",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "How much is Melbourne's canopy valued at?",
+          "options": ["280 million dollars", "280 thousand dollars", "84 million dollars", "30 million dollars"],
+          "answer": 0,
+          "explain": "\"valued at roughly two hundred and eighty million dollars\" - 280 million dollar."
+        },
+        {
+          "id": "lb09q9",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The city discussed in the lecture is ______.",
+          "accepted": ["Melbourne", "melbourne"],
+          "explain": "\"Melbourne's tree survey\" - ma'ruzada Melburn shahri tilga olinadi."
+        },
+        {
+          "id": "lb09q10",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Why is shaded paving important?",
+          "options": ["It releases less heat at night", "It absorbs pollution", "It needs no water", "It reflects sunlight"],
+          "answer": 0,
+          "explain": "\"shaded paving releases much less stored heat at night\" - kechasi kamroq issiqlik chiqaradi."
+        }
+      ]
+    },
+    {
+      "id": "lb-10",
+      "title": "Sleep research",
+      "part": 4,
+      "script": "Today's lecture looks at what sleep actually does. You've probably heard the advice that adults need eight hours a night, but the largest recent review found that seven hours is associated with the lowest health risk; the eight-hour figure comes from small studies in the nineteen sixties. Sleep cycles last roughly ninety minutes, and we complete four to six of them per night. During deep sleep, the brain clears metabolic waste through the glymphatic system, which is far less active when we are awake. REM sleep, which occupies about twenty per cent of adult sleep rather than the twenty-five per cent often quoted, is important for emotional memory. Interestingly, caffeine has a half-life of about five hours, so a coffee at four in the afternoon still affects sleep at nine. The study I'll focus on tracked one thousand and twenty-four nurses over ten years.",
+      "questions": [
+        {
+          "id": "lb10q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "According to the largest review, how much sleep is linked to the lowest health risk?",
+          "options": ["Seven hours", "Eight hours", "Six hours", "Nine hours"],
+          "answer": 0,
+          "explain": "\"seven hours is associated with the lowest health risk\" - 7 soat; 8 soat tuzoq."
+        },
+        {
+          "id": "lb10q2",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "A sleep cycle lasts about ______ minutes.",
+          "accepted": ["90", "ninety"],
+          "explain": "\"Sleep cycles last roughly ninety minutes\" - sikl 90 daqiqa."
+        },
+        {
+          "id": "lb10q3",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "We complete four to ______ cycles a night.",
+          "accepted": ["6", "six"],
+          "explain": "\"we complete four to six of them per night\" - kechada 6 tagacha sikl."
+        },
+        {
+          "id": "lb10q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "When does the brain clear metabolic waste?",
+          "options": ["During deep sleep", "During REM sleep", "When awake", "During light sleep"],
+          "answer": 0,
+          "explain": "\"During deep sleep, the brain clears metabolic waste\" - chuqur uyqu paytida."
+        },
+        {
+          "id": "lb10q5",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "REM sleep occupies about ______ per cent of adult sleep.",
+          "accepted": ["20", "twenty"],
+          "explain": "\"about twenty per cent of adult sleep rather than the twenty-five per cent often quoted\" - 20 foiz; 25 foiz tuzoq."
+        },
+        {
+          "id": "lb10q6",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "REM sleep is important for what?",
+          "options": ["Emotional memory", "Muscle repair", "Appetite control", "Vision"],
+          "answer": 0,
+          "explain": "\"is important for emotional memory\" - emotsional xotira uchun muhim."
+        },
+        {
+          "id": "lb10q7",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Caffeine has a half-life of about ______ hours.",
+          "accepted": ["5", "five"],
+          "explain": "\"a half-life of about five hours\" - yarim yemirilish davri 5 soat."
+        },
+        {
+          "id": "lb10q8",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The study tracked ______ nurses.",
+          "accepted": ["1024", "1,024", "one thousand and twenty-four", "one thousand and twenty four"],
+          "explain": "\"tracked one thousand and twenty-four nurses\" - 1024 nafar hamshira."
+        },
+        {
+          "id": "lb10q9",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "How long did the study last?",
+          "options": ["Ten years", "Five years", "Seven years", "Twenty years"],
+          "answer": 0,
+          "explain": "\"over ten years\" - tadqiqot 10 yil davom etgan."
+        },
+        {
+          "id": "lb10q10",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Waste is cleared through the ______ system.",
+          "accepted": ["glymphatic"],
+          "explain": "\"through the glymphatic system\" - glimfatik tizim orqali."
+        }
+      ]
+    },
+    {
+      "id": "lb-11",
+      "title": "Household recycling",
+      "part": 4,
+      "script": "Let's turn to household recycling. The figure you often see is that recycling saves seventy per cent of the energy needed to make new paper, but the more careful estimate for this region is sixty-five per cent, because transport is included. Contamination is the biggest problem: if more than fifteen per cent of a bin is wrong, the whole load may be rejected. Glass can be recycled indefinitely, whereas paper fibres shorten with each cycle and can be reused about six times. Aluminium is the standout material, saving around ninety-five per cent of the energy required to produce it from raw ore, and it can be back on shelves in sixty days. Finally, food waste collected separately is converted into compost at a plant in the east of the city, which processes forty thousand tonnes a year.",
+      "questions": [
+        {
+          "id": "lb11q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "How much energy does recycling save for paper in this region?",
+          "options": ["65 per cent", "70 per cent", "15 per cent", "95 per cent"],
+          "answer": 0,
+          "explain": "\"the more careful estimate for this region is sixty-five per cent\" - 65 foiz; 70 foiz tuzoq."
+        },
+        {
+          "id": "lb11q2",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "A bin is rejected if contamination exceeds ______ per cent.",
+          "accepted": ["15", "fifteen"],
+          "explain": "\"if more than fifteen per cent of a bin is wrong\" - 15 foizdan oshsa, yuk rad etiladi."
+        },
+        {
+          "id": "lb11q3",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Paper fibres can be reused about ______ times.",
+          "accepted": ["6", "six"],
+          "explain": "\"can be reused about six times\" - qog'oz tolalari 6 marta qayta ishlatiladi."
+        },
+        {
+          "id": "lb11q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What is said about glass?",
+          "options": ["It can be recycled indefinitely", "It can be recycled six times", "It cannot be recycled", "Only clear glass is recycled"],
+          "answer": 0,
+          "explain": "\"Glass can be recycled indefinitely\" - shisha cheksiz qayta ishlanadi."
+        },
+        {
+          "id": "lb11q5",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Aluminium saves about ______ per cent of the energy.",
+          "accepted": ["95", "ninety-five", "ninety five"],
+          "explain": "\"saving around ninety-five per cent of the energy\" - alyuminiy 95 foiz energiya tejaydi."
+        },
+        {
+          "id": "lb11q6",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Recycled aluminium can be back on shelves in ______ days.",
+          "accepted": ["60", "sixty"],
+          "explain": "\"it can be back on shelves in sixty days\" - 60 kunda javonlarga qaytadi."
+        },
+        {
+          "id": "lb11q7",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What happens to food waste collected separately?",
+          "options": ["It becomes compost", "It becomes biogas", "It is burned", "It is exported"],
+          "answer": 0,
+          "explain": "\"food waste collected separately is converted into compost\" - kompostga aylanadi."
+        },
+        {
+          "id": "lb11q8",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The plant processes ______ tonnes a year.",
+          "accepted": ["40,000", "40000", "forty thousand"],
+          "explain": "\"processes forty thousand tonnes a year\" - yiliga 40 000 tonna."
+        },
+        {
+          "id": "lb11q9",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Where is the compost plant?",
+          "options": ["In the east of the city", "In the north of the city", "Near the port", "Outside the region"],
+          "answer": 0,
+          "explain": "\"at a plant in the east of the city\" - zavod shaharning sharqida."
+        },
+        {
+          "id": "lb11q10",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Contamination is the ______ problem.",
+          "accepted": ["biggest"],
+          "explain": "\"Contamination is the biggest problem\" - ifloslanish eng katta muammo."
+        }
+      ]
+    },
+    {
+      "id": "lb-12",
+      "title": "History of maps",
+      "part": 4,
+      "script": "Today we consider the history of maps. The oldest known map is often said to be two and a half thousand years old, but the Babylonian clay tablet in the British Museum is closer to four thousand five hundred years old. It shows a river valley, not a city, as many textbooks claim. Medieval European maps placed Jerusalem at the centre, reflecting theology rather than geography. The portolan charts used by sailors from the thirteenth century were practical: they marked coastlines and compass directions but left inland areas blank. Mercator's projection of fifteen sixty-nine was designed for navigation, because straight lines on it correspond to constant compass bearings; its distortion of area was a known trade-off, not an error. Modern digital maps still use similar projections, though they correct scale locally.",
+      "questions": [
+        {
+          "id": "lb12q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "How old is the Babylonian clay tablet?",
+          "options": ["About 4,500 years", "About 2,500 years", "About 3,000 years", "About 1,500 years"],
+          "answer": 0,
+          "explain": "\"closer to four thousand five hundred years old\" - 4500 yil; 2500 yil tuzoq."
+        },
+        {
+          "id": "lb12q2",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The tablet shows a ______ valley.",
+          "accepted": ["river"],
+          "explain": "\"It shows a river valley, not a city\" - daryo vodiysi tasvirlangan."
+        },
+        {
+          "id": "lb12q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What did medieval European maps place at the centre?",
+          "options": ["Jerusalem", "Rome", "Babylon", "London"],
+          "answer": 0,
+          "explain": "\"Medieval European maps placed Jerusalem at the centre\" - markazda Quddus."
+        },
+        {
+          "id": "lb12q4",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Portolan charts appeared in the ______ century.",
+          "accepted": ["13th", "thirteenth"],
+          "explain": "\"from the thirteenth century\" - 13-asrdan boshlab."
+        },
+        {
+          "id": "lb12q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What did portolan charts leave blank?",
+          "options": ["Inland areas", "Coastlines", "Compass directions", "Ports"],
+          "answer": 0,
+          "explain": "\"they marked coastlines and compass directions but left inland areas blank\" - ichki hududlar bo'sh qolgan."
+        },
+        {
+          "id": "lb12q6",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Mercator's projection dates from ______.",
+          "accepted": ["1569", "fifteen sixty-nine", "fifteen sixty nine"],
+          "explain": "\"Mercator's projection of fifteen sixty-nine\" - 1569-yil."
+        },
+        {
+          "id": "lb12q7",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "What was Mercator's projection designed for?",
+          "options": ["Navigation", "Farming", "Religious teaching", "Education"],
+          "answer": 0,
+          "explain": "\"was designed for navigation\" - navigatsiya uchun yaratilgan."
+        },
+        {
+          "id": "lb12q8",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "How does the lecture describe Mercator's distortion of area?",
+          "options": ["A known trade-off", "A simple mistake", "A secret", "A modern correction"],
+          "answer": 0,
+          "explain": "\"its distortion of area was a known trade-off, not an error\" - ma'lum murosa, xato emas."
+        },
+        {
+          "id": "lb12q9",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The tablet is kept in the ______ Museum.",
+          "accepted": ["British", "british"],
+          "explain": "\"the Babylonian clay tablet in the British Museum\" - Britaniya muzeyida."
+        },
+        {
+          "id": "lb12q10",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Straight lines on the projection correspond to constant ______ bearings.",
+          "accepted": ["compass"],
+          "explain": "\"correspond to constant compass bearings\" - doimiy kompas yo'nalishlariga mos keladi."
+        }
+      ]
+    }
+  ]
+}

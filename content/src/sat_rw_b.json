@@ -1,0 +1,475 @@
+{
+  "lessons": [
+    {
+      "id": "satrw-quantevidence",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-quant-evidence",
+      "skillName": "Miqdoriy dalil",
+      "skillAdvice": "Jadvaldagi raqamni da'vodagi so'z bilan bog'lang: qaysi ustun nimani o'lchaydi?",
+      "stage": 3,
+      "order": 110,
+      "minutes": 15,
+      "title": "Miqdoriy dalil: jadval nimani isbotlaydi",
+      "subtitle": "Raqamlarni o'qib, xulosani tanlash",
+      "video": {"title": "Khan Academy: Quantitative evidence", "query": "Khan Academy SAT quantitative evidence graphs tables"},
+      "visual": {"type": "steps", "title": "Jadval bilan ishlash", "steps": [
+        {"label": "1-qadam", "text": "Har ustun nomini o'qing: nima o'lchangan, qaysi birlikda?"},
+        {"label": "2-qadam", "text": "Savoldagi da'voga mos ustunni toping."},
+        {"label": "3-qadam", "text": "Faqat jadval ko'rsatgan xulosani tanlang, ortiqcha talqinni tashlang."}
+      ]},
+      "passage": "A district compared two tutoring formats over one semester. Students were assigned either to small-group tutoring twice a week or to an online question bank with no tutor. The table summarises the end-of-term results.\n\nGroup | Students | Average gain (points) | Completed 80%+ of sessions\nSmall-group | 120 | +14 | 78%\nOnline bank | 140 | +6 | 41%\n\nDistrict officials cautioned that students were not randomly assigned: those who chose small-group tutoring had previously scored slightly lower. Even so, the gap in gains was large enough to justify expanding the programme to four more schools, while keeping the online bank as a supplement.",
+      "explain": [
+        {"type": "p", "text": "Miqdoriy dalil savoli matn bilan birga jadval, grafik yoki diagramma beradi va 'Which conclusion is best supported by the data?' yoki 'Which statement is most consistent with the table?' deb so'raydi. Bu yerda ingliz tili bilan birga oddiy statistika o'qish ko'nikmasi tekshiriladi: ustun nomi, birlik, foiz va farqni to'g'ri o'qish."},
+        {"type": "p", "text": "Qanday tanish mumkin: savol matn ostida jadval bilan keladi va variantlarning barchasi 'the table shows...' uslubida bo'ladi. Eng katta xato — jadvalni o'qamasdan, matnning umumiy ohangiga tayanib javob berish. Jadvaldagi har bir raqam nimani o'lchayotganini bir marta aytib chiqing: talabalar soni, o'rtacha o'sish (ball), sessiyalarni bajarish foizi."},
+        {"type": "list", "items": [
+          "Ustun sarlavhasini o'qing: 'Average gain (points)' — bu ball, foiz emas.",
+          "Savolda 'percent' bo'lsa, foiz ustunini; 'points' bo'lsa, ball ustunini oling.",
+          "Taqqoslashda bazani tekshiring: 120 va 140 talaba — guruhlar teng emas.",
+          "Jadvalda yo'q xulosa ('tutoring o'quvchilarni xursand qildi') hech qachon to'g'ri emas."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Savoldagi da'vo fe'lini toping: 'kattaroq', 'samaraliroq', 'kamaydi'.",
+          "2. Shu da'voga mos ustunni tanlang.",
+          "3. Ikki qatorni solishtiring va farqni aniq aytib bering.",
+          "4. Variantni jadval bilan tekshiring: raqam mos kelmasa, o'chiring."
+        ]},
+        {"type": "example", "title": "Jadvaldan ishlangan misol", "lines": [
+          "Da'vo: kichik guruh mashg'uloti samaraliroq.",
+          "Jadval: small-group +14 ball, online bank +6 ball.",
+          "Xulosa: kichik guruh o'rtacha ko'proq o'sish bergan — farq 8 ball.",
+          "Diqqat: 'Completed 80%+' ustuni 78% va 41% — bu sadoqat, samaradorlik emas."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Foiz va ballni aralashtirish: 78% ni '78 ball' deb o'qish. (2) Kattaroq guruhni 'yaxshiroq' deb hisoblash — 140 talaba ko'proq, lekin o'sish kichikroq. (3) Sababni jadvaldan chiqarish: jadval faqat natijani ko'rsatadi, sababni emas. (4) Bitta qatorga qarab umumiy xulosa chiqarish."},
+        {"type": "tip", "text": "Jadvalda ikki xil o'lchov bo'lsa, savol qaysi birini so'rayotganini aniqlang: natija (ball) yoki jarayon (qatnashish foizi). Bu ikki narsa ko'pincha bir-biriga zid ko'rinadi."},
+        {"type": "p", "text": "Imtihon strategiyasi: bu savolga 60-70 soniya yetadi. Avval savolni o'qing, keyin jadvalning faqat kerakli ustuniga qarang — butun jadvalni o'qish shart emas. Raqamlar orasidagi farqni yozib qo'ying, chunki variantlar ko'pincha kichik raqam o'zgarishlari bilan chalg'itadi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-quant-evidence", "prompt": "Which conclusion is best supported by the table?", "options": ["The online bank was more effective because it served more students.", "Small-group tutoring produced larger average gains than the online bank.", "Both formats produced identical average gains.", "Small-group students completed fewer sessions than online students."], "answer": 1, "explain": "Jadvalda small-group +14, online bank +6 — kichik guruh kattaroq o'sish bergan. A noto'g'ri, chunki talabalar soni samaradorlikni ko'rsatmaydi; D esa 78% va 41% bilan rad etiladi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-quant-evidence", "prompt": "In the table, the figure 78% represents the share of small-group students who", "options": ["scored above the district average.", "were taught by certified tutors.", "completed at least 80% of their sessions.", "improved by more than 14 points."], "answer": 2, "explain": "Ustun sarlavhasi: 'Completed 80%+ of sessions' — ya'ni sessiyalarning kamida 80 foizini bajarganlar ulushi. 14 ball boshqa ustunda, shuning uchun D eng kuchli chalg'ituvchi variant, lekin u noto'g'ri ustunni o'qiydi."},
+        {"id": "q3", "type": "mcq", "skill": "sat-quant-evidence", "prompt": "The officials' caution about random assignment implies that", "options": ["the online bank was deliberately underfunded.", "the table's figures were calculated incorrectly.", "tutoring has no measurable effect on scores.", "the small-group students may have had more room to improve because they began lower."], "answer": 3, "explain": "Matn: 'those who chose small-group tutoring had previously scored slightly lower'. Pastda boshlagan o'quvchilarda o'sish uchun joy ko'proq bo'lishi mumkin — shuning uchun taqqoslash to'liq xolis emas. B va C mantiqan kuchli da'volar, matnda ularga asos yo'q."},
+        {"id": "q4", "type": "mcq", "skill": "sat-quant-evidence", "prompt": "Which additional finding would most strengthen the case for expanding small-group tutoring?", "options": ["The online bank cost less per student.", "Tutors reported enjoying the work.", "Students randomly assigned to small-group tutoring showed similar gains.", "Small-group sessions were held after school."], "answer": 2, "explain": "Tasodifiy tanlov (random assignment) oldingi natijalar ta'sirini yo'q qiladi; agar o'sish saqlanib qolsa, sabab haqiqatan mashg'ulotda. A va D xarajat va vaqtga oid, lekin samaradorlikni isbotlamaydi; B esa hissiy taassurot."},
+        {"id": "q5", "type": "mcq", "skill": "sat-quant-evidence", "prompt": "A student claims that the online bank was useless. The table best counters this claim by showing that", "options": ["online students gained an average of six points.", "online students completed only 41% of their sessions.", "small-group students gained fourteen points.", "one hundred and forty students used the online bank."], "answer": 0, "explain": "Olti ball — nolga teng bo'lmagan o'sish, ya'ni 'foydasiz' degan da'voni yumshatadi. B aslida da'voni kuchaytiradi (kam qatnashish), C boshqa guruh haqida, D esa faqat hajm."}
+      ]
+    },
+    {
+      "id": "sat-rw-4",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-transitions",
+      "skillName": "O'tish so'zlari",
+      "skillAdvice": "Avval ikki gap orasidagi munosabatni aniqlang, keyin o'tish so'zini tanlang.",
+      "stage": 3,
+      "order": 111,
+      "minutes": 11,
+      "title": "Transitions: gaplar orasidagi mantiqiy ko'prik",
+      "subtitle": "Qo'shish, qarama-qarshilik, sabab va misol",
+      "video": {"title": "Khan Academy: Transitions", "query": "Khan Academy SAT transitions questions"},
+      "visual": {"type": "steps", "title": "Transition tanlash", "steps": [
+        {"label": "1-qadam", "text": "Ikki gapni alohida o'qing va har birining asosiy fikrini ayting."},
+        {"label": "2-qadam", "text": "Munosabatni tanlang: davom, qarama-qarshilik, sabab, misol."},
+        {"label": "3-qadam", "text": "Shu munosabatni bildiruvchi bitta o'tish so'zini tanlang."}
+      ]},
+      "explain": [
+        {"type": "p", "text": "Transitions savoli ikki gap orasidagi bo'sh joyga o'tish so'zini qo'yishni so'raydi. Bu savol grammatikani emas, mantiqni tekshiradi: ikkinchi gap birinchisini davom ettiradimi, unga qarshimi, undan kelib chiqadimi yoki unga misolmi? Digital SAT'da bu savol deyarli har modulda uchraydi va tez yechiladi."},
+        {"type": "p", "text": "Qanday tanish mumkin: matnda '___' yoki 'Which choice completes the text with the most logical transition?' ko'rinishi bo'ladi, variantlar esa to'rt xil o'tish so'zi. Ba'zi savollarda bo'sh joy gap boshida, ba'zilarida gaplar orasida turadi. Har doim ikki gapning mazmunini o'zaro solishtiring — o'tish so'zi o'zi ma'no yaratmaydi, u mavjud ma'noni ko'rsatadi."},
+        {"type": "list", "items": [
+          "Qo'shish: in addition, moreover, furthermore, also.",
+          "Qarama-qarshilik: however, nevertheless, by contrast, yet.",
+          "Natija: therefore, consequently, as a result, thus.",
+          "Misol: for example, for instance, such as.",
+          "O'xshashlik: similarly, likewise, in the same way."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Bo'sh joydan oldingi gapning asosiy fikrini bitta so'z bilan yozing.",
+          "2. Keyingi gapning fikrini yozing va ularni taqqoslang.",
+          "3. Munosabatni nomlang: '+', '−', 'sabab', 'misol'.",
+          "4. Faqat shu munosabatni bildiruvchi variantni qoldiring."
+        ]},
+        {"type": "example", "title": "Ishlangan misol", "lines": [
+          "1-gap: muzeyning yangi qanoti tanqidchilar tomonidan maqtaldi.",
+          "2-gap: tashrif buyuruvchilar soni uchinchi yil pasaydi.",
+          "Munosabat: kutilmagan qarama-qarshilik (maqtov bor, natija yomon).",
+          "Javob: However — sabab ham, misol ham emas."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) 'Therefore' ni mexanik tanlash: sabab va natija borligiga ishonch hosil qilmang. (2) 'In addition' ni qarama-qarshilik joyida ishlatish — bu eng ko'p uchraydigan xato. (3) 'For example' ni umumiy fikr bo'lmagan joyda qo'yish: misol faqat oldingi umumiy da'voni quvvatlaydi. (4) Tinish belgisini e'tiborsiz qoldirish: 'however' dan keyin vergul kerak, variantda vergul yo'q bo'lsa, u noto'g'ri."},
+        {"type": "tip", "text": "Agar ikkala gap ham bir yo'nalishda bo'lsa, 'however' ni tanlamang. Agar ikkinchi gap birinchisining natijasi bo'lsa, 'therefore' ni tanlang — lekin natija haqiqatan mantiqiy ekaniga ishonch hosil qiling."},
+        {"type": "p", "text": "Imtihon strategiyasi: bu savolga 30-40 soniya yetadi. Bo'sh joyni o'z so'zingiz bilan to'ldirib ko'ring ('lekin', 'shuning uchun', 'masalan'), keyin shu ma'noga mos variantni tanlang. Bu usul sizni notanish so'zlar tuzog'idan saqlaydi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-transitions", "prompt": "The museum's new wing was praised by critics. ___, visitor numbers fell for the third consecutive year.", "options": ["Therefore,", "However,", "For instance,", "In addition,"], "answer": 1, "explain": "Maqtov va tashrifchilar kamayishi o'rtasida qarama-qarshilik bor, shuning uchun 'However,' to'g'ri. 'Therefore,' eng kuchli chalg'ituvchi variant, lekin pasayish maqtovning natijasi emas."},
+        {"id": "q2", "type": "mcq", "skill": "sat-transitions", "prompt": "The valley's soil is thin and stony. ___, most farms in the region harvest less than half the national average.", "options": ["Consequently,", "Nevertheless,", "Similarly,", "For example,"], "answer": 0, "explain": "Yupqa va toshloq tuproq hosilning pastligiga olib keladi — bu sabab-natija munosabati, shuning uchun 'Consequently,'. 'Nevertheless,' qarama-qarshilikni bildiradi va ikkinchi gapning birinchisidan kelib chiqishini inkor etadi."},
+        {"id": "q3", "type": "mcq", "skill": "sat-transitions", "prompt": "Bamboo grows quickly and needs little water. ___, its roots hold soil on steep slopes.", "options": ["In contrast,", "In addition,", "As a result,", "For instance,"], "answer": 1, "explain": "Ikkinchi gap yana bir mustaqil foyda qo'shadi, shuning uchun 'In addition,'. 'As a result,' noto'g'ri, chunki ildizlarning tuproqni ushlashi tez o'sishning natijasi emas."},
+        {"id": "q4", "type": "mcq", "skill": "sat-transitions", "prompt": "Some deep-sea creatures produce their own light. ___, the anglerfish dangles a glowing lure in front of its jaws.", "options": ["Nevertheless,", "Therefore,", "For example,", "Similarly,"], "answer": 2, "explain": "Anglerfish — bioluminessensiyaga aniq misol, shuning uchun 'For example,'. 'Similarly,' faqat ikki narsa taqqoslanganda ishlatiladi, bu yerda esa umumiy fikr va uning misoli bor."},
+        {"id": "q5", "type": "mcq", "skill": "sat-transitions", "prompt": "The first trial showed no measurable effect. ___, a larger trial found a modest benefit.", "options": ["Moreover,", "However,", "Thus,", "For instance,"], "answer": 1, "explain": "Natijalar bir-biriga zid: birinchi sinovda ta'sir yo'q, ikkinchisida bor — bu qarama-qarshilik. 'Moreover,' qo'shishni bildiradi va ziddiyatni yashirib qo'yadi."}
+      ]
+    },
+    {
+      "id": "sat-rw-5",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-grammar",
+      "skillName": "Grammatika va tinish belgilari",
+      "skillAdvice": "Ikki mustaqil gapni faqat vergul bilan bog'lamang: nuqta, nuqtali vergul yoki bog'lovchi kerak.",
+      "stage": 3,
+      "order": 112,
+      "minutes": 14,
+      "title": "Tinish belgilari: vergul, nuqtali vergul, ikki nuqta, tire",
+      "subtitle": "Gap chegaralarini to'g'ri belgilash",
+      "video": {"title": "Khan Academy: Punctuation boundaries", "query": "Khan Academy SAT punctuation commas semicolons colons"},
+      "visual": {"type": "steps", "title": "Chegara belgisini tanlash", "steps": [
+        {"label": "1-qadam", "text": "Ikkala tomon mustaqil gapmi? Aniqlang."},
+        {"label": "2-qadam", "text": "Mustaqil bo'lsa: nuqta, nuqtali vergul yoki bog'lovchi."},
+        {"label": "3-qadam", "text": "Ro'yxat yoki izoh bo'lsa: ikki nuqta yoki tire."}
+      ]},
+      "explain": [
+        {"type": "p", "text": "Tinish belgilari savollari Digital SAT'ning eng ko'p ball beradigan qismi: ular qoidalarga asoslanadi va har safar bir xil mantiq bilan yechiladi. Asosiy tushuncha — gap chegarasi (boundary). Gapda nechta mustaqil gap bor va ular qanday belgi bilan ajratilgan? Vergul bu ishni yakka o'zi bajara olmaydi."},
+        {"type": "p", "text": "Qanday tanish mumkin: matnda bo'sh joy yoki to'rt xil tinish belgisi bilan kelgan variantlar bo'ladi. Ba'zi savollar to'liq gapning to'g'ri yozilganini so'raydi. Qoida oddiy: ikki mustaqil gapni vergul bilan bog'lash — comma splice xatosi; nuqtali vergul, nuqta yoki muvofiqlashtiruvchi bog'lovchi (and, but, so) kerak."},
+        {"type": "list", "items": [
+          "Vergul: ro'yxat, qo'shimcha aniqlik va bog'lovchi bilan birga ishlatiladi, yakka holda gap chegarasini belgilamaydi.",
+          "Nuqtali vergul: ikki mustaqil gapni bog'laydi; ko'pincha 'however' kabi so'z bilan birga keladi.",
+          "Ikki nuqta: mustaqil gapdan keyin ro'yxat yoki izohni kiritadi.",
+          "Tire: qo'shimcha izohni ajratadi; juft tire ikkala tomondan qo'yiladi.",
+          "Nuqta: eng xavfsiz chegara, lekin keyingi so'z katta harf bilan boshlanadi."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Bo'sh joyning chap va o'ng tomonini alohida o'qing.",
+          "2. Har tomon mustaqil gapmi (ega + fe'l, to'liq fikr)?",
+          "3. Mustaqil + mustaqil: nuqta, nuqtali vergul yoki ', and/but/so'.",
+          "4. Mustaqil + ro'yxat/izoh: ikki nuqta yoki tire."
+        ]},
+        {"type": "example", "title": "Ishlangan misol", "lines": [
+          "Xato: 'The manuscript, a copy of which had been lost for decades, finally went on sale.' — aslida to'g'ri, chunki bu yerda ikki vergul qo'shimcha aniqlikni ajratadi.",
+          "Xato: 'The river had risen overnight, the bridge was closed by dawn.' — comma splice.",
+          "To'g'ri: 'The river had risen overnight; the bridge was closed by dawn.'",
+          "To'g'ri: 'The recipe calls for three ingredients: flour, butter, and sugar.'"
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Comma splice: ikki mustaqil gapni vergul bilan bog'lash. (2) Nuqtali verguldan keyin kichik harf bilan boshlangan mustaqil gap — bu to'g'ri, lekin nuqtadan keyin kichik harf xato. (3) Ikki nuqtadan keyin katta harf — odatda kerak emas. (4) Tire va vergulni aralashtirib, juftlikni buzish: bir tomonda tire, ikkinchi tomonda vergul qoldirish."},
+        {"type": "tip", "text": "Shubha bo'lsa, 'nuqtali vergul testi'ni qo'llang: ikkala tomonni nuqta bilan ajratib o'qing. Ikkalasi ham mustaqil gap bo'lib qolsa, nuqtali vergul ham to'g'ri ishlaydi."},
+        {"type": "p", "text": "Imtihon strategiyasi: tinish belgilari savolini birinchi navbatda yeching — ular eng tez va eng aniq ball beradi. Har variantni o'qib chiqish shart emas: ko'pincha bitta qoidabuzarlik yetarli. Agar variantda vergul + bog'lovchi bo'lmasa va ikki tomonda fe'l bo'lsa, u noto'g'ri."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-grammar", "prompt": "The recipe calls for three ingredients ___ flour, butter, and sugar.", "options": [",", ":", ";", " and"], "answer": 1, "explain": "Mustaqil gapdan keyin ro'yxat kelsa, ikki nuqta ishlatiladi. Vergul ro'yxatni noto'g'ri bog'laydi, nuqtali vergul esa keyin mustaqil gap talab qiladi; 'and' bilan 'three ingredients and flour' ma'no buziladi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-grammar", "prompt": "The power failed at midnight ___ the backup generator never started.", "options": ["; however", ", however,", ", however", "; however,"], "answer": 3, "explain": "Ikki mustaqil gap orasida nuqtali vergul, 'however' dan keyin esa vergul kerak: '; however,'. A variantida vergul yetishmaydi, B va C comma splice hosil qiladi."},
+        {"id": "q3", "type": "mcq", "skill": "sat-grammar", "prompt": "The manuscript ___ finally went on sale.", "options": ["; a copy of which had been lost for decades;", " a copy of which had been lost for decades", ", a copy of which had been lost for decades,", " — a copy of which had been lost for decades,"], "answer": 2, "explain": "Qo'shimcha aniqlik (non-essential clause) ikki tomondan vergul bilan ajratiladi. D variantida faqat bitta tire bor — juftlik buzilgan; B da chegaralar umuman yo'q; A esa nuqtali vergulni noto'g'ri ishlatadi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-grammar", "prompt": "Which sentence is punctuated correctly?", "options": ["The proposal, a plan to widen the road — was rejected by the council.", "The proposal; a plan to widen the road; was rejected by the council.", "The proposal — a plan to widen the road — was rejected by the council.", "The proposal a plan to widen the road was rejected by the council."], "answer": 2, "explain": "Juft tire izohni ikki tomondan ajratadi va gapning asosiy tuzilishi saqlanadi. A da tire va vergul aralashgan, B da nuqtali vergul mustaqil gap talab qiladi, D da esa chegaralar yo'q."},
+        {"id": "q5", "type": "mcq", "skill": "sat-grammar", "prompt": "Although the tide was rising ___ the fishermen stayed on the rocks.", "options": [",", " ", ";", ":"], "answer": 0, "explain": "Ergash gap (although...) bosh gapdan oldin kelsa, vergul qo'yiladi. Nuqtali vergul va ikki nuqta bu yerda ishlamaydi, chunki birinchi qism mustaqil gap emas; belgisi yo'q variant esa gapni o'qishni qiyinlashtiradi va standart yozuvga mos emas."}
+      ]
+    },
+    {
+      "id": "satrw-sva",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-sva",
+      "skillName": "Ega va fe'l mosligi",
+      "skillAdvice": "Egani toping, oradagi qo'shimchani olib tashlang — fe'l shunga mos bo'ladi.",
+      "stage": 3,
+      "order": 113,
+      "minutes": 12,
+      "title": "Subject-verb agreement: ega va fe'l mosligi",
+      "subtitle": "Qo'shimchalar orasidan haqiqiy egani topish",
+      "video": {"title": "Khan Academy: Subject-verb agreement", "query": "Khan Academy SAT subject verb agreement"},
+      "visual": {"type": "steps", "title": "Egani topish", "steps": [
+        {"label": "1-qadam", "text": "Fe'lni toping va 'kim? nima?' deb so'rang."},
+        {"label": "2-qadam", "text": "Ega bilan fe'l orasidagi 'of ...', 'along with ...' qismini qavsga oling."},
+        {"label": "3-qadam", "text": "Qolgan ega birlikmi yoki ko'plikmi — fe'lni shunga moslang."}
+      ]},
+      "explain": [
+        {"type": "p", "text": "Subject-verb agreement — ega va fe'lning sonda mos kelishi. Ingliz tilida ega birlik bo'lsa fe'l -s oladi (the list is), ko'plik bo'lsa olmaydi (the lists are). Bu qoida oddiy, lekin SAT uni ataylab qiyinlashtiradi: ega bilan fe'l orasiga uzun qo'shimchalar qo'yiladi va o'quvchi eng yaqin otga qarab xato qiladi."},
+        {"type": "p", "text": "Qanday tanish mumkin: variantlar bir fe'lning turli shakllari bo'ladi (is/are, has/have, was/were) yoki butun fe'l iborasi almashadi. Savol 'Which choice completes the text so that it conforms to the conventions of Standard English?' shaklida keladi. Ba'zan xato fe'lda emas, otning sonini aniqlashda bo'ladi."},
+        {"type": "list", "items": [
+          "Oraliq iboralar ('of letters', 'along with the manager', 'including three cities') egani o'zgartirmaydi.",
+          "'Each', 'every', 'either', 'neither', 'everyone' — birlik.",
+          "'Neither ... nor' va 'either ... or' da fe'l eng yaqin egaga moslashadi.",
+          "'The number of' — birlik; 'a number of' — ko'plik.",
+          "'Data', 'criteria', 'phenomena' — ko'plik shakllari."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Fe'lni belgilang.",
+          "2. 'Kim/nima + fe'l?' savoli bilan egani toping.",
+          "3. Ega bilan fe'l orasidagi qismni aqliy qavsga oling.",
+          "4. Qolgan ega soniga qarab fe'lni tanlang."
+        ]},
+        {"type": "example", "title": "Ishlangan misol", "lines": [
+          "'The collection of letters ___ in the archives since 1974.'",
+          "Ega: 'collection' (birlik), 'of letters' — qo'shimcha.",
+          "Demak: 'has been kept'.",
+          "'The results of the experiment ___ unexpected.' → ega 'results' (ko'plik) → 'were'."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Eng yaqin otga moslash: 'collection of letters ... have' — xato, chunki ega 'collection'. (2) 'Each of the villages have' — 'each' birlik. (3) 'The number of applicants have risen' — 'the number' birlik. (4) Qo'shma egani noto'g'ri hisoblash: 'The director, together with two assistants, was' — fe'l birlik qoladi."},
+        {"type": "tip", "text": "Ega bilan fe'l orasida 'of', 'along with', 'as well as', 'including' bo'lsa, bu qismni o'chirib tashlang va gapni qayta o'qing. Ko'pincha javob shu zahoti ko'rinadi."},
+        {"type": "p", "text": "Imtihon strategiyasi: bu savol 20-30 soniyada yechiladi, shuning uchun modulda vaqt tejash uchun ideal. Biroq '(harbiy xizmatchilar)', 'police', 'staff' kabi istisnolarni yodda tuting: ular ko'plik ma'noda kelishi mumkin. Agar ikkita variant grammatik jihatdan o'tib ketsa, matnning zamoniga qarab tanlang."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-sva", "prompt": "The collection of letters ___ in the archives since 1974.", "options": ["have been kept", "has been kept", "were kept", "are keeping"], "answer": 1, "explain": "Ega — 'collection' (birlik), 'of letters' faqat qo'shimcha. Shuning uchun 'has been kept'. A varianti eng yaqin otga ('letters') moslashib, klassik xatoga yo'l qo'yadi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-sva", "prompt": "Each of the villages ___ its own water committee.", "options": ["have formed", "form", "has formed", "are forming"], "answer": 2, "explain": "'Each' birlik olmosh, shuning uchun 'has formed'. 'Villages' ko'pligi chalg'itadi, lekin ega 'each'; C to'g'ri, chunki fe'l birlik shaklda."},
+        {"id": "q3", "type": "mcq", "skill": "sat-sva", "prompt": "Neither the students nor the teacher ___ aware of the schedule change.", "options": ["were", "are", "have been", "was"], "answer": 3, "explain": "'Neither ... nor' da fe'l eng yaqin egaga moslashadi: 'the teacher' birlik → 'was'. A va B ko'plik shakllari, C esa 'aware' bilan birga kelmaydi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-sva", "prompt": "The number of applicants ___ sharply this year.", "options": ["have risen", "has risen", "have been rising", "rise"], "answer": 1, "explain": "'The number of' iborasida ega 'number' — birlik, shuning uchun 'has risen'. 'A number of applicants' bo'lganda esa fe'l ko'plik bo'lardi — bu farqni yodda tuting."},
+        {"id": "q5", "type": "mcq", "skill": "sat-sva", "prompt": "The results of the experiment ___ unexpected.", "options": ["was", "is", "were", "has been"], "answer": 2, "explain": "Ega — 'results' (ko'plik), 'of the experiment' qo'shimcha. Shuning uchun 'were'. A varianti 'experiment' so'ziga qarab tanlangan, bu esa eng ko'p uchraydigan tuzoq."}
+      ]
+    },
+    {
+      "id": "satrw-pronoun",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-pronoun",
+      "skillName": "Olmosh mosligi",
+      "skillAdvice": "Olmosh qaysi otga ishora qilayotganini aniqlang va sonini tekshiring.",
+      "stage": 3,
+      "order": 114,
+      "minutes": 12,
+      "title": "Pronoun agreement: olmosh nimaga ishora qiladi",
+      "subtitle": "Son, shaxs va egalik olmoshlari",
+      "video": {"title": "Khan Academy: Pronoun agreement", "query": "Khan Academy SAT pronoun agreement"},
+      "visual": {"type": "steps", "title": "Olmoshni tekshirish", "steps": [
+        {"label": "1-qadam", "text": "Olmoshni toping va u qaysi otni almashtirayotganini ayting."},
+        {"label": "2-qadam", "text": "O'sha ot birlikmi yoki ko'plikmi — tekshiring."},
+        {"label": "3-qadam", "text": "Egalik kerakmi yoki qisqartma (its / it's) — farqlang."}
+      ]},
+      "explain": [
+        {"type": "p", "text": "Pronoun agreement — olmoshning o'zi ishora qilayotgan ot bilan son va shaxsda mos kelishi. 'The company revised its policy' to'g'ri, 'their policy' noto'g'ri, chunki 'company' birlik. SAT bu qoidani uchta ko'rinishda tekshiradi: son mosligi, egalik olmoshi (its/it's) va olmoshning noaniq ishorasi."},
+        {"type": "p", "text": "Qanday tanish mumkin: variantlar its/it's, their/there/they're, his/their yoki to'liq qayta yozilgan gaplar bo'ladi. Ba'zi savollar 'Which choice best maintains the logical flow?' yoki 'avoids ambiguity' deb so'raydi — bunda olmosh ikki xil otga ishora qilishi mumkin bo'lsa, uni aniq ot bilan almashtirish kerak."},
+        {"type": "list", "items": [
+          "its = egalik (the museum and its hours), it's = it is.",
+          "their = ko'plik yoki kollektiv guruhning a'zolari, there = joy, they're = they are.",
+          "Har bir olmosh uchun oldingi gapdan aniq ot topilishi kerak.",
+          "Ikkita bir xil jinsdagi ot bo'lsa, olmosh noaniq bo'lib qoladi — otni takrorlang."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Olmoshni belgilang.",
+          "2. Orqaga qarab, u almashtirayotgan otni toping.",
+          "3. Otning sonini aniqlang (birlik/ko'plik).",
+          "4. Egalik yoki qisqartma kerakligini tekshiring."
+        ]},
+        {"type": "example", "title": "Ishlangan misol", "lines": [
+          "'The museum extended ___ hours.' → egalik kerak → 'its'.",
+          "'Between you and ___, the plan seems risky.' → predlogdan keyin obyekt kelishigi → 'me'.",
+          "'Sara told Maya that she had won.' → 'she' kim? Noaniq → 'Sara told Maya that Maya had won.'"
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) 'it's' ni egalik deb olish — bu eng ko'p uchraydigan xato. (2) Kollektiv otni ko'plik deb hisoblash: 'the team ... their' o'rniga 'its'. (3) Noaniq olmoshni qoldirish: ikki ayol ismli gapda 'she' kimligi noma'lum. (4) Kelishik xatosi: 'Between you and I' — predlog obyekt kelishigini talab qiladi."},
+        {"type": "tip", "text": "Olmoshli gapni o'qiyotganda savol bering: 'kim?' Agar javob ikkita bo'lsa, olmosh noaniq va variant uni ot bilan almashtirishi kerak."},
+        {"type": "p", "text": "Imtihon strategiyasi: olmosh savollari odatda juda tez yechiladi, lekin 'its/it's' farqini bir marta tekshirib oling — bu eng ko'p uchraydigan xato. Agar variantda apostrof bo'lsa, uni 'it is' bilan almashtirib ko'ring: ma'no buzilsa, apostrof noto'g'ri."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-pronoun", "prompt": "The museum extended ___ hours for the exhibition.", "options": ["it's", "their", "its", "they're"], "answer": 2, "explain": "'Museum' birlik va egalik kerak, shuning uchun 'its'. A varianti 'it is' ma'nosini beradi va gapni buzadi; 'their' esa birlik otga mos kelmaydi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-pronoun", "prompt": "Between you and ___, the plan seems risky.", "options": ["I", "me", "myself", "we"], "answer": 1, "explain": "Predlog (between) obyekt kelishigini talab qiladi: 'between you and me'. 'I' eng kuchli chalg'ituvchi variant, chunki ko'pchilik uni 'to'g'riroq' deb hisoblaydi, lekin predlogdan keyin obyekt kerak."},
+        {"id": "q3", "type": "mcq", "skill": "sat-pronoun", "prompt": "The critics praised the novel, but ___ ending disappointed many readers.", "options": ["it's", "its", "their", "it"], "answer": 1, "explain": "Egalik kerak: 'its ending'. 'It's' = it is bo'lib, gapda ma'no buziladi; 'their' esa 'critics' ga ishora qiladi va romanning oxiri haqidagi fikrni noto'g'ri bog'laydi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-pronoun", "prompt": "Which revision of 'Sara told Maya that she had won the scholarship' best removes the ambiguity?", "options": ["Sara told Maya that she had won the scholarship, and she was happy.", "Sara told Maya that Maya had won the scholarship.", "Sara told Maya she had won it.", "She told Maya that she had won the scholarship."], "answer": 1, "explain": "Asl gapda 'she' Sara ham, Maya ham bo'lishi mumkin. B variantida olmosh ot bilan almashtirilgan — noaniqlik yo'q. A qo'shimcha olmosh qo'shib, muammoni kuchaytiradi; C va D yanada noaniq."},
+        {"id": "q5", "type": "mcq", "skill": "sat-pronoun", "prompt": "Neither the manager nor the employees had submitted ___ reports.", "options": ["his", "its", "their", "there"], "answer": 2, "explain": "'Neither ... nor' da olmosh eng yaqin otga moslashadi: 'employees' ko'plik → 'their'. 'His' faqat menejerga ishora qiladi, 'there' esa umuman olmosh emas."}
+      ]
+    },
+    {
+      "id": "satrw-verbs",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-verbs",
+      "skillName": "Fe'l zamonlari va shakllari",
+      "skillAdvice": "Gapdagi vaqt ishoralarini toping: by the time, since, if — zamonni ular belgilaydi.",
+      "stage": 3,
+      "order": 115,
+      "minutes": 13,
+      "title": "Verb tense va form: zamonni matn belgilaydi",
+      "subtitle": "O'tgan, hozirgi va shart mayli shakllari",
+      "video": {"title": "Khan Academy: Verb tense and form", "query": "Khan Academy SAT verb tense form"},
+      "visual": {"type": "steps", "title": "Zamonni tanlash", "steps": [
+        {"label": "1-qadam", "text": "Gapdagi vaqt ishorasini toping: since, by the time, in 1932, next year."},
+        {"label": "2-qadam", "text": "Asosiy fe'lning zamonini aniqlang."},
+        {"label": "3-qadam", "text": "Bo'sh joydagi fe'lni shu zamon va mantiqqa moslang."}
+      ]},
+      "explain": [
+        {"type": "p", "text": "Verb tense va form savollari fe'lning zamonini (o'tgan, hozirgi, kelasi), shaklini (participle, infinitive, modal) yoki shart maylini tekshiradi. SAT'da bu savollar ko'pincha uzun gap ichida keladi va vaqt ishorasi matnning boshida yashiringan bo'ladi. Qoida: zamonni siz tanlamaysiz — matn tanlaydi."},
+        {"type": "p", "text": "Qanday tanish mumkin: variantlar bitta fe'lning turli shakllari bo'ladi (repeated / has repeated / had repeated) yoki 'for/since', 'would/will' kabi juftliklar almashadi. Savol 'conforms to the conventions of Standard English' yoki 'most logically completes the text' shaklida keladi. Ba'zan fe'l shakli emas, vaqt ishorasi noto'g'ri bo'ladi."},
+        {"type": "list", "items": [
+          "'By the time' + o'tgan voqea → past perfect (had + V3).",
+          "'Since 2010' + davom etayotgan holat → present perfect (has/have + V3).",
+          "Ikkinchi shart gap (if + past) → 'would + V1'.",
+          "Tarixiy sanalar (in 1932) → past simple.",
+          "Davomiylik (for five years) → present perfect continuous yoki for."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Gapdagi vaqt ishorasini belgilang.",
+          "2. Asosiy fe'l qaysi zamonda ekanini aniqlang.",
+          "3. Ikki voqea tartibini ko'ring: qaysi biri oldin bo'lgan?",
+          "4. Shaklni tanlang: V1, V2, has/have V3, had V3, would V1."
+        ]},
+        {"type": "example", "title": "Ishlangan misol", "lines": [
+          "'By the time the results were published, the team ___ the experiment three times.'",
+          "Natijalar e'lon qilingan paytda tajriba allaqachon uch marta takrorlangan → past perfect: 'had repeated'.",
+          "'She has been studying the language ___ five years.' → davomiylik → 'for'.",
+          "'If the soil were warmer, the seeds ___ sooner.' → shart → 'would germinate'."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Zamonlarni aralashtirish: o'tgan matnda 'has repeated' ishlatish. (2) 'Since' va 'for' ni almashtirish: 'since five years' xato, 'for five years' to'g'ri. (3) Shart gapda 'will' ishlatish: 'If the soil were warmer, the seeds will germinate' — noto'g'ri. (4) Passiv va aktiv shaklni aralashtirish: 'The bridge built in 1932' o'rniga 'was built'."},
+        {"type": "tip", "text": "Fe'l shaklini tekshirishning eng tez yo'li — gapni ovoz chiqarib o'qish. Noto'g'ri zamon ko'pincha 'quloqqa' tashlanadi, ayniqsa vaqt ishorasi bilan birga kelganda."},
+        {"type": "p", "text": "Imtihon strategiyasi: bu savollarda variantlarni solishtirish foydali — farq ko'pincha bitta so'zda (has/had, for/since). Avval farqni toping, keyin qoidani qo'llang. Agar ikkita variant grammatik jihatdan to'g'ri bo'lsa, matnning umumiy zamoniga mos keladiganini tanlang."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-verbs", "prompt": "By the time the results were published, the team ___ the experiment three times.", "options": ["repeated", "has repeated", "had repeated", "repeats"], "answer": 2, "explain": "Natijalar e'lon qilingan paytda takrorlash allaqachon tugagan — o'tmishdagi oldingi voqea uchun past perfect kerak: 'had repeated'. 'Has repeated' hozirgi zamonga bog'laydi va o'tgan matnga mos kelmaydi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-verbs", "prompt": "If the soil were warmer, the seeds ___ sooner.", "options": ["will germinate", "would germinate", "germinate", "had germinated"], "answer": 1, "explain": "Bu ikkinchi tur shart gap: 'if + past' bo'lsa, natija 'would + fe'l' bo'ladi. 'Will germinate' eng kuchli chalg'ituvchi variant, lekin u birinchi tur shart gapga tegishli."},
+        {"id": "q3", "type": "mcq", "skill": "sat-verbs", "prompt": "The bridge ___ in 1932 and is still in use.", "options": ["was built", "has been built", "is built", "built"], "answer": 0, "explain": "Aniq o'tgan sana (1932) past simple talab qiladi va ko'prik qurilgan, ya'ni passiv: 'was built'. 'Built' yakka holda passiv ma'no bermaydi, 'has been built' esa davom etayotgan natijani noto'g'ri ko'rsatadi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-verbs", "prompt": "She has been studying the language ___ five years.", "options": ["since", "for", "from", "during"], "answer": 1, "explain": "Davomiylik miqdori (five years) 'for' bilan keladi; 'since' aniq boshlanish nuqtasini talab qiladi ('since 2019'). 'During' butun davrni emas, ichidagi vaqtni bildiradi."},
+        {"id": "q5", "type": "mcq", "skill": "sat-verbs", "prompt": "The author ___ three novels since 2010.", "options": ["published", "had published", "publishes", "has published"], "answer": 3, "explain": "'Since 2010' hozirgi paytgacha davom etgan natijani ko'rsatadi, shuning uchun present perfect: 'has published'. 'Published' o'tgan zamonda tugagan, 'had published' esa boshqa o'tgan voqea bilan bog'lanishni talab qiladi."}
+      ]
+    },
+    {
+      "id": "satrw-modifiers",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-modifiers",
+      "skillName": "Modifier joylashuvi",
+      "skillAdvice": "Boshdagi sifatdosh kimga tegishli? Gapning birinchi otiga emas, mantiqan egaga qarang.",
+      "stage": 3,
+      "order": 116,
+      "minutes": 13,
+      "title": "Modifiers: sifatdosh to'g'ri joyda turishi",
+      "subtitle": "Dangling va misplaced modifier xatolari",
+      "video": {"title": "Khan Academy: Modifiers", "query": "Khan Academy SAT dangling modifier"},
+      "visual": {"type": "steps", "title": "Modifierni tekshirish", "steps": [
+        {"label": "1-qadam", "text": "Gap boshidagi sifatdoshni toping: 'Walking through the market...'."},
+        {"label": "2-qadam", "text": "Kim bu harakatni qilyapti? Deb so'rang."},
+        {"label": "3-qadam", "text": "Bosh gapning egasi aynan shu shaxs bo'lishi kerak."}
+      ]},
+      "explain": [
+        {"type": "p", "text": "Modifier — gapdagi so'z yoki iborani aniqlashtiruvchi qism. Ingliz tilida modifier qaysi so'zga tegishli bo'lsa, shu so'zning yonida turishi kerak. Agar gap boshida '-ing' shaklidagi ibora kelsa (Walking through the market...), u bosh gapning egasiga tegishli bo'ladi. Ega mantiqan harakatni bajara olmasa, xato yuzaga keladi: bu dangling modifier."},
+        {"type": "p", "text": "Qanday tanish mumkin: gap boshida 'Walking...', 'Covered in dust...', 'Having studied...' kabi ibora, keyin vergul va bosh gap keladi. Variantlar bosh gapning turli egalarini taklif qiladi. Savol 'Which choice completes the text so that it conforms to the conventions of Standard English?' shaklida bo'ladi."},
+        {"type": "list", "items": [
+          "Boshdagi sifatdosh bosh gapning egasiga tegishli bo'lishi shart.",
+          "'Covered in dust' — dust bilan qoplangan narsa gapda ega bo'lishi kerak.",
+          "Sifatni otga yaqin qo'ying: 'sandwiches wrapped in foil' ≠ 'children wrapped in foil'.",
+          "Appositive ('A skilled negotiator, ...') ham darhol egadan keyin kelishi kerak."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Verguldan oldingi iborani ajratib oling.",
+          "2. 'Kim/nima bunday?' deb so'rang.",
+          "3. Variantdagi egani shu savolga qo'ying.",
+          "4. Mos kelmasa, variantni o'chiring."
+        ]},
+        {"type": "example", "title": "Ishlangan misol", "lines": [
+          "Xato: 'Walking through the market, the smell of bread filled the air.' — hid yurolmaydi.",
+          "To'g'ri: 'Walking through the market, I noticed the smell of bread.'",
+          "Xato: 'Covered in dust, the workers washed the car.' — ishchilar chang bilan qoplangan emas.",
+          "To'g'ri: 'Covered in dust, the car needed a thorough wash.'"
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Eng yaqin otga bog'lash: 'She served sandwiches to the children wrapped in foil' — folga o'ralgan bolalar bo'lib qoladi. (2) 'It was decided...' kabi passiv ega bilan boshlash — harakatni bajaruvchi yo'qoladi. (3) Appositiveni gap oxiriga surish. (4) Faqat ma'noga qarab tanlash, grammatik bog'lanishni tekshirmaslik."},
+        {"type": "tip", "text": "Eng oddiy test: verguldan oldingi iborani olib, bosh gapning egasiga 'Are you ...?' deb savol bering. 'Are you walking through the market?' — javob 'I' bo'lsa, gap to'g'ri."},
+        {"type": "p", "text": "Imtihon strategiyasi: modifier savollari tez yechiladi, chunki ko'pincha faqat bitta variantda ega mantiqan mos keladi. Vaqtni tejash uchun avval egani toping, keyin variantlarga qarang — bu tartib sizni 'chiroyli eshitilgan, lekin mantiqsiz' variantdan saqlaydi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-modifiers", "prompt": "Walking through the market, ___", "options": ["the smell of bread filled the air.", "I noticed the smell of bread.", "the stalls were crowded with shoppers.", "it was clear that bread was baking."], "answer": 1, "explain": "Yurgan odam — 'I', shuning uchun bosh gapning egasi 'I' bo'lishi kerak. A, C va D variantlarida ega harakatni bajara olmaydi (hid, rastalar, 'it'), bu dangling modifier."},
+        {"id": "q2", "type": "mcq", "skill": "sat-modifiers", "prompt": "Covered in dust after the storm, ___", "options": ["the workers washed the car.", "it was decided to wash the car.", "washing the car took an hour.", "the car needed a thorough wash."], "answer": 3, "explain": "Chang bilan qoplangan narsa — mashina, ishchilar emas. Shuning uchun 'the car' ega bo'lishi kerak. A varianti eng jozibali chalg'ituvchi, lekin mantiqan ishchilar changda emas."},
+        {"id": "q3", "type": "mcq", "skill": "sat-modifiers", "prompt": "Which sentence places the modifier correctly?", "options": ["She served sandwiches to the children wrapped in foil.", "Wrapped in foil, she served sandwiches to the children.", "She served the children sandwiches wrapped in foil.", "She served, wrapped in foil, sandwiches to the children."], "answer": 2, "explain": "Folga o'ralgan narsa — sendvichlar, shuning uchun 'sandwiches wrapped in foil' yonma-yon turishi kerak. A va B da bolalar yoki ayol folga o'ralgan bo'lib qoladi, D esa gapni buzadi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-modifiers", "prompt": "A skilled negotiator, ___", "options": ["the contract was signed quickly.", "the dispute seemed impossible to resolve.", "Marta settled the dispute in an hour.", "signing the contract took an hour."], "answer": 2, "explain": "Appositive 'a skilled negotiator' Martaga tegishli, shuning uchun ega 'Marta' bo'lishi kerak. A, B va D da ega shartga mos kelmaydi — shartnoma yoki nizo mohir muzokarachi bo'la olmaydi."},
+        {"id": "q5", "type": "mcq", "skill": "sat-modifiers", "prompt": "Having studied the maps for weeks, ___", "options": ["the route was clear to the guides.", "the maps were memorised.", "it was time to leave.", "the guides knew the route well."], "answer": 3, "explain": "Xaritalarni o'rganganlar — gidlar, shuning uchun ega 'the guides'. A va B da ega harakatni bajarmaydi, C da esa 'it' hech narsaga ishora qilmaydi."}
+      ]
+    },
+    {
+      "id": "satrw-parallel",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-parallel",
+      "skillName": "Parallelizm",
+      "skillAdvice": "Ro'yxatdagi barcha elementlar bir xil grammatik shaklda bo'lsin.",
+      "stage": 3,
+      "order": 117,
+      "minutes": 12,
+      "title": "Parallelism: ro'yxatdagi shakllar tengligi",
+      "subtitle": "not only ... but also, ro'yxat va juftliklar",
+      "video": {"title": "Khan Academy: Parallel structure", "query": "Khan Academy SAT parallel structure"},
+      "visual": {"type": "steps", "title": "Parallelizmni tekshirish", "steps": [
+        {"label": "1-qadam", "text": "Ro'yxat yoki juftlikni toping: and, or, not only ... but also."},
+        {"label": "2-qadam", "text": "Birinchi elementning shaklini aniqlang: ot, fe'l, -ing."},
+        {"label": "3-qadam", "text": "Qolgan elementlarni shu shaklga keltiring."}
+      ]},
+      "explain": [
+        {"type": "p", "text": "Parallelism — bir xil vazifadagi so'z va iboralarning bir xil grammatik shaklda kelishi. 'Patience, accuracy, and reliability' to'g'ri, chunki uchtasi ham ot. 'Patience, accuracy, and to be reliable' noto'g'ri, chunki uchinchisi infinitiv. SAT bu qoidani ro'yxatlar, 'not only ... but also' juftliklari va taqqoslashlarda tekshiradi."},
+        {"type": "p", "text": "Qanday tanish mumkin: gapda 'and', 'or', 'but also' yoki vergul bilan ajratilgan uchlik bo'ladi. Variantlar odatda bitta elementning shaklini o'zgartiradi: 'to check facts' / 'fact-checking' / 'checks facts'. Savol 'Which choice completes the text so that it conforms to the conventions of Standard English?' shaklida keladi."},
+        {"type": "list", "items": [
+          "Ro'yxatda barcha elementlar bir xil turkumda bo'lsin: ot + ot + ot.",
+          "'Not only X but also Y' da X va Y bir xil shaklda.",
+          "Predlog takrorlanishi kerak: 'for its cost but also for its speed'.",
+          "Fe'llar ketma-ketligi ham parallel: 'reads, questions, and checks'."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Bog'lovchini toping: and, or, but also.",
+          "2. Birinchi elementning shaklini yozing.",
+          "3. Har variantni shu shakl bilan solishtiring.",
+          "4. Shakli mos kelmagan variantni o'chiring."
+        ]},
+        {"type": "example", "title": "Ishlangan misol", "lines": [
+          "'The job requires patience, accuracy, and ___' → ikkisi ot, demak javob 'reliability'.",
+          "'She spends her evenings reading, cooking, and ___' → 'gardening'.",
+          "'Praised not only for its cost but also ___' → 'for its speed'."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Ma'nosi to'g'ri, shakli boshqa variantni tanlash: 'to be reliable' mantiqan mos, lekin ro'yxatni buzadi. (2) 'Not only' dan keyingi predlogni takrorlamaslik. (3) Fe'l zamonlarini aralashtirish: 'reads, questioned, and checks'. (4) Faqat birinchi va oxirgi elementni tekshirib, o'rtadagisini e'tiborsiz qoldirish."},
+        {"type": "tip", "text": "Ro'yxatni vertikal yozib ko'ring: har elementni alohida qatorga qo'ying. Ko'z bilan shakllar farqi darhol ko'rinadi — bu usul imtihonda 10 soniya oladi."},
+        {"type": "p", "text": "Imtihon strategiyasi: parallelizm savoli deyarli har doim tez yechiladi, chunki uchta elementning ikkitasi berilgan bo'ladi. Faqat uchinchisini moslang. Agar variantlar ma'no jihatidan farq qilsa, avval shaklni tekshiring, keyin ma'noni."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-parallel", "prompt": "The job requires patience, accuracy, and ___.", "options": ["to be reliable", "reliability", "reliable", "being reliable"], "answer": 1, "explain": "Ro'yxatdagi 'patience' va 'accuracy' ot, shuning uchun uchinchi element ham ot bo'lishi kerak: 'reliability'. 'To be reliable' ma'no jihatidan mos, lekin shaklni buzadi — bu eng kuchli chalg'ituvchi variant."},
+        {"id": "q2", "type": "mcq", "skill": "sat-parallel", "prompt": "She spends her evenings reading, cooking, and ___.", "options": ["to garden", "garden", "gardening", "in the garden"], "answer": 2, "explain": "'Reading' va 'cooking' — gerundiya shakli, shuning uchun 'gardening'. 'To garden' infinitiv bo'lib, ro'yxatni buzadi; 'in the garden' esa butunlay boshqa turkum."},
+        {"id": "q3", "type": "mcq", "skill": "sat-parallel", "prompt": "The proposal was praised not only for its cost but also ___.", "options": ["because it was fast", "for its speed", "its speed", "being fast"], "answer": 1, "explain": "'Not only for its cost' bilan 'but also for its speed' teng bo'lishi kerak — predlog takrorlanadi. 'Its speed' predlogisiz kelib juftlikni buzadi; 'because it was fast' esa ergash gap bo'lib, shaklni o'zgartiradi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-parallel", "prompt": "Which sentence is parallel in structure?", "options": ["The camp teaches students to hike, fishing, and building shelters.", "The camp teaches students hiking, to fish, and shelters built.", "The camp teaches students to hike, to fish, and to build shelters.", "The camp teaches students to hike, to fish, and building a shelter."], "answer": 2, "explain": "Uch element ham infinitiv: 'to hike, to fish, and to build'. A, B va D da shakllar aralashgan — gerundiya, infinitiv va ot bir ro'yxatda turibdi."},
+        {"id": "q5", "type": "mcq", "skill": "sat-parallel", "prompt": "A good editor reads closely, questions assumptions, and ___.", "options": ["fact-checking everything", "to check facts", "checks facts", "facts are checked"], "answer": 2, "explain": "'Reads' va 'questions' — uchinchi shaxs birlik fe'l, shuning uchun 'checks facts'. 'Fact-checking' gerundiya bo'lib ro'yxatni buzadi, 'facts are checked' esa passiv va shakl jihatdan mos emas."}
+      ]
+    },
+    {
+      "id": "satrw-comparatives",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-comparatives",
+      "skillName": "Taqqoslash shakllari",
+      "skillAdvice": "Ikki narsa taqqoslansa comparative, uchtadan ko'p bo'lsa superlative ishlatiladi.",
+      "stage": 3,
+      "order": 118,
+      "minutes": 11,
+      "title": "Comparatives: than, as ... as va ikki marta taqqoslash",
+      "subtitle": "Noto'g'ri taqqoslash xatolarini tuzatish",
+      "video": {"title": "Khan Academy: Comparatives and superlatives", "query": "Khan Academy SAT comparatives superlatives"},
+      "visual": {"type": "steps", "title": "Taqqoslashni tekshirish", "steps": [
+        {"label": "1-qadam", "text": "Necha narsa taqqoslanyapti: ikki mi, uchmi?"},
+        {"label": "2-qadam", "text": "Ikki narsa: -er / more; uch va undan ko'p: -est / most."},
+        {"label": "3-qadam", "text": "Taqqoslash to'liqmi: than, as ... as, the ... the."}
+      ]},
+      "explain": [
+        {"type": "p", "text": "Comparatives — ikki narsani taqqoslash shakllari. Qisqa sifatlarga -er qo'shiladi (larger), uzunlariga 'more' (more expensive); o'lchovsiz sifatlar (unique, perfect) odatda taqqoslanmaydi. Ikki narsa bo'lsa comparative, uch va undan ko'p bo'lsa superlative kerak. SAT bu qoidalarni 'than/as' juftliklari va 'the more ... the better' tuzilmalari bilan tekshiradi."},
+        {"type": "p", "text": "Qanday tanish mumkin: gapda 'than', 'as ... as', 'three times', 'between the two' kabi ishoralar bo'ladi. Variantlar 'more easier' (ikki marta comparative), 'longer than' / 'as long as' kabi juftliklarni taklif qiladi. Savol 'conforms to the conventions of Standard English' shaklida keladi."},
+        {"type": "list", "items": [
+          "'Than' faqat comparative bilan: larger than, not 'larger as'.",
+          "'As ... as' — tenglik: as long as, not 'so long than'.",
+          "Miqdor sanaladigan bo'lsa 'fewer', sanalmaydigan bo'lsa 'less'.",
+          "Ikki narsa orasida: 'the shorter of the two', 'the better of the two'.",
+          "'The more ..., the better ...' — ikkala qismda 'the' bo'ladi."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Nechta narsa taqqoslanayotganini aniqlang.",
+          "2. Comparative yoki superlative kerakligini tanlang.",
+          "3. Juftlikni tekshiring: than / as ... as / the ... the.",
+          "4. Ikki marta belgi qo'yilgan variantni o'chiring ('more easier')."
+        ]},
+        {"type": "example", "title": "Ishlangan misol", "lines": [
+          "'This year's harvest was larger ___ last year's.' → comparative + than.",
+          "'The new bridge is three times ___ the old one.' → 'as long as'.",
+          "'There were ___ visitors this year than last.' → sanaladi → 'fewer'."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) 'More easier' yoki 'most fastest' — ikki marta taqqoslash. (2) 'Than' o'rniga 'then' yozish (ma'no butunlay o'zgaradi). (3) 'Less people' — sanaladigan ot bilan 'fewer' kerak. (4) 'Between the two' bilan superlative ishlatish: 'the shortest of the two' xato."},
+        {"type": "tip", "text": "Taqqoslash savolida gapni to'liq mantiq bilan o'qing: 'three times as long as' va 'three times longer than' matematik jihatdan har xil. SAT odatda birinchi shaklni standart deb hisoblaydi."},
+        {"type": "p", "text": "Imtihon strategiyasi: bu savollar 20-30 soniyada yechiladi, chunki xato ko'pincha bitta so'zda. Variantlar orasidagi farqni toping (than/as, fewer/less), keyin qoidani qo'llang. Imtihonda vaqt tejash uchun bu turdagi savollarni birinchi o'tishda yechib qo'ying."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-comparatives", "prompt": "This year's harvest was larger ___ last year's.", "options": ["then", "as", "than", "from"], "answer": 2, "explain": "Comparative shakl ('larger') 'than' bilan keladi. 'Then' — vaqt ma'nosidagi so'z, tez-tez imlo xatosi sifatida uchraydi va gapni ma'nosiz qiladi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-comparatives", "prompt": "The new bridge is three times ___ the old one.", "options": ["longer than", "as long as", "long as", "more long than"], "answer": 1, "explain": "'Three times as long as' — ko'paytirish bilan tenglik shakli. 'Longer than' o'z-o'zidan grammatik, lekin 'three times longer than' mantiqan boshqa miqdorni bildiradi; 'long as' esa yetarli emas."},
+        {"id": "q3", "type": "mcq", "skill": "sat-comparatives", "prompt": "Between the two routes, the coastal one is ___.", "options": ["shortest", "more short", "the shorter", "shorter than"], "answer": 2, "explain": "Ikki narsa taqqoslanganda comparative ishlatiladi: 'the shorter (of the two)'. 'Shortest' uch va undan ko'p uchun, 'more short' noto'g'ri shakl, 'shorter than' esa gapda ikkinchi tomonni talab qiladi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-comparatives", "prompt": "There were ___ visitors this year than last year.", "options": ["fewer", "less", "fewest", "lesser"], "answer": 0, "explain": "Visitors sanaladi, shuning uchun 'fewer'. 'Less' sanalmaydigan miqdorlar bilan ishlatiladi — bu eng ko'p uchraydigan xato; 'lesser' esa butunlay boshqa ma'no beradi."},
+        {"id": "q5", "type": "mcq", "skill": "sat-comparatives", "prompt": "The more you practise, ___.", "options": ["the best you become", "better you become", "the better you become", "the more good you become"], "answer": 2, "explain": "'The more ..., the better ...' tuzilmasida ikkala qism 'the' bilan boshlanadi va comparative shakl saqlanadi. 'The best' superlative bo'lib tuzilmani buzadi, 'more good' esa noto'g'ri shakl."}
+      ]
+    }
+  ]
+}

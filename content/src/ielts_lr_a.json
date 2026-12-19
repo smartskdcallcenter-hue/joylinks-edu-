@@ -1,0 +1,1794 @@
+{
+  "lessons": [
+    {
+      "id": "il-part1-form",
+      "course": "ielts",
+      "section": "listening",
+      "skill": "ielts-listening",
+      "skillName": "Listening",
+      "skillAdvice": "Audio boshlanishidan oldin har bir bo'shliqning so'z turini yozib qo'ying.",
+      "stage": 1,
+      "order": 201,
+      "minutes": 14,
+      "title": "Listening Part 1: form completion",
+      "subtitle": "Qisqa suhbatda ism, sana va raqamlarni ushlash",
+      "video": {
+        "title": "IELTS Listening Part 1: form completion",
+        "query": "IELTS listening part 1 form completion practice"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Form completion qadamlari",
+        "steps": [
+          {
+            "label": "1-qadam",
+            "text": "Ko'rsatmani o'qing: nechta so'z yozish mumkinligi (ONE WORD AND/OR A NUMBER) har bir javobni belgilaydi."
+          },
+          {
+            "label": "2-qadam",
+            "text": "Har bir bo'shliqdan oldin va keyin turgan so'zni tekshirib, javob turini taxmin qiling: ot, son, sana yoki narx."
+          },
+          {
+            "label": "3-qadam",
+            "text": "Audio boshlanganda javobni darhol shaklning o'sha qatoriga yozing, eshitilgan harflar va raqamlarni o'zgartirmasdan."
+          }
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Listening Part 1 — birinchi va eng oson bo'lim: bitta shakl (form) va birdan o'ngacha savol. Odatda bitta odam ma'lumot so'raydi (receptionist, agent, administrator), ikkinchisi javob beradi: ism, manzil, telefon, sana, narx. Har bir bo'shliqqa bir-ikki so'z yoki raqam yoziladi, gapning o'zi esa shaklda tayyor berilgan. Sizning vazifangiz — eshitilgan aniq so'zni to'g'ri katakka ko'chirish, tarjima qilish yoki taxmin qilish emas."
+        },
+        {
+          "type": "h",
+          "text": "Bo'shliqdan keyingi so'z javob turini aytadi"
+        },
+        {
+          "type": "p",
+          "text": "Javob turi ko'pincha shaklning o'zidan ko'rinadi. 'Name of hotel: ____' — ot; 'Number of guests: ____' — son; 'Arrive on ____' — sana yoki hafta kuni; 'Cost per night: £____' — faqat raqam. Audio boshlanishidan oldin har bir bo'shliq yoniga qalam bilan qisqa belgi qo'ying: N (noun), No (number), D (date). Bu tayyorgarlik uchun berilgan o'ttiz soniyaning eng foydali qismidir."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Name / Street / Town — nom; katta harflar shart emas, lekin imlo aniq bo'lishi kerak.",
+            "Number of / How many — faqat raqam, masalan 12 yoki 250.",
+            "Date — the twelfth of May yoki 12 May ko'rinishida.",
+            "Price — £ belgisi bilan yoki birliksiz: 45."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Misol",
+          "lines": [
+            "Shakl: Accommodation: ____ — demak ot kutasiz (hostel, flat, guest house).",
+            "Audio: 'We've put you in a guest house near the station.' — javob: guest house.",
+            "Chalg'ituvchi variant: 'near the station' — bu joy nomi emas, izoh."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Eng ko'p uchraydigan tuzoq — ism va familiyani harflab aytish. 'Could you spell that?' deyilsa, javobni harflar bilan yozasiz: B-E-N-N-E-T-T — Bennett. 'Double T' yoki 'two Ts' deyilsa, ikkita harf yozing; 'one N' desa, bitta. Ismlar odatda sekin, bo'g'in-bo'g'in aytiladi, shuning uchun qog'ozda darhol yozib boring va oxirida bir marta tekshiring."
+        },
+        {
+          "type": "wrong",
+          "text": "Xato: ko'rsatma ONE WORD AND/OR A NUMBER bo'lganda '45 pounds' deb yozish — bu ikki so'z, javob hisoblanmaydi. Xato: ismni eshitilganidek emas, o'zingiz bilgan odatiy shaklda yozish (Benet, Bennet). Uchinchi xato: 'keyinroq yozaman' deb kutish — keyingi savol allaqachon boshlanib ketgan bo'ladi."
+        },
+        {
+          "type": "formula",
+          "text": "ONE WORD AND/OR A NUMBER → 1 so'z + 1 raqam: '45 pounds' ✗, '45' ✓, 'guesthouse' ✓."
+        },
+        {
+          "type": "tip",
+          "text": "Shakl bo'shliqlarini audio boshlanishidan oldin belgilab chiqing, chunki Part 1 da har bir javob orasida faqat bir necha soniya bo'ladi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The form says 'Surname: ______'. The receptionist asks, 'Could you spell that?' and the caller answers, 'B-E-N-N-E-T-T.' What do you write?",
+          "options": ["Benet", "Bennet", "Bennett", "Bennett-T"],
+          "answer": 2,
+          "explain": "Harflar ketma-ketligi B-E-N-N-E-T-T: ikki N va ikki T, ya'ni Bennett. 'Bennet' bitta T bilan qoladi, 'Benet' ikkala qo'sh harfni yo'qotadi, 'Bennett-T' esa audio aytmagan ortiqcha harfni qo'shadi."
+        },
+        {
+          "id": "q2",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The caller says: 'I'm interested in the evening course in photography.' The form line reads 'Course: ______'. Write NO MORE THAN TWO WORDS.",
+          "accepted": ["photography", "evening photography"],
+          "explain": "Shaklda 'Course:' deb so'ralgan, shuning uchun kurs nomi — photography — yetarli. 'Evening' vaqtni bildiradi, 'interested' esa suhbatning umumiy iborasi; ularni yozish ortiqcha so'z beradi va limitdan chiqib ketadi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The form reads 'Number of bedrooms: ______'. What kind of answer should you expect?",
+          "options": ["A street name", "A single number", "A person's surname", "A day of the week"],
+          "answer": 1,
+          "explain": "'Number of' iborasi har doim miqdorni so'raydi, shuning uchun javob bitta raqam bo'ladi. Ko'cha nomi manzil qatorida, familiya 'Surname' qatorida, hafta kuni esa 'Arrive on' kabi qatorlarda keladi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The agent says: 'The deposit is £150... sorry, that's for the larger flat; for this one it's £95.' What deposit should you write?",
+          "options": ["£150", "£95", "£250", "£55"],
+          "answer": 1,
+          "explain": "Ma'ruzachi o'zini tuzatadi: birinchi raqam katta kvartiraga tegishli, bu kvartira uchun esa £95. 'Sorry' va 'for this one' — tuzatish belgilari, shuning uchun £150 chalg'ituvchi, £250 va £55 esa umuman aytilmagan."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The instruction above the questions is 'Write ONE WORD AND/OR A NUMBER'. Which answer is acceptable?",
+          "options": ["guest house", "two hundred pounds", "45", "a double room"],
+          "answer": 2,
+          "explain": "'45' — bitta so'z (raqam), shuning uchun limitga to'liq mos. 'Guest house' ikki so'z, 'two hundred pounds' uch so'z, 'a double room' ham uch so'z; ular faqat TWO WORDS ruxsat etilganda qabul qilinadi."
+        }
+      ]
+    },
+    {
+      "id": "il-part1-numbers",
+      "course": "ielts",
+      "section": "listening",
+      "skill": "ielts-listening",
+      "skillName": "Listening",
+      "skillAdvice": "Raqamni yozishdan oldin urg'uni eshiting: thirTEEN va THIRty butunlay boshqa son.",
+      "stage": 1,
+      "order": 202,
+      "minutes": 14,
+      "title": "Numbers, dates, prices and times",
+      "subtitle": "13/30, telefon raqamlari, narx, sana va vaqt tuzoqlari",
+      "video": {
+        "title": "IELTS Listening numbers and dates",
+        "query": "IELTS listening numbers dates prices practice"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Raqamli javobni yozish tartibi",
+        "steps": [
+          {
+            "label": "1-qadam",
+            "text": "Bo'shliq yoniga javob formatini yozib qo'ying: £, date, time yoki phone."
+          },
+          {
+            "label": "2-qadam",
+            "text": "Raqamni eshitganda avval oxirgi bo'g'in va urg'uni tekshiring: -teen yoki -ty."
+          },
+          {
+            "label": "3-qadam",
+            "text": "Suhbat oxirigacha kuting: 'actually' yoki 'make it' kelishi mumkin, oxirgi raqam javob bo'ladi."
+          }
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Part 1 va Part 2 da raqamlar deyarli doim uchraydi: narx, telefon, sana, vaqt, masofa, xonalar soni. Muammo shundaki, ingliz tilida o'n uch va o'ttiz deyarli bir xil eshitiladi, telefon raqami esa juft-juft aytiladi, sana esa tartib son bilan aytiladi. Bu darsda raqamni bir marta eshitib, to'g'ri formatda yozishni mashq qilamiz."
+        },
+        {
+          "type": "h",
+          "text": "Teens va tens: urg'u qayerda?"
+        },
+        {
+          "type": "p",
+          "text": "13 dan 19 gacha bo'lgan sonlarda urg'u oxirgi bo'g'inga tushadi: thirTEEN, fourTEEN, fifTEEN, eighTEEN. O'ttizdan to'qson gacha bo'lganlarda urg'u birinchi bo'g'inda: THIRty, FORty, FIFty, NINEty. Eshitishda shubha bo'lsa, kontekst yordam beradi: 'thirty students in the hall' mantiqan katta guruh, 'thirteen students' esa aniq, kichik guruh."
+        },
+        {
+          "type": "list",
+          "items": [
+            "13-19: thirTEEN, fourTEEN, fifTEEN, eighTEEN — urg'u oxirida, oxiri -teen.",
+            "30-90: THIRty, FORty, FIFty, NINEty — urg'u boshida, oxiri -ty.",
+            "Yuzlik: 250 = two hundred and fifty, tez nutqda 'two fifty'.",
+            "Telefon: 07700 900 412 — juft-juft o'qiladi: oh double seven, oh oh, nine hundred."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Misol",
+          "lines": [
+            "Audio: 'The course costs ninety pounds, but students pay nineteen.'",
+            "Yozuv: £90 — to'liq narx; £19 — talaba narxi.",
+            "Ikkala raqam ham aytiladi, savol qaysi biri haqida ekanini oldin o'qib oling."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Eng muhim tuzoq — o'z-o'zini tuzatish. Ma'ruzachi avval bitta raqamni aytadi, keyin 'sorry', 'actually', 'I mean', 'make it' bilan o'zgartiradi: 'The meeting is at nine... actually, make it half past nine.' Yozuvda faqat oxirgi tasdiqlangan variant qoladi. Birinchi raqamni yozib, keyin ustidan chizish odatiy hol, shuning uchun qalam bilan yozib boring va tuzatishga tayyor turing."
+        },
+        {
+          "type": "wrong",
+          "text": "Xato: £13 ni £30 deb yozish — urg'uni eshitmaslik natijasi. Xato: sanani 12.05 deb yozish, holbuki audio 'the twelfth of May' degan, ya'ni javob 12 May. Xato: narxni o'z valyutangizga o'girish yoki ko'rsatma ruxsat bermasa 'pounds' so'zini qo'shib yuborish. Xato: 'quarter to nine' ni 9:15 deb tushunish — 'to' har doim oldingi soatni bildiradi."
+        },
+        {
+          "type": "formula",
+          "text": "the twelfth of May = 12 May; quarter to nine = 8:45; half past nine = 9:30."
+        },
+        {
+          "type": "tip",
+          "text": "Narx, sana va vaqt bo'shliqlari yoniga £, date, time belgilarini oldindan qo'yib chiqing — miya shu turdagi ma'lumotni kutishga tayyor bo'ladi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "In the recording, the tutor says: 'The library has thirty computers, but only thirteen are for students.' How many computers can students use?",
+          "options": ["30", "13", "3", "31"],
+          "answer": 1,
+          "explain": "Talabalar uchun mo'ljallangani — thirTEEN, urg'u oxirgi bo'g'inda, ya'ni 13. 30 esa umumiy son (THIRty, urg'u boshida); 3 va 31 audio aytmagan raqamlar."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The receptionist gives the number as 'oh seven seven, double nine, one four, two oh six'. Which number is written correctly?",
+          "options": ["0779914206", "079914206", "0779914260", "077914206"],
+          "answer": 0,
+          "explain": "'Double nine' ikkita 9 demak, 'oh' esa nol: 0-7-7-9-9-1-4-2-0-6, ya'ni 0779914206. Ikkinchi variantda bitta 9 yo'q, uchinchisida oxirgi ikki raqam o'rni almashgan, to'rtinchisida ham bitta 9 tushib qolgan."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The agent says: 'That's £60 for the week... oh, I'm sorry, prices went up in June, so it's £70.' What price should you write?",
+          "options": ["£60", "£70", "£66", "£17"],
+          "answer": 1,
+          "explain": "'I'm sorry' va 'prices went up' tuzatish belgilari: amaldagi narx £70. £60 eski narx, £66 esa ikki raqamni aralashtirishdan chiqqan uydirma, £17 hech qachon aytilmagan."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The speaker says the workshop is on 'the twenty-second of March'. Which written form matches the form correctly?",
+          "options": ["22 March", "2 March", "12 March", "20 March"],
+          "answer": 0,
+          "explain": "Twenty-second — yigirma ikkinchi, ya'ni 22. '2 March' ikkinchi, '12 March' o'n ikkinchi, '20 March' yigirmanchi bo'ladi; ular tartib sonning oxirini eshitmaslikdan kelib chiqadigan tipik xatolar."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The guide says the tour starts at 'a quarter to ten'. What time is that?",
+          "options": ["9:15", "9:45", "10:15", "10:45"],
+          "answer": 1,
+          "explain": "'Quarter to ten' — o'nga o'n besh daqiqa qolganda, ya'ni 9:45. 'Quarter past ten' bo'lsa 10:15 bo'lardi; 9:15 va 10:45 esa 'to' va 'past' yo'nalishini teskari tushunishdan kelib chiqadi."
+        }
+      ]
+    },
+    {
+      "id": "il-part1-details",
+      "course": "ielts",
+      "section": "listening",
+      "skill": "ielts-listening",
+      "skillName": "Listening",
+      "skillAdvice": "Manzil va postcode'ni harflab aytishganda qalamni qo'ymang, faqat bir marta aytiladi.",
+      "stage": 1,
+      "order": 203,
+      "minutes": 14,
+      "title": "Listening Part 1: personal details",
+      "subtitle": "Manzil, postcode, kasb va qo'sh harflar",
+      "video": {
+        "title": "IELTS Listening: names and addresses",
+        "query": "IELTS listening personal details address spelling practice"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Shaxsiy ma'lumot savolini ishlash",
+        "steps": [
+          {
+            "label": "1-qadam",
+            "text": "Shaklni yuqoridan pastga o'qing va qaysi qatorlar manzilga tegishli ekanini belgilang."
+          },
+          {
+            "label": "2-qadam",
+            "text": "Uy raqami, ko'cha, shahar va postcode'ni alohida kataklarga yozing, tartibini o'zgartirmang."
+          },
+          {
+            "label": "3-qadam",
+            "text": "Harflab aytilgan qismni darhol yozib, oxirida qo'sh harflar va raqamlar tartibini tekshiring."
+          }
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Part 1 da shakl ko'pincha shaxsiy ma'lumotlardan iborat bo'ladi: ism, familiya, uy manzili, postcode, telefon, kasb. Bu savollar oson ko'rinadi, lekin harflar va raqamlar aralash keladi, shuning uchun eng ko'p imlo xatosi aynan shu yerda bo'ladi. Maqsad — eshitilgan ma'lumotni o'zgartirmasdan, shakldagi to'g'ri qatorga ko'chirish."
+        },
+        {
+          "type": "h",
+          "text": "Manzil tartibi o'zbekchadan teskari"
+        },
+        {
+          "type": "p",
+          "text": "Britaniyada manzil kichikdan kattaga qarab yoziladi: uy raqami, ko'cha, shahar, postcode. Masalan: Flat 4, 23 Green Lane, Bristol, BS7 8QT. O'zbek tilida avval shahar, keyin ko'cha aytiladi, shuning uchun eshitilgan tartibni buzmang: shaklda har bir qism uchun alohida qator bo'lsa, har birini o'z qatoriga yozing, ikkitasini birlashtirmang."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Uy raqami va kvartira alohida: Flat 4 | 23 Green Lane.",
+            "Ko'cha turi: Street, Road, Lane, Avenue, Close, Drive, Way.",
+            "Postcode: harflar va raqamlar aralash, masalan BS7 8QT.",
+            "Kasb: accountant, nurse, electrician, receptionist, caretaker."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Misol",
+          "lines": [
+            "Audio: 'It's Flat 4, 23 Green Lane — that's L-A-N-E — and the postcode is B-S-7, 8-Q-T.'",
+            "Yozuv: Flat 4 | 23 Green Lane | BS7 8QT.",
+            "Diqqat: Green so'zi harflab aytilmagan, lekin Lane aytilgan — faqat eshitilganini yozing."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Postcode va ismlarda qo'sh harflar tez uchraydi: 'double P', 'two Ls', 'double U'. 'Double' so'zini eshitsangiz, harfni ikki marta yozing. Katta harflar talab qilinmaydi — 'bs7 8qt' ham to'g'ri javob, chunki baholashda faqat imlo va raqamlar hisobga olinadi. Lekin bitta harf xatosi butun ballni yo'qotadi, shuning uchun yozgandan keyin qatorni bir marta ko'zdan kechiring."
+        },
+        {
+          "type": "wrong",
+          "text": "Xato: Road va Row ni aralashtirish — ikkalasi ham ko'cha, lekin imlosi boshqa. Xato: postcode'dagi bo'shliqni tashlab ketish yoki harflar tartibini almashtirish (BS7 8QT emas, BS7 8TQ). Xato: kasb o'rniga ish joyini yozish — 'nurse' so'ralganda 'hospital' deb yozish ball bermaydi."
+        },
+        {
+          "type": "formula",
+          "text": "Manzil: [flat] → [uy raqami + ko'cha + turi] → [shahar] → [postcode]."
+        },
+        {
+          "type": "tip",
+          "text": "Harflab aytilgan qismni darhol yozing va ortiqcha narsa qo'shmang, chunki Part 1 da takrorlash so'ralmaydi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The caller says: 'The postcode is B-S-4, 9-D-P.' Which option is correct?",
+          "options": ["BS4 9DP", "BS4 9PD", "BS49 DP", "B54 9DP"],
+          "answer": 0,
+          "explain": "Harflar tartibi B-S-4, keyin 9-D-P, ya'ni BS4 9DP. 'BS4 9PD' oxirgi ikki harfni almashtiradi, 'BS49 DP' bo'shliqni noto'g'ri joyga qo'yadi, 'B54 9DP' esa S harfini 5 raqamiga aylantirib yuboradi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The caller says: 'I live at 40 Station Road — that's Road, R-O-A-D.' Why does she spell the word 'Road'?",
+          "options": [
+            "Because Road and Row sound almost the same",
+            "Because the form only accepts capital letters",
+            "Because Road is a rare English word",
+            "Because the postcode must come first"
+          ],
+          "answer": 0,
+          "explain": "Road va Row talaffuzi juda yaqin, shuning uchun ma'ruzachi imloni aniqlashtiradi. Katta harflar talab qilinmaydi, Road kamyob so'z emas, postcode tartibi esa imlo bilan aloqasi yo'q — qolgan variantlar sababni noto'g'ri tushuntiradi."
+        },
+        {
+          "id": "q3",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The caller says: 'I'm a dental nurse at the city hospital.' The form line reads 'Occupation: ______'. Write NO MORE THAN TWO WORDS.",
+          "accepted": ["dental nurse", "nurse"],
+          "explain": "Kasb — dental nurse, ya'ni ikki so'z va limitga mos. 'Hospital' ish joyi, kasb emas; 'dental' ni tashlab faqat 'nurse' yozish ham qabul qilinadi, lekin aniqroq javob afzal."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Which address order matches British forms?",
+          "options": [
+            "Bristol, Green Lane 23, Flat 4",
+            "Flat 4, 23 Green Lane, Bristol",
+            "Green Lane, Flat 4, 23 Bristol",
+            "23 Bristol, Flat 4 Green Lane"
+          ],
+          "answer": 1,
+          "explain": "Britaniyada manzil kichikdan kattaga qarab yoziladi: kvartira, uy raqami va ko'cha, keyin shahar. Qolgan variantlar shahar nomini boshiga yoki o'rtasiga qo'yadi, bu esa eshitilgan tartibni buzadi."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The form says 'Surname: ______' and the caller says: 'My surname is Philips — P-H-I-L-I-P-S, one L.' What do you write?",
+          "options": ["Phillips", "Philips", "Pilips", "Philip"],
+          "answer": 1,
+          "explain": "'One L' deyilgani uchun bitta L yoziladi: Philips. 'Phillips' odatiy familiya bo'lsa ham, bu yerda noto'g'ri; 'Pilips' bitta I yo'qotadi, 'Philip' esa oxirgi S ni tushirib qoldiradi."
+        }
+      ]
+    },
+    {
+      "id": "il-part2-map",
+      "course": "ielts",
+      "section": "listening",
+      "skill": "ielts-listening",
+      "skillName": "Listening",
+      "skillAdvice": "Xaritada avval 'siz shu yerdasiz' nuqtasini toping, keyin yo'nalish so'zlarini shundan hisoblang.",
+      "stage": 2,
+      "order": 204,
+      "minutes": 15,
+      "title": "Listening Part 2: map / plan labelling",
+      "subtitle": "Orientatsiya, kompas va langar binolar orqali yo'lni kuzatish",
+      "video": {
+        "title": "IELTS Listening map labelling",
+        "query": "IELTS listening part 2 map labelling practice"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Xaritani belgilash qadamlari",
+        "steps": [
+          {
+            "label": "1-qadam",
+            "text": "Xaritadagi 'You are here' yoki kirish nuqtasini topib, shimolni (N) belgilang."
+          },
+          {
+            "label": "2-qadam",
+            "text": "Bo'shliqlarni raqamlab chiqing va yonidagi langar binolarning nomini o'qing."
+          },
+          {
+            "label": "3-qadam",
+            "text": "Audio boshlanganda yo'lni tartib bilan kuzatib boring: har bir javob oldingi joydan keyin aytiladi."
+          }
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Part 2 da bitta odam gapiradi va ko'pincha yangi bino, kampus yoki sayt xaritasi haqida ma'lumot beradi. Sizda xarita va besh-yetti bo'shliq bo'ladi, javoblar esa harflar (A, B, C) yoki joy nomlari bilan beriladi. Ma'ruzachi joylarni birma-bir aytib chiqadi, lekin yo'nalish so'zlari bilan: 'to your left', 'opposite the cafe', 'just past the bridge'."
+        },
+        {
+          "type": "h",
+          "text": "Avval orientatsiya: 'you are here'"
+        },
+        {
+          "type": "p",
+          "text": "Xarita boshida kirish joyi yoki 'You are here' belgisi bo'ladi. Shu nuqtadan turib, oldi-orqa va chap-o'ngni aniqlang, chunki barcha yo'nalishlar shu nuqtaga bog'lanadi. Keyin shimolni toping: xaritada N belgisi bo'lsa, north yuqoriga, south pastga, east o'ngga, west chapga tushadi. 'On your left' — yuruvchi odamning chap tomoni, 'to the west' esa xarita bo'yicha aniq yo'nalish; bu ikkisini aralashtirmang."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nisbiy joy: next to, opposite, between, behind, in front of.",
+            "Masofa: just past, at the end of, on the corner, halfway along.",
+            "Harakat: go straight on, turn left, follow the path, cross the bridge.",
+            "Tartib: audio xaritani bir yo'nalishda aylanib chiqadi, javoblar ketma-ket keladi."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Misol",
+          "lines": [
+            "Audio: 'Coming out of the main entrance, the library is straight ahead, and the car park is just past it on the right.'",
+            "Xaritada: kirish → to'g'riga kutubxona → o'ngda, undan keyingi bino avtoturargoh.",
+            "Savol 'car park' haqida bo'lsa, javob kutubxonadan keyingi joy."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Xarita savollarida eng katta xato — joyni tekshirmasdan birinchi eshitilgan so'zni belgilash. Ma'ruzachi ko'pincha bir nechta joyni eslatadi: 'The cafe is here, but the shop you want is next to the post office.' Ikkala joy ham xaritada bor, lekin savol faqat bittasi haqida. Shuning uchun savoldagi kalit so'zni oldin belgilang va faqat shu so'z atrofidagi gapni diqqat bilan eshiting."
+        },
+        {
+          "type": "wrong",
+          "text": "Xato: 'left' ni xaritadagi chap deb tushunish, holbuki u yuruvchi yo'nalishiga bog'liq. Xato: 'opposite' (ro'parasida) ni 'next to' (yonida) bilan aralashtirish. Xato: ko'rsatmada harf talab qilinsa ham joy nomini yozish, yoki javobni bosh harf bilan emas, to'liq nom bilan berish."
+        },
+        {
+          "type": "formula",
+          "text": "Xarita javobi = joylashuv so'zi (opposite / next to / just past) + langar bino nomi."
+        },
+        {
+          "type": "tip",
+          "text": "Xarita bo'shliqlarini audio boshlanishidan oldin raqamlab chiqing, keyin ko'zingiz faqat shu raqamlarni qidiradi va yo'qotmaysiz."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "In the recording, the guide says: 'The sports hall is directly opposite the main entrance.' Where is the sports hall?",
+          "options": [
+            "Behind the main entrance",
+            "On the same side as the main entrance",
+            "Across from the main entrance",
+            "At the end of the corridor"
+          ],
+          "answer": 2,
+          "explain": "'Opposite' — ro'parasida, ya'ni kirishning qarshisida, boshqa tomonda. 'Behind' orqada, 'on the same side' bir tomonda degani; 'at the end of the corridor' esa butunlay boshqa joylashuvni tasvirlaydi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The guide says: 'Walk past the fountain, and the ticket office is the second building on your left.' Which landmark do you pass first?",
+          "options": ["The ticket office", "The fountain", "The car park", "The library"],
+          "answer": 1,
+          "explain": "'Walk past the fountain' — avval favvoradan o'tasiz, chipta idorasi undan keyin keladi. Chipta idorasi — manzil, narsa emas; avtoturargoh va kutubxona bu gapda umuman tilga olinmagan."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The plan shows N at the top. The speaker says the new lab is 'south of the library'. Where is it on the plan?",
+          "options": ["Above the library", "Below the library", "To the left of the library", "To the right of the library"],
+          "answer": 1,
+          "explain": "Xaritada N yuqorida bo'lsa, south pastga tushadi, demak laboratoriya kutubxonaning ostida. 'Above' shimolni, chap va o'ng esa west va east ni bildiradi — ular kompas yo'nalishini noto'g'ri o'qishdan kelib chiqadi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The speaker says: 'The bike racks are on the corner, where Mill Road meets the ring road.' Which description is correct?",
+          "options": [
+            "In the middle of Mill Road",
+            "At the junction of two roads",
+            "At the far end of the ring road",
+            "Behind the ring road bridge"
+          ],
+          "answer": 1,
+          "explain": "'Where Mill Road meets the ring road' — ikki yo'l tutashgan joy, ya'ni chorraha. 'In the middle of Mill Road' va 'at the far end' aniq boshqa joyni bildiradi, ko'prik esa bu gapda aytilmagan."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "The speaker says refreshments are served in the 'small hall just beyond the chapel'. The plan label reads 'Refreshments: ______'. Write NO MORE THAN TWO WORDS.",
+          "accepted": ["small hall", "hall"],
+          "explain": "Ichimlik beriladigan joy — small hall, ya'ni ibodatxonadan narigi tomondagi kichik zal. 'Chapel' langar bino, manzilning o'zi emas; 'beyond' esa yo'nalishni ko'rsatadi, javobga kirmaydi."
+        }
+      ]
+    },
+    {
+      "id": "il-part2-matching",
+      "course": "ielts",
+      "section": "listening",
+      "skill": "ielts-listening",
+      "skillName": "Listening",
+      "skillAdvice": "Matchingda variantning so'zini emas, ma'nosini yodda saqlang.",
+      "stage": 2,
+      "order": 205,
+      "minutes": 15,
+      "title": "Listening Part 2: matching features",
+      "subtitle": "Variantlar ro'yxati, sinonimlar va takror ishlatish qoidasi",
+      "video": {
+        "title": "IELTS Listening matching features",
+        "query": "IELTS listening part 2 matching features strategy"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Matching vazifasini bajarish tartibi",
+        "steps": [
+          {
+            "label": "1-qadam",
+            "text": "Ko'rsatmani o'qing: harflarni takror ishlatish mumkinmi yoki yo'qmi, shu javobni belgilaydi."
+          },
+          {
+            "label": "2-qadam",
+            "text": "Variantlar ro'yxatini o'qib, har biriga bir so'zli izoh yozib chiqing."
+          },
+          {
+            "label": "3-qadam",
+            "text": "Audio paytida savol raqami yoniga harfni darhol qo'ying, oxirida faqat tekshirasiz."
+          }
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Matching features — Part 2 ning ikkinchi mashhur turi. Sizda besh-yetti savol va yetti-sakkiz variantli ro'yxat bo'ladi (A dan J gacha). Har bir savol bino, xizmat yoki joy; har bir variant esa xususiyat, imkoniyat yoki odam. Vazifa — har bir savolni ro'yxatdagi bitta variant bilan bog'lash, ya'ni qaysi xususiyat qaysi joyga tegishli ekanini aniqlash."
+        },
+        {
+          "type": "h",
+          "text": "Ko'rsatma: takror ishlatish mumkinmi?"
+        },
+        {
+          "type": "p",
+          "text": "Yuqoridagi ko'rsatma hal qiluvchi: 'You may use any letter more than once' bo'lsa, bitta harf ikki savolga javob bo'lishi mumkin. 'Use each letter once only' bo'lsa, ishlatilgan harfni o'chirib boring. Bu farqni o'tkazib yuborish eng ko'p uchraydigan ball yo'qotish sababi, chunki oxirida variant tugaganini payqamaysiz."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Variantlarni oldin o'qing va har birini bir so'z bilan izohlab oling.",
+            "Savoldagi kalit so'zni belgilang: joy nomi yoki xizmat turi.",
+            "Sinonim qidiring: inexpensive = cheap, spacious = roomy, closed = shut.",
+            "Javoblarni audio tartibida bering, savollar ketma-ket keladi."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Nega sinonim muhim? Audio variantdagi so'zni deyarli takrorlamaydi. Ro'yxatda 'quiet' yozilgan bo'lsa, ovozda 'you can study there without any noise' deyiladi. Shuning uchun variantlarning ma'nosini yodda saqlang, so'zini emas. Eshitish paytida savol raqami yoniga harfni darhol yozib qo'ying, oxirida bir marta tekshirasiz."
+        },
+        {
+          "type": "example",
+          "title": "Misol",
+          "lines": [
+            "Variantlar: A cheap, B recently renovated, C open late.",
+            "Audio: 'The gym costs very little, and we've just finished repainting it.'",
+            "Javob: A, chunki 'costs very little' = cheap; 'repainted' B ni eslatadi, lekin savol narx haqida."
+          ]
+        },
+        {
+          "type": "wrong",
+          "text": "Xato: har bir variant faqat bir marta ishlatiladi deb o'ylash, holbuki ko'rsatma takrorga ruxsat bergan bo'lishi mumkin. Xato: bitta so'zga tayanib javob berish va gapning ikkinchi yarmini eshitmaslik, u yerda 'but' bilan fikr o'zgarishi mumkin. Xato: javobni keyinga qoldirish — Part 2 da takror yo'q, keyingi savol allaqachon boshlanadi."
+        },
+        {
+          "type": "formula",
+          "text": "Matching = savol ob'ekti + xususiyat sinonimi → ro'yxatdagi harf."
+        },
+        {
+          "type": "tip",
+          "text": "Variantlar savollardan ko'p bo'lsa, ortiqcha variantlar hech qachon javob bo'lmaydi, ularga vaqt sarflamang."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The instruction says: 'You may use any letter more than once.' What does this mean?",
+          "options": [
+            "Each letter can answer only one question",
+            "One letter can be the answer to two questions",
+            "You must use every letter at least once",
+            "You can write two letters for one question"
+          ],
+          "answer": 1,
+          "explain": "Bu ko'rsatma bitta harfni bir nechta savolga javob qilib yozish mumkinligini aytadi. 'Only one question' — teskari ma'no, 'every letter' degan talab hech qachon qo'yilmaydi, bitta savolga ikki harf yozish esa formatni buzadi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The list reads: A inexpensive, B open late, C newly built, D for families. The speaker says the swimming pool 'costs hardly anything'. Which letter fits?",
+          "options": ["A", "B", "C", "D"],
+          "answer": 0,
+          "explain": "'Costs hardly anything' — deyarli hech narsa turmaydi, ya'ni inexpensive (arzon). 'Open late' vaqt haqida, 'newly built' yosh haqida, 'for families' esa auditoriya haqida; bu gapda ular aytilmagan."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The speaker says: 'The study room is quiet, but it closes at four, so evening students can't use it.' Which listed feature does the speaker reject?",
+          "options": ["A quiet", "B open late", "C central", "D free of charge"],
+          "answer": 1,
+          "explain": "To'rtda yopilishi kechki talabalar uchun ishlamasligini bildiradi, shuning uchun rad etilgan xususiyat — 'open late'. 'Quiet' tasdiqlanadi, markazda joylashuv va bepul bo'lish esa bu gapda umuman aytilmagan."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Which is the best paraphrase of 'the facilities are within walking distance'?",
+          "options": [
+            "The facilities are free to use",
+            "The facilities are close enough to walk to",
+            "The facilities are open at night",
+            "The facilities were recently built"
+          ],
+          "answer": 1,
+          "explain": "'Within walking distance' — piyoda borish mumkin bo'lgan masofada degani. Narx, ish vaqti va qurilish yili bu iborada yo'q, shuning uchun qolgan variantlar sinonim emas, boshqa mavzular."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "A matching task has 5 questions and 8 options, and each letter may be used once only. How many options will remain unused?",
+          "options": ["Exactly three", "None", "All eight", "At least five"],
+          "answer": 0,
+          "explain": "Sakkiztadan beshtasi ishlatilsa, uchtasi ortiqcha qoladi. 'None' va 'all eight' mantiqan mumkin emas, 'at least five' esa savollar sonidan katta, shuning uchun ham noto'g'ri."
+        }
+      ]
+    },
+    {
+      "id": "il-part2-mcq",
+      "course": "ielts",
+      "section": "listening",
+      "skill": "ielts-listening",
+      "skillName": "Listening",
+      "skillAdvice": "Barcha variant eshitiladi — javob oxirgi tasdiqlangan fikr bo'ladi.",
+      "stage": 2,
+      "order": 206,
+      "minutes": 15,
+      "title": "Listening Part 2: multiple choice",
+      "subtitle": "Uch variant, 'but/actually' burilishi va yakuniy fikr",
+      "video": {
+        "title": "IELTS Listening Part 2 multiple choice",
+        "query": "IELTS listening part 2 multiple choice distractors"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Multiple choice savolini yechish",
+        "steps": [
+          {
+            "label": "1-qadam",
+            "text": "Savol o'zagini o'qing va unda nima so'ralayotganini bir so'z bilan belgilang."
+          },
+          {
+            "label": "2-qadam",
+            "text": "Uch variantni bir-biridan ajratuvchi so'zni toping: vaqt, narx, joy yoki sabab."
+          },
+          {
+            "label": "3-qadam",
+            "text": "Eshitish paytida 'but', 'however', 'actually' dan keyingi fikrni javob deb belgilang."
+          }
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Part 2 da bitta odam gapiradi (muzey xodimi, sayt rahbari, kurs koordinatori), savollar esa uch variantli multiple choice bo'ladi. Har bir savolda A, B, C beriladi va faqat bittasi to'g'ri. Eng katta qiyinchilik shundaki, audio uch variantni ham eslatadi, shuning uchun tanilgan so'z emas, aytilgan yakuniy fikr muhim."
+        },
+        {
+          "type": "h",
+          "text": "Avval savol o'zagini o'qing"
+        },
+        {
+          "type": "p",
+          "text": "Savol o'zagi qaysi turdagi ma'lumot kerakligini aytadi: 'What does the speaker say about the morning tour?' yoki 'Why was the event moved?' Keyin uch variantni bir-biridan ajratadigan so'zni belgilang: biri vaqt, biri narx, biri joy haqida bo'lishi mumkin. Shunda miyangiz 'qaysi so'z eshitildi' emas, 'qaysi fikr tasdiqlandi' degan savolga javob qidiradi."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Barcha variantlar audio ichida eshitiladi — bu normal holat, xavotir olmang.",
+            "Tuzatish signallari: but, actually, however, in fact, sorry.",
+            "Javob odatda oxirgi aytilgan fikr, birinchi aytilgani emas.",
+            "Savollar audio tartibida keladi, ko'z bilan kuzatib boring."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Nega 'but' hal qiluvchi? Ma'ruzachi avval umumiy fikrni aytadi, keyin cheklov qo'shadi: 'The tour is free, but you still need to book a place.' Variantlarda 'free' va 'must book' bo'lsa, to'g'ri javob ikkinchisi bo'ladi, chunki savol amaliy ma'lumotni so'raydi. 'However', 'although' va 'in fact' ham xuddi shunday ishlaydi: ular oldingi fikrni bekor qiladi."
+        },
+        {
+          "type": "example",
+          "title": "Misol",
+          "lines": [
+            "Savol: What is the problem with the 10 a.m. tour?",
+            "Audio: 'The 10 a.m. tour is popular, but it's fully booked until June.'",
+            "Javob: 'It is unavailable' — 'popular' muammo emas, u faqat sababni bildiradi."
+          ]
+        },
+        {
+          "type": "wrong",
+          "text": "Xato: variantdagi so'z audio bilan bir xil bo'lsa darhol uni tanlash — bu tipik tuzoq, chunki aynan shu variant keyin inkor qilinadi. Xato: javobni eshitgandan keyin savolni o'qimasdan variantni almashtirish. Xato: birinchi variantni belgilab, keyin 'but' bilan kelgan tuzatishni eshitmaslik."
+        },
+        {
+          "type": "formula",
+          "text": "Javob = 'but / however / actually' dan keyingi tasdiqlangan fikr."
+        },
+        {
+          "type": "tip",
+          "text": "Javobni darhol belgilang va keyingi savolga o'ting, chunki Part 2 da jarayonni to'xtatib berishmaydi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The speaker says: 'The museum shop is small, but it has a surprisingly wide range of books.' What does she say about the shop?",
+          "options": [
+            "It is closed at weekends",
+            "It sells more books than you would expect",
+            "It has moved to a larger room",
+            "It only sells postcards"
+          ],
+          "answer": 1,
+          "explain": "'Surprisingly wide range of books' — kutganingizdan ko'p kitob bor. Do'kon kichikligi aytilgan, lekin kattaroq xonaga ko'chgani yo'q; ish vaqti va otkritkalar haqida esa umuman gap yo'q."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The speaker says: 'Entry is free, although donations are welcome.' What is the entry charge?",
+          "options": ["Nothing", "A small donation", "Five pounds", "It varies by day"],
+          "answer": 0,
+          "explain": "'Entry is free' — kirish bepul, ya'ni to'lov yo'q. Xayriya ixtiyoriy, majburiy narx emas; besh funt va kunga qarab o'zgarishi audio aytmagan ma'lumotlar."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The speaker says: 'The 10 a.m. tour is popular, but it's fully booked until June.' What is the problem with the tour?",
+          "options": ["It is too expensive", "It starts too early", "No places are available", "It lasts too long"],
+          "answer": 2,
+          "explain": "'Fully booked until June' — iyungacha barcha joylar band, ya'ni joy yo'q. Narx, boshlanish vaqti va davomiyligi aytilmagan; 'popular' esa bandligining sababi, muammoning o'zi emas."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Which phrase signals that the speaker is replacing the information she has just given?",
+          "options": ["In addition", "Actually, it's the other way round", "For example", "As I said before"],
+          "answer": 1,
+          "explain": "'Actually' va 'the other way round' oldingi fikrni bekor qilib, teskarisini aytadi. 'In addition' qo'shadi, 'for example' misol keltiradi, 'as I said before' esa takrorlaydi — ular ma'lumotni almashtirmaydi."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The speaker says: 'You can walk there in ten minutes, or take the bus if it's raining.' Why does she mention the bus?",
+          "options": [
+            "Because walking is not allowed",
+            "Because it is an alternative in bad weather",
+            "Because the bus is cheaper",
+            "Because the bus stop is closed"
+          ],
+          "answer": 1,
+          "explain": "'If it's raining' sharti avtobusni yomg'irli kunda muqobil variant sifatida taklif qiladi. Piyoda yurish taqiqlangani, narx solishtirilgani yoki bekat yopilgani aytilmagan."
+        }
+      ]
+    },
+    {
+      "id": "il-part3-mcq",
+      "course": "ielts",
+      "section": "listening",
+      "skill": "ielts-listening",
+      "skillName": "Listening",
+      "skillAdvice": "Savolda kimning fikri so'ralganini avval o'qing, keyin ovozni kuzating.",
+      "stage": 2,
+      "order": 207,
+      "minutes": 16,
+      "title": "Listening Part 3: multiple choice in academic discussions",
+      "subtitle": "Ikki talaba va o'qituvchi: kim nima dedi?",
+      "video": {
+        "title": "IELTS Listening Part 3 multiple choice",
+        "query": "IELTS listening part 3 multiple choice discussion strategy"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Part 3 muhokamasini kuzatish",
+        "steps": [
+          {
+            "label": "1-qadam",
+            "text": "Savol o'zagida kim so'ralayotganini aniqlang: erkak talaba, ayol talaba yoki o'qituvchi."
+          },
+          {
+            "label": "2-qadam",
+            "text": "Ismlarni birinchi eshitishda qog'ozga yozib, har bir ovozga M, F, T kabi belgi qo'ying."
+          },
+          {
+            "label": "3-qadam",
+            "text": "Kelishmovchilik iboralaridan keyingi fikrni asosiy deb oling va savol yoniga shu variantni belgilang."
+          }
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Part 3 da ikki yoki uch kishi — ko'pincha o'qituvchi va ikki talaba — akademik mavzuni muhokama qiladi. Savollar 'What do the students agree about...?' yoki 'Why does the tutor mention...?' shaklida bo'ladi. Bu yerda asosiy qiyinchilik mazmunni tushunish emas, kim nima deganini ajratishdir."
+        },
+        {
+          "type": "h",
+          "text": "Ovozlarni ajratish: ism, jins, belgi"
+        },
+        {
+          "type": "p",
+          "text": "Ikki talabaning fikri ko'pincha qarama-qarshi bo'ladi: biri maqtaydi, ikkinchisi shubha bildiradi. Savolda kimning fikri so'ralayotganini avval aniqlang: 'the male student', 'the female student', 'the tutor', 'both students'. Keyin har bir ovozga belgi qo'ying: M (erkak), F (ayol), T (o'qituvchi). Bu belgi ismni to'liq yozishdan tezroq va eslab qolish osonroq."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rozilik: I agree, that's a good point, exactly, you're right.",
+            "Qarshi fikr: I'm not sure about that, I see your point, but...",
+            "Taklif: why don't we, we could, it might be better to.",
+            "Yakun: so we've decided to, let's go with that."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Muhokamada javob ko'pincha ikki bosqichda shakllanadi: birinchi talaba taklif qiladi, ikkinchisi e'tiroz bildiradi, keyin ular kelishadi. Shuning uchun birinchi fikrni darhol javob deb belgilash xato. 'I'm not sure about that' iborasidan keyin deyarli har doim yangi va ehtimol to'g'ri fikr keladi, shuning uchun o'sha joyda diqqatni kuchaytiring."
+        },
+        {
+          "type": "example",
+          "title": "Misol",
+          "lines": [
+            "Savol: What do the students decide to do about the survey?",
+            "Tutor: 'You could ask the first-year students.' Anna: 'I'm not sure about that — they've only just arrived.' Ben: 'What about the second years?' Anna: 'Yes, that's much better.'",
+            "Javob: ask second-year students — birinchi taklif rad etilgan."
+          ]
+        },
+        {
+          "type": "wrong",
+          "text": "Xato: savolda 'the tutor' so'ralganda talabaning fikrini yozish. Xato: 'I agree' ni darhol yakuniy qaror deb qabul qilish, chunki keyin shart o'zgarishi mumkin. Xato: ismlarni eshitmaslik — keyingi savollar aynan shu ismlarga tayanadi, shuning uchun ularni birinchi eshitishda qog'ozga yozib qo'ying."
+        },
+        {
+          "type": "formula",
+          "text": "Kim + nima dedi = [M / F / T belgisi] + [fe'l: agrees, doubts, suggests]."
+        },
+        {
+          "type": "tip",
+          "text": "Savol o'zagida kim so'ralganini birinchi o'qing, aks holda to'g'ri fikrni noto'g'ri odamga bog'lab qo'yasiz."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Tutor: 'You could interview the first-year students.' Anna: 'I'm not sure about that — they've only just arrived.' What is Anna's opinion?",
+          "options": [
+            "First-year students are the best group to interview",
+            "Interviewing first years is not a good idea",
+            "The tutor should do the interviews himself",
+            "The interviews should be much shorter"
+          ],
+          "answer": 1,
+          "explain": "'I'm not sure about that' va sabab ('they've only just arrived') shubhani bildiradi, ya'ni u bu guruhni ma'qullamaydi. 'Best group' fikrni teskarisiga aylantiradi, o'qituvchi intervyu olishi va davomiylik haqidagi gaplar esa umuman aytilmagan."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Ben says: 'The data is reliable, but the sample is too small.' What is his concern?",
+          "options": [
+            "The data is unreliable",
+            "The number of people studied is not enough",
+            "The data was collected too slowly",
+            "The survey questions were unclear"
+          ],
+          "answer": 1,
+          "explain": "'Sample is too small' — tanlanma hajmi kichik, ya'ni o'rganilgan odamlar soni yetarli emas. Ma'lumotning ishonchliligi tasdiqlangan ('reliable'), tezlik va savollarning aniqligi esa bu gapda yo'q."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Which phrase shows disagreement most politely?",
+          "options": [
+            "You are completely wrong",
+            "That's nonsense",
+            "I see your point, but I'm not sure",
+            "I refuse to discuss it"
+          ],
+          "answer": 2,
+          "explain": "'I see your point, but...' avval qabul qilib, keyin e'tiroz bildiradi — akademik suhbatdagi odatiy muloyim qarshi fikr. Qolgan uchtasi qo'pol yoki murosasiz, shuning uchun IELTS audio uslubiga mos emas."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Anna: 'Shall we use a questionnaire?' Ben: 'A questionnaire would be quicker than interviews, I agree.' What do they agree on?",
+          "options": [
+            "Interviews are quicker",
+            "A questionnaire saves time",
+            "Both methods are useless",
+            "They need more tutors"
+          ],
+          "answer": 1,
+          "explain": "Ben 'quicker than interviews, I agree' deydi, ya'ni anketa vaqtni tejaydi. 'Interviews are quicker' teskarisi, ikkala metod foydasizligi va qo'shimcha o'qituvchi kerakligi esa muhokamada aytilmagan."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The tutor says: 'Before you write the report, check the figures with me.' Who must check the figures?",
+          "options": ["The tutor alone", "The students, together with the tutor", "Nobody", "The first-year students"],
+          "answer": 1,
+          "explain": "'Check the figures with me' — talabalar raqamlarni o'qituvchi bilan birga tekshiradi. 'The tutor alone' hamkorlikni inkor qiladi, 'nobody' va 'first-year students' esa gapning mazmuniga zid."
+        }
+      ]
+    },
+    {
+      "id": "il-part3-matching",
+      "course": "ielts",
+      "section": "listening",
+      "skill": "ielts-listening",
+      "skillName": "Listening",
+      "skillAdvice": "Ovozga belgi qo'ying, ismni yozishga urinmang — vaqt yetmaydi.",
+      "stage": 3,
+      "order": 208,
+      "minutes": 16,
+      "title": "Listening Part 3: matching speakers to opinions",
+      "subtitle": "Ovoz kuzatuvi, qisqa yozuvlar va fikr fe'llari",
+      "video": {
+        "title": "IELTS Listening matching speakers to opinions",
+        "query": "IELTS listening part 3 matching opinions to speakers"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Kim qaysi fikrni aytdi",
+        "steps": [
+          {
+            "label": "1-qadam",
+            "text": "Odamlar ro'yxatini o'qib, har biriga M1, F1, T kabi qisqa belgi tanlang."
+          },
+          {
+            "label": "2-qadam",
+            "text": "Fikrlar ro'yxatini oldin o'qing, chunki ular audio tartibida kelmasligi mumkin."
+          },
+          {
+            "label": "3-qadam",
+            "text": "Fikr aytilganda darhol belgini savol yoniga yozing, oxirida bir marta tekshiring."
+          }
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Bu turda sizda odamlar ro'yxati (masalan, Anna, Ben, the tutor) va fikrlar ro'yxati bo'ladi; har bir fikrni kim aytganini belgilaysiz. Savollar fikrlar bilan beriladi, siz esa harf yoki ism yozasiz. Bu yerda mazmunni tushunish yetarli emas, asosiy ko'nikma — ovozni kuzatish (voice tracking)."
+        },
+        {
+          "type": "h",
+          "text": "Ism bir marta aytiladi, keyin olmosh qoladi"
+        },
+        {
+          "type": "p",
+          "text": "Ismlar suhbat boshida bir marta aytiladi, keyin speakerlar 'she', 'he', 'I' bilan davom etadi. Shuning uchun birinchi daqiqada har bir ovozga belgi qo'ying: past ovozli erkak, tez gapiradigan ayol, sekin va aniq gapiradigan o'qituvchi. Savol yoniga M1, F1, T harflarini yozib boring va fikr aytilganda darhol belgini qo'ying."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Fikr fe'llari: thinks, reckons, doubts, insists, suggests, warns.",
+            "Sinonimlar: a waste of time = pointless; worth trying = a good idea.",
+            "Belgi tizimi: M1, F1, T — to'liq ism yozishdan tezroq.",
+            "Fikrlar audio tartibida kelmasligi mumkin, ro'yxatni oldin o'qing."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Nega fikrlar tartibi boshqacha? Chunki suhbat tabiiy oqadi, variantlar esa mavzular bo'yicha guruhlangan. Shuning uchun variantlarni oldin o'qib, har biriga kalit so'z yozib oling, keyin eshitish paytida faqat mos keladiganini belgilang. Fikr aytilganda uni takrorlash so'ralmaydi, shuning uchun javobni kechiktirish deyarli har doim ball yo'qotish bilan tugaydi."
+        },
+        {
+          "type": "example",
+          "title": "Misol",
+          "lines": [
+            "Fikr: 'The deadline should be moved.'",
+            "Audio: Anna: 'We'll never finish by Friday, so we need another week.' Ben: 'Maybe.'",
+            "Javob: Anna — 'need another week' muddatni surishni bildiradi; Benning 'maybe' i tasdiq emas."
+          ]
+        },
+        {
+          "type": "wrong",
+          "text": "Xato: ismni eshitmasdan javobni taxmin qilish, chunki keyin kim gapirganini aniqlash imkoni yo'q. Xato: 'maybe' yoki 'I suppose' ni qat'iy fikr deb qabul qilish — bu shubha, tasdiq emas. Xato: bitta belgini ikki fikrga qo'yish, agar ko'rsatmada har bir variant bir marta ishlatilishi aytilgan bo'lsa."
+        },
+        {
+          "type": "formula",
+          "text": "Kim? → ovoz belgisi (M1 / F1 / T). Nima? → fikr fe'li + sinonim."
+        },
+        {
+          "type": "tip",
+          "text": "Suhbat boshida ismlarni bir marta yozib oling, keyin olmoshlar orqali kuzatish ancha oson bo'ladi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Anna says: 'We'll never finish by Friday, so we need another week.' Which opinion does she express?",
+          "options": [
+            "The deadline is realistic",
+            "The deadline should be postponed",
+            "The work is unnecessary",
+            "The tutor should finish the work"
+          ],
+          "answer": 1,
+          "explain": "'Need another week' — yana bir hafta kerak, ya'ni muddatni surish lozim. Muddat haqiqiy degani teskarisi, ish keraksizligi va o'qituvchi ishni bajarishi esa umuman aytilmagan."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Ben says: 'It might work, I suppose.' How certain is he?",
+          "options": ["Completely certain", "Not very certain", "Completely against the idea", "He does not understand the idea"],
+          "answer": 1,
+          "explain": "'Might' va 'I suppose' kuchsiz ishonchni bildiradi, ya'ni u to'liq ishonchi komil emas. 'Completely certain' bo'lsa 'definitely' yoki 'absolutely' degan bo'lardi; qarshilik va tushunmaslik esa bu iboralarda yo'q."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Which word is closest in meaning to 'pointless'?",
+          "options": ["useful", "a waste of time", "expensive", "difficult"],
+          "answer": 1,
+          "explain": "'Pointless' — natijasi yo'q, behuda; 'a waste of time' shu ma'noni beradi. 'Useful' teskarisi, 'expensive' narx haqida, 'difficult' esa qiyinlik haqida, ular ma'no jihatdan mos emas."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "In a matching task, the opinions in the list are usually...",
+          "options": [
+            "in the same order as the audio",
+            "in a different order from the audio",
+            "all expressed by the tutor",
+            "repeated twice in the audio"
+          ],
+          "answer": 1,
+          "explain": "Fikrlar ro'yxati mavzular bo'yicha guruhlanadi, suhbat esa tabiiy oqadi, shuning uchun tartib mos kelmaydi. Bir xil tartib, faqat o'qituvchi fikrlari yoki ikki marta takror — bularning hech biri IELTS formatida kafolatlanmaydi."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The tutor says: 'I'd rather you didn't rely on online surveys alone.' What is the tutor's view?",
+          "options": [
+            "Online surveys are the best method",
+            "Online surveys should not be the only method",
+            "Surveys are forbidden in this course",
+            "The students should not collect any data"
+          ],
+          "answer": 1,
+          "explain": "'Alone' so'zi muhim: onlayn so'rovdan faqat yagona usul sifatida foydalanmaslik kerak. Usulni eng yaxshi deb atash ham, butunlay taqiqlash ham ma'noni buzadi; ma'lumot yig'maslik esa gapda yo'q."
+        }
+      ]
+    },
+    {
+      "id": "il-part4-notes",
+      "course": "ielts",
+      "section": "listening",
+      "skill": "ielts-listening",
+      "skillName": "Listening",
+      "skillAdvice": "Ma'ruzaning 'moving on' kabi signallarini javoblar orasidagi chegara deb biling.",
+      "stage": 3,
+      "order": 209,
+      "minutes": 16,
+      "title": "Listening Part 4: note completion",
+      "subtitle": "Ma'ruza signallari, ot iboralari va so'z limiti",
+      "video": {
+        "title": "IELTS Listening Part 4 note completion",
+        "query": "IELTS listening part 4 note completion lecture practice"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Note completion tartibi",
+        "steps": [
+          {
+            "label": "1-qadam",
+            "text": "Band sarlavhalarini o'qib, ma'ruzaning umumiy tuzilmasini aniqlang."
+          },
+          {
+            "label": "2-qadam",
+            "text": "Har bir bo'shliqdan oldingi va keyingi so'zga qarab talab qilinadigan so'z turini yozib qo'ying."
+          },
+          {
+            "label": "3-qadam",
+            "text": "Audio davomida faqat javobni yozing va keyingi bandga bir vaqtda ko'z tashlang."
+          }
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Part 4 — eng qiyin bo'lim: bitta ma'ruza, o'n savol, tanaffus yo'q. Savollar odatda notes, ya'ni qisqa bandlar ko'rinishida bo'ladi va har bir bandda bitta bo'shliq bor. Ma'ruzachi rasmiy, akademik tilda tez gapiradi, lekin savollar tartibi audio tartibiga to'liq mos keladi. Bu sizning eng katta tayanchingiz."
+        },
+        {
+          "type": "h",
+          "text": "Signpost so'zlar: qaysi bandda turganingizni aytadi"
+        },
+        {
+          "type": "p",
+          "text": "Akademik ma'ruzada o'tish signallari bor: 'firstly', 'secondly', 'moving on to', 'in contrast', 'to sum up'. Ular qaysi bandda turganingizni bildiradi. Agar javobni o'tkazib yuborsangiz, keyingi signalgacha kuting va keyingi bo'shliqqa o'ting — Part 4 da orqaga qaytishning iloji yo'q, shuning uchun o'tmishdagi savolga yopishib qolish eng katta xato."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Boshlanish: today I'll look at, the first point is, to begin with.",
+            "Davom: moving on, another factor, what is more, in addition.",
+            "Qarama-qarshilik: in contrast, on the other hand, whereas.",
+            "Yakun: to sum up, in conclusion, finally."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Bo'shliqni to'ldirishda grammatika yordam beradi: 'a ____ of workers' bo'lsa ot kerak; 'the results were ____' bo'lsa sifat; 'research ____ that' bo'lsa fe'l. Ko'plik va artikl ham muhim: 'a' dan keyin birlik, 'many' dan keyin ko'plik keladi. Javobni yozgandan keyin butun gapni o'qib, grammatik jihatdan mos kelishini tekshiring."
+        },
+        {
+          "type": "example",
+          "title": "Misol",
+          "lines": [
+            "Notes: 'Stage two: collecting ____ from local farmers.'",
+            "Audio: 'In the second stage we gathered data from local farmers.'",
+            "Javob: data — 'collecting' ot talab qiladi, 'farmers' allaqachon gapda bor."
+          ]
+        },
+        {
+          "type": "wrong",
+          "text": "Xato: limitdan ortiq so'z yozish, masalan 'a large amount of data' o'rniga faqat 'data' kerak bo'lganda uzun ibora yozish. Xato: bo'shliqdan keyingi so'zni takroran yozish. Xato: ma'ruzachi keltirgan misolni asosiy javob deb olish, chunki misol odatda asosiy fikrdan keyin keladi va uni faqat aniqlashtiradi."
+        },
+        {
+          "type": "formula",
+          "text": "Notes: [band sarlavhasi] + [kalit ot] + ____ → javob: 1-2 so'zli ot iborasi."
+        },
+        {
+          "type": "tip",
+          "text": "Part 4 da tanaffus yo'q, shuning uchun yozayotganda ham ko'zingiz keyingi bandda bo'lsin."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The lecturer says: 'Moving on to the second stage, we gathered data from local farmers.' Which words tell you the topic is changing?",
+          "options": ["gathered", "Moving on", "local", "data"],
+          "answer": 1,
+          "explain": "'Moving on' — keyingi bosqichga o'tish signallari, ya'ni mavzu o'zgaryapti. 'Gathered' va 'data' mazmunni bildiradi, 'local' esa sifat; ular o'tishni emas, mazmunni aytadi."
+        },
+        {
+          "id": "q2",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Notes: 'Stage three: measuring the ______ of each sample.' The lecturer says: 'In stage three we measured how heavy each sample was.' Write NO MORE THAN TWO WORDS.",
+          "accepted": ["weight"],
+          "explain": "'How heavy' — og'irlik, ya'ni ot shakli weight. 'Heavy' sifat bo'lib, 'measuring the' dan keyin ot kerak; shuning uchun 'heavy' grammatik jihatdan mos emas."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The note reads: 'The soil was ______ after the flood.' Which answer type fits the gap?",
+          "options": ["A noun", "An adjective", "A number", "A person's name"],
+          "answer": 1,
+          "explain": "'Was' fe'lidan keyin bo'shliq kelganda tavsif, ya'ni sifat kerak bo'ladi (masalan 'wet', 'damaged'). Ot, raqam yoki ism bu o'rinda grammatik jihatdan noto'g'ri bo'lardi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The lecturer says: 'This is not the main cause; it is only a secondary factor.' What is the lecturer's point?",
+          "options": [
+            "The factor is secondary, not the main cause",
+            "The factor is the main cause",
+            "There is no cause at all",
+            "The flood caused the factor"
+          ],
+          "answer": 0,
+          "explain": "'Not the main cause... only a secondary factor' — omil ikkinchi darajali. Uni asosiy sabab deb olish inkorni tashlab yuborishdan kelib chiqadi, sabab yo'qligi va suv toshqini omilni keltirib chiqargani esa gapda yo'q."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "You miss the answer to question 32. What is the best action?",
+          "options": [
+            "Stop and think until you find it",
+            "Move to question 33 and continue listening",
+            "Ask the speaker to repeat",
+            "Write any word in the gap and stop listening"
+          ],
+          "answer": 1,
+          "explain": "Audio davom etadi, shuning uchun keyingi savolga o'tish kerak — 33 va 34 ni saqlab qolish muhimroq. To'xtab o'ylash keyingi javoblarni ham yo'qotadi, takror so'rash imkoni yo'q, tasodifiy so'z esa keyin tekshirishni qiyinlashtiradi."
+        }
+      ]
+    },
+    {
+      "id": "il-part4-table",
+      "course": "ielts",
+      "section": "listening",
+      "skill": "ielts-listening",
+      "skillName": "Listening",
+      "skillAdvice": "Jadvalning ustun sarlavhasi javob turini, qator sarlavhasi mavzuni beradi.",
+      "stage": 3,
+      "order": 210,
+      "minutes": 16,
+      "title": "Listening Part 4: table completion",
+      "subtitle": "Jadval mantiqi, ustun turlari va parallel javoblar",
+      "video": {
+        "title": "IELTS Listening Part 4 table completion",
+        "query": "IELTS listening part 4 table completion practice"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Jadvalni to'ldirish tartibi",
+        "steps": [
+          {
+            "label": "1-qadam",
+            "text": "Ustun sarlavhalarini o'qib, har bir ustun qanday ma'lumot turini talab qilishini aniqlang."
+          },
+          {
+            "label": "2-qadam",
+            "text": "Qator sarlavhalarini ko'rib, audio qaysi tartibda borishini oldindan taxmin qiling."
+          },
+          {
+            "label": "3-qadam",
+            "text": "To'ldirilgan qo'shni kataklarga qarab javob shaklini moslashtiring: son, sifat yoki ot."
+          }
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Table completion — Part 4 da notes bilan bir qatorda eng ko'p uchraydigan tur. Sizga jadval beriladi: qatorlar (rows) kategoriyalarni, ustunlar (columns) xususiyatlarni ko'rsatadi. Har bir bo'shliq bitta katakda bo'ladi va javob audio tartibida, odatda qatorma-qator to'ldiriladi. Jadval mazmunni vizual tuzilma bilan beradi, shuning uchun tayyorgarlik vaqti juda qimmatli."
+        },
+        {
+          "type": "h",
+          "text": "Jadvalni audio boshlanishidan oldin o'qing"
+        },
+        {
+          "type": "p",
+          "text": "Part 4 da misol yo'q, lekin jadvalni ko'rish uchun baribir qisqa vaqt beriladi. Avval ustun sarlavhalarini o'qing: 'Advantage', 'Disadvantage', 'Year', 'Cost', 'Material'. Ustun nomi javob turini oldindan belgilaydi: yil ustunida raqam, afzallik ustunida sifat yoki qisqa ot iborasi, material ustunida bitta ot bo'ladi. Bu taxmin audio paytida tekshiriladi, lekin allaqachon yarmini bilasiz."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Qator sarlavhasi mavzuni beradi: har bir qator alohida bino, davr yoki guruh.",
+            "Ustun sarlavhasi javob turini beradi: raqam, sana, sifat yoki ot.",
+            "Bo'shliqlar qatorma-qator to'ldiriladi, audio shu tartibda boradi.",
+            "Bir ustundagi javoblar odatda bir xil grammatik shaklda bo'ladi."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Parallel struktura — eng katta yordamchingiz. Agar 'Size' ustunida 'small' va 'medium' yozilgan bo'lsa, bo'shliqqa ham sifat kerak, uzun gap emas. 'Material' ustunida 'wood', 'steel' bo'lsa, javob ham bitta ot bo'ladi. Shuning uchun bo'shliqni to'ldirishdan oldin qo'shni kataklarni ko'z bilan solishtiring: shakl mos kelmasa, javob shubhali."
+        },
+        {
+          "type": "example",
+          "title": "Misol",
+          "lines": [
+            "Jadval: Bridge | Built | Length",
+            "Audio: 'The old stone bridge was completed in 1892 and stretches for 140 metres.'",
+            "Javob: Built → 1892; Length → 140 metres. Ikkala katak ham o'z ustuni turiga mos."
+          ]
+        },
+        {
+          "type": "wrong",
+          "text": "Xato: boshqa qatordagi ma'lumotni ko'chirish, chunki jadvalda o'xshash raqamlar ko'p uchraydi. Xato: ustun sarlavhasini o'qimasdan javobni eshitilgan shaklda yozish, masalan yil o'rniga 'in 1892'. Xato: birlikni tashlab ketish yoki ortiqcha qo'shish, agar jadvalda birlik ko'rsatilmagan bo'lsa."
+        },
+        {
+          "type": "formula",
+          "text": "Jadval javobi = ustun turi + qator mavzusi; shakl qo'shni kataklarga mos bo'lsin."
+        },
+        {
+          "type": "tip",
+          "text": "Jadvalni to'ldirganda qalam bilan qator bo'ylab yuring, shunda qaysi katak allaqachon to'ldirilganini unutmaysiz."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Before the recording starts, a table has the columns 'Year', 'Location' and 'Cost'. In the 'Year' column the gap will most likely need...",
+          "options": ["a person's name", "a number", "an adjective", "a verb"],
+          "answer": 1,
+          "explain": "'Year' ustuni vaqtni, ya'ni raqamni talab qiladi. Ism, sifat yoki fe'l bu ustunning mazmuniga mos emas, chunki ular yilni ifodalay olmaydi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "In the 'Size' column the completed cells read 'small' and 'medium'. What form should the missing answer take?",
+          "options": ["A short adjective", "A complete sentence", "A date", "A price"],
+          "answer": 0,
+          "explain": "Qo'shni kataklar sifat bo'lgani uchun javob ham qisqa sifat bo'lishi kerak, masalan 'large'. To'liq gap parallel tuzilmani buzadi, sana va narx esa boshqa ustunlarga tegishli."
+        },
+        {
+          "id": "q3",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Table row: 'Workshop | Duration: ______ | Fee: £40'. The lecturer says: 'Each workshop lasts two hours.' Write NO MORE THAN TWO WORDS.",
+          "accepted": ["two hours", "2 hours"],
+          "explain": "'Lasts two hours' — davomiylik ikki soat, ya'ni two hours yoki 2 hours. 'Fee: £40' narx uchun alohida katak, shuning uchun javobga narxni qo'shish xato bo'ladi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The table lists a 'North site' and a 'South site'. The lecturer says: 'The south site opened later, in 1998, while the north site dates from 1975.' Which cell gets 1998?",
+          "options": ["North site — year opened", "South site — year opened", "North site — cost", "South site — size"],
+          "answer": 1,
+          "explain": "1998 janubiy saytga tegishli, chunki 'the south site opened... in 1998' deyilgan. 1975 shimoliy saytniki, narx va o'lcham esa bu gapda umuman aytilmagan."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Why is it useful to read the column headers before listening?",
+          "options": [
+            "They show the word type and topic of each answer",
+            "They contain the answers themselves",
+            "They tell you who the speaker is",
+            "They replace the word limit instruction"
+          ],
+          "answer": 0,
+          "explain": "Ustun sarlavhasi javobning turi va mavzusini oldindan aytadi, shu bilan eshitishni osonlashtiradi. Ular javobni o'zida saqlamaydi, suhbatdosh haqida ma'lumot bermaydi va so'z limitini bekor qilmaydi."
+        }
+      ]
+    },
+    {
+      "id": "il-distractors",
+      "course": "ielts",
+      "section": "listening",
+      "skill": "ielts-listening",
+      "skillName": "Listening",
+      "skillAdvice": "Oxirgi aytilgan variantni yozing, birinchi aytilgani ko'pincha tuzoq.",
+      "stage": 3,
+      "order": 211,
+      "minutes": 15,
+      "title": "Listening traps: corrections and negations",
+      "subtitle": "'not', 'instead', raqam o'zgarishi va ko'chirilgan sana",
+      "video": {
+        "title": "IELTS Listening distractors and corrections",
+        "query": "IELTS listening distractors corrections negation practice"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Tuzoqni aniqlash tartibi",
+        "steps": [
+          {
+            "label": "1-qadam",
+            "text": "Javobni eshitganda darhol yozing, lekin qalamni qo'ymang — tuzatish kelishi mumkin."
+          },
+          {
+            "label": "2-qadam",
+            "text": "'Sorry', 'actually', 'instead', 'not' kabi signallarni eshitganda diqqatni kuchaytiring."
+          },
+          {
+            "label": "3-qadam",
+            "text": "Yangi ma'lumotni yozib, eskisini chizib tashlang va faqat oxirgi variantni qoldiring."
+          }
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Bu dars barcha bo'limlarga tegishli: Listening'da to'g'ri javob ko'pincha aytilgan birinchi ma'lumot emas. Test tuzuvchilar ataylab tuzoq qo'yadi — ma'ruzachi fikrini o'zgartiradi, inkor qiladi yoki shart qo'shadi. Tuzoqlarni taniy olsangiz, ballingiz bir necha punktga birdan ko'tariladi."
+        },
+        {
+          "type": "h",
+          "text": "Inkor: 'not', 'no longer', 'isn't'"
+        },
+        {
+          "type": "p",
+          "text": "Inkor so'zlari butun ma'noni aylantiradi. 'The museum is not open on Mondays' — dushanba kuni yopiq; variantda 'closed on Mondays' bo'lsa to'g'ri, 'open every day' esa tuzoq. 'No longer free', 'we don't accept cash', 'it isn't included' — bularning hammasi eshitilgan so'zni emas, inkorni hisobga olishni talab qiladi."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Tuzatish: sorry, actually, I mean, on second thoughts, make it.",
+            "Almashtirish: instead, rather than, in place of, we've changed it to.",
+            "Inkor: not, no longer, never, isn't, doesn't, not included.",
+            "Shart: but only if, unless, as long as, provided that."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Tuzatishlar odatda uch shaklda keladi: raqam o'zgaradi ('it's £40 — sorry, £45'), vaqt o'zgaradi ('the 6th... actually the 8th'), joy o'zgaradi ('in the main hall — no, the small hall'). Har uch holatda ham birinchi variant xato, oxirgisi to'g'ri. Shuning uchun qalam bilan yozing va tuzatish eshitilganda eskisini chizib, yangisini yozing."
+        },
+        {
+          "type": "example",
+          "title": "Misol",
+          "lines": [
+            "Audio: 'The trip leaves at eight, not half past eight, and it's on Tuesday rather than Monday.'",
+            "Yozuv: vaqt 8:00, kun seshanba.",
+            "Tuzoq variantlari: 8:30 va dushanba — ikkalasi aytilgan, lekin inkor qilingan.",
+            "Xulosa: 'not' va 'rather than' dan keyingi ma'lumot javobga kirmaydi."
+          ]
+        },
+        {
+          "type": "wrong",
+          "text": "Xato: birinchi eshitilgan raqamni yozib, tuzatishni eshitmaslik. Xato: 'not' yoki 'n't' qo'shimchasini tushirib qoldirish: 'isn't included' ni 'included' deb tushunish ma'noni butunlay teskari qiladi. Xato: 'unless' va 'only if' shartlarini e'tiborsiz qoldirish, natijada shartli ma'lumotni umumiy qoida deb yozish."
+        },
+        {
+          "type": "formula",
+          "text": "Yakuniy javob = oxirgi aytilgan variant; 'not / instead / actually' dan keyingi ma'lumot."
+        },
+        {
+          "type": "tip",
+          "text": "Tuzatish eshitilganda eskisini o'chirmang, ustidan chizing — tekshirish paytida qaysi variantni tanlaganingizni ko'rasiz."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The speaker says: 'The tour is on Tuesday, not Monday, and it leaves at eight rather than half past eight.' When does the tour leave?",
+          "options": ["Monday at 8:30", "Tuesday at 8:00", "Tuesday at 8:30", "Monday at 8:00"],
+          "answer": 1,
+          "explain": "'Not Monday' va 'rather than half past eight' ikkala birinchi variantni ham bekor qiladi: qoladi seshanba va 8:00. Qolgan uch variant aynan inkor qilingan ma'lumotlarni takrorlaydi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The receptionist says: 'Breakfast isn't included, but Wi-Fi is free.' What is included in the price?",
+          "options": ["Breakfast only", "Wi-Fi only", "Both breakfast and Wi-Fi", "Neither of them"],
+          "answer": 1,
+          "explain": "'Isn't included' — nonushta kirmaydi; 'but Wi-Fi is free' — Wi-Fi bepul, ya'ni kiradi. Ikkalasini ham inkor qilish 'free' so'zini eshitmaslikdan, ikkalasini ham qabul qilish esa 'isn't' ni tashlab yuborishdan kelib chiqadi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The guide says: 'The car park is free, but only if you validate your ticket at reception.' What must you do to park for free?",
+          "options": ["Pay at the machine", "Validate the ticket at reception", "Book online in advance", "Arrive before nine"],
+          "answer": 1,
+          "explain": "'Only if' sharti bepul to'xtashning yagona yo'lini aytadi: chiptani qabulxonada tasdiqlash. Mashinada to'lash bepul shartini inkor qiladi, onlayn band qilish va vaqt chegarasi esa bu gapda yo'q."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The lecturer says: 'We used to meet in the main hall; now we meet in the small seminar room.' Where do they meet now?",
+          "options": ["The main hall", "The small seminar room", "The library", "The car park"],
+          "answer": 1,
+          "explain": "'Used to' o'tmishni, 'now' hozirgi holatni bildiradi, shuning uchun amaldagi joy — kichik seminar xonasi. Katta zal eski joy; kutubxona va avtoturargoh esa hech qachon tilga olinmagan."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Which word most clearly signals that information is being replaced?",
+          "options": ["Also", "Instead", "Moreover", "Finally"],
+          "answer": 1,
+          "explain": "'Instead' — o'rniga, ya'ni oldingi ma'lumot bekor qilinadi. 'Also' va 'moreover' qo'shadi, 'finally' esa tartibni bildiradi; ular almashtirishni emas, davom etishni ko'rsatadi."
+        }
+      ]
+    },
+    {
+      "id": "il-spelling",
+      "course": "ielts",
+      "section": "listening",
+      "skill": "ielts-listening",
+      "skillName": "Listening",
+      "skillAdvice": "Eshitilgan harflarni yozing, tanish so'zni o'zingizcha tuzatmang.",
+      "stage": 2,
+      "order": 212,
+      "minutes": 14,
+      "title": "Spelling and accents",
+      "subtitle": "Alifbo tovushlari, qo'sh harflar va aksentlar",
+      "video": {
+        "title": "IELTS Listening spelling and accents",
+        "query": "IELTS listening spelling names alphabet practice"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Imloni tekshirish tartibi",
+        "steps": [
+          {
+            "label": "1-qadam",
+            "text": "Harflab aytilganda har bir harfni alohida yozing va bo'g'inlab takrorlang."
+          },
+          {
+            "label": "2-qadam",
+            "text": "'Double' yoki 'two' eshitilsa, harfni ikki marta yozing; 'one' eshitilsa bitta qoldiring."
+          },
+          {
+            "label": "3-qadam",
+            "text": "Yozgandan keyin so'zni ovoz chiqarib o'qing: talaffuz va imlo mos kelmasa, qayta tekshiring."
+          }
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Listening'da imlo to'g'ridan-to'g'ri ball beradi: bitta harf xatosi javobni yo'q qiladi. Eng ko'p uchraydigan holat — ism, familiya, ko'cha yoki joy nomini harflab aytish. Ingliz alifbosining ba'zi harflari juda o'xshash eshitiladi, shuning uchun harflar tovushini yoddan bilish kerak, taxmin qilish emas."
+        },
+        {
+          "type": "h",
+          "text": "Eng ko'p chalkashadigan harflar"
+        },
+        {
+          "type": "p",
+          "text": "A va E ikkalasi ham unli bilan boshlanadi, lekin A — 'ey', E — 'ii'. I — 'ay', E — 'ii': shu juftlik eng ko'p xato beradi. G — 'jiy', J — 'jey'; P — 'pi', B — 'bi' faqat jaranglilik bilan farq qiladi; M — 'em', N — 'en'. Bu juftlarni ovoz chiqarib takrorlang, shunda audio paytida tanib olish tezlashadi."
+        },
+        {
+          "type": "list",
+          "items": [
+            "A /eɪ/, E /iː/, I /aɪ/ — uchta unli harf eng ko'p chalkashadi.",
+            "G /dʒiː/ va J /dʒeɪ/; P /piː/ va B /biː/; M /em/ va N /en/.",
+            "Double T = TT, two Ns = NN; 'double' eshitilsa ikkita yozing.",
+            "W ba'zan 'double you' deb aytiladi — bu ham W harfi."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Aksentlar ham imloga ta'sir qiladi: amerikalik ma'ruzachi 'schedule' ni 'skedjul', britaniyalik 'shedyul' deb aytadi; ba'zi so'zlar boshqacha yoziladi (centre/center, colour/color). Javobda odatda ikkala imlo ham qabul qilinadi, lekin audio harflab bergan bo'lsa, faqat eshitilgan harflarni yozing. Joy nomlari aytilishidan farq qilishi mumkin, shuning uchun imloni taxmin qilmang."
+        },
+        {
+          "type": "example",
+          "title": "Misol",
+          "lines": [
+            "Audio: 'It's B-R-A-D-F-O-R-D, and the street is S-I-T-H-N-E-Y — no, S-I-D-N-E-Y.'",
+            "Yozuv: Bradford | Sidney — tuzatishdan keyingi variant qoladi.",
+            "Diqqat: 'th' va 'd' tez nutqda o'xshab ketadi, lekin harflar aniq aytiladi."
+          ]
+        },
+        {
+          "type": "wrong",
+          "text": "Xato: E va I ni almashtirish, masalan 'Peter' ni 'Piter' deb yozish. Xato: qo'sh harfni bitta yozish yoki bitta harfni ikkilantirish. Xato: tanish so'zni eshitgandek emas, o'zingiz bilgan imloda yozish; audio qanday harflasa, shunday yozilishi kerak."
+        },
+        {
+          "type": "formula",
+          "text": "Eshitdim → harfladim → yozdim: imlo talaffuzga emas, harflarga tayanadi."
+        },
+        {
+          "type": "tip",
+          "text": "Alifboni ovoz chiqarib kuniga bir marta takrorlang, chunki bu eng arzon ball manbalaridan biri."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The agent says: 'The surname is Hollis — H-O-double L-I-S.' How many L letters are there?",
+          "options": ["One", "Two", "Three", "None"],
+          "answer": 1,
+          "explain": "'Double L' ikkita L demak, ya'ni Hollis. Bitta L bo'lsa 'Holis' bo'lardi, uchta L hech qachon aytilmaydi, nol esa harfni butunlay tashlab yuborish bo'lardi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Which pair of letters is most often confused when a name is spelled aloud?",
+          "options": ["A and E", "S and K", "T and Z", "L and R"],
+          "answer": 0,
+          "explain": "A va E ning talaffuzi juda yaqin (ey / ii), shuning uchun ism harflanganda ko'p xato shu juftlikda bo'ladi. S va K, T va Z, L va R ovoz jihatdan ancha farq qiladi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The speaker spells the town as 'R-E-A-D-I-N-G'. Which written form is correct?",
+          "options": ["Reeding", "Reading", "Redding", "Readin"],
+          "answer": 1,
+          "explain": "Harflar R-E-A-D-I-N-G, ya'ni Reading. 'Reeding' E ni ikkilantiradi, 'Redding' esa D ni, 'Readin' oxirgi G ni yo'qotadi — uchovi ham eshitilgan harflarga mos emas."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The name is spelled 'B-R-A-D-F-O-R-D'. Which option matches exactly?",
+          "options": ["Bradford", "Bradfort", "Bratford", "Braddford"],
+          "answer": 0,
+          "explain": "Ketma-ketlik B-R-A-D-F-O-R-D bo'lsa, imlo Bradford bo'ladi. 'Bradfort' oxirgi D ni T ga aylantiradi, 'Bratford' D va F o'rnini almashtiradi, 'Braddford' esa ortiqcha D qo'shadi."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "The speaker says the letter as 'double you'. Which letter is it?",
+          "options": ["V", "W", "U", "Y"],
+          "answer": 1,
+          "explain": "'Double you' — W harfining inglizcha nomi. V 'vee', U 'you', Y 'why' deb aytiladi; ularning hech biri 'double' so'zini o'z ichiga olmaydi."
+        }
+      ]
+    },
+    {
+      "id": "il-strategy",
+      "course": "ielts",
+      "section": "listening",
+      "skill": "ielts-listening",
+      "skillName": "Listening",
+      "skillAdvice": "Bo'sh javob qoldirmang: taxmin ham noto'g'ri javobdan yaxshiroq emas, lekin imkoni bor.",
+      "stage": 4,
+      "order": 213,
+      "minutes": 15,
+      "title": "Listening timing strategy and review",
+      "subtitle": "30 soniyalik tayyorgarlik, javob ko'chirish va tekshirish",
+      "video": {
+        "title": "IELTS Listening timing and answer transfer",
+        "query": "IELTS listening test timing strategy answer sheet transfer"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Butun test bo'yicha strategiya",
+        "steps": [
+          {
+            "label": "1-qadam",
+            "text": "Har bo'lim oldidagi tanaffusda savollarni o'qib, kalit so'z va javob turini belgilang."
+          },
+          {
+            "label": "2-qadam",
+            "text": "Audio paytida javoblarni to'g'ridan-to'g'ri savol qog'oziga yozib, o'tkazib yuborilganini belgilang."
+          },
+          {
+            "label": "3-qadam",
+            "text": "Oxirgi 10 daqiqada javoblarni ko'chirib, so'z limiti, imlo va grammatikani tekshiring."
+          }
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Listening testi 30 daqiqa audio va 10 daqiqa javoblarni ko'chirish (transfer) vaqtidan iborat. Ko'pchilik faqat tinglashga tayyorlanadi, lekin ballning bir qismi tashkiliy ishlarda yo'qoladi: javob noto'g'ri katakka ko'chiriladi, so'z limiti buziladi, imlo tekshirilmaydi. Bu dars — butun test bo'yicha strategiya."
+        },
+        {
+          "type": "h",
+          "text": "30 soniyalik tayyorgarlik: nima qilish kerak"
+        },
+        {
+          "type": "p",
+          "text": "Har bo'lim oldidan qisqa tanaffus beriladi. Bu vaqtda savollarni o'qing, kalit so'zlarni belgilang, javob turini yozib chiqing. Bo'lim boshida birinchi savolni allaqachon tushungan bo'lsangiz, audio boshlanganda faqat tasdiqlaysiz. Tayyorgarlikni o'tkazib yuborganlar odatda birinchi ikki savolni yo'qotadi, keyin esa butun bo'limni quvib yurishadi."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Savol raqamlarini aylanib chiqing va bo'shliq turini belgilang.",
+            "Audio paytida javobni to'g'ridan-to'g'ri savol qog'oziga yozing.",
+            "O'tkazib yuborgan savolni belgilang, keyin taxmin qilasiz.",
+            "Transferda so'z limiti, imlo, ko'plik va birlikni tekshiring."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Transfer uchun 10 daqiqa beriladi, lekin uni to'liq sarflash shart emas; asosiysi tekshirish. Uch narsani ko'zdan kechiring: birinchidan, har bir javobda so'z soni limitga mosmi; ikkinchidan, imlo to'g'rimi; uchinchidan, grammatika mosmi — 'a' dan keyin birlik, ko'plik talab qilinsa -s. Katta harflar muhim emas, lekin yozuv o'qiladigan bo'lishi kerak. Bitta savolga ikkita javob yozib qo'ymang va har bir satr o'z raqamiga to'g'ri kelishini tekshirib chiqing, chunki siljigan satr butun blokni xato qiladi."
+        },
+        {
+          "type": "example",
+          "title": "Misol",
+          "lines": [
+            "Savol: 'The centre opens at ____ on Sundays.' Yozildi: 'ten'.",
+            "Tekshirish: limit ONE WORD — 'ten' mos; imlo to'g'ri; raqam bilan ham qabul qilinadi.",
+            "Agar '10 o'clock' yozilgan bo'lsa, ikki so'z bo'lib limitdan chiqadi."
+          ]
+        },
+        {
+          "type": "wrong",
+          "text": "Xato: bo'sh katakni qoldirish — taxminning ham ball olish imkoni bor. Xato: tekshiruvsiz ko'chirish, natijada birlik talab qilingan joyda ko'plik qoladi. Xato: oxirgi daqiqada o'ylamasdan javoblarni almashtirish; faqat aniq dalil bo'lsa o'zgartiring, chunki birinchi instinkt odatda to'g'ri bo'ladi."
+        },
+        {
+          "type": "formula",
+          "text": "30 s tayyorgarlik → yoz → belgila → 10 daqiqa tekshir."
+        },
+        {
+          "type": "tip",
+          "text": "Hech qachon javobni bo'sh qoldirmang, chunki taxminiy javob ham to'g'ri chiqishi mumkin."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "How long do you have to transfer your answers at the end of the IELTS Listening test?",
+          "options": ["One minute", "Five minutes", "Ten minutes", "Thirty minutes"],
+          "answer": 2,
+          "explain": "Test oxirida javoblarni ko'chirish uchun 10 daqiqa beriladi. 30 daqiqa — bu audio davomiyligi, 1 va 5 daqiqa esa hech qaysi bosqichga to'g'ri kelmaydi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "You did not catch the answer to question 24. What should you do?",
+          "options": [
+            "Leave the gap blank",
+            "Write your best guess and mark it for review",
+            "Stop the recording and listen again",
+            "Copy the answer from question 23"
+          ],
+          "answer": 1,
+          "explain": "Eng yaxshi yechim — taxminiy javobni yozib, belgilab qo'yish, keyin transferda qaytish. Bo'sh qoldirish imkoniyatni yo'qotadi, yozuvni to'xtatish mumkin emas, oldingi javobni ko'chirish esa deyarli har doim xato bo'ladi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Before the recording starts, the most useful action is to...",
+          "options": [
+            "translate every question into your own language",
+            "underline key words and predict the answer types",
+            "write answers you already know",
+            "memorise the next section's questions"
+          ],
+          "answer": 1,
+          "explain": "Kalit so'zlarni belgilash va javob turini taxmin qilish eshitishni ancha osonlashtiradi. Tarjima qilish vaqtni yeydi, oldindan javob yozish ma'nosiz, keyingi bo'lim savollarini yodlash esa hozirgi bo'limni yo'qotadi."
+        },
+        {
+          "id": "q4",
+          "type": "gap",
+          "skill": "ielts-listening",
+          "prompt": "Question: 'The museum is closed on ______.' In the recording: 'We're closed on Mondays.' Write NO MORE THAN TWO WORDS.",
+          "accepted": ["Mondays", "Monday"],
+          "explain": "'On' dan keyin hafta kuni keladi: Mondays yoki Monday. Birlik va ko'plik shakli ikkalasi ham qabul qilinadi, lekin 'on MondayS' deb noto'g'ri yozish yoki umuman boshqa kun yozish ball bermaydi."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-listening",
+          "prompt": "Which check is most important during the 10-minute transfer?",
+          "options": [
+            "Writing all answers in capital letters",
+            "Making your handwriting decorative",
+            "Checking the word limit and spelling",
+            "Renumbering the answers in a new order"
+          ],
+          "answer": 2,
+          "explain": "So'z limiti va imlo to'g'ridan-to'g'ri ballga ta'sir qiladi, shuning uchun ularni tekshirish eng muhim. Katta harflar talab qilinmaydi, chiroyli yozuv baholanmaydi, javoblarni qayta raqamlash esa javoblar tartibini buzadi."
+        }
+      ]
+    }
+  ]
+}

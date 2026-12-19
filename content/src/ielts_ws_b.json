@@ -1,0 +1,1860 @@
+{
+  "lessons": [
+    {
+      "id": "iw-problem-solution",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task2",
+      "skillName": "Writing Task 2",
+      "skillAdvice": "Muammoga ham, yechimga ham teng joy bering va yechimning kim bajarishini ayting.",
+      "stage": 3,
+      "order": 113,
+      "minutes": 19,
+      "title": "Task 2: problem–solution insho",
+      "subtitle": "Muammoni aniq nomlash, yechimni real qilish",
+      "video": {
+        "title": "Problem–solution tuzilmasi",
+        "query": "IELTS writing task 2 problem solution essay structure"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Problem–solution rejasi",
+        "steps": [
+          "Muammoning ildizini aniqlang.",
+          "Ikki muammo yoki sabab yozing.",
+          "Har biriga aniq yechim taklif qiling.",
+          "Yechimni kim va qanday bajarishini ayting."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Problem–solution savoli ikki qismdan iborat: What problems does this cause? va What measures could be taken? Ikkalasiga teng javob berish kerak. Eng ko'p uchraydigan nomutanosiblik — muammoga 70%, yechimga 30% vaqt ajratish. Natijada ikkinchi qism sayoz qoladi va Task Response tushadi, chunki examiner ikkala talabni alohida tekshiradi."
+        },
+        {
+          "type": "h",
+          "text": "Tuzilma"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Kirish: mavzuni paraphrase qiling va ikkala muammo hamda yechimni qisqa e'lon qiling.",
+            "1-asosiy paragraf: birinchi muammo, uning sababi va oqibati.",
+            "2-asosiy paragraf: yechim, kim bajarishi va qanday ishlashi.",
+            "Xulosa: qisqa, yechimning ahamiyatini takrorlaydi."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Foydali tuzilmalar",
+          "lines": [
+            "One major problem is ..., which leads to ...",
+            "A second consequence is that ...",
+            "A practical solution would be for governments to ..., since ...",
+            "This could be achieved by ..., although it would require ..."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Yechim real bo'lishi kerak. People should stop using cars — bu shior, yechim emas. Cities could introduce low-emission zones and invest in frequent bus services — bu yechim, chunki kim (cities), nima (low-emission zones, bus services) va nima uchun ishlashi (frequent service odamlarni avtomobildan ko'chiradi) aniq. Imtihonda yechimni yozganda o'zingizga savol bering: bu taklifni hukumat ertaga amalga oshira oladimi? Javob ha bo'lsa, yaxshi yozdingiz."
+        },
+        {
+          "type": "p",
+          "text": "Bog'lash tili ikki yo'nalishda ishlaydi. Muammo → natija: as a result, consequently, this means that, which in turn leads to. Yechim → maqsad: in order to, so that, which would allow. Cheklov: provided that, unless funding is available. Weak → improved misoli: Weak: Pollution is a big problem. The government should fix it. Improved: Air pollution in major cities damages public health, and one effective remedy would be to subsidise electric buses, which would cut emissions without raising fares."
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Muammo va yechim bir-biriga mos emas (muammo uy-joy, yechim sport).",
+            "Noaniq mas'uliyat: they should do something — they kim?",
+            "Faqat shaxsiy mas'uliyatga tayanish (people must change their habits).",
+            "Savolning ikkinchi qismini butunlay tashlab ketish.",
+            "Yechimni bir gapda aytib, izohsiz qoldirish."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Har bir yechim yoniga qavs ichida who + how yozib qo'ying. Keyin bu ikki elementni bitta gapga birlashtirsangiz, yechim avtomatik ravishda aniq va ishonchli ko'rinadi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "How should time be divided between problems and solutions?",
+          "options": [
+            "Roughly equally, because both parts are required",
+            "Mostly on problems, with one sentence on solutions",
+            "Mostly on solutions, mentioning problems briefly",
+            "Only on problems, since solutions are optional"
+          ],
+          "answer": 0,
+          "explain": "Savolda ikkala qism ham bor, shuning uchun ikkalasiga teng joy berish kerak. B va C nomutanosiblik yaratadi, D esa yechim talabini butunlay e'tiborsiz qoldiradi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which solution is the most specific and realistic?",
+          "options": [
+            "City councils could fund frequent bus services and low-emission zones to cut traffic fumes.",
+            "People should care more about the environment.",
+            "The problem should be solved quickly.",
+            "Everyone knows pollution is bad and must stop."
+          ],
+          "answer": 0,
+          "explain": "A bajaruvchini (city councils), vositani (bus services, low-emission zones) va maqsadni (cut fumes) ko'rsatadi. B, C, D esa mas'uliyatni aniqlamaydi va amaliy qadam bermaydi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which linker best introduces a result?",
+          "options": [
+            "consequently",
+            "whereas",
+            "for instance",
+            "in contrast"
+          ],
+          "answer": 0,
+          "explain": "consequently natijani bildiradi. whereas va in contrast qarama-qarshilik, for instance esa misol keltiradi — ular sabab-natija zanjirini bog'lamaydi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which pair is mismatched?",
+          "options": [
+            "Problem: traffic congestion. Solution: free language courses.",
+            "Problem: air pollution. Solution: low-emission zones.",
+            "Problem: youth unemployment. Solution: subsidised apprenticeships.",
+            "Problem: plastic waste. Solution: deposit-return schemes."
+          ],
+          "answer": 0,
+          "explain": "Til kurslari tirbandlikni kamaytirmaydi — mantiqiy aloqa yo'q. B, C, D da yechim muammoning bevosita sababiga tegadi, shuning uchun ular izchil juftliklar."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task2",
+          "prompt": "Complete with one noun: One practical ______ would be to introduce congestion charges in city centres.",
+          "accepted": [
+            "solution",
+            "measure",
+            "approach",
+            "remedy",
+            "step"
+          ],
+          "explain": "practical solution/measure/approach/remedy — barchasi taklifni kiritish uchun tabiiy. would be to introduce tuzilmasi maqsadni aniq beradi va gapning akademik ohangini saqlaydi."
+        }
+      ]
+    },
+    {
+      "id": "iw-two-part-questions",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task2",
+      "skillName": "Writing Task 2",
+      "skillAdvice": "Ikkita savolni ajratib yozing va har biriga alohida paragraf bag'ishlang.",
+      "stage": 3,
+      "order": 114,
+      "minutes": 18,
+      "title": "Task 2: two-part questions — ikkala savolga javob",
+      "subtitle": "Ikki savol, ikki paragraf, bitta pozitsiya",
+      "video": {
+        "title": "Two-part savol strategiyasi",
+        "query": "IELTS writing task 2 two part question essay structure"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Two-part savolni yechish",
+        "steps": [
+          "Savollarni qalam bilan 1 va 2 deb belgilang.",
+          "Har bir savol uchun bitta asosiy paragraf.",
+          "Javoblarni umumiy pozitsiya bilan bog'lang.",
+          "Xulosada ikkala javobni jamlang."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Two-part (direct question) turida savol bitta emas, ikkita bo'ladi. Masalan: Why are so many young people moving to cities? Is this a positive or negative development? Bu yerda birinchi savol sabab, ikkinchisi baho so'raydi. Har bir savol alohida paragraf oladi, chunki examiner ikkala javobni alohida ko'radi va bittasi yo'q bo'lsa, Task Response yarmi bajarilmagan hisoblanadi."
+        },
+        {
+          "type": "h",
+          "text": "Tuzilma"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Kirish: ikkala savolni paraphrase qiling va qisqa umumiy javob bering.",
+            "1-asosiy paragraf: birinchi savolga to'liq javob, sabab va misol bilan.",
+            "2-asosiy paragraf: ikkinchi savolga to'liq javob, baho va misol bilan.",
+            "Xulosa: ikkala javobni bitta-ikkita gapda jamlang."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Kirish namunasi",
+          "lines": [
+            "This essay will examine why so many young people move to cities and argue that, despite some drawbacks, the trend is largely positive.",
+            "Diqqat: birinchi qism why, ikkinchi qism largely positive — ikkala savol ham qamrab olingan."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Positive or negative development savolida pozitsiya aniq bo'lishi kerak: largely positive, mostly negative yoki both, but ... Agar both desangiz, nisbatni ayting (the benefits are greater for graduates than for low-skilled workers). Noaniq It has good and bad sides javobi band 6 dan yuqoriga chiqmaydi, chunki u savolga javob bermaydi, faqat mavzuni takrorlaydi. Yana bir muhim mantiqiy xato — why savoliga misol bilan javob berish. My cousin moved to the city for work — bu misol, sabab emas. Sabab umumlashtirilishi kerak: rural areas often lack specialised jobs, so graduates move to where their skills are in demand. Misol sababdan keyin keladi."
+        },
+        {
+          "type": "example",
+          "title": "Weak → improved",
+          "lines": [
+            "Weak: Many people move to cities. It is good and bad.",
+            "Improved: Young people migrate to cities chiefly for employment and education, and although this creates pressure on housing, I regard the trend as positive overall."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Ikkinchi savolga javob bermaslik.",
+            "Ikkala paragrafda birinchi savolni qayta ishlash.",
+            "why savoliga faqat misol keltirish.",
+            "Xulosada yangi savol tug'dirish yoki uchinchi fikr qo'shish."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Imtihonda savollarni qog'ozda 1 va 2 deb raqamlab oling. Har bir asosiy paragrafning birinchi gapida qaysi savolga javob berayotganingizni bilvosita ko'rsating: As for the reasons ..., Turning to whether this is desirable ... ."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "How many body paragraphs does a two-part question normally need?",
+          "options": [
+            "Two, one for each question",
+            "One, combining both answers",
+            "Three, plus a counter-argument",
+            "Four, one per example"
+          ],
+          "answer": 0,
+          "explain": "Har savolga bitta paragraf — eng aniq va tekshirish oson tuzilma. B birlashtirsa, javoblar sayoz bo'ladi, C va D esa keraksiz murakkablashtirish bo'lib, vaqtni yo'qotadi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which introduction covers both parts of the question?",
+          "options": [
+            "This essay examines why young people move to cities and argues that the trend is largely positive.",
+            "This essay will discuss the advantages and disadvantages of city life.",
+            "Cities are becoming more crowded every year.",
+            "I will talk about young people and their choices."
+          ],
+          "answer": 0,
+          "explain": "A ikkala savolni ham (why va positive) qamrab oladi. B faqat afzallik va kamchilikni aytadi, C mavzuni tavsiflaydi, D esa reja ham, javob ham bermaydi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "What is wrong with answering a 'why' question only with an example?",
+          "options": [
+            "An example illustrates a reason but does not state the general cause",
+            "Examples are forbidden in Task 2",
+            "A 'why' question requires statistics",
+            "The answer becomes too long"
+          ],
+          "answer": 0,
+          "explain": "Misol bitta holatni ko'rsatadi, umumiy sababni emas; examiner esa sababni talab qiladi. Misollar taqiqlanmagan (B), statistika shart emas (C), uzunlik esa bu yerda muammo emas (D)."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "For 'Is this a positive or negative development?', which answer is acceptable?",
+          "options": [
+            "It is largely positive, although it creates pressure on housing.",
+            "It has both good and bad sides.",
+            "It is impossible to say.",
+            "Everyone should decide for themselves."
+          ],
+          "answer": 0,
+          "explain": "A aniq hukm beradi va cheklovni tan oladi — bu to'liq javob. B mavzuni takrorlaydi, C javobdan qochadi, D esa bahoni o'quvchiga yuklaydi, ya'ni pozitsiya yo'q."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which sentence best opens the second body paragraph of a two-part essay?",
+          "options": [
+            "As for whether this trend is desirable, the economic benefits appear to outweigh the social costs.",
+            "Another example is my friend who moved to the capital.",
+            "In conclusion, cities are getting bigger.",
+            "Firstly, there are many reasons for this."
+          ],
+          "answer": 0,
+          "explain": "A ikkinchi savolga o'tishni aniq bildiradi va pozitsiyani boshlaydi. B misol bilan boshlaydi (sabab yo'q), C xulosa iborasini noto'g'ri joyda ishlatadi, D esa birinchi savolni qayta ochadi."
+        }
+      ]
+    },
+    {
+      "id": "iw-introductions-thesis",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task2",
+      "skillName": "Writing Task 2",
+      "skillAdvice": "Kirishni uch gapda tugating: paraphrase, background va aniq thesis.",
+      "stage": 3,
+      "order": 115,
+      "minutes": 16,
+      "title": "Task 2: kirish va thesis — uch gapda yo'nalish",
+      "subtitle": "Paraphrase, background va aniq pozitsiya",
+      "video": {
+        "title": "Kirish va thesis yozish",
+        "query": "IELTS writing task 2 introduction thesis statement examples"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Kirishni qurish",
+        "steps": [
+          "Savolning kalit so'zlarini sinonim bilan almashtiring.",
+          "Bir gapda background bering.",
+          "Thesisda javob va ikki sababni yozing.",
+          "Ortiqcha gaplarni olib tashlang."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Kirish — examinerning birinchi taassuroti, lekin u qisqa bo'lishi kerak: ikki-uch gap yetarli. Uch vazifani bajaradi: mavzuni qayta yozish (paraphrase), kontekst berish (background) va pozitsiyani e'lon qilish (thesis). Uzun kirish vaqtni oladi, xatolar sonini ko'paytiradi va asosiy paragraflar uchun joyni toraytiradi."
+        },
+        {
+          "type": "h",
+          "text": "Uch qism"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Paraphrase: savolning kalit so'zlarini sinonim yoki boshqa tuzilma bilan bering.",
+            "Background: nima uchun bu mavzu muhim ekanini bir gapda ayting.",
+            "Thesis: javobingiz, ikki sabab va (kerak bo'lsa) cheklov.",
+            "Reja jumlasi (This essay will ...) ixtiyoriy, lekin foydali."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Paraphrase texnikasi",
+          "lines": [
+            "Savol: Some people think homework should be banned for young children.",
+            "Paraphrase: The value of homework for young children has been debated for decades, with some arguing that it should be abolished altogether."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Thesis formulasi: Although + qarshi fikr, I believe + pozitsiya + because + sabab 1 and sabab 2. Bu formula band 7 uchun clear position talabini bajaradi, chunki unda ham cheklov, ham yo'nalish bor. Masalan: Although homework can add to children's stress, I believe it remains essential because it builds independent study habits and consolidates classroom learning."
+        },
+        {
+          "type": "p",
+          "text": "Thesisni uch savol bilan tekshiring: savolga javob beradimi, butun insho shu fikrni qo'llab-quvvatlaydimi, ikki sabab ko'rsatilganmi? Agar javob yo'q bo'lsa, thesisni qayta yozing. Weak → improved: Weak: Nowadays, education is very important. This essay will discuss the advantages and disadvantages. Improved: Although tuition fees help fund universities, I believe they deter talented students from low-income families and should therefore be replaced by progressive taxation."
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Savolni so'zma-so'z ko'chirish — paraphrase o'rniga nusxa.",
+            "Thesis o'rniga I will talk about ... deb yozish.",
+            "Bir vaqtning o'zida ikkita qarama-qarshi pozitsiyani aytish.",
+            "Juda uzun kirish (besh va undan ortiq gap).",
+            "Statistikani o'ylab topish — tekshirib bo'lmaydigan raqam ishonchni yo'qotadi."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Thesisni insho yozishdan oldin alohida qog'ozga yozib qo'ying. Har bir paragrafni yozgach, u shu gapga xizmat qilayotganini tekshiring — bu usul inshoning izchilligini deyarli avtomatik ta'minlaydi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which three elements should a Task 2 introduction contain?",
+          "options": [
+            "Paraphrase, background and thesis",
+            "Statistics, examples and conclusion",
+            "Hook, three arguments and a counter-argument",
+            "Definition, history and prediction"
+          ],
+          "answer": 0,
+          "explain": "Kirish mavzuni qayta yozadi, kontekst beradi va pozitsiyani e'lon qiladi. Statistika va xulosa (B) kirishga sig'maydi, uch dalil (C) asosiy paragraflar ishi, tarix va bashorat (D) esa Task 2 talabi emas."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which thesis is the clearest?",
+          "options": [
+            "Although remote work suits some jobs, I believe it harms young employees because it limits mentorship and informal learning.",
+            "Remote work is a topic that is often discussed today.",
+            "This essay will look at remote work from several angles.",
+            "Remote work has good and bad points."
+          ],
+          "answer": 0,
+          "explain": "A cheklov, pozitsiya va ikki sababni bitta gapda beradi. B mavzuni aytadi, C reja beradi (javob yo'q), D esa mazmunan bo'sh."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "What is the problem with 'This essay will discuss both sides of the argument'?",
+          "options": [
+            "It announces a plan but states no position",
+            "It is grammatically incorrect",
+            "It is too short",
+            "It repeats the question word for word"
+          ],
+          "answer": 0,
+          "explain": "Bu gap reja beradi, lekin pozitsiya yo'q — opinion essay uchun bu yetarli emas. Grammatik xato yo'q (B), uzunlik muammo emas (C), savolni takrorlash ham kuzatilmaydi (D)."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which opening is the best paraphrase of 'Some people think homework should be banned'?",
+          "options": [
+            "The value of homework has been debated, with some arguing that it should be abolished altogether.",
+            "Some people think homework should be banned.",
+            "Homework is given in schools all over the world.",
+            "I will write about homework in this essay."
+          ],
+          "answer": 0,
+          "explain": "A ma'noni saqlab, so'zlarni o'zgartiradi (banned → abolished, some people think → some arguing). B nusxa, C boshqa mavzuga o'tadi, D esa paraphrase emas, meta-jumla."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task2",
+          "prompt": "Complete the thesis: Although remote work has drawbacks, I ______ that it benefits most employees.",
+          "accepted": [
+            "believe",
+            "argue",
+            "maintain",
+            "feel",
+            "would argue"
+          ],
+          "explain": "believe, argue, maintain — thesis uchun tipik fe'llar; ular pozitsiyani aniq bildiradi. Although bilan boshlangan cheklovdan keyin qarama-qarshi asosiy fikr kelishi kerak, shuning uchun inkor shakllari (do not believe) mantiqni buzadi."
+        }
+      ]
+    },
+    {
+      "id": "iw-body-paragraphs",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task2",
+      "skillName": "Writing Task 2",
+      "skillAdvice": "Har paragraf bitta fikrni yoritsin: topic sentence, izoh, aniq misol va bog'lash.",
+      "stage": 3,
+      "order": 116,
+      "minutes": 18,
+      "title": "Task 2: asosiy paragraflar — fikr, izoh, misol",
+      "subtitle": "Paragraf birligi va ishonchli dalil",
+      "video": {
+        "title": "Body paragraph anatomiyasi",
+        "query": "IELTS writing task 2 body paragraph topic sentence examples"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Paragrafni qurish",
+        "steps": [
+          "Topic sentence yozing: paragrafning xulosasi.",
+          "Fikrni ikki-uch gapda tushuntiring.",
+          "Aniq va tekshiriladigan misol keltiring.",
+          "Paragrafni thesisga bog'lab yakunlang."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Asosiy paragraflar Task Response va Coherence bahosining katta qismini belgilaydi. Har paragraf bitta markaziy fikr atrofida quriladi: agar paragrafda uch-to'rt fikr bo'lsa, ularning har biri sayoz qoladi va examiner buni rivojlanmagan (underdeveloped) javob deb baholaydi. Yaxshi paragraf — bu bir fikr, ikki-uch gap izoh va bitta aniq misol."
+        },
+        {
+          "type": "h",
+          "text": "To'rt qadam"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Topic sentence: paragraf nima haqida ekanini bir gapda aytadi.",
+            "Explanation: this is because, in other words, which means that.",
+            "Example: aniq joy, holat yoki kuzatuv bilan.",
+            "Mini-link: fikrni thesisga qaytaradi (This suggests that ...)."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Paragraf namunasi",
+          "lines": [
+            "One reason for this is that flexible hours reduce commuting stress.",
+            "In practice, this means that employees spend less time in traffic and arrive at work calmer.",
+            "For instance, a survey of office workers found that those with flexible schedules reported fewer sick days.",
+            "This suggests that flexibility benefits employers as well as staff."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Misol sifati hal qiluvchi. For example, many people feel happier — zaif, chunki tekshirib bo'lmaydi va hech narsani isbotlamaydi. For instance, a 2019 survey of 2,000 office workers found that those with flexible hours reported 20% fewer sick days — kuchli, chunki aniq guruh, aniq ko'rsatkich va aniq natija bor. Imtihonda raqamlarni o'ylab topish xavfli, shuning uchun a survey of office workers found kabi ehtiyotkor formuladan foydalaning. Paragrafni kengaytirishning uch usuli bor: why zanjiri (fikr → sabab → natija), qarama-qarshi holat (This is particularly true for ...) va cheklov (Admittedly, ..., but ...). Har biri paragrafga chuqurlik qo'shadi va takrorlanishdan saqlaydi."
+        },
+        {
+          "type": "example",
+          "title": "Weak → improved",
+          "lines": [
+            "Weak: Public transport is good. It is cheap. Many people use it. It is good for the environment.",
+            "Improved: Investing in public transport benefits the environment because a full bus carries roughly forty times as many passengers as a car, which means far fewer emissions per commuter."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Misolsiz paragraf — fikr isbotlanmagan qoladi.",
+            "Bir paragrafda uch-to'rt fikr.",
+            "Misol fikrni takrorlaydi, uni rivojlantirmaydi.",
+            "Paragraflar orasida bog'lanish yo'q — matn bo'laklarga bo'linadi."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Paragrafni yozgach, o'zingizga savol bering: birinchi gap qolgan gaplarni qamrab oladimi? Agar yo'q bo'lsa, topic sentence noto'g'ri yozilgan yoki paragrafda ortiqcha fikr bor."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "What is the function of a topic sentence?",
+          "options": [
+            "It states the paragraph's main idea",
+            "It provides a statistic",
+            "It links to the next paragraph only",
+            "It repeats the essay title"
+          ],
+          "answer": 0,
+          "explain": "Topic sentence paragrafning asosiy fikrini e'lon qiladi va qolgan gaplar shuni rivojlantiradi. Statistika (B) dalil bo'lishi mumkin, lekin mavzu emas, C faqat bitta vazifani oladi, D esa sarlavhani takrorlab, mazmun bermaydi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which example is the strongest?",
+          "options": [
+            "For instance, a survey of 2,000 nurses found that flexible shifts reduced reported exhaustion.",
+            "For example, everyone knows flexibility is helpful.",
+            "For example, my neighbour likes her job.",
+            "For instance, work is important for people."
+          ],
+          "answer": 0,
+          "explain": "A aniq guruh, aniq holat va aniq natija beradi. B asossiz umumlashma, C bitta tasodifiy holat (umumlashtirib bo'lmaydi), D esa mavzuga umuman tegmaydi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Why is it a problem to include four ideas in one body paragraph?",
+          "options": [
+            "Each idea remains underdeveloped and the paragraph loses focus",
+            "The paragraph becomes grammatically incorrect",
+            "It automatically exceeds 250 words",
+            "Examiners count ideas and deduct marks for each one"
+          ],
+          "answer": 0,
+          "explain": "Fikrlar ko'payganda ularning har biriga izoh va misol yetmaydi, natijada javob sayoz bo'ladi. Grammatika (B) va so'z soni (C) bundan bevosita buzilmaydi, D esa mavjud bo'lmagan qoida."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which sentence best links a body paragraph back to the thesis?",
+          "options": [
+            "This suggests that flexibility benefits employers as well as staff.",
+            "Another point is that offices are expensive.",
+            "In conclusion, I agree.",
+            "Firstly, there are many reasons."
+          ],
+          "answer": 0,
+          "explain": "This suggests that ... oldingi dalilni umumlashtirib, asosiy fikrga qaytaradi. B yangi mavzuga o'tadi, C xulosa iborasini noto'g'ri joyda ishlatadi, D esa paragrafni qaytadan boshlaydi."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task2",
+          "prompt": "Complete the example opener: ______ instance, a recent study found that flexible schedules reduced absenteeism.",
+          "accepted": [
+            "For"
+          ],
+          "explain": "For instance — misol kiritishning standart iborasi. Gaplik tuzilmasi (For instance, + gap) tinish belgisi bilan birga yoziladi va rasmiy uslubga mos keladi."
+        }
+      ]
+    },
+    {
+      "id": "iw-conclusions",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task2",
+      "skillName": "Writing Task 2",
+      "skillAdvice": "Xulosada ikki gap yetarli: pozitsiyani va ikki asosiy sababni jamlang.",
+      "stage": 3,
+      "order": 117,
+      "minutes": 14,
+      "title": "Task 2: xulosa — ikki gapda yakun",
+      "subtitle": "Takrorlash, jamlash, yangi fikr yo'q",
+      "video": {
+        "title": "Xulosa qanday yoziladi",
+        "query": "IELTS writing task 2 conclusion examples band 7"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Xulosa yozish",
+        "steps": [
+          "Pozitsiyani qisqa eslatib o'ting.",
+          "Ikki asosiy fikrni jamlang.",
+          "Yangi g'oya qo'shmang.",
+          "Ixtiyoriy: kelajak uchun bir taklif bering."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Xulosa qisqa bo'ladi: ikki gap, ko'pi bilan uch gap. Uning vazifasi yangi ma'lumot berish emas, balki butun inshoning javobini bir joyga yig'ish. Examiner bu yerda pozitsiyaning izchilligini tekshiradi: kirishdagi fikr xulosada ham eshitilishi kerak. Agar kirishda bir narsa, xulosada boshqa narsa aytilsa, Coherence va Task Response ikkalasi ham tushadi."
+        },
+        {
+          "type": "h",
+          "text": "Ikki gaplik formula"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1-gap: In conclusion, I believe that ... + asosiy pozitsiya.",
+            "2-gap: This is because ... and ..., which suggests that ...",
+            "Ixtiyoriy: shart yoki tavsiya (provided that, governments should therefore ...).",
+            "Bitta bog'lovchini tanlang: In conclusion, To conclude, Overall."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Xulosa namunalari",
+          "lines": [
+            "In conclusion, although online learning offers flexibility, I believe traditional classrooms remain more effective for young learners, mainly because they provide structure and direct feedback.",
+            "To conclude, the benefits of congestion charging outweigh the drawbacks, provided that the revenue is reinvested in public transport."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Xulosada yangi dalil keltirish eng ko'p uchraydigan xato. In conclusion, I agree. Also, another important point is that technology will change everything — bu yerda ikkinchi gap butunlay yangi mavzu ochadi va xulosani asosiy paragrafga aylantiradi. To'g'ri variant: In conclusion, I agree that fees should be abolished, since equal access benefits both individuals and the wider economy. Ikkinchi variantda faqat mavjud sabab jamlangan."
+        },
+        {
+          "type": "p",
+          "text": "Xulosa ohangi qat'iy, lekin haddan tashqari emas bo'lsin. Shubhasiz, bu yagona to'g'ri yo'l kabi iboralar akademik yozuvga mos emas; In my view, the evidence suggests, on balance kabi ehtiyotkor formulalar ishonchliroq ko'rinadi. Bu ayniqsa discuss both views va outweigh insholarida muhim: siz hukm chiqarasiz, lekin boshqa fikr mavjudligini tan olib."
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Xulosada yangi asosiy fikr yoki yangi misol kiritish.",
+            "Kirishdagi pozitsiyaga qarama-qarshi xulosa yozish.",
+            "Xulosani butunlay tashlab ketish.",
+            "Besh-olti gaplik, takrorlarga to'la xulosa.",
+            "In a nutshell kabi norasmiy iboralar."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Xulosani yozgach, kirishdagi thesis bilan yonma-yon qo'ying. Ular bir xil fikrni aytishi shart; agar farq bo'lsa, qaysi biri inshoning haqiqiy mazmuniga mos bo'lsa, shuni tanlab, ikkinchisini tuzating."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "What is the ideal length of a Task 2 conclusion?",
+          "options": [
+            "Two sentences",
+            "One paragraph of six sentences",
+            "One word",
+            "It is not needed"
+          ],
+          "answer": 0,
+          "explain": "Ikki gap pozitsiya va sabablarni jamlash uchun yetarli. Olti gaplik xulosa (B) vaqtni oladi va takrorga aylanadi, bir so'z (C) javob bermaydi, umuman yozmaslik (D) esa Coherence ni buzadi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "What must NOT appear in a conclusion?",
+          "options": [
+            "A new main idea with a new example",
+            "A restatement of your position",
+            "A summary of the two main reasons",
+            "A conditional recommendation"
+          ],
+          "answer": 0,
+          "explain": "Yangi asosiy fikr xulosani asosiy paragrafga aylantirib, insho tuzilmasini buzadi. Pozitsiyani takrorlash (B), sabablarni jamlash (C) va shartli tavsiya (D) esa aynan xulosa vazifalari."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which conclusion is the strongest for an opinion essay?",
+          "options": [
+            "In conclusion, I agree that fees should be abolished, since equal access benefits both individuals and the wider economy.",
+            "In conclusion, education is important and many things could change in the future.",
+            "In conclusion, I agree. Also, exams should be reformed too.",
+            "In conclusion, some people agree and some disagree."
+          ],
+          "answer": 0,
+          "explain": "A pozitsiyani takrorlaydi va sababni jamlaydi. B umumiy va bo'sh, C yangi mavzu (exams) qo'shadi, D esa pozitsiyani umuman bildirmaydi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which linker is too informal for an academic conclusion?",
+          "options": [
+            "In a nutshell",
+            "In conclusion",
+            "To conclude",
+            "Overall"
+          ],
+          "answer": 0,
+          "explain": "In a nutshell so'zlashuv uslubiga xos, akademik inshoda nomutanosib ko'rinadi. In conclusion, To conclude va Overall esa rasmiy yozuvda keng qo'llaniladi."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task2",
+          "prompt": "Complete the conclusion opener: ______ conclusion, the advantages outweigh the drawbacks.",
+          "accepted": [
+            "In"
+          ],
+          "explain": "In conclusion — standart ibora, vergul bilan ajratiladi. To conclusion yoki On conclusion kabi variantlar ingliz tilida mavjud emas, shuning uchun predlog faqat In bo'ladi."
+        }
+      ]
+    },
+    {
+      "id": "iw-cohesion",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task2",
+      "skillName": "Writing Task 2",
+      "skillAdvice": "Bog'lovchilarni ko'paytirmang — mantiqiy o'tish va olmoshlar bilan bog'lang.",
+      "stage": 4,
+      "order": 118,
+      "minutes": 17,
+      "title": "Cohesion: bog'lovchilar va mantiqiy oqim",
+      "subtitle": "Linker ko'paytirish emas, mantiqni ko'rsatish",
+      "video": {
+        "title": "Cohesion va linking words",
+        "query": "IELTS writing task 2 cohesion linking words band 7"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Bog'lanishni yaxshilash",
+        "steps": [
+          "Fikrlar tartibini aniqlang.",
+          "Har o'tish uchun mos bog'lovchi tanlang.",
+          "Ortiqcha linkerlarni olib tashlang.",
+          "Olmosh va sinonim bilan bog'lang."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Coherence and Cohesion ikki narsani baholaydi: fikrlarning mantiqiy tartibini va ularning til vositalari bilan bog'lanishini. Band 7 tavsifida uses a range of cohesive devices appropriately deyilgan — ya'ni xilma-xillik va moslik, miqdor emas. Har gapni Moreover bilan boshlash matnni mexanik qiladi va examiner buni yodlangan shablon deb qabul qiladi."
+        },
+        {
+          "type": "h",
+          "text": "Bog'lanish turlari"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Qo'shish: furthermore, in addition, what is more.",
+            "Qarama-qarshilik: however, whereas, nevertheless, by contrast.",
+            "Sabab va natija: because, since, as a result, therefore, consequently.",
+            "Misol: for instance, such as, a case in point.",
+            "Tartib: first, subsequently, meanwhile, finally."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Mexanik va tabiiy bog'lanish",
+          "lines": [
+            "Mexanik: Moreover, cars are expensive. Moreover, they pollute. Moreover, they cause accidents.",
+            "Tabiiy: Cars are expensive to run and, more importantly, they pollute the air; these costs, together with the risk of accidents, explain why many cities are restricting their use."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Referencing — band 7 ning kam tanilgan belgisi. this, these, such, the former, the latter kabi so'zlar oldingi gapga ishora qiladi va matnni tikuvsiz bog'laydi. Masalan: Many cities now charge drivers to enter the centre. Such policies remain controversial, but they have reduced congestion. Bu yerda Such policies ikki so'z bilan butun oldingi fikrni qamrab oladi — bu lug'at va grammatika uchun ham foyda."
+        },
+        {
+          "type": "p",
+          "text": "Paragraf darajasida ham bog'lanish kerak. Har paragraf boshida oldingi fikrga ishora qiling: While the previous point concerns cost, ... yoki Turning to the social effects, ... . Paragraf oxirida keyingisiga ko'prik quring: Cost, however, is not the only consideration. Bu ikki odat matnni bir butun qilib ko'rsatadi va Coherence bahosini ko'taradi."
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Linkerni noto'g'ri ma'noda ishlatish: However ni qo'shish uchun qo'llash.",
+            "Tinish belgisi xatosi: However cars are expensive — vergul tushib qolgan.",
+            "Bir xil bog'lovchini takrorlash (Moreover, Moreover, Moreover).",
+            "Bog'lovchi bor, lekin fikrlar mantiqan bog'lanmagan."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Yozgandan keyin har bir linkerni o'chirib ko'ring: mantiq saqlanib qolsa, u haqiqiy bog'lanish edi; agar gap ma'nosiz bo'lib qolsa, gapni qayta yozing. Bu oddiy test mexanik linkerlardan xalos qiladi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "What does band 7 cohesion require?",
+          "options": [
+            "A range of cohesive devices used appropriately",
+            "At least one linker in every sentence",
+            "Only formal linkers such as henceforth",
+            "No linking words at all"
+          ],
+          "answer": 0,
+          "explain": "Band 7 xilma-xillik va moslikni talab qiladi, miqdorni emas. Har gapda linker (B) matnni mexanik qiladi, faqat noyob so'zlarni tanlash (C) sun'iy ko'rinadi, umuman ishlatmaslik (D) esa bog'lanishni yo'qotadi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which linker signals contrast?",
+          "options": [
+            "Nevertheless",
+            "Furthermore",
+            "Therefore",
+            "For instance"
+          ],
+          "answer": 0,
+          "explain": "Nevertheless qarama-qarshilikni bildiradi. Furthermore qo'shadi, Therefore natija beradi, For instance esa misol keltiradi — ular kontrast vazifasini bajarmaydi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "What is wrong with 'However cars are expensive'?",
+          "options": [
+            "A comma is needed after However",
+            "However should be at the end of the sentence",
+            "The sentence needs a question mark",
+            "Nothing is wrong"
+          ],
+          "answer": 0,
+          "explain": "Gap boshidagi However vergul bilan ajratiladi: However, cars are expensive. Uni oxiriga ko'chirish (B) uslubni o'zgartiradi, savol belgisi (C) esa bu gapga umuman tegishli emas."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "In 'Many cities charge drivers. Such policies remain controversial', what is 'Such policies' doing?",
+          "options": [
+            "Referring back to the previous idea and linking the sentences",
+            "Introducing a completely new topic",
+            "Repeating the same noun for emphasis",
+            "Creating a grammatical error"
+          ],
+          "answer": 0,
+          "explain": "Such policies oldingi gapdagi fikrga ishora qiladi — bu referencing, ya'ni kuchli bog'lanish vositasi. Yangi mavzu (B) yo'q, takror (C) ham emas, grammatik xato (D) ham yo'q."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which version has the best flow?",
+          "options": [
+            "Cars are expensive to run and, more importantly, they pollute the air; these costs explain why many cities restrict their use.",
+            "Moreover, cars are expensive. Moreover, they pollute. Moreover, cities restrict them.",
+            "Cars are expensive. Cars pollute. Cities restrict cars.",
+            "Cars are expensive, however they pollute, therefore cities restrict them."
+          ],
+          "answer": 0,
+          "explain": "A bosimni tabiiy taqsimlaydi va these costs bilan oldingi fikrni bog'laydi. B mexanik takror, C bog'lanishsiz ro'yxat, D esa however va therefore ni bitta gapda noto'g'ri qo'shgan."
+        }
+      ]
+    },
+    {
+      "id": "iw-academic-vocabulary",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task2",
+      "skillName": "Writing Task 2",
+      "skillAdvice": "Umumiy so'z o'rniga aniq va tabiiy kollokatsiyali so'z tanlang, noyob so'z izlamang.",
+      "stage": 4,
+      "order": 119,
+      "minutes": 18,
+      "title": "Academic vocabulary: aniq so'z, tabiiy ohang",
+      "subtitle": "So'zni bezash emas, ma'noni aniqlashtirish",
+      "video": {
+        "title": "Akademik lug'at tanlash",
+        "query": "IELTS writing task 2 academic vocabulary word choice"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Lug'atni yaxshilash",
+        "steps": [
+          "Umumiy so'zni toping (big, good, bad).",
+          "Kontekstga mos aniq ekvivalent tanlang.",
+          "Kollokatsiyani tekshiring.",
+          "Bir xil so'zning takrorini kamaytiring."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Lexical Resource ikki narsani baholaydi: range (xilma-xillik) va precision (aniqlik). Bu shuni bildiradiki, very big problem o'rniga serious problem yozish shunchaki bezak emas — bu ma'noni aniqlashtirish. Imtihonda eng ko'p uchraydigan muammo aksincha: o'quvchi noyob, lekin noto'g'ri so'z tanlaydi va ma'no buziladi. Bunday xato bandni tushadi, chunki examiner noaniq yoki notabiiy so'zni xato deb hisoblaydi."
+        },
+        {
+          "type": "h",
+          "text": "Foydali almashtirishlar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "big → substantial, considerable, significant",
+            "good → beneficial, effective, valuable",
+            "bad → harmful, detrimental, damaging",
+            "get → obtain, acquire, gain",
+            "show → demonstrate, indicate, illustrate",
+            "think → argue, maintain, contend",
+            "many → numerous, a large proportion of",
+            "because of → owing to, due to, as a result of"
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Tabiiy akademik gaplar",
+          "lines": [
+            "This policy would be detrimental to small businesses.",
+            "The data indicate a substantial shift in consumer behaviour.",
+            "Owing to rising costs, many families have cut back on leisure spending."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Kollokatsiya so'zning tabiiy qo'shilishini bildiradi: make a decision (do emas), extremely important (highly emas, garchi highly successful bo'lsa ham), heavy rain (strong emas). Nominalizatsiya ham akademik uslub beradi: people consume more energy → the growth in energy consumption; cities are getting bigger → rapid urbanisation. Lekin haddan tashqari nominalizatsiya gapni og'irlashtiradi. Mavzuga xos atamalar esa alohida ball qo'shadi: atrof-muhit inshosida congestion, emissions, renewable energy, infrastructure; ta'limda curriculum, tuition fees, enrolment; sog'liqda prevention, screening, obesity rates. Har insho uchun 8-10 ta shunday atamani oldindan tayyorlab qo'ying."
+        },
+        {
+          "type": "example",
+          "title": "Weak → improved",
+          "lines": [
+            "Weak: Technology is very very good and it makes our life better in many ways.",
+            "Improved: Digital technology has substantially improved access to education, particularly in remote regions where qualified teachers are scarce."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Tezaurusdan tasodifiy sinonim olish: children o'rniga offspring umumiy gapda notabiiy.",
+            "Bir xil so'zni besh marta takrorlash (important, important, important).",
+            "Noto'g'ri kollokatsiya: do a decision, strong rain.",
+            "Imlo xatolari: enviroment, goverment, benifit.",
+            "Ma'noni bilmasdan murakkab so'z ishlatish."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Yangi so'zni yodlashda uni bitta gap bilan yodlang, tarjimasi bilan emas. Masalan, detrimental emas, Smoking is detrimental to health deb yozib qo'ying — shunda kollokatsiya ham, kontekst ham xotirada qoladi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which replacement for 'a very big problem' is the most natural?",
+          "options": [
+            "a serious problem",
+            "a gigantic problem",
+            "a maximal problem",
+            "a problem of great size"
+          ],
+          "answer": 0,
+          "explain": "serious problem — tabiiy kollokatsiya va akademik ohang. Gigantic ko'proq jismoniy hajm uchun, maximal problem umuman ishlatilmaydi, D esa sun'iy va uzun aylanma ibora."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which collocation is correct?",
+          "options": [
+            "make a decision",
+            "do a decision",
+            "take a decision-making",
+            "perform a decision"
+          ],
+          "answer": 0,
+          "explain": "make a decision — standart kollokatsiya. do a decision va perform a decision ingliz tilida ishlatilmaydi, C esa grammatik jihatdan noto'g'ri tuzilma."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Why is 'offspring' a poor replacement for 'children' in a general statement?",
+          "options": [
+            "It is too formal and usually refers to animals or to a specific group",
+            "It is grammatically incorrect",
+            "It means adults rather than young people",
+            "It cannot be used in the plural"
+          ],
+          "answer": 0,
+          "explain": "offspring ko'pincha hayvonlar yoki biologik kontekstda ishlatiladi, umumiy inshoda sun'iy ko'rinadi. Grammatik xato yo'q (B), ma'nosi yosh avlod (C), ko'plikda ham keladi (D) — muammo uslubda."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which sentence uses nominalisation effectively?",
+          "options": [
+            "The growth in energy consumption has put pressure on national grids.",
+            "People consume more energy and this is a thing that happens.",
+            "Energy is consumed by people and it grows.",
+            "Consumption energy growth pressure grids."
+          ],
+          "answer": 0,
+          "explain": "A fe'l iborani ot birikmasiga aylantirib (people consume → the growth in consumption), gapni ixcham va akademik qiladi. B ibtidoiy, C mantiqan noaniq, D esa so'zlar bog'lanmagan."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task2",
+          "prompt": "Complete with a suitable verb: The data ______ a clear upward trend in enrolment.",
+          "accepted": [
+            "indicate",
+            "show",
+            "suggest",
+            "demonstrate",
+            "reveal"
+          ],
+          "explain": "indicate, show, suggest, demonstrate — ma'lumotni tasvirlash uchun tipik akademik fe'llar. The data bilan ularning barchasi tabiiy, shuning uchun javob kontekstga mos har qanday varianti qabul qiladi."
+        }
+      ]
+    },
+    {
+      "id": "iw-complex-sentences",
+      "course": "ielts",
+      "section": "writing",
+      "skill": "ielts-task2",
+      "skillName": "Writing Task 2",
+      "skillAdvice": "Ikki-uch murakkab tuzilma yetarli; qolgan gaplar qisqa va xatosiz bo'lsin.",
+      "stage": 4,
+      "order": 120,
+      "minutes": 18,
+      "title": "Complex sentences: xilma-xillik va aniqlik",
+      "subtitle": "Relative, conditional va concessive tuzilmalar",
+      "video": {
+        "title": "Murakkab gaplar va grammatik xilma-xillik",
+        "query": "IELTS writing task 2 complex sentences grammar range"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Gaplarni birlashtirish",
+        "steps": [
+          "Qisqa gaplarni ajratib oling.",
+          "Mos tuzilma tanlang: relative, conditional, concessive.",
+          "Tinish belgilarini tekshiring.",
+          "Xatolarni kamaytiring."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Grammatical Range and Accuracy ikki narsani talab qiladi: tuzilmalar xilma-xilligi va xatosizlik. Band 7 tavsifida a variety of complex structures hamda frequent error-free sentences deyilgan. Bu shuni bildiradiki, uzun gap o'z-o'zidan yaxshi gap emas. Agar murakkab gap xato bilan yozilsa, u qisqa va to'g'ri gapdan ko'ra ko'proq ball yo'qotadi."
+        },
+        {
+          "type": "h",
+          "text": "To'rt asosiy tuzilma"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Relative: Cities which invest in cycling lanes see fewer accidents.",
+            "Conditional: If governments subsidised childcare, more parents could return to work.",
+            "Concessive: Although the policy is costly, it may save money in the long term.",
+            "Reduced/passive: Having examined the evidence, researchers concluded that ..."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Tuzilmalar amalda",
+          "lines": [
+            "The scheme, which began in 2015, has cut emissions by a fifth.",
+            "Unless funding is increased, rural clinics will continue to close.",
+            "Whereas older workers value stability, younger employees prioritise flexibility."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Tinish belgilari murakkab gaplarda hal qiluvchi. Qo'shimcha ma'lumot beruvchi relative clause vergul bilan ajratiladi: The scheme, which began in 2015, has cut emissions. Agar ma'lumot aniqlovchi bo'lsa, vergul qo'yilmaydi: Cities which invest in cycling lanes see fewer accidents. However, therefore, nevertheless kabi bog'lovchilardan keyin esa doim vergul keladi. Xatolarni kamaytirish uchun uchta tekshiruv yetarli: har gapda bitta asosiy fe'l bormi, because va so bir gapda kelmaganmi, ro'yxatlar parallel tuzilgami. Run-on gaplar ham tez-tez uchraydi: ikki mustaqil gapni faqat vergul bilan bog'lash mumkin emas."
+        },
+        {
+          "type": "example",
+          "title": "Weak → improved",
+          "lines": [
+            "Weak: The government build new roads. It is expensive. People use cars more.",
+            "Improved: Although building new roads is expensive, it often encourages greater car use, which in turn increases congestion."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "although ... but ni birga ishlatish.",
+            "despite of — to'g'risi despite yoki in spite of.",
+            "Relative clause ichida olmosh takrori: the city which I visited it.",
+            "Uch marta bog'langan, oxiri yo'qolgan uzun gaplar.",
+            "Parallel tuzilmaning buzilishi: cheaper, faster and it is reliable."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Inshoda 2-3 ta murakkab tuzilma yetarli: bitta concessive, bitta conditional va bitta relative clause. Qolgan gaplar qisqa va xatosiz bo'lsin — aynan shu balans band 7 uchun ishlaydi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which sentence is an error-free complex sentence?",
+          "options": [
+            "Although the policy is expensive, it may save money in the long term.",
+            "Although the policy is expensive, but it may save money.",
+            "Despite of the expense, it may save money.",
+            "The policy is expensive, it may save money."
+          ],
+          "answer": 0,
+          "explain": "A concessive tuzilma to'g'ri va xatosiz. B da although va but birga kelgan, C da despite of xato, D esa run-on gap (ikki mustaqil gap vergul bilan)."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Why is 'although ... but' incorrect?",
+          "options": [
+            "Both words mark contrast, so one is enough",
+            "Although cannot start a sentence",
+            "But is only used in speaking",
+            "The sentence needs a semicolon instead"
+          ],
+          "answer": 0,
+          "explain": "although va but ikkalasi ham qarama-qarshilikni bildiradi, shuning uchun bittasi ortiqcha. Although gap boshida kela oladi (B), but yozuvda ham ishlatiladi (C), nuqtali vergul (D) esa bu xatoni tuzatmaydi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "Which sentence uses commas correctly?",
+          "options": [
+            "The scheme, which began in 2015, has cut emissions by a fifth.",
+            "The scheme which began in 2015, has cut emissions by a fifth.",
+            "The scheme, which began in 2015 has cut emissions by a fifth.",
+            "The scheme which, began in 2015, has cut emissions by a fifth."
+          ],
+          "answer": 0,
+          "explain": "Qo'shimcha ma'lumot beruvchi clause ikki tomondan vergul bilan ajratiladi. B va C da vergul faqat bir tomonda, D da esa vergul fe'ldan keyin noto'g'ri qo'yilgan."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-task2",
+          "prompt": "What does 'frequent error-free sentences' mean in the band descriptors?",
+          "options": [
+            "Many sentences contain no grammatical errors",
+            "Every sentence must be long and complex",
+            "Errors are acceptable if the meaning is clear",
+            "Only simple sentences are allowed"
+          ],
+          "answer": 0,
+          "explain": "Bu ibora xatosiz gaplar ko'p bo'lishini bildiradi, ya'ni aniqlik baholanadi. Har gap uzun bo'lishi shart emas (B), xatolar kechiriladi degani emas (C), faqat sodda gaplar ham yetarli emas (D)."
+        },
+        {
+          "id": "q5",
+          "type": "gap",
+          "skill": "ielts-task2",
+          "prompt": "Complete the concessive clause: ______ the policy is expensive, it may save money later.",
+          "accepted": [
+            "Although",
+            "Though",
+            "While"
+          ],
+          "explain": "Although, Though, While — uchalasi ham qarama-qarshilik bildiradi va vergul bilan ajratilgan ergash gapni boshlaydi. Because yoki So qo'yilsa, mantiq teskari bo'ladi."
+        }
+      ]
+    },
+    {
+      "id": "ielts-speaking-1",
+      "course": "ielts",
+      "section": "speaking",
+      "skill": "ielts-speaking",
+      "skillName": "Speaking",
+      "skillAdvice": "Part 1 da javobni ikki-to'rt gapda kengaytiring: javob, sabab va kichik misol.",
+      "stage": 1,
+      "order": 121,
+      "minutes": 14,
+      "title": "Speaking Part 1: birinchi taassurot va kengaytirilgan javob",
+      "subtitle": "Format, to'rt mezon va Part 1 strategiyasi",
+      "video": {
+        "title": "Speaking Part 1 javoblari",
+        "query": "IELTS speaking part 1 answers band 7 examples"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Part 1 javob qurish",
+        "steps": [
+          "Savolni oxirigacha tinglang.",
+          "To'g'ridan-to'g'ri javob bering.",
+          "Sabab qo'shing.",
+          "Qisqa misol bilan yakunlang."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Speaking 11-14 daqiqa davom etadi va uch qismdan iborat. Baho to'rt mezonda qo'yiladi va har biri 25%: Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, Pronunciation. Bu shuni bildiradiki, faqat tez gapirish yetarli emas — tushunarli talaffuz, boy lug'at va izchil fikr birgalikda kerak."
+        },
+        {
+          "type": "h",
+          "text": "Uch qism formati"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Part 1 (4-5 daqiqa): tanish mavzular, har biri 3-4 savoldan.",
+            "Part 2 (3-4 daqiqa): cue card, 1 daqiqa tayyorgarlik, 2 daqiqa gapirish.",
+            "Part 3 (4-5 daqiqa): mavhum savollar, Part 2 mavzusini kengaytiradi.",
+            "Barcha qismlarda bir xil to'rt mezon qo'llaniladi."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Part 1 — qizish bosqichi, lekin u birinchi taassurotni beradi. Javob formulasi oddiy: Answer (to'g'ridan-to'g'ri javob), Reason (sabab), Example (kichik misol). Ikki-to'rt gap yetarli. Faqat Yes yoki No deyish fluency'ni past ko'rsatadi, chunki examiner sizning til boyligingizni eshitmaydi. Savollar odatda tanish mavzularda bo'ladi — ish, o'qish, uy, hobbi, sayohat, ovqat — shuning uchun har mavzu uchun ikki-uch tayyor fikr va so'z zaxirasi bo'lsa, javob tabiiy chiqadi."
+        },
+        {
+          "type": "example",
+          "title": "Part 1 javob namunasi",
+          "lines": [
+            "Q: Do you enjoy cooking?",
+            "A: Yes, I do, quite often. Mainly because it helps me switch off after work, and I usually cook something simple on Friday evenings."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Tabiiylik ham baholanadi. Well, actually, to be honest kabi iboralar o'rinli miqdorda ishlatilsa, nutq jonli bo'ladi; har gapda takrorlansa, sun'iy ko'rinadi. Savolni so'zma-so'z takrorlamang — paraphrase qiling: Do you like music? savoliga I'm really into music deb javob berish tabiiyroq."
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Yodlangan javob — examiner sezadi va savolni o'zgartiradi.",
+            "Bir so'zli javob yoki juda uzun monolog.",
+            "Savolni tushunmasdan javob berish; Could you repeat that, please? deb so'rash mumkin.",
+            "Juda tez gapirish va talaffuzni buzish.",
+            "Part 1 da chuqur tahlilga kirishish — bu Part 3 uchun."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Har kuni 5 daqiqa: bitta Part 1 savolini yozib oling, tinglang va javobni yana bir marta ayting. Ovoz yozib olish — o'z xatolaringizni eshitishning eng tez usuli."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "How long is the preparation time in Part 2?",
+          "options": [
+            "30 seconds",
+            "1 minute",
+            "2 minutes",
+            "There is no preparation time"
+          ],
+          "answer": 1,
+          "explain": "Part 2 da 1 daqiqa tayyorgarlik va 2 daqiqagacha gapirish vaqti beriladi. 30 soniya (A) juda qisqa, 2 daqiqa (C) gapirish vaqti, D esa formatga zid."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "How is the speaking score calculated?",
+          "options": [
+            "Four criteria, each worth 25%",
+            "One overall impression score",
+            "Grammar only",
+            "Two criteria: fluency and vocabulary"
+          ],
+          "answer": 0,
+          "explain": "To'rt mezon teng baholanadi: Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, Pronunciation. B, C, D esa baholash tizimini noto'g'ri tasvirlaydi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "What is the ideal length of a Part 1 answer?",
+          "options": [
+            "Two to four sentences with a reason or example",
+            "One word",
+            "A two-minute monologue",
+            "Five to six sentences with statistics"
+          ],
+          "answer": 0,
+          "explain": "Ikki-to'rt gap javob, sabab va kichik misolni qamrab oladi. Bir so'z (B) tilni ko'rsatmaydi, ikki daqiqa (C) Part 2 formati, statistika bilan uzoq javob (D) esa tabiiylikni buzadi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "What should you do if you do not understand a question?",
+          "options": [
+            "Ask politely for it to be repeated or explained",
+            "Stay silent until the examiner moves on",
+            "Answer a different question",
+            "Invent an answer about the topic"
+          ],
+          "answer": 0,
+          "explain": "Could you repeat the question, please? — tabiiy va ballga zarar qilmaydi. Sukut (B) fluency'ni tushiradi, boshqa savolga javob (C) mavzuni buzadi, o'ylab topilgan javob (D) esa savolga mos kelmasligi mumkin."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "Which Part 1 answer is the strongest?",
+          "options": [
+            "Yes, I'm really into it — I listen to something almost every day, usually jazz while I'm commuting because it helps me relax.",
+            "Yes.",
+            "Music is a very important thing in the world and many people listen to it.",
+            "I do not know, I never thought about that."
+          ],
+          "answer": 0,
+          "explain": "A to'g'ridan-to'g'ri javob, sabab va aniq tafsilotni birlashtiradi. B tilni ko'rsatmaydi, C savolga javob bermaydi (umumiy gaplashadi), D esa suhbatni to'xtatadi."
+        }
+      ]
+    },
+    {
+      "id": "isp-part2-cue-card",
+      "course": "ielts",
+      "section": "speaking",
+      "skill": "ielts-speaking",
+      "skillName": "Speaking",
+      "skillAdvice": "Cue cardning to'rt nuqtasini kalit so'zlar bilan rejalashtiring va tafsilot bilan ikki daqiqani to'ldiring.",
+      "stage": 2,
+      "order": 122,
+      "minutes": 16,
+      "title": "Speaking Part 2: cue card — ikki daqiqa to'liq javob",
+      "subtitle": "Bir daqiqa tayyorgarlik, to'rt nuqta, bitta hikoya",
+      "video": {
+        "title": "Cue card strategiyasi",
+        "query": "IELTS speaking part 2 cue card strategy 2 minutes"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Part 2 tayyorgarligi",
+        "steps": [
+          "To'rt nuqtani o'qing va kalit so'zlar yozing.",
+          "Faktlardan boshlang: when, where, who.",
+          "Jarayon yoki voqeani tafsilot bilan ayting.",
+          "His va ahamiyat bilan yakunlang."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Part 2 da sizga cue card beriladi: bitta mavzu va to'rt nuqta. Bir daqiqa tayyorgarlik, so'ng ikki daqiqagacha gapirish. Bu qismda imtihonchi suhbatga aralashmaydi, shuning uchun vaqtni boshqarish to'liq sizning qo'lingizda. Maqsad — to'rt nuqtani tartib bilan yoritib, izchil kichik hikoya aytish."
+        },
+        {
+          "type": "h",
+          "text": "Tayyorgarlik daqiqasida nima yozish kerak"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Har nuqtaga ikki-uch kalit so'z, gap emas.",
+            "Faktlar: qachon, qayerda, kim bilan.",
+            "Jarayon: qanday boshlangan, nima qiyin bo'lgan.",
+            "His: nima uchun muhim, hozir qanday ta'sir qiladi."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Cue card: Describe a skill you learned",
+          "lines": [
+            "What: basic photography.",
+            "When and where: two years ago, an evening course at a community centre.",
+            "How: weekly practice and online tutorials.",
+            "Why it matters: it changed how I notice details and gave me a hobby that reduces stress."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ikki daqiqani to'ldirishning siri — tafsilot. Umumiy gaplar tez tugaydi: It was very nice and I enjoyed it. Tafsilot esa vaqtni tabiiy to'ldiradi va lug'atni ko'rsatadi: the classroom smelled of coffee, our teacher was a retired journalist who made us critique each other's photos. Examiner mazmunni emas, tilni baholaydi, shuning uchun hatto o'ylab topilgan tafsilot ham foydali. Vaqtni uch qismga bo'ling: birinchi 30 soniya faktlar (what, when, where), keyingi 60 soniya jarayon yoki voqea, oxirgi 30 soniya his va ahamiyat. Agar examiner that's fine deb to'xtatsa, bu normal holat; agar vaqt erta tugasa, bugungi holat yoki kelajak rejasi haqida bir gap qo'shing."
+        },
+        {
+          "type": "example",
+          "title": "Weak → improved",
+          "lines": [
+            "Weak: I learned photography. It is very nice. I like it.",
+            "Improved: I signed up for a six-week photography course at a local community centre, and what surprised me most was how much patience it required — my first twenty shots of the same bridge were all blurry."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Tayyorgarlik daqiqasini ishlatmaslik.",
+            "Qirq soniyada gapirib bo'lib, jim o'tirish.",
+            "Cue card nuqtalaridan birini tashlab ketish.",
+            "Yodlangan matnni aytish — ohang sun'iy bo'ladi.",
+            "Faqat faktlarni sanab, his va bahoni unutish."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mavzu sizga tanish bo'lmasa, o'ylab toping yoki o'zingizga yaqin holatga moslashtiring. Examiner mazmunning haqiqiyligini tekshirmaydi — u ravonlik, lug'at va grammatikani baholaydi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "What is the timing of Part 2?",
+          "options": [
+            "1 minute preparation, up to 2 minutes speaking",
+            "2 minutes preparation, 1 minute speaking",
+            "No preparation, 3 minutes speaking",
+            "30 seconds preparation, 90 seconds speaking"
+          ],
+          "answer": 0,
+          "explain": "Rasmiy format: 1 daqiqa tayyorgarlik va 2 daqiqagacha gapirish. B teskari, C tayyorgarlikni yo'q qiladi, D esa vaqtlarni qisqartiradi."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "What is the best thing to write during preparation?",
+          "options": [
+            "Two or three key words for each bullet point",
+            "A full script of every sentence",
+            "Nothing at all",
+            "Only the first sentence"
+          ],
+          "answer": 0,
+          "explain": "Kalit so'zlar yodlashdan saqlaydi va tabiiy gapirishga yo'l beradi. To'liq skript (B) ohangni sun'iylashtiradi, hech narsa yozmaslik (C) tuzilmani yo'qotadi, faqat birinchi gap (D) qolgan nuqtalarni unutishga olib keladi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "How can you fill the full two minutes?",
+          "options": [
+            "Add concrete details, feelings and significance",
+            "Speak more slowly and repeat the question",
+            "List as many facts as possible without linking them",
+            "Use long words even if they are inaccurate"
+          ],
+          "answer": 0,
+          "explain": "Tafsilot, his va ahamiyat tabiiy ravishda vaqtni to'ldiradi va lug'atni ko'rsatadi. Sekin gapirish (B) sun'iy, bog'lanmagan faktlar (C) izchillikni buzadi, noto'g'ri uzun so'zlar (D) esa aniqlikni tushiradi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "What should you do if the examiner says 'that's fine' before two minutes?",
+          "options": [
+            "Stop politely and let the examiner continue",
+            "Keep talking for another minute",
+            "Ask for more time",
+            "Repeat your answer from the beginning"
+          ],
+          "answer": 0,
+          "explain": "that's fine — examinerning jalb qilish signali, to'xtash normal. Davom etish (B) suhbat ritmini buzadi, qo'shimcha vaqt so'rash (C) formatga zid, takrorlash (D) esa vaqtni behuda sarflaydi."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "Which description is most effective for Part 2?",
+          "options": [
+            "I enrolled in a six-week course, and my first photos were so blurry that my teacher asked me to slow down.",
+            "It was a course. It was good. I learned a lot.",
+            "Photography is popular all over the world today.",
+            "I cannot remember exactly, but something like that happened."
+          ],
+          "answer": 0,
+          "explain": "A aniq tafsilot va kichik voqea orqali hikoya qiladi. B umumiy va quruq, C mavzudan chetga chiqadi, D esa noaniqlik bilan javobni bo'shatadi."
+        }
+      ]
+    },
+    {
+      "id": "isp-part3-discussion",
+      "course": "ielts",
+      "section": "speaking",
+      "skill": "ielts-speaking",
+      "skillName": "Speaking",
+      "skillAdvice": "Part 3 da javobni ta'rif, sabab, misol va qarshi holat bilan kengaytiring.",
+      "stage": 2,
+      "order": 123,
+      "minutes": 17,
+      "title": "Speaking Part 3: mavhum savollar va fikr asoslash",
+      "subtitle": "Taqqoslash, sabab va istisno tili",
+      "video": {
+        "title": "Part 3 muhokama strategiyasi",
+        "query": "IELTS speaking part 3 abstract discussion strategy"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Part 3 javobini kengaytirish",
+        "steps": [
+          "Savol turini aniqlang: opinion, compare, cause, prediction.",
+          "Umumiy javob bering.",
+          "Sabab va misol qo'shing.",
+          "Istisno yoki kelajak bashorati bilan yakunlang."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Part 3 — mavhum, jamiyatga oid savollar: Why do people ...? How has ... changed? Should governments ...? Bu yerda bir so'zli javob ham, shaxsiy hikoya ham yetarli emas; fikrni asoslash, taqqoslash va umumlashtirish kerak. Examiner aynan shu qismda yuqori darajadagi tilni ko'rishni kutadi."
+        },
+        {
+          "type": "h",
+          "text": "Savol turlari va javob tuzilmasi"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Opinion: I'd argue that ... mainly because ...",
+            "Compare: Compared with twenty years ago, ... whereas now ...",
+            "Cause: This is largely driven by ...",
+            "Prediction: I suspect that ... unless ...",
+            "Evaluation: It depends on ... — for younger people ..., for older generations ..."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Foydali boshlang'ich iboralar",
+          "lines": [
+            "There's no simple answer, but I'd say ...",
+            "One obvious factor is ..., though I think ... matters more.",
+            "That's true to some extent, but ..."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Baland band javobi ko'pincha ikki tomonni ko'radi: Admittedly, X has benefits, but on balance I'd prioritise Y because ... . Bu tuzilma developed answer hisoblanadi, chunki unda baho, qarshi fikr va asos bor. Part 1 uslubidagi qisqa javob esa bu yerda yetarli emas: 3-5 gap, ta'rif va misol bilan. Javobni cho'zishning ishlaydigan yo'li — besh qadam: ta'rif (What I mean by this is ...), sabab (mainly because), misol (for instance), qarshi holat (having said that), xulosa (so on balance). Har qadam bitta gap."
+        },
+        {
+          "type": "example",
+          "title": "Weak → improved",
+          "lines": [
+            "Weak: Yes, I think government should do more. It is good.",
+            "Improved: I'd say governments have a role, though I wouldn't want them to fund everything: public money is best spent on things markets tend to neglect, like rural transport, rather than on services that already attract private investment."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Part 1 uslubida bir-ikki gap bilan javob berish.",
+            "Asossiz umumlashma: everyone knows, all people think.",
+            "Savolni so'zma-so'z takrorlash.",
+            "Why savoliga sabab o'rniga misol berish.",
+            "It depends deb aytib, nimaga bog'liqligini tushuntirmaslik."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "It depends bilan boshlasangiz, darhol ikki holatni ajrating: for people in cities ... whereas for those in rural areas ... . Aks holda javob noaniq va qochish kabi eshitiladi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "What kind of answer is expected in Part 3?",
+          "options": [
+            "A developed, abstract answer with reasons and examples",
+            "A single sentence confirming the question",
+            "A personal story of about two minutes",
+            "A description of the cue card"
+          ],
+          "answer": 0,
+          "explain": "Part 3 mavhum fikrlashni talab qiladi: sabab, taqqoslash va umumlashtirish. Bir gap (B) juda qisqa, ikki daqiqalik shaxsiy hikoya (C) Part 2 formati, cue card tavsifi (D) esa bu qismga umuman mos emas."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "Which opener best fits a comparison question?",
+          "options": [
+            "Compared with twenty years ago, people change jobs far more often, whereas careers used to be lifelong.",
+            "I think it is good.",
+            "Yes, definitely.",
+            "That is an interesting question."
+          ],
+          "answer": 0,
+          "explain": "A vaqt bo'yicha taqqoslashni aniq beradi (compared with ... whereas ...). B savolga javob bermaydi, C tasdiq bilan cheklanadi, D esa vaqtni yo'qotadigan bo'sh kirish."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "If you start with 'It depends', what must you do next?",
+          "options": [
+            "Explain the two or three cases it depends on",
+            "Change the subject",
+            "Repeat the question",
+            "Give a personal example only"
+          ],
+          "answer": 0,
+          "explain": "It depends kuchli javob bo'lishi uchun shartlarni ajratish kerak (masalan, yosh yoki joy bo'yicha). Mavzuni o'zgartirish (B) javobdan qochish, savolni takrorlash (C) mazmun bermaydi, faqat shaxsiy misol (D) esa umumiy fikrni ochmaydi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "Which answer is too short for Part 3?",
+          "options": [
+            "Yes, I think so.",
+            "I'd argue that public funding matters, mainly because private investment avoids rural areas.",
+            "It depends on age: younger workers value flexibility, whereas older employees prefer security.",
+            "There's no simple answer, but I suspect the trend will continue unless wages rise."
+          ],
+          "answer": 0,
+          "explain": "Bir gaplik tasdiq examiner uchun til namoyishi bermaydi. B, C, D esa sabab, taqqoslash yoki bashorat bilan kengaytirilgan, shuning uchun Part 3 talabiga mos."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "Which phrase concedes a point and then asserts a view?",
+          "options": [
+            "Admittedly, there are costs, but on balance the benefits are greater.",
+            "In my opinion, it is good.",
+            "Everybody knows it is true.",
+            "I have no idea about this topic."
+          ],
+          "answer": 0,
+          "explain": "Admittedly ... but on balance ... avval qarshi fikrni tan oladi, keyin o'z pozitsiyasini beradi — bu balanced, developed answer belgisi. B bahoni asossiz qoldiradi, C asossiz umumlashma, D esa javob bermaydi."
+        }
+      ]
+    },
+    {
+      "id": "isp-fluency-paraphrase",
+      "course": "ielts",
+      "section": "speaking",
+      "skill": "ielts-speaking",
+      "skillName": "Speaking",
+      "skillAdvice": "So'zni bilmasangiz to'xtamang — aylanib o'ting, fikrni soddaroq tilda davom ettiring.",
+      "stage": 2,
+      "order": 124,
+      "minutes": 16,
+      "title": "Fluency, paraphrase va talaffuz",
+      "subtitle": "To'xtamaslik strategiyasi va tushunarli nutq",
+      "video": {
+        "title": "Fluency va talaffuz mashqi",
+        "query": "IELTS speaking fluency paraphrase pronunciation tips"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Ravonlikni oshirish",
+        "steps": [
+          "Fikrni sodda tilda boshlang.",
+          "So'zni bilmasangiz, aylanib o'ting.",
+          "Urg'u va pauzaga e'tibor bering.",
+          "O'zingizni yozib olib, tahlil qiling."
+        ]
+      },
+      "explain": [
+        {
+          "type": "p",
+          "text": "Fluency — tezlik emas, tabiiy davom etish. Band tavsiflarida hesitations that do not disturb coherence iborasi bor: ya'ni sekinlashish mumkin, lekin fikr uzilib ketmasligi kerak. Uzoq sukunat, gapni qayta-qayta boshlash va o'z so'zingizni tuzatishga urinish esa ravonlikni tushiradi. Maqsad — ozgina xato bilan bo'lsa ham, fikrni oxirigacha yetkazish."
+        },
+        {
+          "type": "h",
+          "text": "Paraphrase texnikasi"
+        },
+        {
+          "type": "list",
+          "items": [
+            "So'zni bilmasangiz: It's a kind of ... deb boshlang.",
+            "Taqqoslang: It's similar to ..., but ...",
+            "Vazifasini ayting: It's used for ...",
+            "Soddalashtiring: a machine that keeps food cold (fridge).",
+            "Fikrni qayta ifodalang: What I mean is ..."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Aylanib o'tish iboralari",
+          "lines": [
+            "It's a sort of tool that you use to ...",
+            "I can't remember the exact name, but it's the thing you ...",
+            "It's similar to a ..., except that ..."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Fillerlar tabiiy bo'lishi kerak: well, I mean, let me think — fikr o'zgargan yoki pauza kerak bo'lgan joyda. Har gapda ishlatsangiz, nutq sun'iy va sust ko'rinadi. Yaxshiroq yechim — fikrni sekinlashtirib, bog'lovchi bilan davom ettirish: That's an interesting point, because ... . Talaffuzda to'rt narsa muhim: so'z oxirlari (worked, wants — oxirgi tovush yutilmasin), so'z urg'usi (PREsent ot, preSENT fe'l), gap urg'usi (muhim so'z kuchliroq aytiladi) va pauza (vergul vazifasida). Tez gapirish emas, aniq va ritmik gapirish yuqori baho oladi."
+        },
+        {
+          "type": "example",
+          "title": "Weak → improved",
+          "lines": [
+            "Weak: I ... er ... I like ... er ... the thing ... music.",
+            "Improved: I'm really into music — well, mostly jazz, because it helps me concentrate when I'm working."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ko'p uchraydigan xatolar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Tez gapirishga urinish — xatolar ko'payadi va talaffuz buziladi.",
+            "Tushunarsiz talaffuz bilan murakkab so'z ishlatish.",
+            "Faqat yes yoki no bilan javob berish.",
+            "Gap o'rtasida o'zini tuzatishga urinib, fikrni yo'qotish.",
+            "O'ylash uchun uzoq sukunat — o'rniga umumiy ibora bilan boshlang."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Har kuni besh daqiqa ovoz chiqarib o'qish (IELTS model javoblarini yoki maqola parchasini) talaffuz va ritmni eng tez yaxshilaydi. Bir haftadan keyin o'zingizdagi farqni eshitasiz."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "How is fluency actually assessed?",
+          "options": [
+            "As the ability to keep going without long pauses that break coherence",
+            "As the number of words per minute",
+            "As the absence of any accent",
+            "As the use of complex vocabulary only"
+          ],
+          "answer": 0,
+          "explain": "Fluency — fikrning uzluksizligi; qisqa pauzalar normal, uzun sukunat esa coherence ni buzadi. So'z tezligi (B) o'lchanmaydi, aksentsizlik (C) talab emas, faqat murakkab lug'at (D) esa boshqa mezon."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "You cannot remember the word 'thermometer'. What is the best response?",
+          "options": [
+            "It's the thing you use to check how hot someone is.",
+            "Sorry, I do not know this word.",
+            "I will skip this question.",
+            "It is a thermometer in my language."
+          ],
+          "answer": 0,
+          "explain": "Vazifani tasvirlash orqali fikr davom etadi va lug'at ko'rsatiladi. B suhbatni to'xtatadi, C savolni tashlab ketadi, D esa javob bermaydi."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "Which feature can change a word's meaning?",
+          "options": [
+            "Word stress, for example PREsent versus preSENT",
+            "Speaking volume",
+            "The speed of the whole sentence",
+            "The length of pauses"
+          ],
+          "answer": 0,
+          "explain": "So'z urg'usi ma'noni o'zgartiradi: PREsent (sovg'a) va preSENT (taqdim etmoq). Ovoz balandligi (B), umumiy tezlik (C) va pauza (D) tushunarlilikka ta'sir qiladi, lekin so'z ma'nosini o'zgartirmaydi."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "How should fillers such as 'well' and 'I mean' be used?",
+          "options": [
+            "Occasionally, at natural points where you need a moment",
+            "In every sentence",
+            "Never, because they lower the score",
+            "Only at the end of an answer"
+          ],
+          "answer": 0,
+          "explain": "Tabiiy, kam miqdorda ishlatilgan fillerlar nutqni jonlantiradi. Har gapda (B) sun'iy, umuman ishlatmaslik (C) esa ortiqcha qattiqqo'llik, oxirida (D) esa mantiqsiz joylashuv."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "skill": "ielts-speaking",
+          "prompt": "Which answer is the most fluent?",
+          "options": [
+            "I'm really into music — well, mostly jazz, because it helps me concentrate when I'm working.",
+            "I ... er ... I like ... er ... music ... er ... yes.",
+            "Music. Yes. Very good.",
+            "I like music, I like songs, I like singers, I like concerts, I like everything."
+          ],
+          "answer": 0,
+          "explain": "A tabiiy bog'lovchi, pauza va aniq sabab bilan davom etadi. B uzoq ikkilanishlarga to'la, C bo'lak-bo'lak, D esa bir xil tuzilmani takrorlab, rivojlanmaydi."
+        }
+      ]
+    }
+  ]
+}

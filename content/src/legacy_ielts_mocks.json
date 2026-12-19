@@ -1,0 +1,604 @@
+{
+ "course": "ielts",
+ "mocks": [
+  {
+   "id": "ielts-mock-1",
+   "course": "ielts",
+   "title": "IELTS Mock 1",
+   "subtitle": "Listening + Reading + Writing",
+   "stage": 2,
+   "minutes": 95,
+   "sections": [
+    {
+     "id": "l1",
+     "title": "Listening",
+     "group": "listening",
+     "instructions": "Audio'ni 2 martagacha tinglashingiz mumkin. Savollarni oldin o'qib oling.",
+     "audioScript": "Good afternoon, Westside Sports Centre. How can I help you? — Hi, I'd like some information about membership. — Of course. We have three options: standard at thirty-two pounds a month, student at twenty-four, and family at fifty-five. — I'm a student, so the student one sounds good. Does it include swimming? — Yes, swimming is included, and so is the gym. Classes cost three pounds extra each, except yoga, which is free for members. — Great. What time do you open? — Weekdays from six thirty in the morning, weekends from nine. — And do you have lockers? — Yes, but you need to bring your own padlock. Lockers are free for two hours. — Is there parking? — There's a small car park behind the building, but it fills up quickly. Many members cycle, so we have forty bike spaces. — I'll come on Saturday to sign up. — Perfect. Ask for Maria at the front desk. Please bring your student card and one form of ID.",
+     "questions": [
+      {
+       "id": "l1q1",
+       "type": "mcq",
+       "skill": "ielts-listening",
+       "prompt": "How much does student membership cost per month?",
+       "options": [
+        "£24",
+        "£32",
+        "£55",
+        "£3"
+       ],
+       "answer": 0,
+       "explain": "\"student at twenty-four\" — £24."
+      },
+      {
+       "id": "l1q2",
+       "type": "mcq",
+       "skill": "ielts-listening",
+       "prompt": "Which of these is free for members?",
+       "options": [
+        "Yoga classes",
+        "All fitness classes",
+        "Parking",
+        "Personal training"
+       ],
+       "answer": 0,
+       "explain": "\"except yoga, which is free for members\"."
+      },
+      {
+       "id": "l1q3",
+       "type": "mcq",
+       "skill": "ielts-listening",
+       "prompt": "What time does the centre open on weekdays?",
+       "options": [
+        "6:00 a.m.",
+        "6:30 a.m.",
+        "7:00 a.m.",
+        "9:00 a.m."
+       ],
+       "answer": 1,
+       "explain": "\"Weekdays from six thirty in the morning\"."
+      },
+      {
+       "id": "l1q4",
+       "type": "gap",
+       "skill": "ielts-listening",
+       "prompt": "What must members bring to use a locker? Write ONE word.",
+       "accepted": [
+        "padlock",
+        "a padlock",
+        "lock"
+       ],
+       "explain": "\"you need to bring your own padlock\"."
+      },
+      {
+       "id": "l1q5",
+       "type": "mcq",
+       "skill": "ielts-listening",
+       "prompt": "How many bicycle spaces does the centre have?",
+       "options": [
+        "14",
+        "24",
+        "40",
+        "55"
+       ],
+       "answer": 2,
+       "explain": "\"we have forty bike spaces\"."
+      },
+      {
+       "id": "l1q6",
+       "type": "gap",
+       "skill": "ielts-listening",
+       "prompt": "Who should the caller ask for at the front desk? Write ONE word.",
+       "accepted": [
+        "maria"
+       ],
+       "explain": "\"Ask for Maria at the front desk\"."
+      },
+      {
+       "id": "l1q7",
+       "type": "gap",
+       "skill": "ielts-listening",
+       "prompt": "Which document must the caller bring? Write ONE or TWO words.",
+       "accepted": [
+        "student card",
+        "student id",
+        "id card",
+        "student card and id"
+       ],
+       "explain": "\"bring your student card and one form of ID\"."
+      },
+      {
+       "id": "l1q8",
+       "type": "mcq",
+       "skill": "ielts-listening",
+       "prompt": "How much is family membership per month?",
+       "options": [
+        "£24",
+        "£32",
+        "£55",
+        "£70"
+       ],
+       "answer": 2,
+       "explain": "\"family at fifty-five\"."
+      },
+      {
+       "id": "l1q9",
+       "type": "gap",
+       "skill": "ielts-listening",
+       "prompt": "How much does a class cost, apart from yoga? Write the amount.",
+       "accepted": [
+        "£3",
+        "3",
+        "3 pounds",
+        "three pounds",
+        "£3 each"
+       ],
+       "explain": "\"Classes cost three pounds extra each\"."
+      },
+      {
+       "id": "l1q10",
+       "type": "mcq",
+       "skill": "ielts-listening",
+       "prompt": "What time does the centre open at weekends?",
+       "options": [
+        "6:30 a.m.",
+        "8:00 a.m.",
+        "9:00 a.m.",
+        "10:00 a.m."
+       ],
+       "answer": 2,
+       "explain": "\"weekends from nine\"."
+      }
+     ]
+    },
+    {
+     "id": "r1",
+     "title": "Reading",
+     "group": "reading",
+     "instructions": "Passage'ni o'qing va savollarga javob bering. Javoblar matnda aniq ko'rsatilgan bo'lishi kerak.",
+     "passage": "Over the past fifteen years, beekeeping has become an unexpected feature of city life. Rooftops in London, Paris and New York now host thousands of hives, and waiting lists for community courses can run for months. Supporters argue that urban hives help pollinate gardens and introduce residents to the natural world. However, a growing number of ecologists warn that the fashion may be harming the very insects it claims to help.\n\nThe concern is competition. Honeybees are generalist feeders, visiting a wide range of flowers, and a single hive can contain 50,000 insects. In dense city centres, the number of flowers is limited. When thousands of managed hives are added to an area, wild bees — which include many species that pollinate particular plants — may struggle to find enough food. Studies in Paris found that managed honeybees collected a large share of available nectar in some parks, leaving less for wild species.\n\nSome researchers also point to disease. Hives are often moved between sites, and this movement can spread pathogens to wild populations. A 2021 review concluded that the risk is real but poorly measured, because few cities monitor wild bee numbers.\n\nNot everyone agrees that hives should be restricted. Beekeepers note that urban areas are often warmer than farmland and free of some pesticides, and that well-managed hives can raise public awareness. For many residents, the sight of a rooftop apiary is the first step toward caring about insects in general.\n\nA middle path is emerging. Several cities now encourage residents to plant bee-friendly flowers and to build 'bee hotels' for solitary species, rather than adding more hives. In the view of one London ecologist, the question is not whether cities should have bees, but which bees cities should be designed for. A rooftop hive, she argues, is easy to photograph; a flower-rich pavement is harder to notice — and more useful.",
+     "questions": [
+      {
+       "id": "r1q1",
+       "type": "tfng",
+       "skill": "ielts-tfng",
+       "prompt": "Urban beekeeping has become more popular in recent years.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 0,
+       "explain": "\"waiting lists ... can run for months\" va uyalar soni — ommalashuvni tasdiqlaydi."
+      },
+      {
+       "id": "r1q2",
+       "type": "tfng",
+       "skill": "ielts-tfng",
+       "prompt": "Waiting lists for community beekeeping courses are short.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 1,
+       "explain": "Matn: waiting lists \"can run for months\" — bu qisqa emas, demak False."
+      },
+      {
+       "id": "r1q3",
+       "type": "tfng",
+       "skill": "ielts-tfng",
+       "prompt": "All ecologists support the spread of urban hives.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 1,
+       "explain": "\"a growing number of ecologists warn\" — barchasi emas, demak False."
+      },
+      {
+       "id": "r1q4",
+       "type": "tfng",
+       "skill": "ielts-tfng",
+       "prompt": "The 2021 review found that the disease risk is well measured.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 1,
+       "explain": "Matn: risk \"poorly measured\" — qarama-qarshi, False."
+      },
+      {
+       "id": "r1q5",
+       "type": "mcq",
+       "skill": "ielts-reading",
+       "prompt": "What is the main concern of ecologists about urban hives?",
+       "options": [
+        "Honeybees may compete with wild bees for food.",
+        "Honeybees are dangerous to residents.",
+        "Hives make cities too warm.",
+        "Beekeeping is too expensive."
+       ],
+       "answer": 0,
+       "explain": "2-paragraf: raqobat (competition) asosiy xavotir."
+      },
+      {
+       "id": "r1q6",
+       "type": "mcq",
+       "skill": "ielts-reading",
+       "prompt": "Why are some wild bees particularly affected?",
+       "options": [
+        "They pollinate only particular plants.",
+        "They cannot fly long distances.",
+        "They are larger than honeybees.",
+        "They live only in rural areas."
+       ],
+       "answer": 0,
+       "explain": "Matn: wild bees include \"many species that pollinate particular plants\"."
+      },
+      {
+       "id": "r1q7",
+       "type": "mcq",
+       "skill": "ielts-reading",
+       "prompt": "What argument do beekeepers make in defence of urban hives?",
+       "options": [
+        "Cities are warmer and have fewer pesticides than farmland.",
+        "Hives produce more honey in cities.",
+        "Wild bees do not need flowers.",
+        "Hives reduce city temperatures."
+       ],
+       "answer": 0,
+       "explain": "4-paragraf: \"urban areas are often warmer than farmland and free of some pesticides\"."
+      },
+      {
+       "id": "r1q8",
+       "type": "gap",
+       "skill": "ielts-reading",
+       "prompt": "Cities encourage residents to plant bee-friendly ______. (NO MORE THAN TWO WORDS)",
+       "accepted": [
+        "flowers",
+        "bee-friendly flowers",
+        "bee friendly flowers"
+       ],
+       "explain": "\"plant bee-friendly flowers\"."
+      },
+      {
+       "id": "r1q9",
+       "type": "gap",
+       "skill": "ielts-reading",
+       "prompt": "Residents can build ______ for solitary bee species. (NO MORE THAN TWO WORDS)",
+       "accepted": [
+        "bee hotels",
+        "hotels"
+       ],
+       "explain": "\"build 'bee hotels' for solitary species\"."
+      },
+      {
+       "id": "r1q10",
+       "type": "gap",
+       "skill": "ielts-reading",
+       "prompt": "According to the ecologist, a flower-rich pavement is harder to ______. (ONE word)",
+       "accepted": [
+        "notice"
+       ],
+       "explain": "Oxirgi gap: \"a flower-rich pavement is harder to notice\"."
+      }
+     ]
+    }
+   ],
+   "writing": [
+    {
+     "id": "ielts-mock-1::t1",
+     "task": 1,
+     "prompt": "The table below shows the percentage of commuters using different modes of transport in one city in 2010 and 2020.\n\nCar: 55% (2010) → 40% (2020)\nBus: 25% (2010) → 30% (2020)\nBicycle: 8% (2010) → 18% (2020)\nWalking: 12% (2010) → 12% (2020)\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+     "minWords": 150,
+     "model": "The table shows how commuters in a particular city travelled to work in 2010 and 2020, expressed as percentages of the total.\n\nOverall, the car remained the most common means of transport in both years, but its share fell noticeably, while cycling became more than twice as popular. The proportions of bus users and pedestrians changed less dramatically.\n\nIn 2010, more than half of commuters (55%) travelled by car, compared with 25% who used the bus. Cycling accounted for only 8%, and 12% of people walked to work.\n\nBy 2020, the figure for cars had dropped by 15 percentage points to 40%. At the same time, the proportion of cyclists rose sharply from 8% to 18% — an increase of more than double. Bus use grew modestly, from 25% to 30%, although it remained well below the level of car use. The share of commuters who walked was unchanged at 12%, making it the only category with no change over the decade."
+    },
+    {
+     "id": "ielts-mock-1::t2",
+     "task": 2,
+     "prompt": "Some people believe that working from home is better for employees, while others argue that it harms teamwork and creativity. Discuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+     "minWords": 250,
+     "model": "Remote work has expanded rapidly in recent years, and opinions about its effects remain divided. While some see it as a benefit for employees, others worry about its impact on collaboration. This essay will examine both perspectives before explaining why I believe a flexible arrangement is the most sensible solution.\n\nThose who support working from home point to the time and money saved by avoiding a daily commute. Employees can start work earlier, manage family responsibilities more easily and concentrate on tasks that require deep focus. For example, a software developer may complete complex coding work faster at home, without the interruptions of an open-plan office.\n\nOn the other hand, critics argue that teamwork depends on spontaneous communication. In an office, colleagues can discuss a problem in a few minutes; online, the same discussion may require scheduling a meeting. New employees also learn by observing experienced staff, which is difficult when everyone works in isolation. Moreover, creative ideas often emerge from informal conversations that video calls cannot easily replicate.\n\nIn my opinion, neither extreme is ideal. Fully remote work can isolate employees, while requiring everyone to be in the office every day ignores the genuine benefits of flexibility. A hybrid model — two or three days at home and the rest in the office — allows workers to focus privately while preserving time for collaboration. Some companies that adopted this approach report higher satisfaction and stable productivity.\n\nIn conclusion, although remote work clearly benefits individual employees, it can weaken teamwork if used without limits. A balanced policy is therefore more effective than choosing one model for everyone."
+    }
+   ]
+  },
+  {
+   "id": "ielts-mock-2",
+   "course": "ielts",
+   "title": "IELTS Mock 2",
+   "subtitle": "Yakuniy sinov: Listening + Reading + Writing",
+   "stage": 3,
+   "minutes": 95,
+   "sections": [
+    {
+     "id": "l2",
+     "title": "Listening",
+     "group": "listening",
+     "instructions": "Audio'ni tinglang va savollarga javob bering.",
+     "audioScript": "Welcome to the City Museum's volunteer information session. My name is Helen, and I coordinate the front-of-house team. Volunteers usually work one shift a week, and each shift lasts three hours. We have three main roles: guiding school groups, staffing the information desk, and helping in the café. New volunteers must attend a training session, which takes place on the first Saturday of each month and lasts about two hours. You'll receive a badge and a handbook, but you need to bring your own comfortable shoes. School groups mostly visit on weekday mornings, so we especially need guides then. The information desk is busiest at weekends. If you are interested in the café, please speak to Marco after the session. Finally, volunteers receive a 20% discount in the museum shop and free entry to special exhibitions.",
+     "questions": [
+      {
+       "id": "l2q1",
+       "type": "mcq",
+       "skill": "ielts-listening",
+       "prompt": "How long does each volunteer shift last?",
+       "options": [
+        "One hour",
+        "Two hours",
+        "Three hours",
+        "Four hours"
+       ],
+       "answer": 2,
+       "explain": "\"each shift lasts three hours\"."
+      },
+      {
+       "id": "l2q2",
+       "type": "mcq",
+       "skill": "ielts-listening",
+       "prompt": "How many main volunteer roles are mentioned?",
+       "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+       ],
+       "answer": 1,
+       "explain": "\"three main roles\": guiding, information desk, café."
+      },
+      {
+       "id": "l2q3",
+       "type": "gap",
+       "skill": "ielts-listening",
+       "prompt": "When does the training session take place? (the first ______ of each month)",
+       "accepted": [
+        "saturday",
+        "first saturday"
+       ],
+       "explain": "\"on the first Saturday of each month\"."
+      },
+      {
+       "id": "l2q4",
+       "type": "mcq",
+       "skill": "ielts-listening",
+       "prompt": "How long does the training session last?",
+       "options": [
+        "About one hour",
+        "About two hours",
+        "About three hours",
+        "About half a day"
+       ],
+       "answer": 1,
+       "explain": "\"lasts about two hours\"."
+      },
+      {
+       "id": "l2q5",
+       "type": "gap",
+       "skill": "ielts-listening",
+       "prompt": "What must volunteers bring for themselves? (comfortable ______)",
+       "accepted": [
+        "shoes",
+        "comfortable shoes"
+       ],
+       "explain": "\"you need to bring your own comfortable shoes\"."
+      },
+      {
+       "id": "l2q6",
+       "type": "mcq",
+       "skill": "ielts-listening",
+       "prompt": "When do school groups mostly visit?",
+       "options": [
+        "Weekday mornings",
+        "Weekday afternoons",
+        "Saturday mornings",
+        "Sunday afternoons"
+       ],
+       "answer": 0,
+       "explain": "\"School groups mostly visit on weekday mornings\"."
+      },
+      {
+       "id": "l2q7",
+       "type": "mcq",
+       "skill": "ielts-listening",
+       "prompt": "When is the information desk busiest?",
+       "options": [
+        "Weekday mornings",
+        "Weekday evenings",
+        "Weekends",
+        "Holidays"
+       ],
+       "answer": 2,
+       "explain": "\"The information desk is busiest at weekends\"."
+      },
+      {
+       "id": "l2q8",
+       "type": "gap",
+       "skill": "ielts-listening",
+       "prompt": "Who should you speak to about working in the café? Write ONE word.",
+       "accepted": [
+        "marco"
+       ],
+       "explain": "\"please speak to Marco after the session\"."
+      },
+      {
+       "id": "l2q9",
+       "type": "mcq",
+       "skill": "ielts-listening",
+       "prompt": "What discount do volunteers receive in the museum shop?",
+       "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+       ],
+       "answer": 2,
+       "explain": "\"a 20% discount in the museum shop\"."
+      },
+      {
+       "id": "l2q10",
+       "type": "gap",
+       "skill": "ielts-listening",
+       "prompt": "Volunteers get free entry to special ______. Write ONE word.",
+       "accepted": [
+        "exhibitions",
+        "exhibits"
+       ],
+       "explain": "\"free entry to special exhibitions\"."
+      }
+     ]
+    },
+    {
+     "id": "r2",
+     "title": "Reading",
+     "group": "reading",
+     "instructions": "Passage'ni o'qing. Javobni matndan toping — taxmin qilmang.",
+     "passage": "Every January millions of people resolve to exercise more, eat better or learn a new language. By February, most of those resolutions have collapsed. Psychologists who study habit formation argue that this is not a failure of willpower but a misunderstanding of how habits work.\n\nA habit, in behavioural terms, is a learned association between a cue and a response that has become automatic through repetition. When you repeat an action in a consistent context, the context itself begins to trigger the behaviour. In one widely cited study, participants who managed to exercise at the same time each day were far more likely to still be exercising months later than those who exercised at varying times. The researchers concluded that consistency of context mattered more than motivation.\n\nThis finding has practical implications. Instead of relying on enthusiasm, people are advised to attach a new behaviour to an existing routine — a technique known as 'habit stacking'. If you already make coffee every morning, you might do ten minutes of stretching while it brews. The existing habit acts as a reliable cue.\n\nHowever, habits are not destiny. A 2019 review found that missing a single day did not significantly disrupt long-term habit formation; what mattered was returning to the routine quickly. The popular belief that breaking a streak ruins progress appears to be largely false. What does damage habits, the review noted, is a change in context — moving house, changing jobs — because the cues that triggered the behaviour disappear.",
+     "questions": [
+      {
+       "id": "r2q1",
+       "type": "tfng",
+       "skill": "ielts-tfng",
+       "prompt": "Most New Year's resolutions have failed by February.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 0,
+       "explain": "\"By February, most of those resolutions have collapsed\"."
+      },
+      {
+       "id": "r2q2",
+       "type": "tfng",
+       "skill": "ielts-tfng",
+       "prompt": "A lack of willpower is the main reason habits fail.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 1,
+       "explain": "Matn: \"not a failure of willpower but a misunderstanding\" — qarama-qarshi, False."
+      },
+      {
+       "id": "r2q3",
+       "type": "tfng",
+       "skill": "ielts-tfng",
+       "prompt": "People who exercised at varying times were more likely to continue exercising.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 1,
+       "explain": "Aksincha: bir xil vaqtda mashq qilganlar davom etish ehtimoli yuqori bo'lgan."
+      },
+      {
+       "id": "r2q4",
+       "type": "tfng",
+       "skill": "ielts-tfng",
+       "prompt": "Missing a single day permanently ruins habit formation.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 1,
+       "explain": "\"missing a single day did not significantly disrupt long-term habit formation\" — False."
+      },
+      {
+       "id": "r2q5",
+       "type": "mcq",
+       "skill": "ielts-reading",
+       "prompt": "According to the passage, what matters more than motivation?",
+       "options": [
+        "Consistency of context",
+        "The number of goals",
+        "The type of exercise",
+        "Social support"
+       ],
+       "answer": 0,
+       "explain": "\"consistency of context mattered more than motivation\"."
+      },
+      {
+       "id": "r2q6",
+       "type": "mcq",
+       "skill": "ielts-reading",
+       "prompt": "What does 'habit stacking' involve?",
+       "options": [
+        "Attaching a new behaviour to an existing routine",
+        "Doing several habits at once",
+        "Rewarding yourself after a habit",
+        "Replacing all old habits"
+       ],
+       "answer": 0,
+       "explain": "Matn: \"attach a new behaviour to an existing routine\"."
+      },
+      {
+       "id": "r2q7",
+       "type": "mcq",
+       "skill": "ielts-reading",
+       "prompt": "What does the 2019 review say does the most damage to habits?",
+       "options": [
+        "A change in context, such as moving house",
+        "Missing one day",
+        "Lack of motivation",
+        "Doing too many habits at once"
+       ],
+       "answer": 0,
+       "explain": "\"What does damage habits ... is a change in context\"."
+      },
+      {
+       "id": "r2q8",
+       "type": "gap",
+       "skill": "ielts-reading",
+       "prompt": "The existing habit acts as a reliable ______. (ONE word)",
+       "accepted": [
+        "cue"
+       ],
+       "explain": "\"The existing habit acts as a reliable cue\"."
+      },
+      {
+       "id": "r2q9",
+       "type": "gap",
+       "skill": "ielts-reading",
+       "prompt": "A 2019 review found that missing a single day did not significantly ______ habit formation. (ONE word)",
+       "accepted": [
+        "disrupt"
+       ],
+       "explain": "\"did not significantly disrupt long-term habit formation\"."
+      },
+      {
+       "id": "r2q10",
+       "type": "gap",
+       "skill": "ielts-reading",
+       "prompt": "Habits are not ______. (ONE word)",
+       "accepted": [
+        "destiny"
+       ],
+       "explain": "\"However, habits are not destiny\"."
+      }
+     ]
+    }
+   ],
+   "writing": [
+    {
+     "id": "ielts-mock-2::t1",
+     "task": 1,
+     "prompt": "The table below shows the percentage of electricity generated from renewable sources in four countries in 2010 and 2022.\n\nCountry A: 12% (2010) → 45% (2022)\nCountry B: 25% (2010) → 38% (2022)\nCountry C: 5% (2010) → 30% (2022)\nCountry D: 40% (2010) → 55% (2022)\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+     "minWords": 150,
+     "model": "The table compares the share of electricity produced from renewable sources in four countries between 2010 and 2022.\n\nOverall, the proportion of renewable electricity increased in every country over the twelve-year period. Country D had the highest share throughout, while Country C experienced the fastest growth.\n\nIn 2010, Country D already generated 40% of its electricity from renewables, well ahead of Country B at 25%. Country A stood at 12%, and Country C had the lowest figure, at only 5%.\n\nBy 2022, all four countries had made progress. Country D's share rose by 15 percentage points to 55%, remaining the highest. Country A more than tripled its proportion, climbing from 12% to 45%, and Country C increased sixfold to 30%, the largest relative rise. Country B followed a more gradual path, rising from 25% to 38%. Although the gap between the highest and lowest countries narrowed from 35 to 25 percentage points, Country C remained below the other three in 2022."
+    },
+    {
+     "id": "ielts-mock-2::t2",
+     "task": 2,
+     "prompt": "Some people believe that governments should spend more money on public transport than on building new roads. To what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+     "minWords": 250,
+     "model": "Traffic congestion and air pollution are serious problems in many growing cities. While some argue that building new roads is the best response, others believe that investment should focus on public transport. I largely agree with the second view, although road maintenance cannot be ignored.\n\nThe main reason to prioritise public transport is that new roads often create more traffic. This phenomenon, known as induced demand, occurs because additional capacity makes driving more attractive, so more people choose to drive. A city that widens a motorway may see congestion return within a few years. By contrast, a reliable metro or bus network can move far more people in the same space. One bus carrying fifty passengers takes up a fraction of the road space needed by fifty cars.\n\nPublic transport also reduces emissions and improves access for people who cannot afford a car. In cities with efficient systems, such as Copenhagen and Seoul, residents can travel cheaply and conveniently, and air quality has improved as a result. Investment in buses and trains therefore supports both environmental and social goals.\n\nHowever, roads still have an essential role. Deliveries, emergency services and residents of rural areas depend on them, and poorly maintained roads are dangerous. Governments should therefore maintain existing roads while directing most new funding towards public transport.\n\nIn conclusion, I agree that public transport deserves a larger share of spending, because it tackles congestion more effectively and benefits the wider population. Road spending should be limited to maintenance and genuine local needs."
+    }
+   ]
+  }
+ ]
+}

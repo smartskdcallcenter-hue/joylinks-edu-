@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Joylinks Edu">
+  <title>Joylinks Edu</title>
+  <defs>
+    <linearGradient id="ep-g" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6D5EFC"/>
+      <stop offset="0.55" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#ep-g)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 17 V47"/>
+    <path d="M25 17 H42"/>
+    <path d="M25 32 H36.5"/>
+    <path d="M25 47 H38 L46 38"/>
+  </g>
+</svg>

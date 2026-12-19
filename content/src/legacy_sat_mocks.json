@@ -1,0 +1,897 @@
+{
+ "course": "sat",
+ "mocks": [
+  {
+   "id": "sat-mock-1",
+   "course": "sat",
+   "title": "SAT Mock 1",
+   "subtitle": "Reading & Writing + Math — 30 savol",
+   "stage": 3,
+   "minutes": 38,
+   "sections": [
+    {
+     "id": "rw1",
+     "title": "Reading & Writing",
+     "group": "rw",
+     "instructions": "Har bir savol uchun eng mos javobni tanlang.",
+     "questions": [
+      {
+       "id": "rw1q1",
+       "type": "mcq",
+       "skill": "sat-main-idea",
+       "prompt": "Matn: \"Ko'pchilik ijodkorlikni ba'zilar tug'ma ega bo'ladigan, boshqalarda esa yo'q sirli iste'dod deb o'ylaydi. Ijodiy mehnat ustidagi tadqiqotlar boshqacha voqeani ko'rsatadi. Rassamlar, olimlar va yozuvchilar faoliyatini o'rganish shuni ko'rsatadiki, original g'oyalar kamdan-kam bir lahzalik ilhom bilan paydo bo'ladi. Ular odatda uzoq davom etadigan ongli mashq, takroriy muvaffaqiyatsizlik va soha bilimlarining asta-sekin to'planishi natijasida shakllanadi. Professional kompozitorlar ustidagi bir tadqiqotda eng mashhur asarlar karyeraning boshida yaratilish ehtimoli kechki davrga qaraganda yuqori emas edi; samarali ijodkorlarni ajratib turgan omil — ular boshlagan ishlarning ko'pligi edi. Bu nuqtai nazardan ijodkorlik iste'doddan ko'ra mehnat qilish odatidir.\"\n\nMatnning asosiy fikri qaysi?",
+       "options": [
+        "Ijodkorlik tug'ma iste'dod bo'lib, uni rivojlantirib bo'lmaydi.",
+        "Ijodkorlik uzoq mashq va mehnat natijasida rivojlanadigan odatdir.",
+        "Kompozitorlar eng yaxshi asarlarini karyera boshida yaratadi.",
+        "Ilm-fanda ilhom eng muhim omildir."
+       ],
+       "answer": 1,
+       "explain": "Matn \"creativity is less a talent than a habit of working\" degan xulosaga keladi — mashq va mehnat asosiy fikr."
+      },
+      {
+       "id": "rw1q2",
+       "type": "mcq",
+       "skill": "sat-main-idea",
+       "prompt": "O'sha matnga ko'ra, samarali ijodkorlarni boshqalardan ajratib turgan narsa nima?",
+       "options": [
+        "Ular ancha yoshroq bo'lgan.",
+        "Ular boshlagan ishlarining ko'pligi.",
+        "Ular faqat bir sohada ishlagan.",
+        "Ular ilhomni kutishgan."
+       ],
+       "answer": 1,
+       "explain": "Matn: \"what distinguished productive creators was the sheer number of works they attempted\"."
+      },
+      {
+       "id": "rw1q3",
+       "type": "mcq",
+       "skill": "sat-evidence",
+       "prompt": "Da'vo: ijodiy natija tajriba bilan yaxshilanadi.\n\nMatndagi qaysi topilma bu da'voni eng yaxshi qo'llab-quvvatlaydi?",
+       "options": [
+        "Mashhur asarlar karyeraning boshida yaratilish ehtimoli kechki davrga qaraganda yuqori emas.",
+        "Ko'pchilik ijodkorlikni sirli iste'dod deb o'ylaydi.",
+        "Tadqiqot rassamlar, olimlar va yozuvchilarni qamrab olgan.",
+        "Ba'zi g'oyalar bir lahzalik ilhom bilan paydo bo'ladi."
+       ],
+       "answer": 0,
+       "explain": "Agar eng yaxshi asarlar faqat boshida chiqmasa, demak tajriba to'planishi bilan natija pasaymaydi — bu mashqning ta'sirini ko'rsatadi."
+      },
+      {
+       "id": "rw1q4",
+       "type": "mcq",
+       "skill": "sat-words",
+       "prompt": "\"...after long periods of **deliberate** practice...\"\n\n\"deliberate\" so'zi qaysi ma'noga yaqin?",
+       "options": [
+        "Tasodifiy",
+        "Ataylab, ongli ravishda qilingan",
+        "Qisqa muddatli",
+        "Oson"
+       ],
+       "answer": 1,
+       "explain": "deliberate practice — maqsadli, ongli ravishda rejalashtirilgan mashq."
+      },
+      {
+       "id": "rw1q5",
+       "type": "mcq",
+       "skill": "sat-words",
+       "prompt": "\"...the gradual **accumulation** of domain knowledge.\"\n\n\"accumulation\" so'zining ma'nosi qaysi?",
+       "options": [
+        "Yo'qotish",
+        "Asta-sekin to'planish",
+        "Taqsimlash",
+        "Tekshirish"
+       ],
+       "answer": 1,
+       "explain": "accumulate = to'plamoq, jamlamoq. gradual accumulation = asta-sekin to'planish."
+      },
+      {
+       "id": "rw1q6",
+       "type": "mcq",
+       "skill": "sat-transitions",
+       "prompt": "The city's new tram line was expensive to build. ___, it has reduced traffic downtown.",
+       "options": [
+        "Nevertheless",
+        "Therefore",
+        "For example",
+        "Similarly"
+       ],
+       "answer": 0,
+       "explain": "Qimmat qurilish va foydali natija o'rtasida qarama-qarshilik: Nevertheless."
+      },
+      {
+       "id": "rw1q7",
+       "type": "mcq",
+       "skill": "sat-transitions",
+       "prompt": "The experiment failed to confirm the hypothesis. ___, the researchers gained useful information about the equipment.",
+       "options": [
+        "However",
+        "Thus",
+        "For instance",
+        "In addition"
+       ],
+       "answer": 0,
+       "explain": "Gipoteza tasdiqlanmadi, ammo foyda olindi — qarama-qarshilik, However."
+      },
+      {
+       "id": "rw1q8",
+       "type": "mcq",
+       "skill": "sat-transitions",
+       "prompt": "Many species rely on a single food source. ___, the koala feeds almost exclusively on eucalyptus leaves.",
+       "options": [
+        "For example",
+        "However",
+        "As a result",
+        "In contrast"
+       ],
+       "answer": 0,
+       "explain": "Koala — bitta oziq manbasiga bog'liq turning misoli."
+      },
+      {
+       "id": "rw1q9",
+       "type": "mcq",
+       "skill": "sat-grammar",
+       "prompt": "The number of applicants ___ risen sharply since the program became free.",
+       "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+       ],
+       "answer": 0,
+       "explain": "\"The number\" (birlik) egasi — has. \"of applicants\" qo'shimcha."
+      },
+      {
+       "id": "rw1q10",
+       "type": "mcq",
+       "skill": "sat-grammar",
+       "prompt": "Qaysi gapda ikki nuqta (colon) to'g'ri ishlatilgan?",
+       "options": [
+        "The museum offers three exhibits: ancient coins, modern sculpture, and local photography.",
+        "The museum offers: three exhibits, ancient coins, modern sculpture, and local photography.",
+        "The museum: offers three exhibits, ancient coins, modern sculpture, and local photography.",
+        "The museum offers three exhibits, ancient coins: modern sculpture, and local photography."
+       ],
+       "answer": 0,
+       "explain": "Colon mustaqil gapdan keyin ro'yxatni kiritish uchun qo'yiladi."
+      },
+      {
+       "id": "rw1q11",
+       "type": "mcq",
+       "skill": "sat-grammar",
+       "prompt": "The students left ___ books in the classroom.",
+       "options": [
+        "their",
+        "there",
+        "they're",
+        "its"
+       ],
+       "answer": 0,
+       "explain": "their — egalik olmoshi (ularning). there — joy, they're = they are."
+      },
+      {
+       "id": "rw1q12",
+       "type": "mcq",
+       "skill": "sat-grammar",
+       "prompt": "Qaysi variant modifier xatosini tuzatadi?\n\"Having finished the report, the email was sent to the manager.\"",
+       "options": [
+        "Having finished the report, she sent the email to the manager.",
+        "Having finished the report, the email sent to the manager.",
+        "The report having finished, the email was sent.",
+        "The email, having finished the report, was sent."
+       ],
+       "answer": 0,
+       "explain": "Hisobotni kim tugatdi? \"she\". Modifier egaga bog'lanishi kerak."
+      },
+      {
+       "id": "rw1q13",
+       "type": "mcq",
+       "skill": "sat-words",
+       "prompt": "The technician was **meticulous** about checking every connection before the launch.",
+       "options": [
+        "Beparvo",
+        "Juda sinchkov, ehtiyotkor",
+        "Tez",
+        "Tajribasiz"
+       ],
+       "answer": 1,
+       "explain": "meticulous = har bir detalga e'tiborli, sinchkov."
+      },
+      {
+       "id": "rw1q14",
+       "type": "mcq",
+       "skill": "sat-main-idea",
+       "prompt": "Matn: \"Gutenbergning bosma dastgohi ixtiro qilinishi bilan kitoblar narxi keskin tushdi va Yevropada mavjud kitob nomlari soni bir necha mingdan o'n minglabga yetdi. Tarixchilarning fikricha, arzon matnlarning tez tarqalishi yangi ilmiy va siyosiy g'oyalarning universitetlar va saroylar chegarasidan tashqariga chiqishiga yordam berdi.\"\n\nMatnning asosiy fikri qaysi?",
+       "options": [
+        "Gutenberg universitetda o'qigan.",
+        "Bosma dastgoh kitoblarni arzonlashtirib, g'oyalar tarqalishini tezlashtirdi.",
+        "Kitoblar faqat saroylarda o'qilgan.",
+        "Qo'lyozma kitoblar bosma kitoblardan qimmatroq emas edi."
+       ],
+       "answer": 1,
+       "explain": "Matn ikki natijani bog'laydi: narxning tushishi va g'oyalar tarqalishining tezlashishi."
+      },
+      {
+       "id": "rw1q15",
+       "type": "mcq",
+       "skill": "sat-evidence",
+       "prompt": "Da'vo: bosma dastgoh kitoblarni ommaviy ravishda arzonlashtirdi.\n\nQaysi topilma bu da'voni eng yaxshi qo'llab-quvvatlaydi?",
+       "options": [
+        "Kitob nomlari soni bir necha mingdan o'n minglabga yetdi.",
+        "Bosmaxonalar ko'p ishchi yollagan.",
+        "Gutenberg 1450-yillarda ishlagan.",
+        "Kitoblar lotin tilida bosilgan."
+       ],
+       "answer": 0,
+       "explain": "Arzonlashuv natijasida ko'proq nom paydo bo'ldi — bu miqdoriy o'sish dalili. Boshqa variantlar narxga aloqador emas."
+      }
+     ]
+    },
+    {
+     "id": "math1",
+     "title": "Math",
+     "group": "math",
+     "instructions": "Kalkulyatordan foydalanmasdan hisoblang. Har bir savolga bitta javob.",
+     "questions": [
+      {
+       "id": "m1q1",
+       "type": "mcq",
+       "skill": "sat-linear-equations",
+       "prompt": "4x − 9 = 15 bo'lsa, x = ?",
+       "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+       ],
+       "answer": 1,
+       "explain": "4x = 24 → x = 6."
+      },
+      {
+       "id": "m1q2",
+       "type": "mcq",
+       "skill": "sat-linear-equations",
+       "prompt": "3(x + 2) = 2x + 11 bo'lsa, x = ?",
+       "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       "answer": 2,
+       "explain": "3x + 6 = 2x + 11 → x = 5."
+      },
+      {
+       "id": "m1q3",
+       "type": "mcq",
+       "skill": "sat-percent-ratio",
+       "prompt": "90 sonining 30% i nechaga teng?",
+       "options": [
+        "21",
+        "24",
+        "27",
+        "30"
+       ],
+       "answer": 2,
+       "explain": "0.3 × 90 = 27."
+      },
+      {
+       "id": "m1q4",
+       "type": "mcq",
+       "skill": "sat-percent-ratio",
+       "prompt": "60 soni 15% ga oshirildi. Yangi qiymat qancha?",
+       "options": [
+        "66",
+        "69",
+        "72",
+        "75"
+       ],
+       "answer": 1,
+       "explain": "60 × 1.15 = 69."
+      },
+      {
+       "id": "m1q5",
+       "type": "mcq",
+       "skill": "sat-percent-ratio",
+       "prompt": "Ikki son 2:7 nisbatda, yig'indisi 45. Kichik son nechaga teng?",
+       "options": [
+        "10",
+        "14",
+        "18",
+        "21"
+       ],
+       "answer": 0,
+       "explain": "2x + 7x = 45 → x = 5. Kichik son 2 × 5 = 10."
+      },
+      {
+       "id": "m1q6",
+       "type": "mcq",
+       "skill": "sat-functions",
+       "prompt": "(1, 2) va (5, 10) nuqtalardan o'tuvchi chiziqning slope'i nechaga teng?",
+       "options": [
+        "1",
+        "2",
+        "4",
+        "8"
+       ],
+       "answer": 1,
+       "explain": "(10 − 2)/(5 − 1) = 8/4 = 2."
+      },
+      {
+       "id": "m1q7",
+       "type": "mcq",
+       "skill": "sat-functions",
+       "prompt": "y = −2x + 7 chiziqning slope'i nechaga teng?",
+       "options": [
+        "−2",
+        "2",
+        "7",
+        "−7"
+       ],
+       "answer": 0,
+       "explain": "y = mx + b da m = −2."
+      },
+      {
+       "id": "m1q8",
+       "type": "mcq",
+       "skill": "sat-functions",
+       "prompt": "f(x) = x² − 3x + 1 bo'lsa, f(4) = ?",
+       "options": [
+        "3",
+        "5",
+        "9",
+        "17"
+       ],
+       "answer": 1,
+       "explain": "16 − 12 + 1 = 5."
+      },
+      {
+       "id": "m1q9",
+       "type": "mcq",
+       "skill": "sat-systems",
+       "prompt": "x + y = 9 va x − y = 5 bo'lsa, (x, y) qaysi?",
+       "options": [
+        "(7, 2)",
+        "(2, 7)",
+        "(6, 3)",
+        "(5, 4)"
+       ],
+       "answer": 0,
+       "explain": "Qo'shamiz: 2x = 14 → x = 7, y = 2."
+      },
+      {
+       "id": "m1q10",
+       "type": "mcq",
+       "skill": "sat-systems",
+       "prompt": "2x + 3y = 7 va x = 2 bo'lsa, y = ?",
+       "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "answer": 0,
+       "explain": "4 + 3y = 7 → 3y = 3 → y = 1."
+      },
+      {
+       "id": "m1q11",
+       "type": "mcq",
+       "skill": "sat-quadratics",
+       "prompt": "x² − 7x + 10 = 0 tenglamaning yechimlari qaysi?",
+       "options": [
+        "{2, 5}",
+        "{−2, −5}",
+        "{1, 10}",
+        "{−1, 10}"
+       ],
+       "answer": 0,
+       "explain": "(x − 2)(x − 5) = 0 → x = 2 yoki 5."
+      },
+      {
+       "id": "m1q12",
+       "type": "mcq",
+       "skill": "sat-quadratics",
+       "prompt": "y = (x + 1)² − 4 parabolaning vertex nuqtasi qaysi?",
+       "options": [
+        "(−1, −4)",
+        "(1, −4)",
+        "(−1, 4)",
+        "(1, 4)"
+       ],
+       "answer": 0,
+       "explain": "y = a(x − h)² + k, bu yerda h = −1, k = −4."
+      },
+      {
+       "id": "m1q13",
+       "type": "mcq",
+       "skill": "sat-geometry",
+       "prompt": "Katetlari 6 va 8 bo'lgan to'g'ri burchakli uchburchak gipotenuzasi nechaga teng?",
+       "options": [
+        "9",
+        "10",
+        "12",
+        "14"
+       ],
+       "answer": 1,
+       "explain": "36 + 64 = 100 → 10."
+      },
+      {
+       "id": "m1q14",
+       "type": "mcq",
+       "skill": "sat-stats",
+       "prompt": "5, 8, 11, 12 sonlarining o'rtachasi nechaga teng?",
+       "options": [
+        "8",
+        "9",
+        "9.5",
+        "10"
+       ],
+       "answer": 1,
+       "explain": "(5 + 8 + 11 + 12)/4 = 36/4 = 9."
+      },
+      {
+       "id": "m1q15",
+       "type": "mcq",
+       "skill": "sat-stats",
+       "prompt": "Qutida 4 ta yashil va 6 ta sariq shar bor. Bitta shar olinsa, yashil bo'lish ehtimoli qanday?",
+       "options": [
+        "2/5",
+        "3/5",
+        "2/3",
+        "4/6"
+       ],
+       "answer": 0,
+       "explain": "4 ta yashil, jami 10 ta: 4/10 = 2/5."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sat-mock-2",
+   "course": "sat",
+   "title": "SAT Mock 2",
+   "subtitle": "Yakuniy sinov — Reading & Writing + Math",
+   "stage": 4,
+   "minutes": 38,
+   "sections": [
+    {
+     "id": "rw2",
+     "title": "Reading & Writing",
+     "group": "rw",
+     "instructions": "Vaqtni boshqaring: har bir savolga ~70 soniya.",
+     "questions": [
+      {
+       "id": "rw2q1",
+       "type": "mcq",
+       "skill": "sat-main-idea",
+       "prompt": "Matn: \"Bosma dastgoh ixtiro qilinishidan oldin Yevropada kitoblar qo'lda, ko'pincha monastirlarda ko'chirilardi. Bitta Injilni yaratish bir yildan ortiq vaqt olishi mumkin edi va aksariyat kitoblar oddiy oilalar uchun juda qimmat edi. 1450-yillarda Yoxannes Gutenberg dastgohi bu iqtisodni deyarli bir zumda o'zgartirdi. Ko'chma shrift joriy etilgach, bir ustaxona bir kunda yuzlab bir xil sahifalarni bosishi mumkin edi. Ellik yil ichida bosma kitob narxi keskin tushdi va Yevropadagi kitob nomlari soni bir necha mingdan o'n minglabga yetdi. Tarixchilarning fikricha, arzon matnlarning tez tarqalishi yangi ilmiy va siyosiy g'oyalarning universitetlar va saroylar chegarasidan tashqariga chiqishiga yordam berdi.\"\n\nMatnning asosiy fikri qaysi?",
+       "options": [
+        "Qo'lyozma kitoblar eng sifatli edi.",
+        "Bosma dastgoh kitoblarni arzonlashtirib, g'oyalar tarqalishini kengaytirdi.",
+        "Gutenberg faqat Injil bosgan.",
+        "Universitetlar bosma kitoblarni taqiqlagan."
+       ],
+       "answer": 1,
+       "explain": "Matn narxning tushishi va g'oyalar tarqalishini bog'laydi — bu markaziy fikr."
+      },
+      {
+       "id": "rw2q2",
+       "type": "mcq",
+       "skill": "sat-main-idea",
+       "prompt": "Bosma dastgohgacha Yevropada kitoblarni asosan kim ko'chirgan?",
+       "options": [
+        "Savdogarlar",
+        "Monastirlardagi rohiblar",
+        "Universitet talabalari",
+        "Harbiylar"
+       ],
+       "answer": 1,
+       "explain": "Matn: \"copied by hand, usually by monks\"."
+      },
+      {
+       "id": "rw2q3",
+       "type": "mcq",
+       "skill": "sat-evidence",
+       "prompt": "Da'vo: bosma dastgoh kitob narxini sezilarli pasaytirdi.\n\nQaysi topilma buni eng yaxshi qo'llab-quvvatlaydi?",
+       "options": [
+        "Bir ustaxona bir kunda yuzlab sahifa bosgan.",
+        "Ellik yil ichida bosma kitob narxi keskin tushdi.",
+        "Gutenberg 1450-yillarda ishlagan.",
+        "Kitoblar lotin tilida bosilgan."
+       ],
+       "answer": 1,
+       "explain": "Narxning keskin tushishi — da'voning bevosita isboti."
+      },
+      {
+       "id": "rw2q4",
+       "type": "mcq",
+       "skill": "sat-words",
+       "prompt": "The witness gave an **ambiguous** description, so the sketch matched several suspects.",
+       "options": [
+        "Aniq",
+        "Noaniq, ikki xil talqin qilinadigan",
+        "Qisqa",
+        "Yolg'on"
+       ],
+       "answer": 1,
+       "explain": "ambiguous = bir necha xil ma'noga ega, noaniq."
+      },
+      {
+       "id": "rw2q5",
+       "type": "mcq",
+       "skill": "sat-words",
+       "prompt": "With both sides refusing to compromise, a conflict seemed **inevitable**.",
+       "options": [
+        "Muqarrar",
+        "Tasodifiy",
+        "Foydali",
+        "Uzoq"
+       ],
+       "answer": 0,
+       "explain": "inevitable = muqarrar, oldini olib bo'lmaydigan."
+      },
+      {
+       "id": "rw2q6",
+       "type": "mcq",
+       "skill": "sat-transitions",
+       "prompt": "The first attempt produced poor results. ___, the team refused to give up.",
+       "options": [
+        "Nevertheless",
+        "Therefore",
+        "For instance",
+        "Likewise"
+       ],
+       "answer": 0,
+       "explain": "Yomon natijaga qaramay davom etishdi — qarama-qarshilik: Nevertheless."
+      },
+      {
+       "id": "rw2q7",
+       "type": "mcq",
+       "skill": "sat-transitions",
+       "prompt": "The vaccine reduced hospitalizations. ___, it lowered transmission rates.",
+       "options": [
+        "Furthermore",
+        "However",
+        "For example",
+        "In contrast"
+       ],
+       "answer": 0,
+       "explain": "Ikkinchi foyda qo'shilmoqda — Furthermore."
+      },
+      {
+       "id": "rw2q8",
+       "type": "mcq",
+       "skill": "sat-transitions",
+       "prompt": "Some animals use tools. ___, chimpanzees use sticks to extract termites.",
+       "options": [
+        "For instance",
+        "Therefore",
+        "Nevertheless",
+        "Meanwhile"
+       ],
+       "answer": 0,
+       "explain": "Shimpanze — asbob ishlatishga misol."
+      },
+      {
+       "id": "rw2q9",
+       "type": "mcq",
+       "skill": "sat-grammar",
+       "prompt": "The number of visitors to the museum ___ increased since the new exhibit opened.",
+       "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+       ],
+       "answer": 0,
+       "explain": "Ega — \"the number\" (birlik): has."
+      },
+      {
+       "id": "rw2q10",
+       "type": "mcq",
+       "skill": "sat-grammar",
+       "prompt": "Qaysi gap to'g'ri yozilgan?",
+       "options": [
+        "The store sells three things: bread, milk, and eggs.",
+        "The store sells: three things, bread, milk, and eggs.",
+        "The store: sells three things, bread, milk, and eggs.",
+        "The store sells three things, bread: milk, and eggs."
+       ],
+       "answer": 0,
+       "explain": "Colon mustaqil gapdan keyin ro'yxatni kiritadi."
+      },
+      {
+       "id": "rw2q11",
+       "type": "mcq",
+       "skill": "sat-grammar",
+       "prompt": "The players packed ___ equipment after the match.",
+       "options": [
+        "their",
+        "there",
+        "they're",
+        "its"
+       ],
+       "answer": 0,
+       "explain": "their = ularning (egalik)."
+      },
+      {
+       "id": "rw2q12",
+       "type": "mcq",
+       "skill": "sat-grammar",
+       "prompt": "Qaysi variant to'g'ri?",
+       "options": [
+        "After finishing the experiment, the researchers recorded the results.",
+        "After finishing the experiment, the results were recorded by researchers.",
+        "After finishing the experiment, recording the results.",
+        "The experiment after finishing, the researchers recorded the results."
+       ],
+       "answer": 0,
+       "explain": "Tajribani kim tugatdi? Tadqiqotchilar. Modifier shu egaga bog'lanadi."
+      },
+      {
+       "id": "rw2q13",
+       "type": "mcq",
+       "skill": "sat-words",
+       "prompt": "Many scientists **advocate** stricter limits on emissions.",
+       "options": [
+        "Qo'llab-quvvatlaydi",
+        "Rad etadi",
+        "O'lchaydi",
+        "Kechiktiradi"
+       ],
+       "answer": 0,
+       "explain": "advocate = yoqlamoq, qo'llab-quvvatlamoq."
+      },
+      {
+       "id": "rw2q14",
+       "type": "mcq",
+       "skill": "sat-main-idea",
+       "prompt": "Matn: \"Kechasi olti soatdan kam uxlaydigan kattalar shamollashga ko'proq moyil bo'ladi. Bir tajribada ishtirokchilarga burun tomchisi berilganda, kam uxlaganlar yuqori ehtimol bilan kasal bo'lishdi. Tadqiqotchilar bu bog'liqlikni immun tizimining uyqu davomida tiklanadigan himoya hujayralari bilan izohlaydilar.\"\n\nMatnning asosiy fikri qaysi?",
+       "options": [
+        "Uyqu davomiyligi immun salomatligiga ta'sir qiladi.",
+        "Burun tomchisi barcha kasalliklarni davolaydi.",
+        "Kattalar har doim sakkiz soat uxlashi shart.",
+        "Immunitet faqat ovqatlanishga bog'liq."
+       ],
+       "answer": 0,
+       "explain": "Matn uyqu va kasallanish ehtimoli o'rtasidagi bog'liqlikni asosiy fikr qiladi."
+      },
+      {
+       "id": "rw2q15",
+       "type": "mcq",
+       "skill": "sat-evidence",
+       "prompt": "Da'vo: maktabning dars boshlanish vaqti o'smirlar uyqusiga ta'sir qiladi.\n\nQaysi topilma bu da'voni eng yaxshi qo'llab-quvvatlaydi?",
+       "options": [
+        "Dars kechroq boshlangan maktablarda o'quvchilar o'rtacha 40 daqiqa ko'proq uxlashdi.",
+        "O'smirlar telefonni yaxshi ko'radi.",
+        "Ba'zi maktablarda sport zali yangilandi.",
+        "Dars jadvali har yili o'zgaradi."
+       ],
+       "answer": 0,
+       "explain": "Boshlanish vaqti va uyqu davomiyligi o'rtasidagi bevosita bog'liqlikni faqat A ko'rsatadi."
+      }
+     ]
+    },
+    {
+     "id": "math2",
+     "title": "Math",
+     "group": "math",
+     "instructions": "Har bir savolga bitta to'g'ri javob.",
+     "questions": [
+      {
+       "id": "m2q1",
+       "type": "mcq",
+       "skill": "sat-linear-equations",
+       "prompt": "6x + 4 = 28 bo'lsa, x = ?",
+       "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       "answer": 1,
+       "explain": "6x = 24 → x = 4."
+      },
+      {
+       "id": "m2q2",
+       "type": "mcq",
+       "skill": "sat-linear-equations",
+       "prompt": "5(x − 3) = 2x + 6 bo'lsa, x = ?",
+       "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+       ],
+       "answer": 2,
+       "explain": "5x − 15 = 2x + 6 → 3x = 21 → x = 7."
+      },
+      {
+       "id": "m2q3",
+       "type": "mcq",
+       "skill": "sat-percent-ratio",
+       "prompt": "60 sonining 45% i nechaga teng?",
+       "options": [
+        "24",
+        "25",
+        "27",
+        "30"
+       ],
+       "answer": 2,
+       "explain": "0.45 × 60 = 27."
+      },
+      {
+       "id": "m2q4",
+       "type": "mcq",
+       "skill": "sat-percent-ratio",
+       "prompt": "$120 narx 25% ga tushirildi. Yangi narx qancha?",
+       "options": [
+        "$85",
+        "$90",
+        "$95",
+        "$96"
+       ],
+       "answer": 1,
+       "explain": "120 × 0.75 = 90."
+      },
+      {
+       "id": "m2q5",
+       "type": "mcq",
+       "skill": "sat-percent-ratio",
+       "prompt": "Ikki son 3:4 nisbatda, yig'indisi 63. Katta son nechaga teng?",
+       "options": [
+        "27",
+        "36",
+        "42",
+        "45"
+       ],
+       "answer": 1,
+       "explain": "3x + 4x = 63 → x = 9. Katta son 4 × 9 = 36."
+      },
+      {
+       "id": "m2q6",
+       "type": "mcq",
+       "skill": "sat-functions",
+       "prompt": "(−2, 1) va (2, 9) nuqtalardan o'tuvchi chiziqning slope'i nechaga teng?",
+       "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "answer": 1,
+       "explain": "(9 − 1)/(2 − (−2)) = 8/4 = 2."
+      },
+      {
+       "id": "m2q7",
+       "type": "mcq",
+       "skill": "sat-functions",
+       "prompt": "y = 3x − 4 chizig'iga parallel va (0, 1) nuqtadan o'tuvchi chiziq tenglamasi qaysi?",
+       "options": [
+        "y = 3x + 1",
+        "y = −3x + 1",
+        "y = 3x − 1",
+        "y = (1/3)x + 1"
+       ],
+       "answer": 0,
+       "explain": "Parallel chiziq slope'i 3, y-intercept 1."
+      },
+      {
+       "id": "m2q8",
+       "type": "mcq",
+       "skill": "sat-functions",
+       "prompt": "f(x) = 2x² + 1 bo'lsa, f(3) = ?",
+       "options": [
+        "13",
+        "17",
+        "19",
+        "37"
+       ],
+       "answer": 2,
+       "explain": "2 × 9 + 1 = 19."
+      },
+      {
+       "id": "m2q9",
+       "type": "mcq",
+       "skill": "sat-systems",
+       "prompt": "3x + y = 12 va y = 3 bo'lsa, x = ?",
+       "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "answer": 1,
+       "explain": "3x + 3 = 12 → 3x = 9 → x = 3."
+      },
+      {
+       "id": "m2q10",
+       "type": "mcq",
+       "skill": "sat-systems",
+       "prompt": "4x + 2y = 20 va x = 2 bo'lsa, y = ?",
+       "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+       ],
+       "answer": 2,
+       "explain": "8 + 2y = 20 → 2y = 12 → y = 6."
+      },
+      {
+       "id": "m2q11",
+       "type": "mcq",
+       "skill": "sat-quadratics",
+       "prompt": "x² − 9 = 0 tenglamaning yechimlari qaysi?",
+       "options": [
+        "{3, −3}",
+        "{9}",
+        "{3}",
+        "{−9}"
+       ],
+       "answer": 0,
+       "explain": "x² = 9 → x = 3 yoki −3."
+      },
+      {
+       "id": "m2q12",
+       "type": "mcq",
+       "skill": "sat-quadratics",
+       "prompt": "y = x² + 6x + 5 parabolaning vertex nuqtasi qaysi?",
+       "options": [
+        "(−3, −4)",
+        "(3, −4)",
+        "(−3, 4)",
+        "(3, 4)"
+       ],
+       "answer": 0,
+       "explain": "x = −b/2a = −6/2 = −3. y = 9 − 18 + 5 = −4."
+      },
+      {
+       "id": "m2q13",
+       "type": "mcq",
+       "skill": "sat-geometry",
+       "prompt": "Uchburchakning ikki burchagi 45° va 65°. Uchinchi burchak nechaga teng?",
+       "options": [
+        "60°",
+        "65°",
+        "70°",
+        "75°"
+       ],
+       "answer": 2,
+       "explain": "180 − 45 − 65 = 70°."
+      },
+      {
+       "id": "m2q14",
+       "type": "mcq",
+       "skill": "sat-stats",
+       "prompt": "7, 2, 9, 4, 5 sonlarining medianasi nechaga teng?",
+       "options": [
+        "4",
+        "5",
+        "7",
+        "9"
+       ],
+       "answer": 1,
+       "explain": "Saralaymiz: 2, 4, 5, 7, 9 → median 5."
+      },
+      {
+       "id": "m2q15",
+       "type": "mcq",
+       "skill": "sat-stats",
+       "prompt": "Adolatli kubik bir marta tashlandi. Juft son tushish ehtimoli qanday?",
+       "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+       ],
+       "answer": 2,
+       "explain": "2, 4, 6 — 3 ta holat / 6 = 1/2."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

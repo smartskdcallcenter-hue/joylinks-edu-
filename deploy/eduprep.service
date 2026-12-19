@@ -1,0 +1,14 @@
+[Unit]
+Description=Joylinks Edu
+After=network.target
+
+[Service]
+Type=simple
+User=eduprep
+WorkingDirectory=/opt/eduprep
+ExecStart=/opt/eduprep/.venv/bin/uvicorn backend.main:app --host 127.0.0.1 --port 8000 --proxy-headers --forwarded-allow-ips=127.0.0.1
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

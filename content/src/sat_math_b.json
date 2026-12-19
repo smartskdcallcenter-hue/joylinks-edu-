@@ -1,0 +1,364 @@
+{
+  "lessons": [
+    {
+      "id": "satm-quadratic-factoring",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-quadratic-factoring",
+      "skillName": "Kvadratlarni faktorizatsiya qilish",
+      "skillAdvice": "Ildizlarni topishda yig'indi b ga, ko'paytma c ga teng juftlikni qidiring va har bir yechimni tenglamaga qo'yib tekshiring.",
+      "stage": 2,
+      "order": 9,
+      "minutes": 16,
+      "title": "Kvadrat ifodalarni faktorizatsiya qilish",
+      "subtitle": "Nol ko'paytma qoidasi va maxsus shakllar",
+      "video": {
+        "title": "Khan Academy: Factoring quadratic expressions",
+        "query": "Khan Academy factoring quadratics SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Kvadrat tenglamani faktorizatsiya bilan yechish",
+        "steps": [
+          {"label": "1-qadam", "text": "Tenglamani standart ko'rinishda yozamiz.", "formula": "x² − 5x + 6 = 0"},
+          {"label": "2-qadam", "text": "Yig'indisi −5, ko'paytmasi 6 bo'lgan juftlikni topamiz.", "formula": "−2 va −3"},
+          {"label": "3-qadam", "text": "Ko'paytuvchilar ko'rinishida yozamiz.", "formula": "(x − 2)(x − 3) = 0"},
+          {"label": "4-qadam", "text": "Nol ko'paytma qoidasini qo'llaymiz.", "formula": "x = 2 yoki x = 3"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Kvadrat tenglama ax² + bx + c = 0 ko'rinishida yoziladi, bunda a nolga teng emas. Faktorizatsiya — ifodani ko'paytuvchilar ko'paytmasi ko'rinishida yozish, masalan x² − 5x + 6 ni (x − 2)(x − 3) ga aylantirish. Bu usul kvadrat tenglamani eng tez yechish yo'li bo'lib, SAT'da koeffitsiyentlar butun son bo'lganda deyarli har doim ishlaydi."},
+        {"type": "h", "text": "Nega ko'paytuvchilar yechim beradi?"},
+        {"type": "p", "text": "Nol ko'paytma qoidasiga ko'ra, agar ikki ifodaning ko'paytmasi nolga teng bo'lsa, ulardan kamida bittasi nolga teng bo'lishi shart. Shuning uchun (x − 2)(x − 3) = 0 tenglamada x − 2 = 0 yoki x − 3 = 0 bo'ladi, demak x = 2 yoki x = 3. Bu qoida faqat ko'paytma nolga teng bo'lganda ishlaydi; ko'paytma 6 ga teng bo'lsa, omillarni nolga tenglashtirish mumkin emas."},
+        {"type": "formula", "text": "x² + bx + c = (x + p)(x + q), bunda p + q = b va pq = c;   AB = 0 ⇔ A = 0 yoki B = 0"},
+        {"type": "list", "items": ["Erkin hadning ko'paytuvchilarini yozing.", "Ulardan yig'indisi b ga teng juftlikni tanlang.", "Ishorolarni tekshiring: c manfiy bo'lsa, p va q har xil ishorali bo'ladi.", "Har bir qavsni nolga tenglashtirib yechim toping."]},
+        {"type": "example", "title": "To'liq yechilgan misol", "lines": ["x² − 5x + 6 = 0", "−2 va −3: yig'indi −5, ko'paytma 6", "(x − 2)(x − 3) = 0", "x = 2 yoki x = 3", "Tekshirish: 4 − 10 + 6 = 0 ✓ va 9 − 15 + 6 = 0 ✓"]},
+        {"type": "p", "text": "Maxsus holatlar vaqtni sezilarli tejaydi: a² − b² = (a − b)(a + b) ayirma kvadratlari, x² + 2ax + a² = (x + a)² esa to'liq kvadrat. Masalan, x² − 9 = (x − 3)(x + 3) va x² + 6x + 9 = (x + 3)². Bu shakllarni tanib olish bir necha qadamni tejaydi va murakkab ko'rinadigan ifodani bir qatorda yechish imkonini beradi."},
+        {"type": "wrong", "text": "Tipik xato: (x + 2)(x + 3) ni x² + 6 deb yozish — o'rta had 5x butunlay unutiladi. Ikkinchi xato: c manfiy bo'lganda ikkala qavsga ham bir xil ishora qo'yish; aslida har xil ishora kerak bo'ladi, masalan x² + x − 6 = (x + 3)(x − 2)."},
+        {"type": "tip", "text": "Vaqt tejash: agar 30 soniya ichida juftlik topilmasa, faktorizatsiyani tashlab kvadrat formulaga o'ting. Javob variantlari berilgan bo'lsa, ularni tenglamaga qo'yish ko'pincha eng tez usuldir."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-quadratic-factoring", "prompt": "What are the solutions of x² − 5x + 6 = 0?", "options": ["1 and 6", "2 and 3", "−2 and −3", "−1 and −6"], "answer": 1, "explain": "Yig'indi −5, ko'paytma 6 bo'lgan juftlik: −2 va −3. Demak (x − 2)(x − 3) = 0, ya'ni x = 2 yoki x = 3. Tekshirish: 4 − 10 + 6 = 0 ✓."},
+        {"id": "q2", "type": "gap", "skill": "sat-quadratic-factoring", "prompt": "What is the sum of the solutions of x² + 7x + 12 = 0?", "accepted": ["-7", "−7"], "explain": "x² + 7x + 12 = (x + 3)(x + 4), yechimlar −3 va −4. Yig'indi −7. Bu −b/a formulasiga ham mos: −7/1 = −7."},
+        {"id": "q3", "type": "mcq", "skill": "sat-quadratic-factoring", "prompt": "Which of the following is a factor of x² − 9?", "options": ["x − 3", "x + 9", "x − 9", "x + 1"], "answer": 0, "explain": "x² − 9 = x² − 3² = (x − 3)(x + 3). Demak x − 3 ko'paytuvchi. Tekshirish: (x − 3)(x + 3) = x² − 9 ✓."},
+        {"id": "q4", "type": "mcq", "skill": "sat-quadratic-factoring", "prompt": "If (x − 4)(x + 7) = 0, what is the sum of all possible values of x?", "options": ["−11", "−3", "3", "11"], "answer": 1, "explain": "x = 4 yoki x = −7. Yig'indi 4 + (−7) = −3. Diqqat: qavslardagi sonlar yig'indisi −3 emas, yechimlar yig'indisi −3."},
+        {"id": "q5", "type": "gap", "skill": "sat-quadratic-factoring", "prompt": "Solve for x: x² = 5x. Give the positive solution.", "accepted": ["5"], "explain": "Hammasini bir tomonga yig'amiz: x² − 5x = 0, keyin x(x − 5) = 0. Yechimlar 0 va 5; musbati 5. x² = 5x da ikkala tomonni x ga bo'lish 0 yechimini yo'qotadi, shuning uchun faktorizatsiya xavfsizroq."}
+      ]
+    },
+    {
+      "id": "sat-math-5",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-quadratic-formula",
+      "skillName": "Kvadrat formula",
+      "skillAdvice": "b manfiy bo'lsa −b musbat bo'lishini unutmang; yechimlar soni so'ralsa faqat diskriminantni hisoblang.",
+      "stage": 2,
+      "order": 10,
+      "minutes": 16,
+      "title": "Kvadrat formula va diskriminant",
+      "subtitle": "Har qanday kvadrat tenglamani yechish",
+      "video": {
+        "title": "Khan Academy: The quadratic formula",
+        "query": "Khan Academy quadratic formula discriminant SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Kvadrat formulani qo'llash",
+        "steps": [
+          {"label": "1-qadam", "text": "Koeffitsiyentlarni ishoralari bilan aniqlaymiz.", "formula": "a = 2, b = 3, c = −5"},
+          {"label": "2-qadam", "text": "Diskriminantni hisoblaymiz.", "formula": "D = 9 + 40 = 49"},
+          {"label": "3-qadam", "text": "Formulaga qo'yamiz.", "formula": "x = (−3 ± 7) / 4"},
+          {"label": "4-qadam", "text": "Ikkala javobni yozamiz.", "formula": "x = 1, x = −2.5"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Kvadrat formula ax² + bx + c = 0 tenglamaning yechimlarini to'g'ridan-to'g'ri beradi, faktorizatsiya ishlamaganda ham. Formula diskriminant orqali ishlaydi: D = b² − 4ac. SAT'da bu formula butun sonli javob bermaydigan holatlarda, shuningdek yechimlar sonini aniqlash savollarida kerak bo'ladi."},
+        {"type": "h", "text": "Diskriminant nimani aytadi?"},
+        {"type": "p", "text": "Diskriminant ildiz ostidagi ifoda bo'lib, u haqiqiy yechimlar sonini belgilaydi. D noldan katta bo'lsa ikkita har xil haqiqiy yechim, D nolga teng bo'lsa bitta yechim, D noldan kichik bo'lsa haqiqiy yechim yo'q. Sababi oddiy: manfiy sonning kvadrat ildizi haqiqiy sonlar to'plamida mavjud emas, shuning uchun D manfiy bo'lganda formula haqiqiy javob bermaydi."},
+        {"type": "formula", "text": "x = (−b ± √(b² − 4ac)) / (2a);   D = b² − 4ac"},
+        {"type": "list", "items": ["Tenglamani ax² + bx + c = 0 ko'rinishiga keltiring.", "a, b, c ni ishoralari bilan yozib oling.", "Avval diskriminantni hisoblang.", "Keyin ikkala ildizni toping va tekshiring."]},
+        {"type": "example", "title": "Misol", "lines": ["2x² + 3x − 5 = 0", "D = 3² − 4·2·(−5) = 9 + 40 = 49", "x = (−3 ± 7)/4", "x = 1 yoki x = −2.5", "Tekshirish: 2 + 3 − 5 = 0 ✓"]},
+        {"type": "p", "text": "Formuladagi ortiqcha-minus belgisi ikkita alohida hisobni bildiradi: bir marta qo'shish, bir marta ayirish. Ildiz ostidagi son to'liq kvadrat bo'lsa, javob butun yoki oddiy kasr chiqadi; aks holda javobni soddalashtirilgan ildiz ko'rinishida qoldirish kerak. Koeffitsiyentlarni ishorasi bilan ko'chirish eng muhim qadamdir, chunki b manfiy bo'lsa formulada −b musbat bo'ladi."},
+        {"type": "wrong", "text": "Tipik xato: b manfiy bo'lganda −b ni ham manfiy deb olish. 2x² − 3x − 5 tenglamada b = −3, demak −b = 3. Yana bir xato: c manfiy bo'lganda 4ac hadining ishorasini yo'qotish; −4·2·(−5) = +40 bo'ladi, −40 emas."},
+        {"type": "tip", "text": "Yechimlar soni so'ralsa, ildizlarni hisoblash shart emas — faqat diskriminantning ishorasini aniqlang. Bu 10 soniya ichida javob beradi va hisoblash xatosidan saqlaydi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-quadratic-formula", "prompt": "What are the solutions of x² − 4x − 5 = 0?", "options": ["−5 and 1", "−1 and 5", "1 and 5", "−1 and −5"], "answer": 1, "explain": "D = 16 + 20 = 36, x = (4 ± 6)/2. Demak x = 5 yoki x = −1. Tekshirish: 25 − 20 − 5 = 0 ✓."},
+        {"id": "q2", "type": "mcq", "skill": "sat-quadratic-formula", "prompt": "How many real solutions does x² + 2x + 5 = 0 have?", "options": ["0", "1", "2", "Infinitely many"], "answer": 0, "explain": "D = 2² − 4·1·5 = 4 − 20 = −16. Diskriminant manfiy, demak haqiqiy yechim yo'q."},
+        {"id": "q3", "type": "gap", "skill": "sat-quadratic-formula", "prompt": "The equation 2x² + 3x − 5 = 0 has a positive solution. What is it?", "accepted": ["1"], "explain": "D = 9 + 40 = 49, x = (−3 ± 7)/4. Ildizlar 1 va −2.5; musbati 1. Tekshirish: 2 + 3 − 5 = 0 ✓."},
+        {"id": "q4", "type": "mcq", "skill": "sat-quadratic-formula", "prompt": "What is the discriminant of 3x² − 6x + 3 = 0?", "options": ["−36", "0", "9", "36"], "answer": 1, "explain": "D = (−6)² − 4·3·3 = 36 − 36 = 0. Demak tenglama bitta karrali ildizga ega: x = 1."},
+        {"id": "q5", "type": "mcq", "skill": "sat-quadratic-formula", "prompt": "For what value of c does x² + 6x + c = 0 have exactly one real solution?", "options": ["3", "6", "9", "12"], "answer": 2, "explain": "Bitta yechim uchun D = 0: 36 − 4c = 0, demak c = 9. Tekshirish: x² + 6x + 9 = (x + 3)², yagona ildiz x = −3."}
+      ]
+    },
+    {
+      "id": "satm-parabolas",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-parabolas",
+      "skillName": "Parabola va uchi formasi",
+      "skillAdvice": "Uchni topishda x = −b/(2a) dagi ishorani tekshiring va a manfiy bo'lsa uchi maksimum ekanini unutmang.",
+      "stage": 2,
+      "order": 11,
+      "minutes": 15,
+      "title": "Parabola: uchi va vertex formasi",
+      "subtitle": "Minimum, maksimum va simmetriya",
+      "video": {
+        "title": "Khan Academy: Graphing parabolas in vertex form",
+        "query": "Khan Academy parabola vertex form SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Standart formadan vertex formaga",
+        "steps": [
+          {"label": "1-qadam", "text": "Standart ko'rinishni yozamiz.", "formula": "y = x² − 6x + 5"},
+          {"label": "2-qadam", "text": "Uchning x koordinatasini topamiz.", "formula": "x = −b/(2a) = 3"},
+          {"label": "3-qadam", "text": "y ni hisoblaymiz.", "formula": "y = 9 − 18 + 5 = −4"},
+          {"label": "4-qadam", "text": "Vertex formasini yozamiz.", "formula": "y = (x − 3)² − 4"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Kvadrat funksiya y = ax² + bx + c grafigi parabola deb ataladi. Uning eng muhim nuqtasi — uchi, ya'ni parabola eng past yoki eng yuqori nuqtasi. Vertex formada y = a(x − h)² + k yozilsa, uchi to'g'ridan-to'g'ri (h, k) bo'ladi. SAT'da minimum yoki maksimum qiymat, simmetriya o'qi va grafikning siljishi shu tushunchaga tayanadi."},
+        {"type": "h", "text": "a koeffitsiyenti nimani bildiradi?"},
+        {"type": "p", "text": "a musbat bo'lsa parabola tarmoqlari yuqoriga qarab ochiladi va uchi minimum nuqta bo'ladi. a manfiy bo'lsa tarmoqlar pastga ochiladi va uchi maksimum bo'ladi. a ning mutlaq qiymati qanchalik katta bo'lsa, parabola shunchalik tor bo'ladi. Vertex formadagi h gorizontal siljishni, k esa vertikal siljishni bildiradi, shuning uchun grafikni x = h va y = k bo'ylab ko'chirish kifoya."},
+        {"type": "formula", "text": "y = a(x − h)² + k  →  vertex (h, k);   standart formada x_vertex = −b / (2a)"},
+        {"type": "list", "items": ["Standart formadan uchni x = −b/(2a) bilan toping.", "Topilgan x ni funksiyaga qo'yib y ni hisoblang.", "Simmetriya o'qi x = h vertikal chiziqdir.", "Ildizlarni topish uchun y = 0 qo'ying."]},
+        {"type": "example", "title": "Misol", "lines": ["y = x² − 6x + 5", "x = −(−6)/(2·1) = 3", "y = 9 − 18 + 5 = −4", "y = (x − 3)² − 4; ildizlar x = 1 va x = 5"]},
+        {"type": "p", "text": "Ildizlar va uch o'rtasida foydali bog'lanish bor: ildizlar uchi atrofida simmetrik joylashadi, shuning uchun ularning o'rtachasi h ga teng. Masalan, ildizlar 1 va 5 bo'lsa, uchi x = 3 da bo'ladi. Ildizlar yig'indisi esa −b/a ga teng, bu Vyeta formulasi deb ataladi va topilgan javobni tekshirish uchun juda qulay."},
+        {"type": "wrong", "text": "Tipik xato: y = (x − 3)² + 2 da uchni (−3, 2) deb olish. Qavs ichida minus bo'lsa, h musbat 3 bo'ladi. Yana bir xato: x = −b/(2a) da ishorani yo'qotish; b = −6 bo'lsa, −b = 6 va x = 3 chiqadi, −3 emas."},
+        {"type": "tip", "text": "Grafikdan uchni topishda simmetriyadan foydalaning: ildizlar orasidagi masofani ikkiga bo'ling. Bu usul ko'pincha formuladan tezroq va xatosizroq ishlaydi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-parabolas", "prompt": "What is the vertex of the parabola y = (x − 2)² + 3?", "options": ["(−2, 3)", "(2, −3)", "(2, 3)", "(3, 2)"], "answer": 2, "explain": "Vertex forma y = a(x − h)² + k da uchi (h, k). Bu yerda h = 2, k = 3, demak vertex (2, 3)."},
+        {"id": "q2", "type": "gap", "skill": "sat-parabolas", "prompt": "What is the x-coordinate of the vertex of y = x² − 8x + 10?", "accepted": ["4"], "explain": "x = −b/(2a) = 8/2 = 4. Tekshirish: y = 16 − 32 + 10 = −6, vertex (4, −6)."},
+        {"id": "q3", "type": "mcq", "skill": "sat-parabolas", "prompt": "The parabola y = −2(x + 1)² + 5 opens", "options": ["upward with a minimum at y = 5", "downward with a maximum at y = 5", "upward with a maximum at y = 5", "downward with a minimum at y = 5"], "answer": 1, "explain": "a = −2 manfiy, demak tarmoqlar pastga ochiladi va uchi maksimum bo'ladi. Vertex (−1, 5), shuning uchun maksimal qiymat 5."},
+        {"id": "q4", "type": "mcq", "skill": "sat-parabolas", "prompt": "The graph of y = x² − 6x + 5 has a minimum value at y =", "options": ["−4", "−3", "0", "5"], "answer": 0, "explain": "x = 6/2 = 3, y = 9 − 18 + 5 = −4. Demak minimum qiymat −4, uchi (3, −4)."},
+        {"id": "q5", "type": "mcq", "skill": "sat-parabolas", "prompt": "The graph of y = x² − 4x + 3 crosses the x-axis at which points?", "options": ["(1, 0) and (3, 0)", "(−1, 0) and (−3, 0)", "(0, 1) and (0, 3)", "(2, 0) only"], "answer": 0, "explain": "x² − 4x + 3 = (x − 1)(x − 3) = 0, demak x = 1 yoki x = 3. Kesishish nuqtalari (1, 0) va (3, 0)."}
+      ]
+    },
+    {
+      "id": "satm-exponential",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-exponential",
+      "skillName": "Eksponensial o'sish va kamayish",
+      "skillAdvice": "Foizli o'zgarishni b = 1 ± r ko'paytiruvchisiga aylantiring; 4% o'sish b = 4 emas, b = 1.04.",
+      "stage": 2,
+      "order": 12,
+      "minutes": 15,
+      "title": "Eksponensial o'sish va kamayish",
+      "subtitle": "Foiz modeli, murakkab foiz va yarim yemirilish",
+      "video": {
+        "title": "Khan Academy: Exponential growth and decay",
+        "query": "Khan Academy exponential growth decay word problems SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Murakkab foizni modellashtirish",
+        "steps": [
+          {"label": "1-qadam", "text": "Boshlang'ich qiymatni aniqlaymiz.", "formula": "a = 500"},
+          {"label": "2-qadam", "text": "O'sish koeffitsiyentini yozamiz.", "formula": "b = 1 + 0.04 = 1.04"},
+          {"label": "3-qadam", "text": "Funksiyani tuzamiz.", "formula": "y = 500(1.04)^t"},
+          {"label": "4-qadam", "text": "3 yildan keyingi qiymatni hisoblaymiz.", "formula": "500(1.04)³ ≈ 562.43"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Eksponensial funksiya y = a·b^x ko'rinishida bo'ladi, bunda b asos doimiy, x esa ko'rsatkich. Chiziqli funksiyada har qadamda teng miqdor qo'shilsa, eksponensial funksiyada har qadamda teng nisbatda ko'payadi. SAT'da aholi o'sishi, foizli omonat, radioaktiv parchalanish va dori miqdori kabi masalalar shu model bilan yechiladi."},
+        {"type": "h", "text": "O'sish va kamayishni qanday ajratish mumkin?"},
+        {"type": "p", "text": "b birdan katta bo'lsa funksiya o'sadi, noldan katta va birdan kichik bo'lsa kamayadi. Foiz bilan bog'lash uchun b = 1 + r yoziladi: 4% o'sish uchun b = 1.04, 15% kamayish uchun b = 0.85. Bu yerda r foizni o'nlik kasr sifatida ifodalaydi. a esa boshlang'ich qiymat, ya'ni x = 0 dagi miqdordir."},
+        {"type": "formula", "text": "y = a(1 + r)^t (o'sish);   y = a(1 − r)^t (kamayish);   bir davrdan keyin = a·b"},
+        {"type": "list", "items": ["Boshlang'ich qiymatni aniqlang — bu a.", "Har davr uchun o'zgarishni b ga aylantiring.", "Vaqtni bir xil birlikda yozing: oy, yil, soat.", "Hisoblashda avval qavsni, keyin darajani bajaring."]},
+        {"type": "example", "title": "Misol: murakkab foiz", "lines": ["$500, yillik 4% foiz, 3 yil", "b = 1 + 0.04 = 1.04", "y = 500(1.04)³ = 500 × 1.124864", "y ≈ 562.43 dollar"]},
+        {"type": "p", "text": "Murakkab foiz masalalarida foiz har davr oxirida qo'shiladi va keyingi davrda yangi miqdordan hisoblanadi, shuning uchun ko'paytirish zanjiri ishlatiladi. Oddiy foizda esa har yili faqat boshlang'ich summaga foiz qo'shiladi. SAT'da bu ikki modelni ajratish so'raladi: oddiy foiz chiziqli, murakkab foiz eksponensial o'sadi."},
+        {"type": "wrong", "text": "Tipik xato: 4% o'sishni b = 4 deb yozish; to'g'ri qiymat 1.04. Yana bir xato: 15% kamayishni b = 0.15 deb olish — bu qiymatning 85% i qolishini bildiradi, ya'ni b = 0.85. Shuningdek, vaqt birliklarini aralashtirish, masalan oylik foizni yillik davrga qo'llash xatoga olib keladi."},
+        {"type": "tip", "text": "Javob variantlari orasida linear va exponential so'zlari bo'lsa, o'zgarish har qadamda qo'shiladimi yoki ko'paytiriladimi — shuni aniqlang. Har davrda bir xil miqdorda o'sish har doim chiziqli modeldir."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-exponential", "prompt": "A population of 200 bacteria doubles every hour. Which function gives the population after t hours?", "options": ["200 + 2t", "200 · 2^t", "200 · t²", "2 · 200^t"], "answer": 1, "explain": "Boshlang'ich qiymat 200, har soatda 2 ga ko'payadi, demak y = 200 · 2^t. t = 1 da 400, t = 2 da 800 bo'ladi."},
+        {"id": "q2", "type": "gap", "skill": "sat-exponential", "prompt": "A car is worth $20,000 and loses 15% of its value each year. What is its value, in dollars, after one year?", "accepted": ["17000", "$17000", "17,000"], "explain": "20000 × (1 − 0.15) = 20000 × 0.85 = 17000. Tekshirish: yo'qotish 3000 dollar, 20000 − 3000 = 17000 ✓."},
+        {"id": "q3", "type": "mcq", "skill": "sat-exponential", "prompt": "$500 is invested at 4% annual interest compounded annually. What is the value after 3 years, to the nearest dollar?", "options": ["$540", "$562", "$570", "$600"], "answer": 1, "explain": "500(1.04)³ = 500 × 1.124864 = 562.432, yaxlitlanganda $562. Oddiy foiz bilan hisoblash ($560) xato bo'lardi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-exponential", "prompt": "Which function represents exponential decay?", "options": ["y = 3(1.2)^x", "y = 3(0.8)^x", "y = 3x + 2", "y = 3x²"], "answer": 1, "explain": "Kamayish uchun asos noldan katta va birdan kichik bo'lishi kerak: 0.8. Demak y = 3(0.8)^x har qadamda 80% qoladi, ya'ni 20% kamayadi."},
+        {"id": "q5", "type": "mcq", "skill": "sat-exponential", "prompt": "A quantity is modeled by y = 50(1.1)^x. By what percent does it increase for each unit increase in x?", "options": ["1%", "10%", "11%", "50%"], "answer": 1, "explain": "b = 1.1 = 1 + 0.1, demak o'sish 0.1 = 10%. 1.1 ning o'zi 110% degani, o'sish esa 10%."}
+      ]
+    },
+    {
+      "id": "satm-functions",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-functions",
+      "skillName": "Funksiyalar: soha, kompozitsiya, teskari",
+      "skillAdvice": "Kompozitsiyada ichki funksiyadan boshlang; f⁻¹(a) so'ralsa f(x) = a tenglamasini yechish tezroq.",
+      "stage": 3,
+      "order": 13,
+      "minutes": 16,
+      "title": "Funksiyalar: soha, kompozitsiya, teskari funksiya",
+      "subtitle": "Aniqlanish sohasi va funksiyalar ustida amallar",
+      "video": {
+        "title": "Khan Academy: Function composition and inverses",
+        "query": "Khan Academy function composition inverse domain SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Kompozitsiya va teskari funksiya",
+        "steps": [
+          {"label": "1-qadam", "text": "Ichki funksiyani hisoblaymiz.", "formula": "g(2) = 2² = 4"},
+          {"label": "2-qadam", "text": "Natijani tashqi funksiyaga qo'yamiz.", "formula": "f(4) = 2·4 + 3"},
+          {"label": "3-qadam", "text": "Kompozitsiya natijasini yozamiz.", "formula": "f(g(2)) = 11"},
+          {"label": "4-qadam", "text": "Teskari funksiyani topamiz.", "formula": "y = (x − 3)/2"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Funksiya sohasi — x ning ruxsat etilgan qiymatlari to'plami, qiymatlar sohasi esa f(x) ning chiqadigan qiymatlari. Kompozitsiya f(g(x)) ikki funksiyani ketma-ket qo'llashni bildiradi, teskari funksiya f⁻¹ esa natijadan kirish qiymatiga qaytaradi. SAT'da bu uch tushuncha alohida savollar bo'lib keladi va ko'pincha bir-biri bilan aralashtiriladi."},
+        {"type": "h", "text": "Kompozitsiya qanday ishlaydi?"},
+        {"type": "p", "text": "f(g(2)) yozuvida avval ichki funksiya g(2) hisoblanadi, so'ng natija tashqi funksiya f ga qo'yiladi. Tartib muhim: f(g(x)) va g(f(x)) odatda har xil natija beradi. Teskari funksiyani topish uchun y = f(x) tenglamasida x va y o'rnini almashtiramiz, keyin y ni ifodalaymiz. f⁻¹(f(x)) = x bo'lishi teskari funksiyaning asosiy ta'rifidir."},
+        {"type": "formula", "text": "f(g(x)): avval g, keyin f;   f⁻¹ topish: y = f(x) → x = f(y) → y ni ifodalash"},
+        {"type": "list", "items": ["Kompozitsiyada eng ichki qavsdan boshlang.", "Teskari funksiyada x va y ni almashtiring.", "Maxraj nolga teng bo'lgan x ni sohadan chiqarib tashlang.", "Juft ildiz ostidagi ifoda noldan kichik bo'lmasligi kerak."]},
+        {"type": "example", "title": "Misol", "lines": ["f(x) = 2x + 3, g(x) = x²", "g(2) = 4", "f(g(2)) = f(4) = 11", "f⁻¹: x = 2y + 3 → y = (x − 3)/2"]},
+        {"type": "p", "text": "Soha cheklovlari asosan ikki holatda paydo bo'ladi: maxrajda nol bo'lsa va juft darajali ildiz ostida manfiy son bo'lsa. Masalan, 1/(x − 4) funksiyasi x = 4 da aniqlanmagan, √(x − 2) esa faqat x ≥ 2 bo'lganda mavjud. SAT'da ko'pincha funksiya qaysi qiymatda aniqlanmaganligi yoki soha qaysi interval ekanligi so'raladi."},
+        {"type": "wrong", "text": "Tipik xato: f(g(x)) ni g(f(x)) bilan almashtirish. f(x) = x² va g(x) = x + 1 bo'lsa, f(g(1)) = 4, g(f(1)) = 2 — natijalar har xil. Yana bir xato: teskari funksiyada faqat ishorani o'zgartirish; aslida x va y ni almashtirib, tenglamani qayta yechish kerak."},
+        {"type": "tip", "text": "Teskari funksiya savolida f⁻¹(13) so'ralsa, f(x) = 13 tenglamasini yechish eng tez yo'l. Bu teskari funksiyani to'liq topmasdan javob berish imkonini beradi va vaqtni tejaydi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-functions", "prompt": "If f(x) = 2x + 3 and g(x) = x², what is f(g(2))?", "options": ["7", "9", "11", "49"], "answer": 2, "explain": "Avval g(2) = 4, keyin f(4) = 2·4 + 3 = 11. Tartibni almashtirsangiz g(f(2)) = 49 chiqadi, bu boshqa savol."},
+        {"id": "q2", "type": "gap", "skill": "sat-functions", "prompt": "If f(x) = 5x − 2, what is f⁻¹(13)?", "accepted": ["3"], "explain": "f(x) = 13 tenglamasini yechamiz: 5x − 2 = 13, 5x = 15, x = 3. Tekshirish: f(3) = 15 − 2 = 13 ✓."},
+        {"id": "q3", "type": "mcq", "skill": "sat-functions", "prompt": "What is the domain of h(x) = 1/(x − 4)?", "options": ["All real numbers", "All real numbers except 4", "x > 4", "x ≥ 4"], "answer": 1, "explain": "Maxraj nolga teng bo'lishi mumkin emas: x − 4 = 0 → x = 4. Shuning uchun soha barcha haqiqiy sonlar, faqat 4 dan tashqari."},
+        {"id": "q4", "type": "mcq", "skill": "sat-functions", "prompt": "If f(x) = x² and g(x) = x + 1, what is g(f(3))?", "options": ["7", "9", "10", "16"], "answer": 2, "explain": "Avval f(3) = 9, keyin g(9) = 9 + 1 = 10. Bu f(g(3)) = 16 dan farq qiladi, chunki tartib boshqa."},
+        {"id": "q5", "type": "mcq", "skill": "sat-functions", "prompt": "The function f(x) = √(x − 2) is defined for which values of x?", "options": ["x ≥ 0", "x ≥ 2", "x ≤ 2", "All real numbers"], "answer": 1, "explain": "Ildiz ostidagi ifoda manfiy bo'lmasligi kerak: x − 2 ≥ 0, demak x ≥ 2. x = 2 da f(2) = 0, x < 2 da funksiya aniqlanmagan."}
+      ]
+    },
+    {
+      "id": "satm-polynomials",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-polynomials",
+      "skillName": "Ko'phadlar bilan amallar",
+      "skillAdvice": "(a + b)² ni a² + b² deb yozmang — o'rta had 2ab ni unutmang; qoldiqni p(a) bilan tez toping.",
+      "stage": 3,
+      "order": 14,
+      "minutes": 15,
+      "title": "Ko'phadlar bilan amallar",
+      "subtitle": "Ko'paytirish, maxsus ayniyatlar va qoldiq",
+      "video": {
+        "title": "Khan Academy: Polynomial arithmetic",
+        "query": "Khan Academy polynomial operations remainder theorem SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Ikki ko'phadni ko'paytirish",
+        "steps": [
+          {"label": "1-qadam", "text": "Har bir hadni har biriga ko'paytiramiz.", "formula": "(2x + 3)(x − 4)"},
+          {"label": "2-qadam", "text": "Birinchi hadning ko'paytmalari.", "formula": "2x² − 8x"},
+          {"label": "3-qadam", "text": "Ikkinchi hadning ko'paytmalari.", "formula": "3x − 12"},
+          {"label": "4-qadam", "text": "O'xshash hadlarni ixchamlaymiz.", "formula": "2x² − 5x − 12"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Ko'phad — bir nechta hadning yig'indisi, masalan 3x² − 5x + 7. Uning darajasi eng yuqori ko'rsatkich bilan aniqlanadi. SAT'da ko'phadlarni qo'shish, ayirish va ko'paytirish, shuningdek qoldiq teoremasi hamda maxsus ko'paytmalar bilan bog'liq savollar muntazam uchraydi."},
+        {"type": "h", "text": "Maxsus ko'paytmalar"},
+        {"type": "p", "text": "Ikkita muhim ayniyatni yodda saqlash kerak: yig'indi kvadrati a² + 2ab + b² va ayirma kvadratlari (a + b)(a − b) = a² − b². Birinchisida o'rta hadni unutish eng ko'p uchraydigan xato, ikkinchisi esa faktorizatsiyada tez-tez ishlatiladi. Bu ayniyatlarni ikki tomondan ham o'qiy olish kerak: yoyish va faktorizatsiya."},
+        {"type": "formula", "text": "(a + b)² = a² + 2ab + b²;   (a − b)² = a² − 2ab + b²;   (a + b)(a − b) = a² − b²"},
+        {"type": "list", "items": ["O'xshash hadlarni faqat bir xil daraja bilan qo'shing.", "Ko'paytirishda har bir hadni har biriga ko'paytiring.", "Qoldiq teoremasi: p(x) ni x − a ga bo'lsa, qoldiq p(a) ga teng.", "Javobni daraja bo'yicha kamayish tartibida yozing."]},
+        {"type": "example", "title": "Misol", "lines": ["(2x + 3)(x − 4)", "2x·x + 2x·(−4) = 2x² − 8x", "3·x + 3·(−4) = 3x − 12", "Natija: 2x² − 5x − 12"]},
+        {"type": "p", "text": "Qoldiq teoremasi ko'phadni to'liq bo'lishsiz ham qoldiqni topish imkonini beradi: p(x) ni x − a ga bo'lganda qoldiq p(a) bo'ladi. Masalan, x² + 3x + 5 ni x − 1 ga bo'lsak, qoldiq p(1) = 9 ga teng. Agar p(a) = 0 bo'lsa, x − a ko'paytuvchi bo'ladi — bu faktoring va ildiz topish savollarida juda foydali."},
+        {"type": "wrong", "text": "Tipik xato: (x + 4)² ni x² + 16 deb yozish — o'rta had 8x tushib qoladi. Yana bir xato: (2x + 3)(x − 4) da faqat birinchi hadlarni ko'paytirib, qolgan uchta ko'paytmani unutish. Har bir hadni har biriga ko'paytirish qoidasi to'liq bajarilishi shart."},
+        {"type": "tip", "text": "Vaqt tejash: ko'phadli savollarda javob variantlarini x = 2 kabi oddiy songa qo'yib tekshirish mumkin. Ekvivalent ifodalar istalgan x da bir xil qiymat beradi, shuning uchun bitta son ko'pincha yetarli bo'ladi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-polynomials", "prompt": "What is the product (x + 3)(x − 5)?", "options": ["x² − 2x − 15", "x² + 2x − 15", "x² − 8x − 15", "x² − 15"], "answer": 0, "explain": "x² − 5x + 3x − 15 = x² − 2x − 15. O'rta had −5x + 3x = −2x, uni tashlab ketish tipik xatodir."},
+        {"id": "q2", "type": "gap", "skill": "sat-polynomials", "prompt": "If (x + 4)² = x² + kx + 16, what is the value of k?", "accepted": ["8"], "explain": "(x + 4)² = x² + 8x + 16, demak k = 8. O'rta had 2·x·4 = 8x bo'ladi."},
+        {"id": "q3", "type": "mcq", "skill": "sat-polynomials", "prompt": "What is the remainder when x² + 3x + 5 is divided by x − 1?", "options": ["5", "8", "9", "15"], "answer": 2, "explain": "Qoldiq teoremasi bo'yicha qoldiq p(1) = 1 + 3 + 5 = 9. Tekshirish: x² + 3x + 5 = (x − 1)(x + 4) + 9."},
+        {"id": "q4", "type": "mcq", "skill": "sat-polynomials", "prompt": "Which expression is equivalent to 4x² − 25?", "options": ["(2x − 5)(2x + 5)", "(4x − 5)(x + 5)", "(2x − 5)²", "(2x + 5)²"], "answer": 0, "explain": "4x² − 25 = (2x)² − 5², demak ayirma kvadratlari: (2x − 5)(2x + 5). Yoyib tekshirish: 4x² − 25 ✓."},
+        {"id": "q5", "type": "gap", "skill": "sat-polynomials", "prompt": "If (x − 2)(x + 6) = x² + bx + c, what is the value of b?", "accepted": ["4"], "explain": "Yoyamiz: x² + 6x − 2x − 12 = x² + 4x − 12. Demak b = 4, c = −12."}
+      ]
+    },
+    {
+      "id": "satm-rational-expressions",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-rational",
+      "skillName": "Ratsional ifodalar",
+      "skillAdvice": "Faqat ko'paytuvchilarni qisqartirish mumkin; avval surat va maxrajni faktorizatsiya qiling, keyin maxrajni nolga aylantiruvchi qiymatlarni chiqarib tashlang.",
+      "stage": 3,
+      "order": 15,
+      "minutes": 15,
+      "title": "Ratsional ifodalar va tenglamalar",
+      "subtitle": "Qisqartirish, umumiy maxraj va begona ildizlar",
+      "video": {
+        "title": "Khan Academy: Rational expressions",
+        "query": "Khan Academy rational expressions equations SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Ratsional ifodani soddalashtirish",
+        "steps": [
+          {"label": "1-qadam", "text": "Surat va maxrajni faktorizatsiya qilamiz.", "formula": "(x² − 9)/(x² + 5x + 6)"},
+          {"label": "2-qadam", "text": "Ko'paytuvchilarni yozamiz.", "formula": "(x − 3)(x + 3) / ((x + 2)(x + 3))"},
+          {"label": "3-qadam", "text": "Umumiy ko'paytuvchini qisqartiramiz.", "formula": "(x − 3)/(x + 2)"},
+          {"label": "4-qadam", "text": "Cheklovlarni yozamiz.", "formula": "x ≠ −3, x ≠ −2"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Ratsional ifoda — surat va maxraji ko'phad bo'lgan kasr. Ular bilan ishlash oddiy kasrlar qoidalariga asoslanadi: qisqartirish uchun surat va maxrajni faktorizatsiya qilish, qo'shish uchun umumiy maxraj topish kerak. SAT'da soddalashtirish, amallar bajarish va ratsional tenglamalarni yechish so'raladi."},
+        {"type": "h", "text": "Nega faktorizatsiya birinchi qadam?"},
+        {"type": "p", "text": "Faqat ko'paytuvchilarni qisqartirish mumkin, alohida hadlarni emas. (x² − 9)/(x + 3) ifodasida x² va 9 ni ayri-ayri qisqartirish mumkin emas; avval suratni (x − 3)(x + 3) ko'rinishida yozish kerak, keyin (x + 3) qisqaradi va (x − 3) qoladi. Bu qoida butun mavzuning kalitidir."},
+        {"type": "formula", "text": "a/b + c/d = (ad + bc)/(bd);   (a/b) ÷ (c/d) = (a/b) × (d/c);   maxraj ≠ 0"},
+        {"type": "list", "items": ["Avval surat va maxrajni to'liq faktorizatsiya qiling.", "Faqat umumiy ko'paytuvchilarni qisqartiring.", "Qo'shishda eng kichik umumiy maxrajni toping.", "Tenglamada maxrajni nolga aylantiruvchi yechimni chiqarib tashlang."]},
+        {"type": "example", "title": "Misol", "lines": ["(x² − 9)/(x² + 5x + 6)", "(x − 3)(x + 3) / ((x + 2)(x + 3))", "= (x − 3)/(x + 2)", "Cheklov: x ≠ −3, x ≠ −2"]},
+        {"type": "p", "text": "Ratsional tenglamani yechishda odatda ikkala tomonni maxrajga ko'paytirib, kasrdan qutulamiz. Bu amal ba'zan begona ildiz kiritadi, shuning uchun topilgan yechimni dastlabki tenglamaga qo'yib tekshirish majburiy. Agar yechim maxrajni nolga aylantirsa, u haqiqiy yechim emas va tashlab yuboriladi."},
+        {"type": "wrong", "text": "Tipik xato: (x² − 9)/(x + 3) da x² ni x ga, 9 ni 3 ga bo'lib, x − 3 olish — bu yerda tasodifan to'g'ri chiqdi, lekin usul xato. (x² + 4)/(x + 1) da bunday qisqartirish noto'g'ri javob beradi. Yana bir xato: tenglamani yechgach maxrajni tekshirmaslik."},
+        {"type": "tip", "text": "Soddalashtirish savollarida javob variantlarini x = 1 kabi oddiy qiymatda tekshiring, lekin x maxrajni nolga aylantirmasligiga ishonch hosil qiling. Bu usul murakkab algebraik soddalashtirishda juda tez ishlaydi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-rational", "prompt": "Which expression is equivalent to (x² − 9)/(x + 3) for x ≠ −3?", "options": ["x − 3", "x + 3", "x − 9", "x² − 3"], "answer": 0, "explain": "Suratni faktorlaymiz: x² − 9 = (x − 3)(x + 3). (x + 3) qisqaradi va x − 3 qoladi. Tekshirish: x = 4 da 7/7 = 1 va 4 − 3 = 1 ✓."},
+        {"id": "q2", "type": "gap", "skill": "sat-rational", "prompt": "For what value of x is the expression (x + 3)/(x − 5) undefined?", "accepted": ["5"], "explain": "Ifoda maxraj nolga teng bo'lganda aniqlanmaydi: x − 5 = 0, demak x = 5. Surat esa 8 bo'ladi, bu muhim emas."},
+        {"id": "q3", "type": "mcq", "skill": "sat-rational", "prompt": "What is 1/x + 1/3 written as a single fraction?", "options": ["2/x", "(x + 3)/(3x)", "(x + 3)/x", "3/(x + 3)"], "answer": 1, "explain": "Umumiy maxraj 3x: 1/x = 3/(3x), 1/3 = x/(3x). Yig'indi (3 + x)/(3x). Tekshirish: x = 3 da 2/3, formula ham 6/9 = 2/3 ✓."},
+        {"id": "q4", "type": "mcq", "skill": "sat-rational", "prompt": "Solve 6/x = 2/5.", "options": ["3", "5", "15", "30"], "answer": 2, "explain": "Ko'ndalang ko'paytiramiz: 6·5 = 2·x, ya'ni 30 = 2x, demak x = 15. Tekshirish: 6/15 = 2/5 ✓."},
+        {"id": "q5", "type": "mcq", "skill": "sat-rational", "prompt": "Solve (x + 1)/(x − 2) = 3.", "options": ["3", "7/2", "4", "5"], "answer": 1, "explain": "Ikkala tomonni x − 2 ga ko'paytiramiz: x + 1 = 3x − 6, demak 7 = 2x va x = 7/2. Tekshirish: (4.5)/(1.5) = 3 ✓, maxraj nolga teng emas."}
+      ]
+    },
+    {
+      "id": "satm-radical-equations",
+      "course": "sat",
+      "section": "math",
+      "skill": "sat-radical",
+      "skillName": "Ildizli tenglamalar",
+      "skillAdvice": "Kvadratga ko'targandan keyin har bir yechimni dastlabki tenglamaga qo'ying — begona ildizlar shu yerda aniqlanadi.",
+      "stage": 3,
+      "order": 16,
+      "minutes": 15,
+      "title": "Ildizli tenglamalar",
+      "subtitle": "Kvadratga ko'tarish va begona ildizlar",
+      "video": {
+        "title": "Khan Academy: Solving radical equations",
+        "query": "Khan Academy radical equations extraneous solutions SAT"
+      },
+      "visual": {
+        "type": "steps",
+        "title": "Ildizli tenglamani yechish",
+        "steps": [
+          {"label": "1-qadam", "text": "Ildizni bir tomonda yakka qoldiramiz.", "formula": "√(2x + 3) = 5"},
+          {"label": "2-qadam", "text": "Ikkala tomonni kvadratga ko'taramiz.", "formula": "2x + 3 = 25"},
+          {"label": "3-qadam", "text": "Chiziqli tenglamani yechamiz.", "formula": "x = 11"},
+          {"label": "4-qadam", "text": "Javobni dastlabki tenglamada tekshiramiz.", "formula": "√25 = 5 ✓"}
+        ]
+      },
+      "explain": [
+        {"type": "p", "text": "Ildizli tenglama — o'zgaruvchi kvadrat ildiz ostida qatnashgan tenglama, masalan √(2x + 3) = 5. Yechish uchun avval ildizni bir tomonda yakka qoldirib, keyin ikkala tomonni kvadratga ko'taramiz. Bu amal ildizni yo'qotadi, lekin ba'zan begona yechim kiritadi, shuning uchun tekshirish majburiydir."},
+        {"type": "h", "text": "Nega begona yechim paydo bo'ladi?"},
+        {"type": "p", "text": "Kvadratga ko'tarish ishorani yo'qotadi: (−3)² ham, 3² ham 9 ga teng. Shu sabab o'ng tomoni manfiy bo'lgan tenglama ham yechimga ega bo'lib ko'rinishi mumkin. Masalan, √(x − 3) = −2 tenglamasini kvadratga ko'tarsak x = 7 chiqadi, lekin haqiqatda √4 = 2, −2 emas. Shuning uchun har bir yechimni dastlabki tenglamaga qo'yish shart."},
+        {"type": "formula", "text": "√A = B  ⇒  A = B², bunda B ≥ 0;   √(x²) = |x|"},
+        {"type": "list", "items": ["Ildizni bir tomonda yakka qoldiring.", "Ikkala tomonni kvadratga ko'taring.", "Hosil bo'lgan tenglamani yeching.", "Har bir yechimni dastlabki tenglamaga qo'yib tekshiring."]},
+        {"type": "example", "title": "Misol", "lines": ["√(2x + 3) = 5", "2x + 3 = 25", "2x = 22  →  x = 11", "Tekshirish: √(22 + 3) = √25 = 5 ✓"]},
+        {"type": "p", "text": "Ba'zi tenglamalarda ildiz ikki marta uchraydi yoki ikkala tomonda ham ildiz bo'ladi. Bunday hollarda kvadratga ko'tarishni bir necha marta bajarish kerak bo'lishi mumkin, har safar ortiqcha hadlarni soddalashtirib borish lozim. SAT'da odatda bitta ildizli, sodda ko'rinishdagi tenglamalar beriladi, lekin tekshirish odati baribir saqlanishi kerak."},
+        {"type": "wrong", "text": "Tipik xato: √(x + 6) = x tenglamasida faqat x = 3 ni topib, x = −2 ni tekshirmaslik. Aslida −2 begona yechim, chunki ildiz manfiy bo'la olmaydi. Yana bir xato: (a + b)² ni a² + b² deb yozish — kvadratga ko'tarishda o'rta had 2ab unutilmasligi kerak."},
+        {"type": "tip", "text": "Javobni tekshirish uchun sonni ildiz ostiga qo'ying va natija manfiy bo'lmasligiga ishonch hosil qiling. Bu bir qadamda begona ildizni aniqlaydi va vaqtni tejaydi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-radical", "prompt": "What is the solution of √(2x + 3) = 5?", "options": ["8", "11", "14", "22"], "answer": 1, "explain": "Ikkala tomonni kvadratga ko'taramiz: 2x + 3 = 25, demak 2x = 22 va x = 11. Tekshirish: √25 = 5 ✓."},
+        {"id": "q2", "type": "gap", "skill": "sat-radical", "prompt": "Solve for x: √x + 4 = 7. x = ______", "accepted": ["9"], "explain": "Avval ildizni yakka qoldiramiz: √x = 3. Kvadratga ko'taramiz: x = 9. Tekshirish: √9 + 4 = 3 + 4 = 7 ✓."},
+        {"id": "q3", "type": "mcq", "skill": "sat-radical", "prompt": "What is the solution of x = √(x + 6)?", "options": ["−2", "3", "−2 and 3", "No solution"], "answer": 1, "explain": "Kvadratga ko'taramiz: x² = x + 6, ya'ni x² − x − 6 = 0, (x − 3)(x + 2) = 0. x = −2 ni tekshirsak −2 ≠ √4 = 2, demak begona. Faqat x = 3 qoladi: 3 = √9 ✓."},
+        {"id": "q4", "type": "mcq", "skill": "sat-radical", "prompt": "The valid solutions of √(3x − 5) = x − 1 have what sum?", "options": ["2", "3", "5", "6"], "answer": 2, "explain": "Kvadratga ko'taramiz: 3x − 5 = x² − 2x + 1, ya'ni x² − 5x + 6 = 0, ildizlar 2 va 3. Tekshirish: x = 2 → √1 = 1 ✓; x = 3 → √4 = 2 ✓. Yig'indi 5."},
+        {"id": "q5", "type": "mcq", "skill": "sat-radical", "prompt": "How many solutions does √(x − 3) = −2 have?", "options": ["0", "1", "2", "Infinitely many"], "answer": 0, "explain": "Kvadrat ildiz hech qachon manfiy bo'lmaydi, shuning uchun o'ng tomon manfiy bo'lgan tenglama yechimga ega emas. Kvadratga ko'tarish x = 7 beradi, lekin u begona ildiz."}
+      ]
+    }
+  ]
+}

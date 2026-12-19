@@ -1,0 +1,196 @@
+{
+  "prompts": [
+    {
+      "id": "iwb-01",
+      "task": 1,
+      "title": "Coffee and tea production (bar chart)",
+      "prompt": "The bar chart below shows the amount of coffee and tea produced in four countries in 2015 and 2023, measured in thousands of tonnes.\n\nCoffee (thousands of tonnes):\nBrazil: 2,600 (2015) -> 3,900 (2023)\nVietnam: 1,400 -> 1,800\nColombia: 900 -> 1,100\nKenya: 500 -> 450\n\nTea (thousands of tonnes):\nBrazil: 250 -> 300\nVietnam: 900 -> 1,350\nColombia: 120 -> 180\nKenya: 1,600 -> 2,200\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+      "minWords": 150,
+      "model": "The bar chart compares the production of coffee and tea in Brazil, Vietnam, Colombia and Kenya in 2015 and 2023.\n\nOverall, Brazil was by far the largest coffee producer, whereas Kenya led tea output. Production of both commodities increased over the period, the only exception being coffee in Kenya. Tea output, although far smaller in volume, grew at a faster rate in three of the four countries.\n\nIn 2015, Brazil produced 2,600 thousand tonnes of coffee, almost double Vietnam's 1,400 thousand tonnes and far above Colombia (900) and Kenya (500). By 2023, Brazilian output had risen by half to 3,900 thousand tonnes, while Vietnam reached 1,800. Colombia also grew, from 900 to 1,100, whereas Kenyan coffee production edged down to 450 thousand tonnes.\n\nTea volumes were smaller but followed a similar upward path. Kenya remained the dominant producer, climbing from 1,600 to 2,200 thousand tonnes, while Vietnam recorded the sharpest relative growth, from 900 to 1,350. By contrast, Colombia and Brazil produced modest quantities, at 180 and 300 thousand tonnes respectively in 2023."
+    },
+    {
+      "id": "iwb-02",
+      "task": 2,
+      "title": "Working from home",
+      "prompt": "Some people think that working from home is better for employees than working in an office. To what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+      "minWords": 250,
+      "model": ""
+    },
+    {
+      "id": "iwb-03",
+      "task": 1,
+      "title": "Household recycling rates (table)",
+      "prompt": "The table below shows the percentage of household waste that was recycled in four cities in 2010, 2015 and 2020.\n\nCity | 2010 | 2015 | 2020\nBergen | 38% | 49% | 61%\nLisbon | 22% | 35% | 44%\nOsaka | 55% | 58% | 62%\nCuritiba | 12% | 28% | 40%\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+      "minWords": 150,
+      "model": ""
+    },
+    {
+      "id": "iwb-04",
+      "task": 2,
+      "title": "Taxing unhealthy food",
+      "prompt": "Some people believe that governments should tax unhealthy food and drinks in order to improve public health. Others think that individuals should be free to make their own food choices. Discuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+      "minWords": 250,
+      "model": "Obesity and diet-related illness are placing growing pressure on health systems, and governments are increasingly considering taxes on unhealthy food and drink. While some welcome such measures, others regard them as an unnecessary intrusion. In my view, a carefully designed tax is justified, provided that it is combined with education.\n\nSupporters of taxation argue that price is one of the most effective tools for changing behaviour. Tobacco taxes have reduced smoking in many countries, and the same logic applies to sugary drinks. A tax raises the cost of harmful products, discourages frequent consumption and generates revenue that can fund public health campaigns or subsidise fruit and vegetables. In Mexico, a levy on sugary drinks was followed by a measurable fall in purchases, particularly among low-income households.\n\nOpponents, however, make two strong points. First, they argue that adults should be free to decide what they eat, and that taxing everyday food is paternalistic. Second, such taxes can be regressive: poorer families spend a larger share of their income on food, so a flat tax hits them hardest. There is also a risk that manufacturers simply reformulate products, or that consumers switch to untaxed alternatives rather than improving their diets.\n\nOn balance, I believe the benefits outweigh these concerns. Freedom of choice is important, but it does not extend to creating costs that society must then pay through healthcare. To limit regressive effects, the tax should target only the least healthy products, and the revenue should be recycled into affordable healthy food and nutrition education in schools.\n\nIn conclusion, although food taxes are not a complete solution, they are a practical and defensible part of a wider public health strategy."
+    },
+    {
+      "id": "iwb-05",
+      "task": 1,
+      "title": "Bottled water production (process)",
+      "prompt": "The diagram below shows the process by which bottled drinking water is produced.\n\nStage 1: water is extracted from a reservoir\nStage 2: it passes through a sand filter\nStage 3: it is treated by reverse osmosis, which removes 99% of dissolved solids\nStage 4: calcium and magnesium are added\nStage 5: it is sterilised with ultraviolet light for 40 seconds\nStage 6: it is bottled and labelled at a rate of 1,500 bottles per hour\nStage 7: the bottles are packed and distributed to retailers\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+      "minWords": 150,
+      "model": ""
+    },
+    {
+      "id": "iwb-06",
+      "task": 2,
+      "title": "Growth of international tourism",
+      "prompt": "In many countries, international tourism has grown rapidly over recent decades. Do the advantages of this development outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+      "minWords": 250,
+      "model": ""
+    },
+    {
+      "id": "iwb-07",
+      "task": 1,
+      "title": "Commuting by transport mode (line graph)",
+      "prompt": "The line graph below shows the percentage of commuters in a European city who travelled to work by four different modes of transport between 1990 and 2020.\n\nCar: 55% (1990), 48% (2000), 38% (2010), 30% (2020)\nBus: 25%, 24%, 22%, 21%\nTrain: 15%, 20%, 26%, 29%\nBicycle: 5%, 8%, 14%, 20%\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+      "minWords": 150,
+      "model": ""
+    },
+    {
+      "id": "iwb-08",
+      "task": 2,
+      "title": "Plastic waste in the oceans",
+      "prompt": "The amount of plastic waste entering the world's oceans is increasing every year. What problems does this cause, and what measures could governments and individuals take to address them?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+      "minWords": 250,
+      "model": ""
+    },
+    {
+      "id": "iwb-09",
+      "task": 1,
+      "title": "Tourist arrivals and spending (table)",
+      "prompt": "The table below shows the number of international tourist arrivals and the average spending per visitor in five countries in 2019 and 2023.\n\nCountry | Arrivals 2019 (millions) | Arrivals 2023 (millions) | Spending per visitor 2019 (USD) | Spending per visitor 2023 (USD)\nFrance | 90 | 82 | 650 | 780\nSpain | 84 | 79 | 720 | 850\nItaly | 65 | 58 | 810 | 940\nThailand | 40 | 28 | 1,150 | 1,320\nJapan | 32 | 25 | 1,300 | 1,450\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+      "minWords": 150,
+      "model": "The table compares international tourist arrivals and average spending per visitor in five countries in 2019 and 2023.\n\nOverall, every country received fewer visitors in 2023 than in 2019, yet spending per visitor rose everywhere. France attracted the largest number of tourists, while Japan generated the highest expenditure per head.\n\nIn 2019, France welcomed 90 million arrivals and Spain 84 million, followed by Italy with 65 million, Thailand with 40 million and Japan with 32 million. By 2023 these figures had fallen to 82, 79, 58, 28 and 25 million respectively. Thailand and Japan experienced the steepest declines in relative terms, losing roughly 30% and 22% of their visitors.\n\nSpending moved in the opposite direction. Visitors to Japan spent an average of $1,300 in 2019 and $1,450 in 2023, the highest of the five countries, while Thailand's figure rose from $1,150 to $1,320. The European destinations remained considerably cheaper: France recorded the lowest average expenditure, which increased from $650 to $780, and Italy rose from $810 to $940."
+    },
+    {
+      "id": "iwb-10",
+      "task": 2,
+      "title": "Young people and celebrities",
+      "prompt": "Many young people today admire celebrities such as actors, singers and sports stars more than they admire scientists or teachers. Why is this the case? Is this a positive or negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+      "minWords": 250,
+      "model": "Contemporary culture is saturated with images of actors, singers and footballers, and surveys suggest that many teenagers can name more celebrities than scientists. This imbalance has clear causes, and I consider it largely a negative development, although not entirely so.\n\nThe main reason for the disparity is visibility. Celebrities are promoted by well-funded industries that profit from public attention: record labels, streaming platforms and sports clubs all benefit when a star becomes famous. Scientists and teachers, by contrast, rarely appear in entertainment media, and their work is often technical and slow to produce visible results. Social media reinforces this, because platforms reward striking images and personal stories rather than patient research.\n\nThe consequences are concerning. When admiration is directed mainly at wealth and appearance, young people may underestimate the value of knowledge and public service. Careers in science and teaching can seem unattractive if the most visible role models earn fortunes simply for being well known. Nevertheless, the trend is not wholly harmful. Celebrities often use their platforms for good, raising money for charities or campaigning on issues such as climate change, and most teenagers are capable of distinguishing between entertainment and aspiration.\n\nIn my view, the negative effects predominate, because admiration shapes ambition, and a society that celebrates only fame will struggle to recruit the engineers, doctors and teachers it needs. Schools and broadcasters should therefore give greater prominence to scientists and community workers, so that young people see achievement in many forms.\n\nTo conclude, the dominance of celebrity culture stems from commercial incentives and it risks distorting what teenagers value, although its influence can be balanced by wider public recognition of other professions."
+    },
+    {
+      "id": "iwb-11",
+      "task": 1,
+      "title": "Town centre redevelopment (two maps)",
+      "prompt": "The two maps below show the town centre of Riverton in 2005 and 2025.\n\n2005: a dairy factory stood on the north bank of the river; a fish market was beside the old bridge; a car park occupied the south-west area; open grassland covered the east side; a single narrow road bridge crossed the river.\n\n2025: the factory has been demolished and replaced by apartment blocks; the fish market has become a restaurant; the car park is now a public square with a fountain; the grassland has been developed into a shopping centre; a second four-lane bridge has been built 300 metres downstream.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+      "minWords": 150,
+      "model": ""
+    },
+    {
+      "id": "iwb-12",
+      "task": 2,
+      "title": "Spending on space exploration",
+      "prompt": "Some people argue that governments spend too much money on space exploration and that this money would be better used to improve life on Earth. To what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+      "minWords": 250,
+      "model": ""
+    },
+    {
+      "id": "iwb-13",
+      "task": 1,
+      "title": "Household energy sources (pie charts)",
+      "prompt": "The two pie charts below show the sources of energy used in households in one country in 2005 and 2023.\n\n2005: gas 46%, electricity 24%, oil 18%, wood 10%, solar 2%\n2023: gas 32%, electricity 30%, oil 8%, wood 10%, solar 20%\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+      "minWords": 150,
+      "model": ""
+    },
+    {
+      "id": "iwb-14",
+      "task": 2,
+      "title": "Exams versus continuous assessment",
+      "prompt": "Some people believe that formal examinations are the fairest way to assess students, while others think that continuous assessment throughout a course is better. Discuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+      "minWords": 250,
+      "model": ""
+    },
+    {
+      "id": "iwb-15",
+      "task": 1,
+      "title": "Population aged 65 and over (line graph)",
+      "prompt": "The line graph below shows the percentage of the population aged 65 and over in four countries between 1980 and 2020, with projections for 2040.\n\nJapan: 9% (1980), 12% (1990), 17% (2000), 23% (2010), 29% (2020), 35% (2040 projected)\nGermany: 15%, 15%, 16%, 20%, 22%, 28%\nUK: 15%, 15%, 16%, 17%, 19%, 23%\nBrazil: 4%, 5%, 6%, 8%, 10%, 17%\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+      "minWords": 150,
+      "model": "The line graph shows the proportion of people aged 65 and over in Japan, Germany, the UK and Brazil between 1980 and 2020, with projections to 2040.\n\nOverall, all four countries experienced an ageing population, but Japan's rise was the most dramatic, taking it from the lowest share among the wealthy nations to the highest. Brazil remained the youngest country throughout, although its figure is expected to grow fastest after 2020.\n\nIn 1980, 9% of Japan's population was 65 or older, compared with 15% in both Germany and the UK and only 4% in Brazil. Japanese figures then climbed steadily, reaching 17% in 2000 and 29% by 2020, and they are projected to reach 35% in 2040.\n\nGermany and the UK followed a gentler path. Germany rose from 15% to 22% over the four decades and is forecast to reach 28%, while the UK increased more slowly, from 15% to 19%, with a projected 23%. Brazil doubled from 4% to 10% by 2020 and is expected to accelerate to 17% by 2040, by which time it will have overtaken the UK's 1980 level."
+    },
+    {
+      "id": "iwb-16",
+      "task": 2,
+      "title": "Young people leaving rural areas",
+      "prompt": "In many countries, young people are leaving rural areas to live in cities, and villages are steadily losing their populations. What problems does this cause, and what can be done to address them?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+      "minWords": 250,
+      "model": ""
+    },
+    {
+      "id": "iwb-17",
+      "task": 1,
+      "title": "Teenagers' weekly activities (bar chart)",
+      "prompt": "The bar chart below shows the average number of hours per week that 15-year-old boys and girls in one country spent on five activities in 2023.\n\nWatching TV or streaming: boys 14, girls 12\nSocial media: boys 9, girls 15\nSport: boys 8, girls 5\nReading: boys 3, girls 5\nPaid work: boys 4, girls 2\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+      "minWords": 150,
+      "model": ""
+    },
+    {
+      "id": "iwb-18",
+      "task": 2,
+      "title": "Children owning smartphones",
+      "prompt": "An increasing number of children under the age of twelve now own a smartphone. Do the advantages of this trend outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+      "minWords": 250,
+      "model": "Smartphones are now owned by children of primary school age in many countries, a change that has happened within a single generation. In my judgement, the disadvantages for children under twelve clearly outweigh the advantages.\n\nThe benefits are real but modest. A phone allows parents to contact a child after school and lets the child call for help in an emergency. It also provides access to educational apps, dictionaries and videos, and it can help children stay in touch with relatives who live far away. For a child who walks home alone, this reassurance matters to the whole family. Some schools now set homework that assumes online access, which makes a device practically necessary in certain households.\n\nThe drawbacks, however, are more serious. Screens are designed to hold attention, and young children are particularly vulnerable: excessive use is linked to poor sleep, reduced physical activity and difficulty concentrating at school. Social media exposes children to unrealistic standards of appearance and, in some cases, to bullying that follows them home. There are also safety concerns, since children may share personal information or encounter unsuitable content well before they are mature enough to judge it.\n\nMost importantly, childhood is a short period in which social skills, patience and independent play develop. Time spent on a screen is time not spent on these things, and the habits formed before the age of twelve tend to persist into adolescence.\n\nIn conclusion, while a basic phone can be useful for safety, giving a young child a smartphone with unrestricted internet access creates risks that outweigh the convenience. Parents should delay full access where possible and set firm limits when they do not."
+    },
+    {
+      "id": "iwb-19",
+      "task": 1,
+      "title": "Paper recycling (process)",
+      "prompt": "The diagram below shows how waste paper is recycled.\n\nStage 1: used paper is collected from homes and offices; about 60% of it is recovered\nStage 2: it is sorted by hand into newspapers, cardboard and mixed paper\nStage 3: it is shredded into strips 2 cm wide\nStage 4: the strips are mixed with water and chemicals and heated to 80 degrees Celsius to form pulp\nStage 5: the pulp is screened to remove ink, staples and glue\nStage 6: it is rolled and dried into new paper rolls, each weighing 3 tonnes\nStage 7: the rolls are cut and sent to manufacturers\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+      "minWords": 150,
+      "model": ""
+    },
+    {
+      "id": "iwb-20",
+      "task": 2,
+      "title": "The future of public libraries",
+      "prompt": "Fewer people visit public libraries today than in the past, and many now read books on electronic devices. Why is this happening? What could libraries do to remain relevant in the future?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+      "minWords": 250,
+      "model": ""
+    },
+    {
+      "id": "iwb-21",
+      "task": 1,
+      "title": "Cinema attendance and ticket prices (line graph)",
+      "prompt": "The line graph below shows the number of cinema tickets sold, in millions, and the average ticket price in one country between 2000 and 2020.\n\nTickets sold (millions): 120 (2000), 145 (2005), 130 (2010), 118 (2015), 95 (2020)\nAverage ticket price: 6.00 (2000), 7.50 (2005), 9.00 (2010), 11.50 (2015), 13.00 (2020)\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+      "minWords": 150,
+      "model": "The line graph compares cinema attendance, measured in millions of tickets sold, with the average ticket price in one country between 2000 and 2020.\n\nOverall, ticket prices rose continuously over the two decades, whereas attendance grew until 2005 and then declined steadily. The two trends therefore moved in opposite directions for most of the period.\n\nIn 2000, cinemas sold 120 million tickets at an average price of 6.00. Attendance peaked in 2005 at 145 million, when the average ticket cost 7.50, and then fell gradually to 130 million in 2010 and 118 million in 2015.\n\nMeanwhile, prices continued to climb, reaching 9.00 in 2010 and 11.50 in 2015. Between 2015 and 2020 the fall in attendance accelerated sharply, dropping to 95 million tickets, a decline of around 20% in five years, as the average price rose to 13.00, more than double its 2000 level. By the end of the period, customers were paying over twice as much to watch a film, while sales had fallen by a fifth."
+    },
+    {
+      "id": "iwb-22",
+      "task": 2,
+      "title": "Advertising aimed at children",
+      "prompt": "Some people think that advertising aimed at children under the age of twelve should be banned completely. To what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+      "minWords": 250,
+      "model": ""
+    },
+    {
+      "id": "iwb-23",
+      "task": 1,
+      "title": "Farm income by product (table)",
+      "prompt": "The table below shows the average annual income of farms in one region from five products in 2010 and 2022, in thousands of dollars.\n\nProduct | 2010 | 2022\nDairy | 180 | 240\nWheat | 120 | 95\nVegetables | 60 | 110\nWool | 45 | 30\nFruit | 75 | 90\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+      "minWords": 150,
+      "model": ""
+    },
+    {
+      "id": "iwb-24",
+      "task": 2,
+      "title": "Compulsory community service",
+      "prompt": "Some people believe that all secondary school students should be required to do unpaid community work, such as helping in a charity shop or cleaning a local park. Others think that students should not be forced to do this. Discuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+      "minWords": 250,
+      "model": "Several countries require secondary school students to complete a period of voluntary work, and the policy remains controversial. While critics object to compulsion, I believe that a well-organised programme does more good than harm.\n\nThose who oppose mandatory service argue that volunteering loses its meaning when it is forced. A student who tidies a park only because it is required may resent the task and learn nothing from it. They also point out that teenagers already face heavy academic pressure, and that compulsory hours may fall hardest on those with part-time jobs or caring responsibilities at home.\n\nSupporters, including myself, see the scheme differently. Adolescence is a period when many young people have little contact with the wider community, and a requirement exposes them to people and situations they would not otherwise encounter. Working in a charity shop or assisting elderly residents builds confidence, teamwork and a sense of responsibility that cannot easily be taught in a classroom. It may also reveal career interests: a student who helps in a care home might decide to train as a nurse. Because the work is compulsory, it reaches everyone, rather than only those whose families already value volunteering. Schools that run these schemes also report warmer relationships between students and local residents, which gradually strengthens public trust in young people.\n\nThe practical objections can be answered by design. Schools should offer a wide choice of placements, count the hours flexibly and ensure that no student is penalised for genuine hardship.\n\nIn conclusion, compulsory community service is justified because its social and personal benefits outweigh the loss of free choice, provided that schools implement it sensitively."
+    }
+  ]
+}

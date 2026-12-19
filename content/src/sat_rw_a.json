@@ -1,0 +1,483 @@
+{
+  "lessons": [
+    {
+      "id": "sat-rw-1",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-main-idea",
+      "skillName": "Asosiy fikr",
+      "skillAdvice": "Asosiy fikr — butun matn haqida bitta gap. Detalni unga almashtirmang.",
+      "stage": 1,
+      "order": 101,
+      "minutes": 14,
+      "title": "Asosiy fikr: matn aslida nima demoqchi",
+      "subtitle": "Butun paragrafni bitta gapga jamlash",
+      "video": {"title": "Khan Academy: Main ideas", "query": "Khan Academy SAT reading main idea"},
+      "visual": {"type": "steps", "title": "Asosiy fikrni topish yo'li", "steps": [
+        {"label": "1-qadam", "text": "Birinchi va oxirgi gapni o'qing: muallif qayerdan boshlab, qayerga keladi?"},
+        {"label": "2-qadam", "text": "Har gapning vazifasini belgilang: fon, dalil, misol, xulosa."},
+        {"label": "3-qadam", "text": "Takrorlanuvchi tushunchani bitta gapga jamlang va variantlarni shu gapga solishtiring."}
+      ]},
+      "passage": "For decades, engineers in dry regions assumed that the only way to secure water was to drill deeper wells. In the Turkan basin, however, a community group took a different route: they built small sand dams, low concrete walls across seasonal riverbeds that trap sand and let rainwater collect beneath it. The sand keeps the water from evaporating in the fierce heat, and the stored supply lasts through the dry months. After twelve dams were completed, women who once walked four hours for water reported trips of under thirty minutes, and small vegetable plots appeared beside the riverbeds. The project cost a fraction of a borehole, and local masons, not foreign contractors, did the building.",
+      "explain": [
+        {"type": "p", "text": "Asosiy fikr (main idea) — muallif butun matn orqali yetkazmoqchi bo'lgan yagona xabar. Digital SAT'da bu savol deyarli har bir modulda uchraydi va odatda shunday boshlanadi: 'Which choice best states the main idea of the text?' yoki 'The passage is primarily concerned with...'. Savol sizdan bitta detalni emas, butun paragrafni bitta gapga jamlashni so'raydi."},
+        {"type": "p", "text": "Qanday tanish mumkin: SAT'dagi matn qisqa — 80 dan 120 so'zgacha, ko'pincha bitta paragraf. Asosiy fikr savoli matn ostida yolg'iz turadi va to'rtta variant beriladi. Bu matnlarning tuzilishi odatda bir xil: fon yoki muammo, keyin dalil, oxirida xulosa. Xulosa ko'pincha oxirgi gapda bo'ladi, lekin har doim ham emas — ba'zan muallif bosh gapda xulosa aytib, qolgan matnda uni isbotlaydi."},
+        {"type": "list", "items": [
+          "Matnda bir tushuncha bir necha marta qaytadi — bu mavzu, uni toping.",
+          "Raqam, sana, ism va misollar — bu dalil, asosiy fikr emas.",
+          "To'g'ri javob matnning barcha gaplariga tayanadi, bitta gapga emas.",
+          "Noto'g'ri javob ko'pincha haqiqiy faktni juda tor yoki juda keng qilib aytadi."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Birinchi va oxirgi gapni o'qing: muallif nimadan boshlab, nimaga keladi?",
+          "2. Har gap yoniga bitta so'z yozing: 'fon', 'yechim', 'natija', 'misol'.",
+          "3. Takrorlanuvchi tushunchani ega qilib, 5-6 so'zli gap tuzing.",
+          "4. Har variantni shu gapga solishtiring: qamrovi mos kelmasa, o'chiring."
+        ]},
+        {"type": "example", "title": "Matndan ishlangan misol", "lines": [
+          "'engineers assumed that the only way to secure water was to drill deeper wells' — bu fon, ya'ni qarama-qarshi fikr.",
+          "'sand dams ... trap sand and let rainwater collect beneath it' — yechim qanday ishlaydi.",
+          "'the stored supply lasts through the dry months' — natija.",
+          "'cost a fraction of a borehole ... local masons ... did the building' — xulosani quvvatlovchi dalil.",
+          "Bitta gap: arzon va mahalliy quriladigan qum to'g'onlari qurg'oqchil hududda suvni saqlashning amaliy usuli."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Detal javobi: matnda 'women walked four hours' deyilgan, ammo bu butun matnning fikri emas. (2) Haddan tashqari keng javob: 'suv qurg'oqchil hududlarda muhim' — haqiqat, lekin matn aynan shu haqda emas. (3) Matnga zid javob: 'quduq qum to'g'onidan arzonroq' — matn buning aksini aytadi. (4) Matnda yo'q xulosa: 'barcha quduqlarni yopish kerak' — muallif bunday da'vo qilmaydi."},
+        {"type": "tip", "text": "Variantda 'only', 'always', 'never', 'all' kabi mutlaq so'zlar bo'lsa va matn aynan shuni tasdiqlamasa, javob deyarli hech qachon to'g'ri bo'lmaydi."},
+        {"type": "p", "text": "Imtihon strategiyasi: asosiy fikr savolini variantlardan boshlab yechmang. Avval matnni tez o'qib, o'z xulosangizni 5-6 so'zda shakllantiring, keyin variantlarga qarang — bu sizni 'chiroyli eshitilgan variant' tuzog'idan saqlaydi. Ikki variant qolsa, qaysi biri matnning ko'proq qismini qamrab oladi, o'shani tanlang."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-main-idea", "prompt": "Which choice best states the main idea of the text?", "options": ["Sand dams are the only dependable water source in the Turkan basin.", "A cheap, locally built method of storing rainwater can transform water access in dry regions.", "Boreholes remain the most economical solution for communities in dry regions.", "Women in the Turkan basin spend four hours a day collecting water."], "answer": 1, "explain": "B varianti matnning barcha qismini qamraydi: usul (sand dams), narx (a fraction of a borehole) va natija (suv, vaqt, bog'lar). A variantida 'only' mutlaq so'zi bor va matn buni tasdiqlamaydi; D esa bitta detal, ustiga-ustak o'tmishga tegishli."},
+        {"id": "q2", "type": "mcq", "skill": "sat-main-idea", "prompt": "The passage is primarily concerned with", "options": ["describing a technique and the results it produced in one region.", "comparing water policies in two neighbouring countries.", "persuading readers to become civil engineers.", "criticizing international contractors for their prices."], "answer": 0, "explain": "Matn qum to'g'onlari qanday ishlashini va qanday natija berganini tushuntiradi — bu tavsiflovchi maqsad. D varianti faqat bitta gapga ('not foreign contractors') tayanadi, shuning uchun butun matnning maqsadi emas."},
+        {"id": "q3", "type": "mcq", "skill": "sat-main-idea", "prompt": "Which detail from the passage best supports the idea that the project was affordable?", "options": ["Twelve dams were completed in the basin.", "The sand keeps stored water from evaporating.", "The project cost a fraction of a borehole.", "Women reported trips of under thirty minutes."], "answer": 2, "explain": "Narx haqidagi da'voni faqat 'cost a fraction of a borehole' isbotlaydi. A — hajm, B — texnik sabab, D — vaqt tejalishi; ularning hech biri arzonlikni ko'rsatmaydi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-main-idea", "prompt": "According to the passage, why does the stored water last through the dry months?", "options": ["Concrete walls block direct sunlight.", "Sand reduces evaporation in the heat.", "The dams are refilled by deep wells.", "Vegetable plots shade the riverbeds."], "answer": 1, "explain": "Matn aynan shunday deydi: 'The sand keeps the water from evaporating in the fierce heat'. A va D matnda umuman yo'q, C esa matnga zid, chunki suv quduqdan emas, yomg'irdan yig'iladi."},
+        {"id": "q5", "type": "mcq", "skill": "sat-main-idea", "prompt": "Which statement about the community's role is supported by the passage?", "options": ["Foreign contractors designed and built the dams.", "Local masons carried out the construction.", "The government funded all twelve dams.", "Engineers from the capital supervised each site."], "answer": 1, "explain": "Matn: 'local masons, not foreign contractors, did the building'. Bu mahalliy ishchi kuchini tasdiqlaydi va A ni rad etadi; C va D haqida matnda hech narsa aytilmagan."}
+      ]
+    },
+    {
+      "id": "satrw-detail",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-detail",
+      "skillName": "Detallar (aniq ma'lumot)",
+      "skillAdvice": "Savoldagi kalit so'zni matndan toping va javobni aynan shu gapdan oling.",
+      "stage": 1,
+      "order": 102,
+      "minutes": 12,
+      "title": "Detal savollari: matnda aytilgan aniq fakt",
+      "subtitle": "Kalit so'z bilan matn ichidan javob topish",
+      "video": {"title": "Khan Academy: Detail questions", "query": "Khan Academy SAT reading detail questions"},
+      "visual": {"type": "steps", "title": "Detal savolini yechish", "steps": [
+        {"label": "1-qadam", "text": "Savoldan kalit so'zni ajratib oling (sana, joy, raqam, ot)."},
+        {"label": "2-qadam", "text": "Matnda shu so'z yoki uning sinonimi turgan gapni toping."},
+        {"label": "3-qadam", "text": "Javobni o'sha gapdan oling, xotiradan to'ldirmang."}
+      ]},
+      "passage": "On a mountainside in Svalbard, Norway, a narrow tunnel leads into a sandstone chamber kept at minus eighteen degrees Celsius. This is the Global Seed Vault, which opened in 2008. Its purpose is narrow but vital: it stores duplicates of seeds already held in national collections, so that a crop variety lost to war, flood, or equipment failure might be regrown. The vault does not lend seeds or conduct research; it is a backup, not a library. Boxes remain sealed unless a depositor asks for them, and in 2015 the first such request came from Syria, whose collection in Aleppo had been damaged. A portion of that deposit was returned and planted.",
+      "explain": [
+        {"type": "p", "text": "Detal savoli (detail question) matnda aniq aytilgan ma'lumotni so'raydi: sana, harorat, sabab, kim, qayerda. Bu savolda sizdan talqin emas, matndagi fakt kerak. Shuning uchun u eng 'xolis' savol turi hisoblanadi — javob matnda so'zma-so'z yoki sinonim ko'rinishida mavjud bo'ladi."},
+        {"type": "p", "text": "Qanday tanish mumkin: Savol odatda 'According to the passage...', 'The passage states that...', 'Based on the text...' deb boshlanadi. Bu iboralarni ko'rganingizda darhol kalit so'zni izlang. Agar savolda 'EXCEPT' yoki 'NOT' bo'lsa, bu boshqa savol turi — uchinchi darsda batafsil ko'ramiz, hozir esa ijobiy detal savoliga e'tibor bering."},
+        {"type": "list", "items": [
+          "Kalit so'z — ot, son, sana yoki atoqli ot bo'lishi mumkin.",
+          "Matnda aynan shu so'z bo'lmasligi mumkin: sinonim yoki qayta aytish (paraphrase) izlang.",
+          "Javob odatda bitta gapda, ba'zan ikkita qo'shni gapda turadi.",
+          "Savol tartibi ko'pincha matn tartibiga mos keladi — bu vaqtni tejaydi."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Savoldagi kalit so'zni aylantirib belgilang: 'temperature', 'opened', 'purpose'.",
+          "2. Matnni ko'z bilan skanerlab, shu so'z turgan gapni toping.",
+          "3. Gapni to'liq o'qing — yarim gap ko'pincha tuzoqqa olib keladi.",
+          "4. Variantni gap bilan solishtiring: so'z bir xil, ma'no boshqa bo'lishi mumkin."
+        ]},
+        {"type": "example", "title": "Matndan ishlangan misol", "lines": [
+          "Savol: 'At what temperature is the vault kept?'",
+          "Matndan: 'a sandstone chamber kept at minus eighteen degrees Celsius'.",
+          "Javob: minus eighteen degrees — boshqa hech qanday raqam bu gapda yo'q.",
+          "Savol: 'Why was the 2015 request made?' → 'whose collection in Aleppo had been damaged'."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Raqamni almashtirish: variantda 'minus eight' yoki '2008' (ochilgan yil) taklif qilinadi — savol harorat haqida bo'lsa, yil noto'g'ri. (2) Matnda bor, lekin boshqa narsaga tegishli fakt. (3) Mantiqan to'g'ri, ammo matnda aytilmagan ma'lumot — SAT'da 'true in the real world' muhim emas, faqat matn muhim. (4) So'z bir xil, ma'no kengaytirilgan variant."},
+        {"type": "tip", "text": "Detal savolida javobni eslab qolishga urinmang — har doim matnga qaytib, barmog'ingiz bilan gapni belgilang. Bu 10 soniya vaqt oladi, lekin xatoni yo'q qiladi."},
+        {"type": "p", "text": "Imtihon strategiyasi: detal savoli odatda eng tez yechiladigan savol, shuning uchun modulda birinchi navbatda shularni oling. Agar 30 soniya ichida kalit gap topilmasa, variantlarni o'qib, matndan qaysi biri tasdiqlanishini tekshiring — bu ikkinchi yo'l. Vaqtni tejash uchun matnni to'liq qayta o'qimang."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-detail", "prompt": "According to the passage, the temperature inside the vault is kept at", "options": ["minus eight degrees Celsius.", "minus eighteen degrees Celsius.", "zero degrees Celsius.", "minus eighty degrees Celsius."], "answer": 1, "explain": "Matnda 'kept at minus eighteen degrees Celsius' deyilgan. A varianti raqamning bir qismini o'zgartirgan (eight), bu eng ko'p uchraydigan tuzoq."},
+        {"id": "q2", "type": "mcq", "skill": "sat-detail", "prompt": "The vault's primary function, as described in the passage, is to", "options": ["conduct research on seed genetics.", "lend seeds to farmers each spring.", "hold backup copies of seeds stored in national collections.", "sell rare crop varieties to breeders."], "answer": 2, "explain": "Matn: 'it stores duplicates of seeds already held in national collections' va 'it is a backup, not a library'. A va B matnda aniq rad etilgan ('does not lend seeds or conduct research'), D esa umuman tilga olinmagan."},
+        {"id": "q3", "type": "mcq", "skill": "sat-detail", "prompt": "According to the passage, the first request to withdraw seeds was made because", "options": ["a depositor's collection in Aleppo had been damaged.", "the vault's cooling system had failed.", "a new crop variety had been developed in Norway.", "the Norwegian government needed seeds for export."], "answer": 0, "explain": "Matn: 'the first such request came from Syria, whose collection in Aleppo had been damaged'. B, C va D matnda yo'q — ular real dunyoda mantiqiy tuyulishi mumkin, lekin matn bilan tasdiqlanmaydi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-detail", "prompt": "Which of the following does the passage explicitly say the vault does NOT do?", "options": ["Keep boxes sealed until a depositor asks for them", "Store duplicates of seeds", "Lend seeds or conduct research", "Occupy a chamber inside a sandstone mountain"], "answer": 2, "explain": "Matnda to'g'ridan-to'g'ri 'The vault does not lend seeds or conduct research' deyilgan. A, B va D esa matnda tasdiqlangan faktlar."},
+        {"id": "q5", "type": "mcq", "skill": "sat-detail", "prompt": "In the passage, the vault is best described as", "options": ["a library open to visiting researchers.", "a backup rather than a library.", "a museum of extinct crop varieties.", "a commercial seed company's warehouse."], "answer": 1, "explain": "Muallifning o'z ta'rifi: 'it is a backup, not a library'. A aynan rad etilgan ta'rif, C va D esa matnda umuman aytilmagan."}
+      ]
+    },
+    {
+      "id": "satrw-inference",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-inference",
+      "skillName": "Xulosa chiqarish (inference)",
+      "skillAdvice": "Matnda aytilganidan bir qadam narida turgan xulosani tanlang, ikki qadam emas.",
+      "stage": 1,
+      "order": 103,
+      "minutes": 13,
+      "title": "Inference: aytilmagan, lekin isbotlanadigan xulosa",
+      "subtitle": "Matn dalillaridan mantiqiy xulosa chiqarish",
+      "video": {"title": "Khan Academy: Inferences", "query": "Khan Academy SAT reading inference questions"},
+      "visual": {"type": "steps", "title": "Inference uch qadami", "steps": [
+        {"label": "1-qadam", "text": "Matndagi aniq faktlarni ajratib yozing."},
+        {"label": "2-qadam", "text": "Har variant uchun 'buni qaysi gap isbotlaydi?' deb so'rang."},
+        {"label": "3-qadam", "text": "Dalilsiz qolgan variantni o'chiring; qolganini tanlang."}
+      ]},
+      "passage": "When wildlife biologist Lena Marsh began trapping crows for a nesting study, she wore a rubber mask with a hooked nose. After release, the birds scolded anyone wearing that mask, even a colleague who had never trapped them; pedestrians in ordinary hats were ignored. The behaviour persisted for years and spread to birds that had never been captured. Marsh then wore a second, neutral mask while feeding the same crows, and the scolding stopped within two weeks. She concluded that the birds were not simply reacting to masks in general but keeping track of particular human faces, and that the memory could be revised when experience changed.",
+      "explain": [
+        {"type": "p", "text": "Inference savoli matnda to'g'ridan-to'g'ri aytilmagan, lekin matn dalillaridan mantiqan kelib chiqadigan xulosani so'raydi. Savol ko'pincha 'It can reasonably be inferred that...', 'The passage most strongly suggests...', 'Which conclusion is best supported by the passage?' shaklida bo'ladi. Bu yerda sizning vazifangiz — matn aytgan narsadan bitta mantiqiy qadam nariga o'tish."},
+        {"type": "p", "text": "Qanday tanish mumkin: Inference savoli asosiy fikr savoliga o'xshaydi, ammo farqi katta: asosiy fikr matnning o'zida bor, inference esa matnning 'bo'sh joyini' to'ldiradi. SAT'da to'g'ri inference har doim matndagi kamida bitta aniq gapga tayanadi. Agar variantni himoya qilish uchun 'ehtimol shundaydir' deyishga majbur bo'lsangiz, u noto'g'ri."},
+        {"type": "list", "items": [
+          "To'g'ri xulosa matn dalilidan katta sakrash qilmaydi.",
+          "Xulosa matnning ohangi va mantiqiga mos bo'ladi.",
+          "Variantda yangi, matnda yo'q sabab ('chunki ular och qolgan') paydo bo'lsa — ehtiyot bo'ling.",
+          "Ekstremal so'zlar ('hech qachon', 'butunlay') inference savolida ham xavfli."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Matndagi 3-4 aniq faktni sanab chiqing: niqob, boshqa odamlar, tarqalish, ikkinchi niqob.",
+          "2. Har bir variant uchun dalilni ko'rsating: qaysi gap buni isbotlaydi?",
+          "3. Dalil topilmasa, variantni o'chiring. Bitta dalil yetarli bo'lmasa ham o'chiring.",
+          "4. Qolgan variantni matnning umumiy mantiqi bilan tekshiring."
+        ]},
+        {"type": "example", "title": "Matndan ishlangan misol", "lines": [
+          "Fakt: qoraqarg'alar hech qachon tutmagan odamni ham urishdi → ular niqobni emas, odamni eslab qolgan.",
+          "Fakt: xatti-harakat tutilmagan qushlarga tarqaldi → bu o'rganish, tug'ma qo'rquv emas.",
+          "Fakt: neytral niqobda ovqat berilganda urish to'xtadi → xotira yangi tajriba bilan o'zgaradi.",
+          "Xulosa: qushlar odam yuzini eslab, bahosini yangilay oladi."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Haddan tashqari xulosa: 'qarg'alar barcha niqoblardan qo'rqadi' — matn buning aksini ko'rsatadi. (2) Sabab o'ylab topish: 'qushlar och bo'lgani uchun urishdi' — matnda ovqat va urishish bog'lanmagan. (3) Faktni xulosa deb berish: 'Marsh niqob kiygan' — bu xulosa emas, tafsilot. (4) Inson hissiyotini qushga ko'chirish: 'qushlar adashganini his qildi' — matnda yo'q."},
+        {"type": "tip", "text": "Inference savolida o'zingizni sudya kabi tuting: 'Bu xulosani qaysi dalil isbotlaydi?' — deb so'rang. Javob bitta aniq gap bo'lishi kerak. Bo'lmasa, variant noto'g'ri."},
+        {"type": "p", "text": "Imtihon strategiyasi: inference savolini matnni o'qib bo'lgach darhol yechmang. Avval variantlarni o'qib, 'qaysi biri matnga eng yaqin turadi?' deb qaror qiling, keyin dalilni toping. Vaqt bosimi ostida odam o'z bilimiga tayanadi — bu SAT'da eng qimmat xato, chunki javob faqat matnda."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-inference", "prompt": "The fact that birds that had never been captured also scolded the masked person suggests that", "options": ["the behaviour was learned from other crows rather than innate.", "crows are born with a fear of rubber masks.", "the mask was frightening by design.", "the researchers had trained the birds deliberately."], "answer": 0, "explain": "Matn: 'spread to birds that had never been captured'. Tutunmagan qushlar xatti-harakatni boshqalardan o'zlashtirgan — bu ijtimoiy o'rganish. B varianti tug'ma qo'rquvni nazarda tutadi, lekin u tarqalish faktini tushuntira olmaydi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-inference", "prompt": "Marsh's second experiment, in which she wore a neutral mask while feeding the crows, was designed to test whether", "options": ["crows can distinguish colours at a distance.", "the birds' assessment of a particular person can change with new experience.", "crows prefer food to nesting material.", "masks interfere with the birds' eyesight."], "answer": 1, "explain": "Neytral niqobda ovqat berilgach urish to'xtadi — ya'ni qushlar bahosini yangiladi. Matn oxirida ham shu aytiladi: 'the memory could be revised when experience changed'. A, C, D matnda tekshirilmagan."},
+        {"id": "q3", "type": "mcq", "skill": "sat-inference", "prompt": "It can reasonably be inferred that Marsh's colleague was surprised by the crows' behaviour because the colleague", "options": ["had never trapped the birds.", "wore the same mask as Marsh.", "had fed the birds for several years.", "was a specialist in bird behaviour."], "answer": 0, "explain": "Matn 'even a colleague who had never trapped them' deb ta'kidlaydi. Ajablanishing sababi — odamning hech qanday salbiy tajribasi yo'qligi. B noto'g'ri, chunki urishish aynan niqob kiyganda sodir bo'lgan, bu esa kutilgan narsa."},
+        {"id": "q4", "type": "mcq", "skill": "sat-inference", "prompt": "The passage most strongly suggests that the crows' response depended on", "options": ["the colour of the researchers' clothing.", "recognising individual human faces.", "the season in which the study took place.", "the number of birds in the flock."], "answer": 1, "explain": "Marsh xulosasi: 'keeping track of particular human faces'. Boshqa niqob kiygan odam urilmagan, neytral niqob esa xatti-harakatni o'zgartirgan — bu yuzni tanishga ishora. A, C, D matnda umuman tekshirilmagan."},
+        {"id": "q5", "type": "mcq", "skill": "sat-inference", "prompt": "Which conclusion is best supported by the passage as a whole?", "options": ["Crows cannot tell one mask from another.", "A crow's memory of a person is fixed for life.", "Crows adjust their behaviour on the basis of accumulated experience.", "Crows scold only the people who handle them physically."], "answer": 2, "explain": "Matn ikki bosqichni ko'rsatadi: avval urishish, keyin neytral tajribadan so'ng to'xtash — ya'ni tajriba to'planib, xulq o'zgaradi. B aynan rad etiladi ('memory could be revised'), D esa 'even a colleague' misoli bilan buziladi."}
+      ]
+    },
+    {
+      "id": "satrw-purpose",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-purpose",
+      "skillName": "Muallif maqsadi",
+      "skillAdvice": "Muallif nima qilyapti: isbotlayaptimi, tushuntiryaptimi yoki tanqid qilyaptimi?",
+      "stage": 2,
+      "order": 104,
+      "minutes": 13,
+      "title": "Muallif maqsadi: matn nima uchun yozilgan",
+      "subtitle": "Umumiy maqsad va bitta gapning vazifasi",
+      "video": {"title": "Khan Academy: Author's purpose", "query": "Khan Academy SAT author's purpose rhetorical synthesis"},
+      "visual": {"type": "steps", "title": "Maqsadni aniqlash", "steps": [
+        {"label": "1-qadam", "text": "Matn nima qilyapti: da'vo qilyaptimi yoki tushuntiryaptimi?"},
+        {"label": "2-qadam", "text": "Har gapning vazifasini belgilang: dalil, qarshi fikr, izoh."},
+        {"label": "3-qadam", "text": "Maqsadni fe'l bilan yozing: argue, explain, compare, criticize."}
+      ]},
+      "passage": "Most American cities require every new building to include a minimum number of parking spaces, often one per apartment and sometimes more. These rules are rarely debated, because they look like neutral engineering standards. They are not. A parking minimum is a mandate that tenants buy a car's worth of concrete whether or not they own a car, since the cost of the garage is folded into the rent. In a city where a quarter of households have no vehicle, that mandate quietly transfers money from renters to drivers and pushes new housing onto cheaper land at the edge of town. Several cities that eliminated the requirement have seen new buildings rent for less, with no measurable increase in street congestion. The reform is not anti-car; it is pro-choice.",
+      "explain": [
+        {"type": "p", "text": "Muallif maqsadi (author's purpose) savoli 'matn nima haqda?' emas, 'matn nima qilish uchun yozilgan?' deb so'raydi. Ikki xil ko'rinishda keladi: butun matnning maqsadi (primary purpose) va bitta gap yoki iboraning vazifasi (function). Birinchisi uchun matnning umumiy harakati muhim, ikkinchisi uchun gapning atrofdagi gaplar bilan aloqasi muhim."},
+        {"type": "p", "text": "Qanday tanish mumkin: Savol shakllari: 'The passage is primarily concerned with...', 'The author's main purpose is to...', 'The function of the underlined sentence is to...'. Maqsadni har doim fe'l bilan ifodalang: argue (da'vo qilmoq), explain (tushuntirmoq), compare (taqqoslamoq), criticize (tanqid qilmoq), describe (tasvirlamoq), question (shubha bildirmoq). To'g'ri variant odatda shu fe'llardan biri bilan boshlanadi."},
+        {"type": "list", "items": [
+          "Agar matn bir tomonga og'ib, dalil keltirsa — maqsad isbotlash (argue).",
+          "Agar matn sabab-natijani tushuntirsa — maqsad izohlash (explain).",
+          "Agar matn bitta gap atrofida qurilgan bo'lsa, o'sha gapning vazifasini so'rashadi.",
+          "Maqsad savolida 'to + fe'l' shakli ko'p uchraydi: 'to argue', 'to illustrate'."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Matnning birinchi gapini o'qing: muallif nimani muammo qilib qo'yadi?",
+          "2. Oxirgi gapni o'qing: qanday xulosaga keladi?",
+          "3. O'rtadagi dalillarni ajrating: ular nimani isbotlayapti?",
+          "4. Maqsadni bitta fe'l bilan yozing va shu fe'lga mos variantni tanlang."
+        ]},
+        {"type": "example", "title": "Matndan ishlangan misol", "lines": [
+          "'These rules are rarely debated, because they look like neutral engineering standards. They are not.' — bu gap o'quvchining noto'g'ri tasavvurini tuzatadi.",
+          "'the cost of the garage is folded into the rent' — bu iqtisodiy dalil.",
+          "'Several cities that eliminated the requirement have seen new buildings rent for less' — amaliy dalil.",
+          "Xulosa: maqsad — parking minimumlarini bekor qilishni taklif qilib, ularning yashirin narxini ko'rsatish."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Mavzuni maqsad bilan aralashtirish: 'matn parking haqida' — bu mavzu, maqsad emas. (2) Bitta gapni butun matnning maqsadi deb olish. (3) Matnning ohangini noto'g'ri o'qish: muallif qattiq tanqid qilmayapti, u asosan iqtisodiy dalil keltiryapti. (4) Matnda yo'q auditoriya uchun yozilgan deb hisoblash ('bu matn faqat shahar hokimlari uchun')."},
+        {"type": "tip", "text": "'The function of the sentence is to...' savolida gapni olib tashlab ko'ring: matnda nima yo'qoladi? Aynan shu yo'qolgan narsa gapning vazifasidir."},
+        {"type": "p", "text": "Imtihon strategiyasi: maqsad savolida variantlarni o'qishdan oldin o'zingizga bitta fe'l tanlang. Keyin variantlardan shu fe'lga eng yaqinini oling. Bu usul 'hamma variant mantiqiy tuyuladi' holatini kamaytiradi. Vaqt qolsa, tanlagan javobingizni oxirgi gap bilan tekshiring."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-purpose", "prompt": "The author's main purpose in the passage is to", "options": ["explain the engineering standards used in garage construction.", "argue that cities should stop requiring parking in new buildings.", "compare parking rules in the United States and Europe.", "describe how developers choose land for new housing."], "answer": 1, "explain": "Matn parking minimumlarini tanqid qilib, ularni bekor qilgan shaharlar tajribasini dalil qilib keltiradi va 'pro-choice' deb xulosa qiladi — bu isbotlash (argue). A faqat texnik tafsilotni va'da qiladi, matn esa siyosatni muhokama qiladi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-purpose", "prompt": "The function of the sentence 'They are not' is to", "options": ["correct the assumption that parking rules are neutral standards.", "define a technical term used earlier.", "concede that the author's argument is weak.", "summarise statistical findings from several cities."], "answer": 0, "explain": "'They are not' avvalgi gapdagi 'neutral engineering standards' fikrini rad etadi. Aynan shu vazifa — noto'g'ri tasavvurni tuzatish. B, C, D hech qanday ta'rif, yon berish yoki statistika keltirmaydi."},
+        {"id": "q3", "type": "mcq", "skill": "sat-purpose", "prompt": "The author mentions that 'a quarter of households have no vehicle' mainly to", "options": ["show that the requirement burdens people who do not drive.", "prove that most residents prefer cycling.", "criticise car owners personally.", "predict future changes in the city's population."], "answer": 0, "explain": "Bu raqam 'transfers money from renters to drivers' da'vosini quvvatlaydi: mashinasi yo'q uy xo'jaliklari ham garaj uchun to'laydi. B, C, D raqamning vazifasini emas, mavzudan chetga chiqqan fikrlarni taklif qiladi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-purpose", "prompt": "The final sentence ('The reform is not anti-car; it is pro-choice') serves mainly to", "options": ["concede that cars remain necessary in most cities.", "clarify the proposal's intent and pre-empt the charge of being hostile to drivers.", "introduce a new argument about public transport.", "summarise the history of American parking policy."], "answer": 1, "explain": "Gap reformning maqsadini aniqlashtiradi va 'anti-car' degan ayblovni oldini oladi. A — yon berish emas, B esa aynan himoya; C va D yangi mavzu yoki tarix keltirmaydi."},
+        {"id": "q5", "type": "mcq", "skill": "sat-purpose", "prompt": "The author refers to cities that eliminated the requirement primarily to", "options": ["identify which cities have the highest rents.", "offer evidence that removing the mandate did not increase congestion.", "criticise the planning departments of those cities.", "explain the technical process of building garages."], "answer": 1, "explain": "Bu misol 'no measurable increase in street congestion' da'vosiga dalil bo'ladi, ya'ni qo'rquv asossiz ekanini ko'rsatadi. A, C, D matnda bu funksiyani bajarmaydi."}
+      ]
+    },
+    {
+      "id": "satrw-tone",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-tone",
+      "skillName": "Ohang (tone)",
+      "skillAdvice": "Ohangni so'z tanlovidan toping: muallif qanday his qilyapti, nima demoqchi?",
+      "stage": 2,
+      "order": 105,
+      "minutes": 12,
+      "title": "Ohang va munosabat: muallif nimani his qilyapti",
+      "subtitle": "So'z tanlovi orqali toneni aniqlash",
+      "video": {"title": "Khan Academy: Tone and attitude", "query": "Khan Academy SAT reading tone attitude"},
+      "visual": {"type": "steps", "title": "Toneni aniqlash", "steps": [
+        {"label": "1-qadam", "text": "Kuchli his-tuyg'u bildiruvchi so'zlarni belgilang."},
+        {"label": "2-qadam", "text": "Bu so'zlar ijobiy, salbiy yoki neytral ekanini aniqlang."},
+        {"label": "3-qadam", "text": "Ohangni bitta sifat bilan ayting, keyin variantlardan eng yaqinini tanlang."}
+      ]},
+      "passage": "The last time I saw a passenger pigeon, it was in a drawer. The specimen lay on its back in a museum in Chicago, wings folded like an umbrella someone had given up closing, a paper tag reading 'Extinct, 1914' in handwriting so neat that it seemed to apologise for the news. I had come to the collection to check a single measurement. I stayed an hour. There is a particular silence in rooms where the last of a species is kept, and it is not the silence of an archive; it is the silence of a party that ended while you were in the other room.",
+      "explain": [
+        {"type": "p", "text": "Ohang (tone) — muallifning mavzuga nisbatan hissiy munosabati. SAT'da savol 'The tone of the passage is best described as...' yoki 'The author's attitude toward X can best be described as...' shaklida keladi. Ohang mazmun bilan bir xil narsa emas: bir xil faktni tantanali, achchiq yoki kinoyali ohangda aytish mumkin."},
+        {"type": "p", "text": "Qanday tanish mumkin: Ohangni so'zlar tanlaydi: sifatlar, metaforalar, tinish belgilari va hatto gap uzunligi. 'The specimen lay on its back' — neytral; 'wings folded like an umbrella someone had given up closing' — achchiq va iliq; 'it seemed to apologise for the news' — kinoya. Ohang savolida siz shu kichik ishoralarni yig'ib, bitta umumiy sifat chiqarishingiz kerak."},
+        {"type": "list", "items": [
+          "Ijobiy ohang: admiring, appreciative, hopeful, affectionate.",
+          "Salbiy ohang: critical, dismissive, bitter, alarmed.",
+          "Neytral ohang: detached, clinical, matter-of-fact.",
+          "Murakkab ohang: elegiac, wry, nostalgic, resigned — ikki hisni birlashtiradi."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Matndan 3-4 ta hissiy so'z yoki tasvirni belgilang.",
+          "2. Ularning umumiy yo'nalishini aniqlang: iliq, sovuq, achchiq, hazil.",
+          "3. Variantlardan haddan tashqari kuchli so'zlarni o'chiring (angry, ecstatic).",
+          "4. Qolgan variantni matndagi eng kuchli tasvir bilan tekshiring."
+        ]},
+        {"type": "example", "title": "Matndan ishlangan misol", "lines": [
+          "'like an umbrella someone had given up closing' — tashlab ketilganlik, ehtiyotsizlik tasviri.",
+          "'handwriting so neat that it seemed to apologise' — tartib va yo'qotish o'rtasidagi nomuvofiqlik, yumshoq kinoya.",
+          "'I stayed an hour' — muallifning bog'lanishi, mehr.",
+          "Umumiy ohang: motam va sokin kinoya aralash — elegiac, wry."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Mavzuni ohang deb olish: matn yo'qolish haqida, lekin ohang 'angry' emas — muallif ayblamaydi. (2) Haddan tashqari kuchli variant: 'furious', 'ecstatic' kabi so'zlar qisqa lirik matnga mos emas. (3) Faqat bitta so'zga tayanish: bitta achchiq so'z butun ohangni belgilamaydi. (4) Muallifning emas, matndagi shaxsning hissini tanlash."},
+        {"type": "tip", "text": "Ohang savolida variantlar ko'pincha juftlik bilan keladi: biri juda kuchli, biri juda sovuq. To'g'ri javob odatda o'rtadagi nozik so'z bo'ladi — 'wry', 'resigned', 'measured'."},
+        {"type": "p", "text": "Imtihon strategiyasi: ohang savolini matnni o'qishdan oldin ko'rmaysiz, shuning uchun o'qish paytida hissiy so'zlarni yengil belgilab boring. Bu 5 soniya vaqt oladi, lekin savol kelganda javob tayyor bo'ladi. Agar ikkita variant qolsa, qaysi biri matnning eng kuchli tasviriga tayansa, o'shani tanlang."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-tone", "prompt": "The tone of the passage is best described as", "options": ["celebratory and triumphant.", "elegiac and quietly ironic.", "angry and accusatory.", "clinical and detached."], "answer": 1, "explain": "Muallif yo'qolishni motam ohangida tasvirlaydi (elegiac), lekin 'neat handwriting' va 'party that ended' kabi tasvirlarda sokin kinoya bor. 'Celebratory' mutlaqo zid, 'angry' esa matnda hech kimni ayblamaydi; 'clinical' bo'lsa hissiy tasvirlarni tushuntirmaydi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-tone", "prompt": "The description of the wings as 'an umbrella someone had given up closing' mainly conveys a sense of", "options": ["abandonment and failed care.", "physical damage to the specimen.", "the museum's careless storage methods.", "the author's impatience with the visit."], "answer": 0, "explain": "Tasvir tashlab ketilgan, yopilmagan soyabonni ko'rsatadi — bu tashlab ketish va ehtiyotsizlik hissi. B noto'g'ri, chunki matnda shikast aytilmagan; muallifning sabrsizligi esa 'I stayed an hour' bilan rad etiladi."},
+        {"id": "q3", "type": "mcq", "skill": "sat-tone", "prompt": "The phrase 'handwriting so neat that it seemed to apologise for the news' suggests that the author finds the label", "options": ["surprisingly tidy given the loss it records.", "difficult to read because of its age.", "proof that the extinction was carefully documented.", "irrelevant to the specimen's value."], "answer": 0, "explain": "Muallif tartibli yozuv va ayanchli xabar o'rtasidagi nomuvofiqlikni ta'kidlaydi — bu yumshoq kinoya. B, C, D matnda yo'q; C ayniqsa xato, chunki muallif hujjatlashtirishni maqtamaydi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-tone", "prompt": "The final sentence ('the silence of a party that ended while you were in the other room') mainly conveys", "options": ["the museum's early closing hours.", "a sense of belatedness and irreversible absence.", "the author's dislike of social gatherings.", "the noise made by other visitors."], "answer": 1, "explain": "Ziyofat siz boshqa xonada bo'lganda tugagan — ya'ni siz kech qolgansiz, qaytish yo'q. Bu kechikish va qaytarilmas yo'qotish hissi. A va D so'zma-so'z o'qish, C esa matnda yo'q."},
+        {"id": "q5", "type": "mcq", "skill": "sat-tone", "prompt": "The author's attitude toward the specimen is best characterised as", "options": ["contemptuous.", "tender and attentive.", "indifferent.", "fearful."], "answer": 1, "explain": "Muallif o'lchov uchun kelib, bir soat qoladi va tafsilotlarni mehr bilan tasvirlaydi — 'tender and attentive'. 'Indifferent' 'I stayed an hour' bilan zid, 'contemptuous' va 'fearful' esa matnda hech qanday asosga ega emas."}
+      ]
+    },
+    {
+      "id": "sat-rw-2",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-words",
+      "skillName": "Kontekstdagi so'zlar",
+      "skillAdvice": "So'zning lug'atdagi emas, shu gapdagi ma'nosini tanlang.",
+      "stage": 2,
+      "order": 106,
+      "minutes": 12,
+      "title": "Kontekstdagi so'z ma'nosi",
+      "subtitle": "Birinchi ma'no emas, shu gapdagi ma'no",
+      "video": {"title": "Khan Academy: Words in context", "query": "Khan Academy SAT words in context"},
+      "visual": {"type": "steps", "title": "So'z ma'nosini topish", "steps": [
+        {"label": "1-qadam", "text": "So'z turgan gapni o'qing va o'z so'zingiz bilan almashtirib ko'ring."},
+        {"label": "2-qadam", "text": "Ishora so'zlarni toping: but, yet, because, however."},
+        {"label": "3-qadam", "text": "Har variantni gapga qo'yib o'qing — faqat bittasi mantiqan ishlaydi."}
+      ]},
+      "passage": "Botanist Ana Reyes spent six seasons in the cloud forest, and her field notebooks record a stubborn refusal to generalise: she measured the same forty ferns after every storm. Colleagues found the routine tedious, yet the data eventually overturned a standard assumption, namely that epiphytes draw almost nothing from the air. Reyes showed that fog alone supplied a measurable share of the plants' water. Her writing is spare, almost without adjectives, but the tables are exact. Reviewers who expected a polemical attack on earlier researchers found instead a quiet correction.",
+      "explain": [
+        {"type": "p", "text": "Words in context savoli so'zning lug'atdagi birinchi ma'nosini emas, aynan shu matndagi ma'nosini so'raydi. Savol shunday ko'rinadi: 'As used in the text, ... most nearly means...'. Bu SAT'ning eng ko'p uchraydigan savol turlaridan biri, chunki u bir vaqtning o'zida so'z boyligini va kontekstni o'qishni tekshiradi."},
+        {"type": "p", "text": "Qanday tanish mumkin: Ko'p so'zlarning bir necha ma'nosi bor: 'spare' — zaxira, bo'sh vaqt, ozoda yoki sodda; 'polemical' — bahsga qaratilgan. SAT aynan shu ko'p ma'nolilikdan foydalanadi va noto'g'ri variantlarga so'zning boshqa, ko'pincha kundalik ma'nosini qo'yadi. Shuning uchun savol 'bu so'zning barcha ma'nolarini bilasizmi?' emas, 'bu gapda qaysi ma'no ishlaydi?' deb so'raydi."},
+        {"type": "list", "items": [
+          "So'zni o'z so'zingiz bilan almashtiring: gap buzilmasa, ma'no topilgan.",
+          "Kontekst ishorasi: 'yet', 'but', 'because', 'instead' kabi so'zlar ma'noni toraytiradi.",
+          "Atrofdagi otlar va fe'llar so'zning kimga tegishli ekanini ko'rsatadi (insonga? narsaga?).",
+          "Ohangni hisobga oling: ijobiy, salbiy yoki neytral."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. So'z turgan gapni to'liq o'qing, oldingi va keyingi gapni ham ko'ring.",
+          "2. O'z so'zingiz bilan bo'sh joyni to'ldiring — bu sizning prognozingiz.",
+          "3. Variantlarni o'qing va prognozga eng yaqinini tanlang.",
+          "4. Tanlangan so'zni gapga qo'yib qayta o'qing: ma'no saqlanadimi?"
+        ]},
+        {"type": "example", "title": "Matndan ishlangan misol", "lines": [
+          "'a stubborn refusal to generalise' — bu yerda 'stubborn' salbiy emas: u qat'iy, izchil degani.",
+          "'Colleagues found the routine tedious' — 'yet' qarama-qarshilikni ko'rsatadi, demak tedious = zerikarli, bir xil takrorlanadigan.",
+          "'the data eventually overturned a standard assumption' — overturned = ag'dardi, ya'ni rad etdi.",
+          "'Her writing is spare' — 'almost without adjectives' izohi ma'noni belgilaydi: sodda, ortiqcha bezaksiz."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) So'zning kundalik ma'nosi: 'spare' ni 'zaxira' deb tanlash — gapda bu ma'no ishlamaydi. (2) Sinonim, lekin ohangi boshqa: 'stubborn' o'rniga 'pigheaded' — matn maqtaydi, bu so'z esa kamsitadi. (3) Juda keng variant: 'tedious' o'rniga 'difficult' — qiyinlik haqida gap yo'q. (4) So'zning grammatik shaklini noto'g'ri o'qish: fe'l ma'nosini ot ma'nosi bilan almashtirish."},
+        {"type": "tip", "text": "Kontekst savolida javob ko'pincha eng 'chiroyli' so'z emas, eng mos so'z bo'ladi. Agar variant siz bilmagan so'z bo'lsa, qolgan uchtasini aniq o'chirib ko'ring — ba'zan javob istisno yo'li bilan topiladi."},
+        {"type": "p", "text": "Imtihon strategiyasi: bu savollarni tez yechish mumkin, chunki butun matnni qayta o'qish shart emas. Faqat so'z atrofidagi ikki-uch gap yetarli. Biroq shoshilmang: variantni gapga qo'yib o'qish 3 soniya oladi va noto'g'ri javobning 80 foizini yo'q qiladi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-words", "prompt": "As used in the passage, 'stubborn' most nearly means", "options": ["narrow and prejudiced.", "persistent and unwavering.", "angry and resentful.", "accidental and unplanned."], "answer": 1, "explain": "'A stubborn refusal to generalise' — Reyes o'lchashni qat'iy davom ettiradi, bu maqtov. Shuning uchun 'persistent and unwavering' mos. 'Narrow and prejudiced' salbiy ma'no beradi, matn esa uning izchilligini ta'kidlaydi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-words", "prompt": "As used in the passage, 'tedious' most nearly means", "options": ["physically dangerous.", "dull and repetitive.", "poorly organised.", "expensive to carry out."], "answer": 1, "explain": "Hamkasblar bir xil qirq paporotnikni har bo'rondan keyin o'lchashni 'tedious' deb topadi — bu zerikarli takror. Xavf, tartibsizlik yoki xarajat haqida matnda hech narsa yo'q."},
+        {"id": "q3", "type": "mcq", "skill": "sat-words", "prompt": "As used in the passage, 'overturned' most nearly means", "options": ["physically flipped over.", "delayed until a later date.", "showed to be wrong.", "repeated in a new study."], "answer": 2, "explain": "Ma'lumotlar 'standard assumption'ni ag'dardi — ya'ni uni noto'g'ri deb ko'rsatdi. 'Physically flipped' so'zning jismoniy ma'nosi va bu yerda ishlamaydi; 'repeated' esa mantiqan zid, chunki eski fikr rad etilgan."},
+        {"id": "q4", "type": "mcq", "skill": "sat-words", "prompt": "As used in the passage, 'spare' most nearly means", "options": ["kept as an extra copy.", "plain and economical.", "hesitant and uncertain.", "highly technical."], "answer": 1, "explain": "'Her writing is spare, almost without adjectives' — izoh ma'noni ochib beradi: sodda, ortiqcha bezaksiz. 'Kept as an extra' — 'spare'ning zaxira ma'nosi, bu gapda ishlamaydi; bu eng kuchli chalg'ituvchi variant."},
+        {"id": "q5", "type": "mcq", "skill": "sat-words", "prompt": "As used in the passage, 'polemical' most nearly means", "options": ["combative and argumentative.", "carefully researched.", "brief and unadorned.", "published without a name."], "answer": 0, "explain": "Sharhlovchilar 'polemical attack' kutgan, lekin 'quiet correction' topgan — qarama-qarshilik 'polemical' so'zining tajovuzkor, bahsli ma'nosini ko'rsatadi. 'Carefully researched' maqtov ma'nosi bo'lib, 'attack' so'zi bilan mos kelmaydi."}
+      ]
+    },
+    {
+      "id": "satrw-structure",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-structure",
+      "skillName": "Matn tuzilishi",
+      "skillAdvice": "Avval matn qanday qurilganini aniqlang, keyin gapning vazifasini toping.",
+      "stage": 2,
+      "order": 107,
+      "minutes": 13,
+      "title": "Matn tuzilishi: g'oyalar qanday tartibda keladi",
+      "subtitle": "Taqqoslash, sabab-natija va gipotezalar ketma-ketligi",
+      "video": {"title": "Khan Academy: Text structure", "query": "Khan Academy SAT text structure analysis"},
+      "visual": {"type": "steps", "title": "Tuzilishni aniqlash", "steps": [
+        {"label": "1-qadam", "text": "Har gapning ishini bir so'z bilan yozing: fon, gipoteza, dalil, xulosa."},
+        {"label": "2-qadam", "text": "Gaplar orasidagi bog'lanishni ko'ring: qarama-qarshilikmi, davommi?"},
+        {"label": "3-qadam", "text": "Butun matn sxemasini tanlang: xronologik, taqqoslash, sabab-natija."}
+      ]},
+      "passage": "For a century, the stripes of the zebra were explained as camouflage: against tall grass, the argument went, the bands blur a zebra's outline. Field observations weakened that account, because zebras are most often seen in short grass and on open ground. A second hypothesis, tested in the 1980s, held that stripes confuse biting flies. Experiments with horse-shaped boards painted in stripes supported this, since flies landed on solid-coloured boards far more often. More recently, a third proposal has gained attention, namely that stripes help regulate body temperature by creating small eddies of air. Each explanation has evidence, and none has been shown to exclude the others; the current consensus is that several pressures may have shaped the pattern at once.",
+      "explain": [
+        {"type": "p", "text": "Matn tuzilishi (text structure) savoli matnning arxitekturasini so'raydi: muallif g'oyalarni qanday tartibda joylashtirgan? Savol 'The overall structure of the passage is best described as...', 'The passage is organised primarily by...' yoki 'The function of the third sentence is to...' shaklida keladi. Bu savol mazmunni emas, mazmunning joylashuvini tekshiradi."},
+        {"type": "p", "text": "Qanday tanish mumkin: SAT'dagi tuzilish savollari odatda to'rt sxemadan birini taklif qiladi: xronologik (vaqt bo'yicha), taqqoslash (o'xshashlik/farq), sabab-natija (sabab va oqibat) va da'vo-dalil (fikr, keyin isbot). Ba'zan 'problem-solution' ham uchraydi. Matnning birinchi gapi odatda sxemani ko'rsatadi: 'For a century...' — vaqt; 'Two explanations compete...' — taqqoslash."},
+        {"type": "list", "items": [
+          "Vaqt ishoralari (in 1980, for a century, recently) — xronologik tuzilish.",
+          "Qarama-qarshilik ishoralari (however, yet, weakened) — gipotezalar almashinuvi.",
+          "Raqam va natijalar — da'vo-dalil tuzilishi.",
+          "Oxirgi gap ko'pincha sintez yoki xulosa bo'ladi."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Har gap yoniga vazifa yozing: 'birinchi gipoteza', 'uni rad etuvchi kuzatuv', 'ikkinchi gipoteza', 'sintez'.",
+          "2. Bu yozuvlar ketma-ketligidan sxemani tanlang.",
+          "3. Savol bitta gapning funksiyasini so'rasa, gapni olib tashlab ko'ring: nima yo'qoladi?",
+          "4. Variantlardan faqat sxemaga mos keladiganini qoldiring."
+        ]},
+        {"type": "example", "title": "Matndan ishlangan misol", "lines": [
+          "1-gap: kamuflyaj gipotezasi (birinchi tushuntirish).",
+          "2-gap: kuzatuv bu gipotezani zaiflashtiradi — o'tish nuqtasi.",
+          "3-4-gap: pashshalar gipotezasi va uning tajriba dalili.",
+          "5-gap: harorat gipotezasi — eng yangi taklif.",
+          "6-gap: sintez: bir necha omil birga ta'sir qilgan bo'lishi mumkin."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Matn mazmunini tuzilish deb olish: 'matn zebra chiziqlari haqida' — bu mavzu, tuzilish emas. (2) Ikki gipotezani ko'rib, uchtasini sezmaslik — variant 'two competing theories' deb taklif qiladi, aslida uchtasi bor. (3) Oxirgi gapni e'tiborsiz qoldirish — u ko'pincha butun tuzilishni ochib beradi. (4) 'Chronological' va 'cause-effect' ni aralashtirish: vaqt tartibi bor, lekin asosiy mantiq gipotezalarning sinovdan o'tishi."},
+        {"type": "tip", "text": "Tuzilish savolida 'primarily' so'ziga e'tibor bering. Matnda bir necha element bo'lishi mumkin, lekin faqat bittasi butun matnni tashkil qiladi."},
+        {"type": "p", "text": "Imtihon strategiyasi: tuzilish savolini matnni o'qib bo'lgandan keyin yeching, chunki u butun matnni ko'rishni talab qiladi. Agar vaqt kam bo'lsa, birinchi va oxirgi gapni solishtiring: ular orasidagi masofa matnning harakatini ko'rsatadi. Bu usul 20 soniyada taxminiy javob beradi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-structure", "prompt": "The overall structure of the passage is best described as", "options": ["a chronological review of competing explanations.", "a problem followed by a single solution.", "a comparison of two animal species.", "a personal narrative about field research."], "answer": 0, "explain": "Matn uchta tushuntirishni vaqt tartibida keltiradi: 'For a century', 'tested in the 1980s', 'More recently'. B noto'g'ri, chunki yechim bitta emas, C va D esa matnda umuman yo'q."},
+        {"id": "q2", "type": "mcq", "skill": "sat-structure", "prompt": "The second sentence ('Field observations weakened that account...') functions mainly to", "options": ["introduce the second hypothesis by showing the first was insufficient.", "prove that zebras are difficult to observe.", "summarise the experiments of the 1980s.", "conclude that camouflage plays no role at all."], "answer": 0, "explain": "Bu gap birinchi gipotezani zaiflashtiradi va keyingi gipotezaga o'tishni tayyorlaydi. D juda kuchli xulosa — matn oxirida 'none has been shown to exclude the others' deydi, ya'ni kamuflyaj butunlay inkor etilmaydi."},
+        {"id": "q3", "type": "mcq", "skill": "sat-structure", "prompt": "The experiments with horse-shaped boards are presented in the passage as", "options": ["evidence supporting the fly hypothesis.", "a criticism of the temperature hypothesis.", "proof that zebras avoid open ground.", "an example of camouflage in another species."], "answer": 0, "explain": "Matn: 'Experiments with horse-shaped boards painted in stripes supported this' — 'this' aynan pashsha gipotezasiga ishora qiladi. B noto'g'ri, chunki harorat gipotezasi keyin va alohida keladi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-structure", "prompt": "The final sentence ('Each explanation has evidence...') serves to", "options": ["reject all three hypotheses as unproven.", "suggest that several causes may operate simultaneously.", "introduce a fourth explanation.", "summarise the history of zebra research."], "answer": 1, "explain": "'None has been shown to exclude the others' va 'several pressures may have shaped the pattern at once' — bir necha sabab birga ishlashi mumkinligi aytiladi. A va C matn mazmuniga zid, D esa tarixni emas, xulosani beradi."},
+        {"id": "q5", "type": "mcq", "skill": "sat-structure", "prompt": "Which statement best describes how the passage develops?", "options": ["It states a claim and then refutes it entirely.", "It moves from an older explanation to newer ones and ends with a qualification.", "It compares zebras with horses in order to rank them.", "It describes a single experiment in step-by-step detail."], "answer": 1, "explain": "Matn kamuflyajdan boshlanib, pashsha va harorat gipotezalariga o'tadi, oxirida esa 'bir necha omil' degan ehtiyotkor xulosa bilan tugaydi. A noto'g'ri, chunki inkor to'liq emas; D esa faqat bitta tajribaga tayanadi."}
+      ]
+    },
+    {
+      "id": "satrw-crosstext",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-crosstext",
+      "skillName": "Ikki matn bog'lanishi",
+      "skillAdvice": "Ikki matnning kelishgan va farq qilgan joyini alohida yozib chiqing.",
+      "stage": 3,
+      "order": 108,
+      "minutes": 15,
+      "title": "Cross-text connections: ikki muallifning suhbati",
+      "subtitle": "Ikki qisqa matnni taqqoslash va bog'lash",
+      "video": {"title": "Khan Academy: Cross-text connections", "query": "Khan Academy SAT cross text connections"},
+      "visual": {"type": "steps", "title": "Ikki matnni bog'lash", "steps": [
+        {"label": "1-qadam", "text": "Har matnning asosiy da'vosini bitta gapda yozing."},
+        {"label": "2-qadam", "text": "Umumiy joyni va farqni belgilang."},
+        {"label": "3-qadam", "text": "Ikkinchi muallif birinchisiga qanday javob berishini aniqlang."}
+      ]},
+      "passage": "Text 1: Advocates of returning beavers to upland streams point to the engineering the animals do for free. A single colony can raise the water table, slow flood peaks, and create ponds that hold sediment. In one catchment in Devon, beaver ponds cut a flood peak by nearly a third. For a land manager facing costly concrete defences, the appeal is obvious.\n\nText 2: The benefits are real but unevenly distributed. Beavers do not consult property lines: a dam that stores water upstream can inundate a neighbour's field, and the animals' tunnels weaken embankments. In the Devon case, two farmers lost grazing land before compensation was agreed. Restoration schemes that ignore who bears these costs tend to collapse politically, however sound the ecology.",
+      "explain": [
+        {"type": "p", "text": "Cross-text connections savoli ikkita qisqa matn beradi va ulardan uchinchi, yangi xulosa chiqarishni so'raydi. Savollar odatda shunday: 'How would the author of Text 2 most likely respond to the claim in Text 1?', 'Both authors would most likely agree that...', 'Which statement best describes the relationship between the two texts?'. Bu yerda asosiy ko'nikma — ikki pozitsiyani yonma-yon qo'yish."},
+        {"type": "p", "text": "Qanday tanish mumkin: Birinchi matn odatda bir fikrni himoya qiladi, ikkinchisi esa uni to'ldiradi, cheklaydi yoki rad etadi. SAT'da ikkinchi matn kamdan-kam hollarda to'liq rad etadi; ko'pincha u 'ha, lekin...' modelida keladi. Shuning uchun to'g'ri javob ko'pincha 'agrees with the benefit but adds a concern' tipida bo'ladi."},
+        {"type": "list", "items": [
+          "Har matnning asosiy da'vosini bitta gapga jamlang.",
+          "Umumiy faktlarni ajrating: ikkalasi ham nimani tan oladi?",
+          "Farqni aniqlang: ikkinchi muallif nimani qo'shadi yoki nimaga e'tiroz bildiradi?",
+          "Javob varianti odatda 'Text 2 would qualify / challenge / extend...' shaklida bo'ladi."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Text 1: kim nimani himoya qilyapti? (beverlar foydali, arzon muhandislik).",
+          "2. Text 2: muallif nimani tan oladi, nimani qo'shadi? (foyda real, lekin xarajatlar notekis).",
+          "3. Savol 'response' so'rasa, Text 2 muallifining ovozida gap tuzing.",
+          "4. Variantlarni tekshiring: ikkala matnga ham zid bo'lmaganini tanlang."
+        ]},
+        {"type": "example", "title": "Matndan ishlangan misol", "lines": [
+          "Text 1 da'vosi: beverlar tabiiy muhandis, foyda aniq va arzon.",
+          "Text 2 tan oladi: 'The benefits are real' — bu umumiy joy.",
+          "Text 2 qo'shadi: xarajatlar notekis taqsimlanadi, dehqonlar yerga zarar ko'radi.",
+          "Javob: Text 2 muallifi foydani inkor etmaydi, lekin kim to'laydi degan savolni ko'taradi."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) To'liq rad etish: 'Text 2 argues that beavers should not be reintroduced' — matnda bunday yo'q, u faqat ogohlantiradi. (2) Faqat bitta matnga tayanish: variant Text 1 ni takrorlaydi, lekin savol ikkalasini bog'lashni so'raydi. (3) Muallifning ohangini kuchaytirish: 'Text 2 condemns the scheme' — aslida u ehtiyotkor. (4) Umumiy joyni farq deb olish."},
+        {"type": "tip", "text": "'Both authors would agree' savolida eng ehtiyotkor, eng kam da'vo qiluvchi variant ko'pincha to'g'ri bo'ladi. Ikkala matnda ham tasdiqlangan faktni tanlang, xulosa yoki tavsiyani emas."},
+        {"type": "p", "text": "Imtihon strategiyasi: avval ikkala matnni o'qing, keyin savollarni. Tartib muhim: birinchi matndan keyin darhol javob izlasangiz, ikkinchi matn sizni chalg'itadi. Har matnga 40-50 soniya ajrating, so'ng variantlarni solishtiring. Bu turdagi savol odatda modulning eng qiyin savollaridan biri, lekin tuzilishi juda bashoratli."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-crosstext", "prompt": "Both authors would most likely agree that", "options": ["beaver ponds can reduce flood peaks.", "compensation for affected farmers should be mandatory.", "beavers cause more harm than benefit.", "concrete flood defences are never worth the cost."], "answer": 0, "explain": "Text 1 buni dalil bilan aytadi; Text 2 esa 'The benefits are real' deb boshlanadi. B faqat Text 2 ning tavsiyasi, C matnlarga zid, D esa hech bir matnda aytilmagan."},
+        {"id": "q2", "type": "mcq", "skill": "sat-crosstext", "prompt": "The author of Text 2 would most likely respond to Text 1 by", "options": ["denying that beavers store water upstream.", "accepting the ecological benefits while insisting on addressing who bears the costs.", "arguing that all beaver dams should be removed.", "claiming that the Devon data were fabricated."], "answer": 1, "explain": "Text 2 'benefits are real' deb tan oladi, keyin xarajatlar taqsimotini ko'taradi — bu 'ha, lekin' javobi. A va D matnga zid, C esa juda keskin, matnda bunday talab yo'q."},
+        {"id": "q3", "type": "mcq", "skill": "sat-crosstext", "prompt": "The figure 'nearly a third' in Text 1 is used to", "options": ["quantify the reduction in flood peaks.", "estimate the number of beavers in Devon.", "describe the share of farmers who objected.", "measure the cost of concrete defences."], "answer": 0, "explain": "Gap: 'beaver ponds cut a flood peak by nearly a third' — bu suv toshqini cho'qqisining kamayishi. B, C, D raqamning mazmunini noto'g'ri bog'laydi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-crosstext", "prompt": "Text 2 mentions the two Devon farmers mainly to", "options": ["illustrate that restoration costs fall on specific individuals.", "show that farmers support beaver reintroduction.", "question the accuracy of the Devon measurements.", "explain how beaver tunnels are built."], "answer": 0, "explain": "Dehqonlar yaylov yerini yo'qotgani — xarajat muayyan odamlarga tushishini ko'rsatadigan misol. B matnga zid, C va D esa misolning vazifasi emas."},
+        {"id": "q5", "type": "mcq", "skill": "sat-crosstext", "prompt": "Which statement best describes the relationship between the two texts?", "options": ["Text 2 restates Text 1's argument in different words.", "Text 2 qualifies Text 1's argument by adding a question of distribution.", "Text 2 rejects the evidence presented in Text 1.", "Text 2 shifts the discussion to a completely unrelated topic."], "answer": 1, "explain": "Text 2 foydani inkor etmaydi, lekin xarajatlar kimga tushishini qo'shadi — ya'ni da'voni cheklaydi (qualifies). A takrorlash emas, C dalilni rad etmaydi, D esa mavzu bir xil qoladi."}
+      ]
+    },
+    {
+      "id": "sat-rw-3",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-evidence",
+      "skillName": "Dalil bilan ishlash",
+      "skillAdvice": "Avval da'vodagi kalit fe'lni toping, keyin faqat shu da'voni isbotlovchi dalilni tanlang.",
+      "stage": 3,
+      "order": 109,
+      "minutes": 14,
+      "title": "Command of evidence: da'voga dalil tanlash",
+      "subtitle": "Qaysi topilma da'voni eng kuchli quvvatlaydi?",
+      "video": {"title": "Khan Academy: Command of evidence", "query": "Khan Academy SAT command of evidence"},
+      "visual": {"type": "steps", "title": "Dalil tanlash", "steps": [
+        {"label": "1-qadam", "text": "Da'vodagi natija fe'lini belgilang: kamaytirdi, oshirdi, sabab bo'ldi."},
+        {"label": "2-qadam", "text": "Har variantni da'voga qo'yib ko'ring: bevosita aloqasi bormi?"},
+        {"label": "3-qadam", "text": "Aniq raqam yoki kuzatuvni afzal ko'ring, umumiy gapni emas."}
+      ]},
+      "passage": "In 2019 a district moved its high school start time from 7:25 to 8:40 a.m. Researchers compared attendance and grades for the two years before and two years after the change. Average daily attendance rose from 91 to 94 percent, and the share of students earning at least one D or F fell by a fifth. Notably, the improvement was largest among students who had previously been late most often. The researchers were careful to note that the district also opened a late bus route in the same year, so the attendance gain cannot be attributed to start time alone.",
+      "explain": [
+        {"type": "p", "text": "Command of evidence savolida matn bitta da'vo yoki topilmani beradi va sizdan shu da'voni eng yaxshi quvvatlovchi dalilni tanlashni so'raydi. Savol shakli: 'Which finding, if true, would most directly support the claim?', 'Which quotation best supports the idea that...', 'Which detail most weakens the researchers' conclusion?'. Bu SAT'ning eng ko'p ball olib keladigan savol turi, chunki u mantiqiy aloqani tekshiradi."},
+        {"type": "p", "text": "Qanday tanish mumkin: Da'vo odatda ikki qismdan iborat: nima o'zgardi (natija) va nima sabab bo'ldi (sabab). Dalil faqat shu bog'lanishni isbotlasa, u kuchli hisoblanadi. Mavzuga tegishli, lekin natijani ko'rsatmaydigan fakt — eng ko'p uchraydigan tuzoq. Masalan, 'maktabda yangi avtobus yo'nalishi ochildi' — mavzuga tegishli, lekin davomatni isbotlamaydi."},
+        {"type": "list", "items": [
+          "Da'vodagi kalit fe'lni toping: 'kamaytirdi', 'oshirdi', 'yaxshiladi'.",
+          "Dalil shu fe'lning bajarilishini ko'rsatishi kerak — mavzu emas, natija.",
+          "Raqam, foiz yoki aniq kuzatuv umumiy fikrdan kuchliroq.",
+          "'Most directly support' — eng bevosita, eng kam taxmin talab qiladigan dalil."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Da'voni o'z so'zingiz bilan qayta yozing: 'Kechroq boshlanish davomatni oshirdi'.",
+          "2. Har variant yoniga '+' yoki '−' qo'ying: natijani ko'rsatadimi?",
+          "3. Faqat '+' bo'lgan variantni tanlang; ikkita bo'lsa, bevositaroqini oling.",
+          "4. 'Weaken' savolida esa da'voga zid natijani izlang."
+        ]},
+        {"type": "example", "title": "Matndan ishlangan misol", "lines": [
+          "Da'vo: kechroq boshlanish davomatni yaxshiladi.",
+          "Dalil: 'Average daily attendance rose from 91 to 94 percent' — bevosita natija.",
+          "Kuchsiz dalil: 'the district moved its start time' — bu harakat, natija emas.",
+          "Cheklov: 'a late bus route' ham ochilgan — shuning uchun sabab to'liq isbotlanmagan."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Harakatni natija deb olish: 'vaqt o'zgartirildi' — bu sabab, isbot emas. (2) Mavzuga tegishli, lekin aloqasiz fakt: 'maktabda 1 200 o'quvchi bor'. (3) Haddan tashqari kuchli xulosa: 'bu isloh barcha maktablarda ishlaydi' — matn bunday umumlashtirmaydi. (4) 'Weaken' savolida dalilni emas, qo'shimcha sababni tanlash — ba'zan aynan shu to'g'ri bo'ladi, lekin savolni diqqat bilan o'qing."},
+        {"type": "tip", "text": "Agar variantda 'all', 'proves', 'definitely' bo'lsa, u odatda haddan tashqari kuchli. SAT dalillari ehtiyotkor tilda yoziladi: 'suggests', 'is consistent with', 'may indicate'."},
+        {"type": "p", "text": "Imtihon strategiyasi: bu savolda matnni qayta o'qish shart emas — da'vo va variantlar yetarli. Lekin 'EXCEPT' va 'weaken' savollarini ajratib oling: ular mantiqni teskari qiladi. Har variant yoniga belgi qo'yib chiqish vaqtni tejaydi va xatoni kamaytiradi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-evidence", "prompt": "Which detail from the passage best supports the claim that the schedule change helped the students who had struggled most?", "options": ["The start time moved from 7:25 to 8:40 a.m.", "Average daily attendance rose from 91 to 94 percent.", "The improvement was largest among students previously late most often.", "The district opened a late bus route in the same year."], "answer": 2, "explain": "'Struggled most' guruhini aynan 'previously late most often' guruhi ifodalaydi va o'sha guruhda yaxshilanish eng katta bo'lgan. B umumiy natija, lekin kimga foyda bo'lganini ko'rsatmaydi; bu eng kuchli chalg'ituvchi variant."},
+        {"id": "q2", "type": "mcq", "skill": "sat-evidence", "prompt": "Which finding, if true, would most weaken the researchers' conclusion that the later start time contributed to better attendance?", "options": ["Students reported feeling less rushed in the morning.", "A neighbouring district with no schedule change recorded the same three-point attendance gain.", "The late bus route carried only twelve students a day.", "Some teachers preferred the earlier schedule."], "answer": 1, "explain": "Agar o'zgarishsiz boshqa tumanda ham xuddi shunday o'sish bo'lsa, sabab boshqa joyda — bu kuchli qarshi dalil. C zaiflashtiradi, lekin 12 o'quvchi butun tumanni tushuntirmaydi; D esa didga oid, natijaga aloqasi yo'q."},
+        {"id": "q3", "type": "mcq", "skill": "sat-evidence", "prompt": "The passage mentions the late bus route mainly to", "options": ["acknowledge a factor that limits the study's conclusion.", "prove that transport is the main cause of lateness.", "criticise the district for poor planning.", "explain how students travel to school."], "answer": 0, "explain": "Mualliflar 'the attendance gain cannot be attributed to start time alone' deb cheklovni tan oladi. Bu ilmiy ehtiyotkorlik, tanqid emas; B va D esa matnda aytilmagan."},
+        {"id": "q4", "type": "mcq", "skill": "sat-evidence", "prompt": "Which quotation from the passage provides the most direct evidence of improved academic performance?", "options": ["'moved its high school start time from 7:25 to 8:40 a.m.'", "'the share of students earning at least one D or F fell by a fifth'", "'the improvement was largest among students who had previously been late most often'", "'the district also opened a late bus route'"], "answer": 1, "explain": "D va F baholar ulushi — bevosita akademik natija ko'rsatkichi. A faqat o'zgarishni, C guruh farqini, D esa cheklovni ko'rsatadi."},
+        {"id": "q5", "type": "mcq", "skill": "sat-evidence", "prompt": "Which claim is best supported by the passage as a whole?", "options": ["Later start times guarantee higher grades in every district.", "Later start times are associated with better attendance, though the cause is not fully established.", "The late bus route alone produced the attendance gain.", "Students earning D or F grades were unaffected by the change."], "answer": 1, "explain": "Matn o'sishni ko'rsatadi, lekin sababni to'liq isbotlamaydi ('cannot be attributed to start time alone') — bu ehtiyotkor xulosa. A mutlaq ('guarantee'), C matnga zid, D esa 'fell by a fifth' bilan buziladi."}
+      ]
+    }
+  ]
+}

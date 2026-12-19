@@ -1,0 +1,228 @@
+{
+  "parts": [
+    {
+      "n": 1,
+      "title": "Part 1 — Tanishuv suhbati",
+      "desc": "4–5 daqiqa. Kundalik mavzular bo'yicha qisqa savollar. Har javob 2–4 gap."
+    },
+    {
+      "n": 2,
+      "title": "Part 2 — Cue card",
+      "desc": "1 daqiqa tayyorgarlik, 2 daqiqa monolog. Kartadagi 4 bandni yoriting."
+    },
+    {
+      "n": 3,
+      "title": "Part 3 — Muhokama",
+      "desc": "4–5 daqiqa. Mavhum savollar: fikr bildiring, solishtiring, misol keltiring."
+    }
+  ],
+  "topics": [
+    {
+      "id": "p1-hometown",
+      "part": 1,
+      "title": "Hometown",
+      "questions": [
+        "Where is your hometown?",
+        "What do you like most about your hometown?",
+        "Has your hometown changed much in recent years?",
+        "Would you like to live there in the future?",
+        "What do people usually do for fun in your hometown?"
+      ]
+    },
+    {
+      "id": "p1-study",
+      "part": 1,
+      "title": "Work and study",
+      "questions": [
+        "Do you work or are you a student?",
+        "What do you enjoy most about your studies?",
+        "What would you like to change about your daily routine?",
+        "Do you prefer studying alone or with other people?",
+        "What new skill would you like to learn?"
+      ]
+    },
+    {
+      "id": "p1-hobbies",
+      "part": 1,
+      "title": "Hobbies",
+      "questions": [
+        "What do you like to do in your free time?",
+        "How did you become interested in this hobby?",
+        "Do you spend more time on hobbies now than in the past?",
+        "Is there a hobby you would like to try?",
+        "Do you think hobbies are important for adults?"
+      ]
+    },
+    {
+      "id": "p1-food",
+      "part": 1,
+      "title": "Food",
+      "questions": [
+        "What kind of food do you usually eat?",
+        "Do you enjoy cooking?",
+        "Is there any food you dislike?",
+        "Do you prefer eating at home or in restaurants?",
+        "Have your eating habits changed since you were a child?"
+      ]
+    },
+    {
+      "id": "p1-music",
+      "part": 1,
+      "title": "Music",
+      "questions": [
+        "What kind of music do you like?",
+        "When do you usually listen to music?",
+        "Have you ever learned to play an instrument?",
+        "Is music important in your culture?",
+        "Would you like to go to a live concert?"
+      ]
+    },
+    {
+      "id": "p1-travel",
+      "part": 1,
+      "title": "Travel",
+      "questions": [
+        "Do you enjoy travelling?",
+        "What is the best place you have visited?",
+        "Do you prefer travelling alone or with others?",
+        "How do you usually plan a trip?",
+        "Where would you like to go next?"
+      ]
+    },
+    {
+      "id": "p1-technology",
+      "part": 1,
+      "title": "Technology",
+      "questions": [
+        "How often do you use your phone?",
+        "What app do you use most?",
+        "Do you think people spend too much time online?",
+        "How has technology changed the way you study?",
+        "Could you live without the internet for a week?"
+      ]
+    },
+    {
+      "id": "p1-weather",
+      "part": 1,
+      "title": "Weather and seasons",
+      "questions": [
+        "What is the weather usually like in your country?",
+        "What is your favourite season?",
+        "Does the weather affect your mood?",
+        "Do you prefer hot or cold weather?",
+        "Has the weather changed in recent years?"
+      ]
+    },
+    {
+      "id": "p2-person",
+      "part": 2,
+      "title": "A person who influenced you",
+      "cueCard": "Describe a person who has influenced you.\n\nYou should say:\n- who this person is\n- how you know them\n- what qualities they have\n\nand explain why this person has influenced you.",
+      "followUps": [
+        "Why do you think young people need role models?",
+        "Do celebrities make good role models?",
+        "How can parents influence their children's future?",
+        "Is it important for teachers to be role models?"
+      ]
+    },
+    {
+      "id": "p2-place",
+      "part": 2,
+      "title": "A place you enjoy",
+      "cueCard": "Describe a place where you like to spend time.\n\nYou should say:\n- where it is\n- how often you go there\n- what you do there\n\nand explain why you enjoy it.",
+      "followUps": [
+        "Why do people need places to relax in cities?",
+        "Do public spaces need more government funding?",
+        "Are quiet places easy to find in your city?",
+        "How might public spaces change in the future?"
+      ]
+    },
+    {
+      "id": "p2-journey",
+      "part": 2,
+      "title": "A memorable journey",
+      "cueCard": "Describe a journey you remember well.\n\nYou should say:\n- where you went\n- how you travelled\n- who you went with\n\nand explain why the journey was memorable.",
+      "followUps": [
+        "Why do people enjoy travelling to new places?",
+        "Has travel become too expensive for ordinary people?",
+        "What are the disadvantages of tourism?",
+        "Will virtual travel ever replace real travel?"
+      ]
+    },
+    {
+      "id": "p2-skill",
+      "part": 2,
+      "title": "A skill you learned",
+      "cueCard": "Describe a skill you learned that was difficult at first.\n\nYou should say:\n- what the skill was\n- when and how you learned it\n- how long it took\n\nand explain how you felt when you mastered it.",
+      "followUps": [
+        "Should schools teach practical skills?",
+        "Is it easier to learn new skills when you are young?",
+        "How has the internet changed the way people learn?",
+        "Why do some people give up when a skill is difficult?"
+      ]
+    },
+    {
+      "id": "p2-technology",
+      "part": 2,
+      "title": "A piece of technology",
+      "cueCard": "Describe a piece of technology you use often.\n\nYou should say:\n- what it is\n- how long you have had it\n- what you use it for\n\nand explain why it is important to you.",
+      "followUps": [
+        "Do people depend too much on technology?",
+        "How might technology change education?",
+        "Should children have smartphones?",
+        "What technology do you think will disappear in the future?"
+      ]
+    },
+    {
+      "id": "p2-decision",
+      "part": 2,
+      "title": "A difficult decision",
+      "cueCard": "Describe a difficult decision you had to make.\n\nYou should say:\n- what the decision was\n- who was involved\n- what options you had\n\nand explain how you made the decision.",
+      "followUps": [
+        "Do young people make decisions too quickly?",
+        "Should parents make important decisions for teenagers?",
+        "How can people improve their decision-making skills?",
+        "Is it better to take risks or to be cautious?"
+      ]
+    },
+    {
+      "id": "p3-education",
+      "part": 3,
+      "title": "Education and learning",
+      "questions": [
+        "Do exams accurately measure a student's ability?",
+        "Should university education be free for everyone?",
+        "How will online learning change universities?",
+        "Are teachers still necessary in the age of the internet?",
+        "Should students choose their own subjects at school?",
+        "What is the most useful thing you have learned outside school?"
+      ]
+    },
+    {
+      "id": "p3-technology",
+      "part": 3,
+      "title": "Technology and society",
+      "questions": [
+        "How has social media changed the way people communicate?",
+        "Do the benefits of artificial intelligence outweigh the risks?",
+        "Should governments regulate large technology companies?",
+        "Will remote work become the normal way of working?",
+        "How can older people be helped to use new technology?",
+        "What responsibility do technology companies have for their users' wellbeing?"
+      ]
+    },
+    {
+      "id": "p3-environment",
+      "part": 3,
+      "title": "Environment and responsibility",
+      "questions": [
+        "Who is more responsible for protecting the environment: individuals or governments?",
+        "Should plastic packaging be banned?",
+        "How can cities become more environmentally friendly?",
+        "Why do some people ignore environmental problems?",
+        "Is economic growth compatible with protecting nature?",
+        "What environmental issue is most urgent in your country?"
+      ]
+    }
+  ]
+}

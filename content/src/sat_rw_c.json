@@ -1,0 +1,423 @@
+{
+  "lessons": [
+    {
+      "id": "satrw-fragments",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-fragments",
+      "skillName": "Gap bo'laklari va run-on",
+      "skillAdvice": "Har gapda ega va fe'l borligini tekshiring; ikki mustaqil gapni vergul bilan bog'lamang.",
+      "stage": 4,
+      "order": 119,
+      "minutes": 13,
+      "title": "Fragment, run-on va comma splice",
+      "subtitle": "Gap chegaralarini tiklash",
+      "video": {"title": "Khan Academy: Sentence fragments and run-ons", "query": "Khan Academy SAT sentence fragments run-ons"},
+      "visual": {"type": "steps", "title": "Gapni tekshirish", "steps": [
+        {"label": "1-qadam", "text": "Ega va fe'lni toping: ikkalasi bormi?"},
+        {"label": "2-qadam", "text": "Fikr tugallanganmi? Bog'lovchi bilan boshlangan bo'lsa, davomi bormi?"},
+        {"label": "3-qadam", "text": "Ikki mustaqil gapni nuqta, nuqtali vergul yoki bog'lovchi bilan ajrating."}
+      ]},
+      "explain": [
+        {"type": "p", "text": "To'liq gap uchun uchta shart bor: ega, fe'l va tugallangan fikr. Agar biror qism yetishmasa — bu fragment (gap bo'lagi). Agar ikki mustaqil gap hech qanday belgisiz yoki faqat vergul bilan qo'shilib ketsa — bu run-on yoki comma splice. SAT bu xatolarni deyarli har modulda tekshiradi, chunki ular eng ko'p uchraydigan yozuv xatolaridir."},
+        {"type": "p", "text": "Qanday tanish mumkin: savol 'Which choice completes the text so that it conforms to the conventions of Standard English?' yoki 'Which sentence is a complete sentence?' shaklida keladi. Variantlarda nuqta, nuqtali vergul, bog'lovchi yoki vergul almashadi. Ba'zi variantlar grammatik jihatdan to'g'ri, lekin matnga mantiqan mos kelmaydi — avval tuzilishni, keyin ma'noni tekshiring."},
+        {"type": "list", "items": [
+          "Fragment belgilari: gap 'because', 'although', 'which' bilan boshlanib, davomi yo'q.",
+          "Run-on: ikki fe'l, lekin orasida hech qanday belgi yo'q.",
+          "Comma splice: ikki mustaqil gap faqat vergul bilan bog'langan.",
+          "Tuzatish yo'llari: nuqta, nuqtali vergul, vergul + and/but/so, yoki ergash gapga aylantirish."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Har variantdagi fe'llar sonini sanang.",
+          "2. Ikkita mustaqil fe'l bo'lsa, ular orasida qanday belgi bor?",
+          "3. Belgisiz yoki faqat vergul bo'lsa — xato.",
+          "4. Bog'lovchi bilan boshlangan gapning davomi borligini tekshiring."
+        ]},
+        {"type": "example", "title": "Ishlangan misol", "lines": [
+          "Fragment: 'Although the results were promising.' — 'although' davom talab qiladi.",
+          "To'g'ri: 'Although the results were promising, the team requested more funding.'",
+          "Comma splice: 'The evidence was thin, the jury acquitted.'",
+          "To'g'ri: 'The evidence was thin; the jury acquitted.'"
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Nuqtadan keyin kichik harf bilan boshlash: 'The storm passed. the roads reopened.' (2) Nuqtali verguldan keyin 'and' qo'shish: 'passed; and the roads reopened' — ortiqcha. (3) 'Although ...' ni yakka gap deb qabul qilish. (4) Vergul + bog'lovchi o'rniga faqat bog'lovchi qo'yish: 'passed and the roads reopened' — ba'zi hollarda mumkin, lekin imtihonda vergul talab qilinadi."},
+        {"type": "tip", "text": "Shubha bo'lsa, gapni ikkiga bo'lib o'qing: har bo'lak mustaqil gap bo'lib qolsa, ular orasida nuqta yoki nuqtali vergul kerak. Bo'laklardan biri mustaqil bo'lmasa, vergul yetarli."},
+        {"type": "p", "text": "Imtihon strategiyasi: bu savollar qoidalarga to'liq bo'ysunadi, shuning uchun ularni birinchi o'tishda yechib qo'ying. Har variantni to'liq o'qish shart emas — ko'pincha bitta chegara xatosi yetarli. Vaqt qolsa, tanlagan javobingizni butun gapni o'qib tekshiring."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-fragments", "prompt": "Which of the following is a complete sentence?", "options": ["Because the tide was rising quickly.", "The fishermen pulled their nets in before the tide rose.", "Rising tide and pulled nets along the shore.", "Before the tide rose, the fishermen at the harbour."], "answer": 1, "explain": "B variantida ega ('The fishermen'), fe'l ('pulled') va tugallangan fikr bor. A — ergash gap, C — fe'lsiz ro'yxat, D — 'the fishermen at the harbour' qismida fe'l yo'q, shuning uchun fragment."},
+        {"id": "q2", "type": "mcq", "skill": "sat-fragments", "prompt": "Which sentence contains a comma splice?", "options": ["The evidence was thin, so the jury acquitted the defendant.", "The evidence was thin; the jury acquitted the defendant.", "The evidence was thin, the jury acquitted the defendant.", "The evidence was thin. The jury acquitted the defendant."], "answer": 2, "explain": "C variantida ikki mustaqil gap faqat vergul bilan bog'langan — bu comma splice. A da 'so' bog'lovchisi bor, B da nuqtali vergul, D da nuqta — uchtasi ham to'g'ri."},
+        {"id": "q3", "type": "mcq", "skill": "sat-fragments", "prompt": "Which revision turns 'Although the results were promising' into a complete sentence?", "options": ["Although the results were promising, the team requested more funding.", "Although the results were promising. The team requested more funding.", "Although the results were promising; the team requested more funding.", "Although the results were promising, requesting more funding."], "answer": 0, "explain": "Ergash gap bosh gap bilan vergul orqali bog'lanadi va to'liq fikr hosil bo'ladi. B da nuqta ergash gapni bo'lib yuboradi, C da nuqtali vergul noto'g'ri, D da bosh gapning fe'li yo'q."},
+        {"id": "q4", "type": "mcq", "skill": "sat-fragments", "prompt": "Which sentence is correctly punctuated?", "options": ["The storm passed the roads reopened.", "The storm passed, the roads reopened.", "The storm passed; the roads reopened.", "The storm passed; and the roads reopened."], "answer": 2, "explain": "Nuqtali vergul ikki mustaqil gapni to'g'ri ajratadi. A — run-on (belgi yo'q), B — comma splice, D — nuqtali verguldan keyin 'and' ortiqcha."},
+        {"id": "q5", "type": "mcq", "skill": "sat-fragments", "prompt": "Which of the following is a sentence fragment?", "options": ["The committee met on Tuesday and approved the budget.", "After the committee met on Tuesday and approved the budget.", "The committee, which met on Tuesday, approved the budget.", "Meeting on Tuesday, the committee approved the budget."], "answer": 1, "explain": "B 'After...' bilan boshlanadi va bosh gap yo'q — fikr tugallanmagan, demak fragment. A, C va D da mustaqil gap mavjud, C da qo'shimcha aniqlik, D da esa sifatdosh ibora."}
+      ]
+    },
+    {
+      "id": "satrw-concision",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-concision",
+      "skillName": "Qisqalik (concision)",
+      "skillAdvice": "Ma'no o'zgarmasa, eng qisqa va eng aniq variantni tanlang.",
+      "stage": 4,
+      "order": 120,
+      "minutes": 11,
+      "title": "Concision: ortiqcha so'zlarni olib tashlash",
+      "subtitle": "Wordiness va takrorlanishni yo'q qilish",
+      "video": {"title": "Khan Academy: Concision and wordiness", "query": "Khan Academy SAT concision wordiness"},
+      "visual": {"type": "steps", "title": "Qisqartirish", "steps": [
+        {"label": "1-qadam", "text": "Gapning asosiy ma'nosini bitta gapda ayting."},
+        {"label": "2-qadam", "text": "Takrorlanuvchi va bo'sh so'zlarni belgilang."},
+        {"label": "3-qadam", "text": "Eng qisqa, ma'nosi to'liq variantni tanlang."}
+      ]},
+      "explain": [
+        {"type": "p", "text": "Concision — fikrni ortiqcha so'zlarsiz aytish. SAT'da bu savol 'Which choice is most concise while preserving the meaning?' yoki shunchaki 'Which choice completes the text?' ko'rinishida keladi. Bu yerda eng uzun, eng 'ilmiy' tuyulgan variant ko'pincha noto'g'ri bo'ladi: imtihon aniq va tejamkor yozuvni standart deb hisoblaydi."},
+        {"type": "p", "text": "Qanday tanish mumkin: variantlarning barchasi grammatik jihatdan to'g'ri bo'lishi mumkin, lekin ba'zilari ortiqcha so'z qo'shadi. Klassik belgilar: 'due to the fact that', 'at this point in time', 'the reason ... was because', 'unexpected and surprising' kabi juftliklar. Savol sizdan ma'noni saqlab, ortiqchasini olib tashlashni so'raydi."},
+        {"type": "list", "items": [
+          "'Due to the fact that' → because.",
+          "'At this point in time' → currently yoki now.",
+          "'The reason ... was because' → because.",
+          "'In the event that' → if.",
+          "'Unexpected and surprising' — biri ortiqcha, chunki ma'no bir xil."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Variantlarning ma'nosini solishtiring: farq bormi yoki faqat so'z soni?",
+          "2. Takroriy juftlikni toping (redundancy).",
+          "3. Eng qisqa variant ma'noni to'liq saqlasa — o'shani tanlang.",
+          "4. Qisqa variant ma'no yo'qotsa, keyingi eng qisqasini oling."
+        ]},
+        {"type": "example", "title": "Ishlangan misol", "lines": [
+          "Uzun: 'The reason the experiment failed was because of a leak.'",
+          "Qisqa: 'The experiment failed because of a leak.'",
+          "Uzun: 'At this point in time, the data are not sufficient.'",
+          "Qisqa: 'Currently, the data are insufficient.'"
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Eng uzun variantni 'akademik' deb tanlash — SAT buni aksincha baholaydi. (2) Ma'noni o'zgartiruvchi qisqartma: 'unexpected and surprising' → 'surprising' ma'noni biroz o'zgartiradi, lekin odatda qabul qilinadi; 'not sufficient enough' esa ikki marta inkor. (3) Takroriy so'zni sezmaslik: 'final outcome', 'past history'. (4) Qisqa variant grammatik bo'lmasa, uni tanlash."},
+        {"type": "tip", "text": "Ikki variant qolsa, so'zlar sonini sanang: ma'no bir xil bo'lsa, kamroq so'zli variant deyarli har doim to'g'ri. Bu SAT'ning eng barqaror qoidalaridan biri."},
+        {"type": "p", "text": "Imtihon strategiyasi: concision savoli tez yechiladi, lekin ma'noni tekshirishni unutmang — ba'zan eng qisqa variant muhim tafsilotni olib tashlaydi. Avval ma'noni, keyin uzunlikni solishtiring. Imtihonda bu savollarga 30 soniyadan ko'p vaqt sarflamang."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-concision", "prompt": "Which choice is most concise while preserving the meaning?\n\"The reason the experiment failed was because of a leak.\"", "options": ["The reason for the experiment's failure was because of a leak.", "The experiment failed because of a leak.", "The failure of the experiment was due to the fact of a leak.", "A leak was the reason why the experiment failed to succeed."], "answer": 1, "explain": "B eng qisqa va ma'nosi to'liq: sabab va natija aniq. A va C 'the reason ... was because' va 'due to the fact' ortiqchaligini saqlaydi, D esa 'failed to succeed' bilan ma'noni buzadi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-concision", "prompt": "The committee ___ the plan at its meeting.", "options": ["made a decision to approve", "approved", "came to a decision of approving", "was in approval of"], "answer": 1, "explain": "'Approved' bir so'zda butun ma'noni beradi. A, C va D bir xil fikrni uch-to'rt so'z bilan aytadi — bu SAT'da wordiness hisoblanadi."},
+        {"id": "q3", "type": "mcq", "skill": "sat-concision", "prompt": "Which sentence is most concise?", "options": ["At this point in time, the data are not sufficient.", "Currently, the data are insufficient.", "Right now, at the present time, the data are insufficient.", "The data, at this point in time, are not sufficient enough."], "answer": 1, "explain": "B da 'at this point in time' → 'currently', 'not sufficient' → 'insufficient'. C ikki marta vaqtni takrorlaydi, D esa 'not sufficient enough' bilan qo'sh inkorni yaratadi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-concision", "prompt": "In the sentence \"In the event that the permit arrives, work will begin\", the phrase \"In the event that\" is best replaced by", "options": ["if", "unless", "although", "since"], "answer": 0, "explain": "'In the event that' aynan 'if' ma'nosini beradi, shuning uchun eng qisqa almashtirish — 'if'. 'Unless' ma'noni teskarisiga o'zgartiradi, 'although' va 'since' esa boshqa mantiqiy munosabatni bildiradi."},
+        {"id": "q5", "type": "mcq", "skill": "sat-concision", "prompt": "Which revision removes redundancy without changing the meaning?\n\"The final outcome of the study was unexpected and surprising.\"", "options": ["The final outcome of the study was surprising and unexpected.", "The study's final outcome was an unexpected surprise.", "The outcome of the study was unexpected.", "The final result of the study was both unexpected and surprising."], "answer": 2, "explain": "C 'final' va 'surprising' ortiqchaliklarini olib tashlaydi, ma'no saqlanadi. B 'unexpected surprise' bilan takrorlaydi, A va D esa ikkala ortiqcha so'zni ham qoldiradi."}
+      ]
+    },
+    {
+      "id": "satrw-register",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-register",
+      "skillName": "Uslub va ohang (register)",
+      "skillAdvice": "Akademik matnda so'zlashuv so'zlari va slang ishlatilmaydi — aniq va rasmiy so'z tanlang.",
+      "stage": 4,
+      "order": 121,
+      "minutes": 12,
+      "title": "Style va register: matn ohangini saqlash",
+      "subtitle": "Rasmiy uslub, aniq so'z va izchil ohang",
+      "video": {"title": "Khan Academy: Style and tone in writing", "query": "Khan Academy SAT style register tone"},
+      "visual": {"type": "steps", "title": "Uslubni tekshirish", "steps": [
+        {"label": "1-qadam", "text": "Matn qanday auditoriya uchun yozilganini aniqlang: akademik, rasmiy, ommaviy."},
+        {"label": "2-qadam", "text": "Slang, qisqartma va so'zlashuv so'zlarini belgilang."},
+        {"label": "3-qadam", "text": "Shu ohangni saqlaydigan aniq variantni tanlang."}
+      ]},
+      "explain": [
+        {"type": "p", "text": "Style va register savollari matnning uslubiy izchilligini tekshiradi: akademik maqolada 'gonna', 'pretty good' yoki 'stuff' kabi so'zlar bo'lmasligi kerak. Bu savol grammatika haqida emas, tanlov haqida: to'rt variant ham grammatik jihatdan to'g'ri bo'lishi mumkin, lekin faqat bittasi matnning rasmiy ohangiga mos keladi."},
+        {"type": "p", "text": "Qanday tanish mumkin: savol 'Which choice best maintains the style of the passage?', 'most precise word' yoki 'most appropriate for an academic audience' deb so'raydi. Variantlarda bir xil ma'no turli uslubda beriladi: 'gotta act fast' / 'must act quickly' / 'should hurry'. Vazifa — matnning mavjud ohangini buzmaydigan variantni topish."},
+        {"type": "list", "items": [
+          "Akademik uslub: aniq fe'llar, neytral ohang, birinchi shaxs kam ishlatiladi.",
+          "Slang va qisqartmalar ('gonna', 'kinda', 'stuff') rasmiy matnda noto'g'ri.",
+          "Aniq so'z umumiy so'zdan afzal: 'sediment samples' > 'soil stuff'.",
+          "Ohang butun matnda bir xil bo'lishi kerak — hazil yoki keskinlik kirmasin."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Matnning janrini aniqlang: ilmiy maqola, hisobot, esse.",
+          "2. Variantlardagi so'zlashuv so'zlarini o'chiring.",
+          "3. Qolgan variantlardan eng aniq va neytralini tanlang.",
+          "4. Tanlangan variantni matnning oldingi gapiga qo'shib o'qing: ohang mos keladimi?"
+        ]},
+        {"type": "example", "title": "Ishlangan misol", "lines": [
+          "Registrga mos emas: 'The data don't really tell us much.'",
+          "Mos: 'The data are inconclusive.'",
+          "Registrga mos emas: 'The study looked at a bunch of stuff.'",
+          "Mos: 'The study examined sediment samples from the riverbed.'"
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Slangni 'jonli til' deb tanlash — akademik matnda bu xato. (2) Haddan tashqari murakkab so'zni tanlash: 'utilise' o'rniga 'use' yetarli bo'lsa, 'utilise' sun'iy tuyuladi. (3) Ohangni keskinlashtirish: 'Policymakers must be forced to act' — matn neytral bo'lsa, mos emas. (4) Ma'nosi bir xil, lekin noaniq so'zni tanlash: 'things', 'aspects'."},
+        {"type": "tip", "text": "Register savolida o'zingizga savol bering: 'Bu gapni professor maqolasida ko'rish mumkinmi?' Javob 'yo'q' bo'lsa, variant noto'g'ri."},
+        {"type": "p", "text": "Imtihon strategiyasi: bu savollar odatda tez yechiladi, chunki noto'g'ri variantlar juda sezilarli. Biroq ikkita rasmiy variant qolsa, aniqroq va qisqaroq bo'lganini tanlang. Imtihonda uslub savolini o'tkazib yubormang — ular oson ball."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-register", "prompt": "Which sentence best maintains a formal academic register?", "options": ["The data don't really tell us much.", "The data are inconclusive.", "The data are kinda all over the place.", "The data? Not super helpful."], "answer": 1, "explain": "'The data are inconclusive' neytral, aniq va rasmiy. Qolgan variantlarda so'zlashuv iboralari ('don't really', 'kinda', 'not super helpful') bor, ular akademik matnga mos emas."},
+        {"id": "q2", "type": "mcq", "skill": "sat-register", "prompt": "In a formal report on urban policy, which sentence is most appropriate?", "options": ["Policymakers gotta act fast.", "Policymakers should, like, hurry up.", "Policymakers need to act quickly.", "Policymakers better get a move on."], "answer": 2, "explain": "C rasmiy va aniq. A va D grammatik jihatdan so'zlashuv shakllari ('gotta', 'better'), B esa 'like' bilan to'ldirilgan — ular hisobot uslubini buzadi."},
+        {"id": "q3", "type": "mcq", "skill": "sat-register", "prompt": "Which wording is most precise for an academic essay?", "options": ["The study looked at a bunch of stuff in the soil.", "The study checked out some things.", "The study did a deep dive into soil stuff.", "The study examined sediment samples from the riverbed."], "answer": 3, "explain": "D aniq ob'ektni (sediment samples) va aniq fe'lni (examined) beradi. A, B va C noaniq ('stuff', 'things') va so'zlashuv uslubida — bu akademik yozuvda aniqlikni yo'qotadi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-register", "prompt": "Which opening sentence best suits an academic essay on urban heat?", "options": ["So, cities are, like, really hot these days.", "Urban heat has become a central concern for city planners.", "You won't believe how hot cities get!", "Hot take: cities are hot."], "answer": 1, "explain": "B neytral, aniq va mavzuni rasmiy ohangda kiritadi. Qolgan variantlar blog yoki suhbat uslubida — 'like', undov gaplar va 'hot take' akademik essega mos emas."},
+        {"id": "q5", "type": "mcq", "skill": "sat-register", "prompt": "Which sentence keeps a consistent formal tone in a research summary?", "options": ["The results were encouraging, although the sample was small.", "The results were pretty good, and everyone was stoked.", "The results rocked, though the sample was small.", "The results were awesome but the sample was tiny-ish."], "answer": 0, "explain": "A ehtiyotkor va rasmiy: 'encouraging' va 'although the sample was small' ilmiy cheklovni ko'rsatadi. B, C va D da slang ('stoked', 'rocked', 'awesome') va noaniq qo'shimcha ('tiny-ish') bor."}
+      ]
+    },
+    {
+      "id": "satrw-synthesis",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-synthesis",
+      "skillName": "Ritorik sintez",
+      "skillAdvice": "Notes'dagi barcha muhim fikrlarni bitta aniq gapga jamlang, maqsadni buzadigan qo'shimchalardan qoching.",
+      "stage": 4,
+      "order": 122,
+      "minutes": 14,
+      "title": "Rhetorical synthesis: notes'dan bitta gap",
+      "subtitle": "Bir necha faktni maqsadga mos bitta gapga aylantirish",
+      "video": {"title": "Khan Academy: Rhetorical synthesis", "query": "Khan Academy SAT rhetorical synthesis notes"},
+      "visual": {"type": "steps", "title": "Notes'dan gap tuzish", "steps": [
+        {"label": "1-qadam", "text": "Maqsadni o'qing: ta'kidlash, taqqoslash yoki aniqlashtirish."},
+        {"label": "2-qadam", "text": "Notes'dagi qaysi faktlar maqsadga xizmat qilishini belgilang."},
+        {"label": "3-qadam", "text": "Barcha kerakli faktlarni qamrab olgan bitta gapni tanlang."}
+      ]},
+      "explain": [
+        {"type": "p", "text": "Rhetorical synthesis — bir necha qisqa notes (qayd) beriladi va sizdan shu ma'lumotlarni bitta gapga jamlab, ko'rsatilgan maqsadga erishish so'raladi. Bu savol SAT'ning eng o'ziga xos topshirig'i: siz yangi fakt o'ylab topmaysiz, faqat mavjudlarini tanlab, maqsadga mos tarzda birlashtirasiz."},
+        {"type": "p", "text": "Qanday tanish mumkin: matnda 'The student wants to emphasise...', 'The writer wants to compare...' yoki '...to introduce the topic' kabi maqsad gap bo'ladi, ostida esa 2-4 notes. Variantlar to'rt xil gap: biri maqsadga to'liq mos, boshqalari faqat bitta faktni oladi, ortiqcha xulosa qo'shadi yoki notes'ga zid ma'lumot beradi."},
+        {"type": "list", "items": [
+          "Maqsad fe'lini ajratib oling: emphasise, compare, introduce, qualify, illustrate.",
+          "Notes'dagi har bir faktni raqamlab chiqing va qaysilari maqsadga kerakligini belgilang.",
+          "Variantda notes'da yo'q fakt yoki xulosa bo'lsa — o'chiring.",
+          "'Prove', 'cause' kabi kuchli fe'llar notes'da asos bo'lmasa, xavfli."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Maqsadni o'qing va undan kalit fe'lni yozib oling.",
+          "2. Har bir notening maqsadga aloqasini belgilang: kerak / ortiqcha.",
+          "3. Har variantni tekshiring: qaysi notelar qamrab olingan?",
+          "4. Barcha kerakli notelarni qamrab olgan va ortiqcha da'vo qilmaydigan variantni tanlang."
+        ]},
+        {"type": "example", "title": "Ishlangan misol", "lines": [
+          "Notes: kelp forests absorb wave energy; they shelter juvenile fish; a 2021 survey recorded a 40 percent loss.",
+          "Maqsad: qadr-qimmat va pasayishni birga ko'rsatish.",
+          "To'g'ri: 'Kelp forests absorb wave energy and shelter juvenile fish, yet a 2021 survey recorded a 40 percent loss along the coast.'",
+          "Xato: faqat yo'qotishni aytish (qadr-qimmat yo'qoladi) yoki 'kelp is more valuable than fish nurseries' (notes'da yo'q taqqoslash)."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Bitta noteni qamrab, qolganini tashlab ketish. (2) Notes'da yo'q sabab yoki taqqoslash qo'shish: 'which proves...', 'more important than...'. (3) Maqsadni noto'g'ri o'qish: 'emphasise the loss' so'ralganda faqat foydani yozish. (4) Raqamni noto'g'ri ko'chirish: 40 foizni 40 km deb yozish."},
+        {"type": "tip", "text": "Har variant uchun 'qaysi notelar qamrab olindi?' deb sanang. To'g'ri javob odatda maqsadga tegishli barcha notelarni qamrab oladi, ortiqchasini emas."},
+        {"type": "p", "text": "Imtihon strategiyasi: bu savol uzun ko'rinadi, lekin aslida tez yechiladi — notes qisqa, variantlar bir gap. Avval maqsadni, keyin variantlarni o'qing; notes'ni har variant bilan solishtirish shart emas, faqat qamrovni tekshiring. Vaqtni 60-75 soniya ichida saqlang."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-synthesis", "prompt": "Notes:\n• Kelp forests absorb wave energy.\n• They shelter juvenile fish.\n• A 2021 survey recorded a 40 percent loss along the coast.\n\nThe writer wants to emphasise both the value of kelp forests and their recent decline. Which choice best accomplishes this goal?", "options": ["Kelp forests absorb wave energy and shelter juvenile fish, and a survey was conducted in 2021.", "Kelp forests absorb wave energy and shelter juvenile fish, yet a 2021 survey recorded a 40 percent loss along the coast.", "A 2021 survey recorded a 40 percent loss of kelp forests along the coast.", "Kelp forests, which absorb wave energy, are more valuable than fish nurseries."], "answer": 1, "explain": "B ikkala tomonni ham qamrab oladi: qadr-qimmat (to'lqin energiyasi, baliqlar) va pasayish (40 foiz). A pasayishni tashlab ketadi, C faqat yo'qotishni beradi, D esa notes'da yo'q taqqoslash qo'shadi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-synthesis", "prompt": "Notes:\n• The city added 12 km of protected bike lanes in 2020.\n• Cycling trips rose 18 percent in the same period.\n• Car trips on the same corridors fell 7 percent.\n\nThe writer wants to report the results as related changes without claiming that one caused another. Which choice best accomplishes this goal?", "options": ["The city added 12 km of protected bike lanes in 2020, and cycling rose 18 percent while car trips on those corridors fell 7 percent.", "The city's bike lanes caused cycling to rise and driving to fall.", "In 2020 the city built bike lanes.", "Cycling rose 18 percent, which proves that drivers abandoned their cars."], "answer": 0, "explain": "A uchta faktni ham beradi va 'caused' yoki 'proves' kabi sabab da'vosini qo'shmaydi. B va D sababni isbotlangan deb ko'rsatadi, C esa faqat bitta noteni qamrab oladi."},
+        {"id": "q3", "type": "mcq", "skill": "sat-synthesis", "prompt": "Notes:\n• Marie Tharp mapped the ocean floor in the 1950s.\n• Her maps revealed a mid-ocean ridge.\n• Her work was initially dismissed as 'girl talk'.\n\nThe writer wants to emphasise both Tharp's contribution and the resistance it met. Which choice best accomplishes this goal?", "options": ["Marie Tharp mapped the ocean floor in the 1950s.", "Marie Tharp was dismissed in the 1950s.", "Marie Tharp mapped the ocean floor in the 1950s and revealed a mid-ocean ridge, though her work was initially dismissed as 'girl talk'.", "Marie Tharp's maps were more important than any other maps of the era."], "answer": 2, "explain": "C hissa (xarita, tizma) va qarshilikni ('girl talk') birga beradi. A va B faqat bitta noteni oladi, D esa notes'da yo'q umumiy taqqoslash qo'shadi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-synthesis", "prompt": "Notes:\n• The museum returned 12 artefacts to Benin in 2022.\n• The objects had been taken in 1897.\n• Visitor numbers at the museum rose the following year.\n\nThe writer wants to report the repatriation accurately without suggesting that it caused the rise in visitors. Which choice best accomplishes this goal?", "options": ["The museum returned 12 artefacts in 2022, which caused visitor numbers to rise.", "The museum returned 12 artefacts to Benin.", "The museum's decision to return 12 artefacts in 1897 was widely praised.", "The museum returned 12 artefacts taken in 1897 to Benin in 2022, and visitor numbers rose the following year."], "answer": 3, "explain": "D barcha faktlarni to'g'ri beradi va sabab bog'lanishini da'vo qilmaydi. A sababni o'ylab topadi, B sanani tashlab ketadi, C esa 1897 ni qaytarish sanasi deb noto'g'ri ko'rsatadi."},
+        {"id": "q5", "type": "mcq", "skill": "sat-synthesis", "prompt": "Notes:\n• Solar panels convert sunlight into electricity.\n• Their output falls on cloudy days.\n• Battery storage can bridge short gaps.\n\nThe writer wants to explain a limitation of solar power and a partial solution. Which choice best accomplishes this goal?", "options": ["Solar panels convert sunlight into electricity, but output falls on cloudy days; battery storage can bridge short gaps.", "Solar panels are unreliable and should not be used.", "Solar panels convert sunlight into electricity.", "Batteries store electricity, which is why solar panels work at night."], "answer": 0, "explain": "A cheklovni (bulutli kunlar) va qisman yechimni (batareya) birga beradi. B notes'da yo'q keskin xulosa, C faqat bitta fakt, D esa noto'g'ri sabab ('which is why') qo'shadi."}
+      ]
+    },
+    {
+      "id": "satrw-graphicdata",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-graphic-data",
+      "skillName": "Grafik va jadval ma'lumotlari",
+      "skillAdvice": "Foiz va foiz punktini, ulush va mutlaq miqdorni farqlang — savol aynan qaysinisini so'raydi?",
+      "stage": 4,
+      "order": 123,
+      "minutes": 15,
+      "title": "Grafik ma'lumotlari: foiz, ulush va mutlaq miqdor",
+      "subtitle": "Jadval va diagrammalarni aniq o'qish",
+      "video": {"title": "Khan Academy: Interpreting graphs and tables", "query": "Khan Academy SAT reading graphs tables data"},
+      "visual": {"type": "steps", "title": "Grafikni o'qish", "steps": [
+        {"label": "1-qadam", "text": "Sarlavha va birliklarni o'qing: foizmi, donami, tonnami?"},
+        {"label": "2-qadam", "text": "Savoldagi miqdorni jadvaldan toping."},
+        {"label": "3-qadam", "text": "Ulush o'zgarishini mutlaq miqdor o'zgarishi bilan aralashtirmang."}
+      ]},
+      "passage": "An energy agency tracked how a region generated electricity in 2010 and 2020. The table shows each source's share of total generation.\n\nSource | 2010 | 2020\nCoal | 48% | 27%\nNatural gas | 22% | 33%\nWind | 3% | 19%\nSolar | 1% | 9%\nHydro | 26% | 12%\n\nTotal generation also grew by 15 percent over the decade. The agency notes that coal's share roughly halved while its absolute output fell by about a third, and that wind and solar together now supply a larger share of electricity than coal.",
+      "explain": [
+        {"type": "p", "text": "Grafik va jadval savollari sizdan raqamlarni o'qishni va ularni matndagi da'vo bilan bog'lashni so'raydi. Bu 'miqdoriy dalil' savoliga o'xshaydi, lekin bu yerda asosiy qiyinchilik — o'lchov birliklarini chalkashtirmaslik: foiz, foiz punkti, mutlaq miqdor va ulush bir xil narsa emas. Digital SAT'da bunday savol matn bilan birga kichik jadval yoki diagramma ko'rinishida keladi."},
+        {"type": "p", "text": "Qanday tanish mumkin: jadval sarlavhasi va ustun nomlari savolning kalitini beradi. 'Share of total generation' — bu ulush, ya'ni foiz; 'total generation grew by 15 percent' — bu mutlaq o'sish. Agar ulush 48 foizdan 27 foizga tushsa, bu 21 foiz punkti pasayish, lekin 21 foiz pasayish emas. Imtihon aynan shu farqni tekshiradi."},
+        {"type": "list", "items": [
+          "Foiz punkti (percentage point): ikki foiz orasidagi oddiy ayirma.",
+          "Foiz o'zgarishi: (yangi − eski) / eski × 100.",
+          "Ulush tushishi mutlaq miqdor tushishini anglatmaydi, agar umumiy hajm o'sayotgan bo'lsa.",
+          "Jadvalda yo'q ustun haqida xulosa chiqarmang."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Savol qaysi miqdorni so'rayotganini aniqlang: ulush, mutlaq miqdor yoki o'zgarish.",
+          "2. Jadvaldan kerakli ikki qatorni oling.",
+          "3. Hisoblang: ayirma yoki nisbat.",
+          "4. Variantni natija bilan solishtiring; birlik mos kelmasa, o'chiring."
+        ]},
+        {"type": "example", "title": "Jadvaldan ishlangan misol", "lines": [
+          "Ko'mir ulushi: 48% → 27% — 21 foiz punkti pasayish.",
+          "Tabiiy gaz: 22% → 33% — 11 foiz punkti o'sish.",
+          "Shamol + quyosh: 4% → 28% — ko'mirdan (27%) kattaroq ulush.",
+          "Agar 2020 da umumiy ishlab chiqarish 500 TWh bo'lsa, ko'mir ≈ 135 TWh."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) '21 foiz pasayish' deb aytish — aslida 21 foiz punkti. (2) Ulushga qarab mutlaq miqdorni taxmin qilish: gidro ulushi 26% dan 12% ga tushdi, lekin umumiy hajm o'sgani uchun mutlaq tushishni alohida hisoblash kerak. (3) Eng katta ulushni 'eng katta o'sish' deb o'qish. (4) Jadvalda yo'q davr haqida xulosa chiqarish."},
+        {"type": "tip", "text": "Jadval savolida hisob-kitobni qog'ozga yozing: '2020: 27% × 500 = 135'. Yodda hisoblash imtihon stressida xatoga olib keladi, ayniqsa foiz punkti va foiz o'zgarishi aralashganda."},
+        {"type": "p", "text": "Imtihon strategiyasi: bu savolga 70-90 soniya ajrating — raqam bilan ishlash vaqt oladi. Avval savolni o'qing, keyin jadvalning faqat kerakli qatorlariga qarang. Javobni tanlagach, birlikni yana bir marta tekshiring: foizmi yoki punktmi — bu ikki so'z butun javobni o'zgartiradi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-graphic-data", "prompt": "Which statement is best supported by the table?", "options": ["Coal's share of generation more than halved between 2010 and 2020.", "In 2020, wind and solar together supplied a larger share than coal.", "Natural gas supplied the same share in both years.", "Hydro's share of generation rose over the decade."], "answer": 1, "explain": "2020 da shamol va quyosh 19% + 9% = 28%, ko'mir esa 27% — matn ham shuni tasdiqlaydi. A noto'g'ri, chunki 48% dan yarmi 24%, ko'mir esa 27% da qoldi; D esa 26% → 12% pasayish bilan rad etiladi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-graphic-data", "prompt": "Between 2010 and 2020, natural gas's share of generation", "options": ["fell by 11 percentage points.", "rose by 11 percentage points.", "doubled.", "remained unchanged."], "answer": 1, "explain": "22% dan 33% gacha — 11 foiz punkti o'sish. 'Fell' variantida yo'nalish xato, 'doubled' noto'g'ri (22 ning ikki baravari 44%), 'unchanged' esa jadvalga zid."},
+        {"id": "q3", "type": "mcq", "skill": "sat-graphic-data", "prompt": "The passage states that coal's absolute output fell by about a third even though total generation grew by 15 percent. This implies that", "options": ["coal plants stopped operating entirely.", "total electricity demand declined over the decade.", "other sources grew fast enough to replace coal and supply additional demand.", "coal remained the region's largest source in 2020."], "answer": 2, "explain": "Umumiy hajm o'sgan, ko'mir essa kamaygan — demak boshqa manbalar ko'mirning o'rnini bosib, qo'shimcha talabni ham qoplagan. A mutlaq, C jadvalga zid, D esa 27% ko'mir va 28% shamol-quyosh bilan rad etiladi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-graphic-data", "prompt": "If total generation in 2020 was 500 TWh, approximately how much electricity did coal generate?", "options": ["108 TWh", "135 TWh", "165 TWh", "240 TWh"], "answer": 1, "explain": "500 × 0.27 = 135 TWh. 240 TWh — 48% (2010 ulushi) bilan hisoblangan xato; 165 TWh esa 33% (gaz ulushi) bilan aralashtirilgan variant."},
+        {"id": "q5", "type": "mcq", "skill": "sat-graphic-data", "prompt": "A student claims that hydroelectric output stayed stable over the decade. The table best refutes this claim by showing that", "options": ["hydro's share fell from 26 to 12 percent while total generation grew by 15 percent.", "hydro was the largest source in 2010.", "coal's share also declined over the same period.", "wind and solar grew quickly between 2010 and 2020."], "answer": 0, "explain": "Ulushning keskin tushishi va umumiy hajmning o'sishi birgalikda mutlaq ishlab chiqarish kamayganini ko'rsatadi. B, C va D haqiqiy faktlar, lekin ular gidroenergiya barqarorligi haqidagi da'voni rad etmaydi."}
+      ]
+    },
+    {
+      "id": "satrw-multimeaning",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-multi-meaning",
+      "skillName": "Ko'p ma'noli so'zlar",
+      "skillAdvice": "Tanish so'zning birinchi ma'nosiga tayanmang — gapdagi vazifasini aniqlang.",
+      "stage": 4,
+      "order": 124,
+      "minutes": 13,
+      "title": "Ko'p ma'noli so'zlar: bir so'z, besh ma'no",
+      "subtitle": "Kontekst orqali ikkinchi darajali ma'noni topish",
+      "video": {"title": "Khan Academy: Multiple-meaning words", "query": "Khan Academy SAT words with multiple meanings"},
+      "passage": "The committee's brief was narrow: to decide whether the charge for mooring at the harbour should rise. Counsel for the harbour argued that the fee had not kept pace with maintenance costs and produced a table of expenses going back a decade. The residents' representative, a retired teacher, spoke without notes and, for a time, held the room. Her point was simple: the harbour was a public trust, not a business. Even the chair, who had come intending to raise the fee, conceded that the argument mattered.",
+      "visual": {"type": "steps", "title": "Ma'noni aniqlash", "steps": [
+        {"label": "1-qadam", "text": "So'zning barcha ma'nolarini eslang."},
+        {"label": "2-qadam", "text": "Gapdagi atrofdagi so'zlarga qarang: kim, nima, qanday fe'l?"},
+        {"label": "3-qadam", "text": "Har variantni gapga qo'yib o'qing."}
+      ]},
+      "explain": [
+        {"type": "p", "text": "Ko'p ma'noli so'zlar SAT'ning sevimli materiali: 'table' — stol ham, jadval ham; 'charge' — ayblov, to'lov, hujum; 'brief' — qisqa yoki topshiriq. Bunday savollarda siz so'zni bilasiz, lekin noto'g'ri ma'noni tanlash xavfi katta. Vazifa — gapdagi aniq vazifani aniqlash, lug'atdagi birinchi ma'noni emas."},
+        {"type": "p", "text": "Qanday tanish mumkin: savol 'As used in the text, ... most nearly means...' shaklida keladi va so'z ko'pincha oddiy, kundalik so'z bo'ladi. Aynan shu narsa chalg'itadi: o'quvchi 'men bu so'zni bilaman' deb tez javob beradi va birinchi ma'noni tanlaydi. To'g'ri javob esa ko'pincha ikkinchi yoki uchinchi ma'no bo'ladi."},
+        {"type": "list", "items": [
+          "So'zning turkumini aniqlang: otmi, fe'lmi, sifatmi?",
+          "Atrofdagi so'zlar ma'noni toraytiradi: 'a table of expenses' — raqamlar ro'yxati.",
+          "'Held the room' — jismonan ushlash emas, diqqatni ushlab turish.",
+          "Variantlar ko'pincha so'zning boshqa ma'nolarini taklif qiladi — bu tuzoq."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. So'z turgan gapni va oldingi gapni o'qing.",
+          "2. So'zning turkumini aniqlang.",
+          "3. O'z so'zingiz bilan almashtiring va gapni qayta o'qing.",
+          "4. Faqat ma'no saqlanadigan variantni tanlang."
+        ]},
+        {"type": "example", "title": "Ishlangan misol", "lines": [
+          "'The committee's brief was narrow' — bu yerda 'brief' topshiriq, vazifa ma'nosida.",
+          "'the charge for mooring' — to'lov, ayblov emas.",
+          "'a table of expenses' — raqamlar jadvali, mebel emas.",
+          "'held the room' — diqqatni ushlab turdi."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Birinchi ma'noni tanlash: 'charge' = ayblov, lekin gapda to'lov. (2) So'z turkumini o'zgartirish: ot ma'nosini fe'l o'rniga qo'yish. (3) Sinonim, lekin ohangi boshqa: 'held' o'rniga 'gripped'. (4) Kontekstni e'tiborsiz qoldirib, lug'at bilimiga tayanish."},
+        {"type": "tip", "text": "Har variantni gapga qo'yib ko'ring. To'g'ri javob gapda 'tabiiy' eshitiladi; noto'g'ri javob esa grammatik jihatdan o'tib ketsa ham, ma'no g'alati bo'lib qoladi."},
+        {"type": "p", "text": "Imtihon strategiyasi: bu savollar odatda tez yechiladi, lekin birinchi ma'no tuzog'i kuchli. Shuning uchun har doim variantni gapga qo'yib o'qing. Imtihonda 40-50 soniya yetadi; agar ikkita variant qolsa, qaysi biri atrofdagi so'zlar bilan ko'proq mos keladi, o'shani tanlang."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-multi-meaning", "prompt": "As used in the passage, 'brief' most nearly means", "options": ["short in duration.", "the task assigned to the group.", "a written summary of a legal case.", "abrupt in manner."], "answer": 1, "explain": "'The committee's brief was narrow: to decide whether...' — ikki nuqtadan keyingi izoh ma'noni ochadi: bu topshiriq, vazifa. 'Short in duration' eng kuchli chalg'ituvchi, chunki 'brief' ning eng mashhur ma'nosi, lekin gapda vaqt haqida gap yo'q."},
+        {"id": "q2", "type": "mcq", "skill": "sat-multi-meaning", "prompt": "As used in the passage, 'charge' most nearly means", "options": ["an accusation of wrongdoing.", "a sudden attack.", "a fee for a service.", "responsibility for someone's care."], "answer": 2, "explain": "Gap: 'the charge for mooring at the harbour' va keyin 'the fee had not kept pace' — bu to'lov. 'An accusation' birinchi ma'no bo'lib, kontekstda sud yoki ayblov yo'q."},
+        {"id": "q3", "type": "mcq", "skill": "sat-multi-meaning", "prompt": "As used in the passage, 'table' most nearly means", "options": ["a piece of furniture.", "a formal proposal.", "a set of figures arranged in rows.", "a group of advisors."], "answer": 2, "explain": "'A table of expenses going back a decade' — raqamlar ro'yxati. 'A piece of furniture' — so'zning eng keng tarqalgan ma'nosi, lekin xarajatlar haqidagi gapda ishlamaydi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-multi-meaning", "prompt": "As used in the passage, 'held' most nearly means", "options": ["gripped with the hands.", "delayed deliberately.", "contained within limits.", "kept the attention of those present."], "answer": 3, "explain": "'Spoke without notes and, for a time, held the room' — nutq kontekstida bu diqqatni ushlab turish. 'Gripped with the hands' jismoniy ma'no bo'lib, notiqlik haqidagi gapda mos emas."},
+        {"id": "q5", "type": "mcq", "skill": "sat-multi-meaning", "prompt": "As used in the passage, 'mattered' most nearly means", "options": ["had physical weight.", "was disputed in writing.", "was important.", "was counted in the vote."], "answer": 2, "explain": "Rais 'the argument mattered' deb tan oladi — ya'ni dalil muhim edi. 'Had physical weight' so'zning moddiy ma'nosi bo'lib, mavhum 'argument' bilan ishlamaydi."}
+      ]
+    },
+    {
+      "id": "satrw-strategy",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-strategy",
+      "skillName": "O'qish strategiyasi",
+      "skillAdvice": "Savolni avval o'qing, keyin matndan faqat kerakli joyni skanerlang.",
+      "stage": 4,
+      "order": 125,
+      "minutes": 14,
+      "title": "Skim, scan, eliminate: o'qishni boshqarish",
+      "subtitle": "Vaqtni tejaydigan uch strategiya",
+      "video": {"title": "Khan Academy: Reading strategies for the SAT", "query": "Khan Academy SAT reading strategies skim scan eliminate"},
+      "visual": {"type": "steps", "title": "Uch strategiya", "steps": [
+        {"label": "1-qadam", "text": "Skim: matnning mavzusi va tuzilishini 30 soniyada ko'rib chiqing."},
+        {"label": "2-qadam", "text": "Scan: savoldagi kalit so'zni matndan toping."},
+        {"label": "3-qadam", "text": "Eliminate: ikkita aniq noto'g'ri variantni darhol o'chiring."}
+      ]},
+      "passage": "The Antikythera mechanism, recovered from a shipwreck in 1901, is often called the world's first analogue computer. For decades its purpose puzzled scholars. In 1974, Derek de Solla Price argued that the bronze gears modelled the motions of the sun and moon. Later imaging in 2006 revealed inscriptions describing eclipses and the timing of the Olympic games, and a 2021 study reconstructed the front display as a planetarium showing the positions of five planets. The device was probably made around 150 BCE, though its exact origin remains unknown. What is clear is that its maker commanded astronomical knowledge far beyond what historians once assumed for the period.",
+      "explain": [
+        {"type": "p", "text": "O'qish strategiyasi — matnni qanday o'qishni boshqarish. Uch asosiy ko'nikma bor: skim (tez ko'rib chiqish), scan (aniq ma'lumotni izlash) va eliminate (variantlarni bosqichma-bosqich o'chirish). Digital SAT'da har savolga o'rtacha 71 soniya to'g'ri keladi, shuning uchun matnni ikki marta to'liq o'qish hashamat emas."},
+        {"type": "p", "text": "Qanday tanish mumkin: bu strategiya alohida savol turi emas, balki barcha savollarda ishlatiladigan usul. Detal savolida scan, asosiy fikr savolida skim, qiyin savolda eliminate kerak bo'ladi. Imtihonda ba'zi savollar 'According to the passage...' deb aniq detalni so'raydi — bunda matnni to'liq o'qish shart emas."},
+        {"type": "list", "items": [
+          "Skim: birinchi va oxirgi gap, keyin har gapning boshi — 30 soniya.",
+          "Scan: savoldagi ot, sana yoki raqamni ko'z bilan izlash.",
+          "Eliminate: mutlaq so'zli ('all', 'never') variantlarni birinchi o'chirish.",
+          "O'z so'zingiz bilan javobni oldindan aytib, keyin variantlarni ko'rish."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Savolni o'qing va kalit so'zni belgilang.",
+          "2. Matndan faqat shu so'z atrofidagi 2-3 gapni o'qing.",
+          "3. Javobni o'z so'zingiz bilan ayting.",
+          "4. Variantlardan mos kelmaydigan ikkitasini darhol o'chiring."
+        ]},
+        {"type": "example", "title": "Matndan ishlangan misol", "lines": [
+          "Savol: 'When was the mechanism recovered?' → scan: '1901' birinchi gapda.",
+          "Savol: 'What did the 2021 study reconstruct?' → scan: '2021' va 'reconstructed'.",
+          "Savol: asosiy fikr → skim: birinchi va oxirgi gap yetarli.",
+          "Eliminate: 'exact origin is known' varianti matnga zid, darhol o'chiriladi."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Matnni so'zma-so'z tarjima qilish — vaqt ketadi, foyda kam. (2) Savolni o'qimasdan matnni o'qish — keraksiz detallar yodda qoladi. (3) Variantlarni birdan o'qib, matnni unutish. (4) Ikkita o'xshash variantni ajratishga uzoq vaqt sarflash — belgilab, keyin qaytish samaraliroq."},
+        {"type": "tip", "text": "Matnni o'qiyotganda qalam bilan faqat uch narsani belgilang: ism, sana va 'lekin/shuning uchun' tipidagi burilish nuqtalari. Bu belgilar deyarli barcha savollarga yetadi."},
+        {"type": "p", "text": "Imtihon strategiyasi: har matnni bir xil o'qish shart emas. Uzun va murakkab matnda skim, qisqa va faktlarga boy matnda scan afzal. Agar savol 60 soniyada hal bo'lmasa, eng ehtimoliy javobni belgilang va keyingi savolga o'ting — keyin qaytib, toza bosh bilan qarasiz."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-strategy", "prompt": "If you needed only the year in which the mechanism was recovered, which part of the passage would you scan?", "options": ["the first sentence.", "the final sentence.", "the sentence about the 2006 imaging.", "the sentence about the 2021 study."], "answer": 0, "explain": "'Recovered from a shipwreck in 1901' — birinchi gapda. Oxirgi gap xulosa, 2006 va 2021 gaplari esa boshqa voqealarga tegishli; ularni skanerlash vaqtni yo'qotadi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-strategy", "prompt": "The passage suggests that scholarly understanding of the mechanism changed mainly because", "options": ["the shipwreck was excavated a second time.", "Price's 1974 argument was later retracted.", "new imaging and reconstructions revealed additional detail.", "the device was rebuilt with modern gears."], "answer": 2, "explain": "2006 dagi tasvirlash va 2021 dagi rekonstruksiya yangi ma'lumot berdi — tushunchaning o'zgarishi shu bilan bog'liq. A, B va D matnda yo'q; B ayniqsa xato, chunki Price rad etilmagan, uning ishi keyingi tadqiqotlar bilan to'ldirilgan."},
+        {"id": "q3", "type": "mcq", "skill": "sat-strategy", "prompt": "Which choice best states the main idea of the passage?", "options": ["The mechanism was found in a shipwreck in 1901.", "Successive investigations gradually clarified what the mechanism was and showed its maker's advanced knowledge.", "Greek astronomers could predict only eclipses.", "The mechanism was built to time the Olympic games."], "answer": 1, "explain": "Matn tadqiqotlar ketma-ketligini va oxirida 'astronomical knowledge far beyond...' xulosasini beradi. A bitta detal, C matnga zid, D esa 2006 dagi yozuvlarning faqat bir qismi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-strategy", "prompt": "Reading the question before the passage helps mainly because it", "options": ["lets you locate a specific detail without reading every sentence closely.", "guarantees that you understand the author's argument.", "removes the need to check the answer options.", "makes the passage easier to translate word by word."], "answer": 0, "explain": "Savol kalit so'zni beradi, shuning uchun matndan faqat kerakli joyni izlaysiz — bu vaqtni tejaydi. B kafolat emas (argumentni tushunish alohida ko'nikma), C noto'g'ri, D esa sekin va samarasiz usul."},
+        {"id": "q5", "type": "mcq", "skill": "sat-strategy", "prompt": "When answering a main-idea question, the first options to eliminate are those that", "options": ["restate a single detail instead of the whole text.", "summarise every paragraph of the passage.", "use the author's own words.", "mention the passage's topic."], "answer": 0, "explain": "Bitta detalni takrorlaydigan variant asosiy fikr emas — uni birinchi o'chirish kerak. B aslida to'g'ri javobning belgisi bo'lishi mumkin, C va D esa o'z-o'zidan xato sabab emas."}
+      ]
+    },
+    {
+      "id": "satrw-timemanagement",
+      "course": "sat",
+      "section": "rw",
+      "skill": "sat-timing",
+      "skillName": "Vaqt boshqaruvi",
+      "skillAdvice": "Har savolga 71 soniya. Qotib qolsangiz — belgilang va davom eting.",
+      "stage": 4,
+      "order": 126,
+      "minutes": 12,
+      "title": "To'liq bo'limni boshqarish: 27 savol, 32 daqiqa",
+      "subtitle": "Tezlik, flag va qaytish strategiyasi",
+      "video": {"title": "Khan Academy: Pacing on the SAT", "query": "Khan Academy SAT reading writing pacing time management"},
+      "visual": {"type": "steps", "title": "Bo'lim rejasi", "steps": [
+        {"label": "1-qadam", "text": "Har savolga 71 soniya: 27 savol / 32 daqiqa."},
+        {"label": "2-qadam", "text": "60 soniyada hal bo'lmasa — eng yaxshi javobni belgilang va o'ting."},
+        {"label": "3-qadam", "text": "Oxirgi 2 daqiqani bo'sh qolgan savollarni tekshirishga qoldiring."}
+      ]},
+      "explain": [
+        {"type": "p", "text": "Digital SAT Reading & Writing ikki moduldan iborat: har birida 27 savol va 32 daqiqa. Bu har savolga o'rtacha 71 soniya degani. Bu vaqt qisqa tuyuladi, lekin savollar aralash: grammatika savoli 25 soniyada, cross-text savoli 90 soniyada yechiladi. Shuning uchun vaqtni teng taqsimlash emas, savol turiga qarab boshqarish kerak."},
+        {"type": "p", "text": "Qanday tanish mumkin: vaqt boshqaruvi alohida savol emas, butun modul davomida ishlaydigan tizim. Asosiy belgilar: savol sizni 90 soniyadan ko'p ushlab turadi, matn ikki marta o'qiladi, ikkita variant orasida aylanib qolasiz. Bu holatda eng yaxshi harakat — javobni belgilash va davom etish."},
+        {"type": "list", "items": [
+          "Oson savollar: tinish belgilari, ega-fe'l mosligi, concision — 25-35 soniya.",
+          "O'rta savollar: transitions, words in context — 40-50 soniya.",
+          "Qiyin savollar: cross-text, grafik, synthesis — 75-90 soniya.",
+          "Oxirgi 2 daqiqa: bo'sh qolgan savollarni tekshirish va javoblarni tasdiqlash."
+        ]},
+        {"type": "h", "text": "Qadam-baqadam usul"},
+        {"type": "list", "items": [
+          "1. Modul boshida savollar sonini va vaqtni yozib qo'ying: 27 va 32:00.",
+          "2. 10 daqiqada taxminan 8 savol, 20 daqiqada 16 savol bo'lishi kerak.",
+          "3. Har 30 savoldan keyin emas, har 10 daqiqada o'zingizni tekshiring.",
+          "4. Qiyin savolni flag qilib, oxirida qaytib ko'ring."
+        ]},
+        {"type": "example", "title": "Ishlangan misol", "lines": [
+          "15-daqiqada 12-savolda bo'lsangiz — reja bo'yicha (13-14 savol) deyarli to'g'ri.",
+          "15-daqiqada 8-savolda bo'lsangiz — 7 savol orqada, tezlikni oshirish kerak.",
+          "Bir savolda 2 daqiqa ketdi — bu 2 savol vaqti; belgilab o'tish kerak edi."
+        ]},
+        {"type": "wrong", "text": "Tipik tuzoqlar. (1) Bitta qiyin savolga 4 daqiqa berish — keyingi uch savol uchun vaqt yo'qoladi. (2) Matnni ikki marta to'liq o'qish. (3) Oxirgi daqiqalarda javoblarni o'zgartirish — birinchi tanlov ko'pincha to'g'ri. (4) Bo'sh savol qoldirish: noto'g'ri javob uchun jarima yo'q, shuning uchun har doim javob belgilang."},
+        {"type": "tip", "text": "Modulda bitta 'vaqt anchor' qo'ying: 16 daqiqada 14-savolda bo'lishim kerak. Bu oddiy tekshiruv sizni oxirgi daqiqalarda vahima qilishdan saqlaydi."},
+        {"type": "p", "text": "Imtihon strategiyasi: birinchi o'tishda faqat oson va o'rta savollarni oling, qiyinlarini belgilang. Ikkinchi o'tishda belgilangan savollarga qayting — endi vaqt bosimi kamroq va fikr aniqroq. Bu ikki bosqichli usul deyarli har doim bir martalik chiziqli o'qishdan yaxshiroq natija beradi."}
+      ],
+      "questions": [
+        {"id": "q1", "type": "mcq", "skill": "sat-timing", "prompt": "A Reading & Writing module contains 27 questions and lasts 32 minutes. On average, how much time is available per question?", "options": ["about 45 seconds", "about 71 seconds", "about 90 seconds", "about 2 minutes"], "answer": 1, "explain": "32 daqiqa = 1 920 soniya; 1 920 / 27 ≈ 71 soniya. 45 soniya juda tez (matn o'qishga yetmaydi), 90 soniya esa modulni 40 daqiqaga cho'zadi."},
+        {"id": "q2", "type": "mcq", "skill": "sat-timing", "prompt": "You are on question 14 with 15 minutes left and 13 questions remaining. What is the best move?", "options": ["Spend four minutes on the current question to be sure.", "Stop and reread the passage from the beginning.", "Choose the best answer you have, flag the question, and move on.", "Skip all remaining questions and wait."], "answer": 2, "explain": "15 daqiqa / 13 savol ≈ 69 soniya — reja bo'yicha. Bitta savolga 4 daqiqa berish qolgan savollarni yo'qotadi; flag qilib o'tish vaqtni saqlaydi va keyin qaytish imkonini beradi."},
+        {"id": "q3", "type": "mcq", "skill": "sat-timing", "prompt": "Which habit saves the most time on vocabulary-in-context questions?", "options": ["predicting a meaning from the sentence before checking the options", "rereading the whole passage twice", "reading all four options before the sentence", "translating the passage word by word"], "answer": 0, "explain": "Avval o'z ma'nongizni taxmin qilsangiz, variantlarni tez filtrlaysiz. Butun matnni ikki marta o'qish yoki so'zma-so'z tarjima qilish vaqtni yo'qotadi; variantlarni gapdan oldin o'qish esa chalg'itadi."},
+        {"id": "q4", "type": "mcq", "skill": "sat-timing", "prompt": "At question 20 of 27 you realise you are six minutes behind. The best plan is to", "options": ["continue in order at the same pace.", "leave the module early.", "spend the remaining time on a single question.", "answer the remaining questions quickly, then return to flagged ones if time allows."], "answer": 3, "explain": "Qolgan 7 savolga 6 daqiqa — har biriga ~50 soniya. Tez javob berib, keyin belgilangan savollarga qaytish eng samarali. Bir savolga yopishib qolish qolgan oltitasini yo'qotadi."},
+        {"id": "q5", "type": "mcq", "skill": "sat-timing", "prompt": "Why is it useful to reserve the last two minutes of a module?", "options": ["to check that no question is left blank and that every answer is recorded", "to reread every passage carefully", "to rewrite all flagged answers", "to memorise new vocabulary from the passages"], "answer": 0, "explain": "Bo'sh qolgan savol — eng oson yo'qotilgan ball. Oxirgi ikki daqiqa barcha savollarga javob belgilanganini tekshirish uchun. Matnni qayta o'qish yoki barcha javoblarni o'zgartirish vaqtni behuda sarflaydi."}
+      ]
+    }
+  ]
+}
