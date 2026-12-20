@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hmac
+import os
 import time
 from ipaddress import ip_address
 from typing import Literal
@@ -58,6 +59,19 @@ def _loopback_request(request: Request) -> bool:
     return _is_loopback(_client_ip(request)) and _is_loopback(host)
 
 
+def _setup_secret_ok(request: Request) -> bool:
+    """Hosted deployments have no loopback: allow first setup with a shared secret."""
+    secret = (os.environ.get("ADMIN_SETUP_SECRET") or "").strip()
+    provided = (request.headers.get("x-admin-setup-secret") or "").strip()
+    if not secret or not provided:
+        return False
+    return hmac.compare_digest(provided.encode("utf-8"), secret.encode("utf-8"))
+
+
+def _setup_allowed(request: Request) -> bool:
+    return _loopback_request(request) or _setup_secret_ok(request)
+
+
 def _origin_ok(request: Request) -> bool:
     origin = request.headers.get("origin")
     if not origin:
@@ -110,7 +124,7 @@ def admin_status(response: Response, request: Request, eduprep_admin: str | None
     return {
         "configured": configured,
         "authenticated": bool(session),
-        "canSetup": not configured and _loopback_request(request),
+        "canSetup": not configured and _setup_allowed(request),
         "csrf": session["csrf"] if session else None,
     }
 
@@ -121,7 +135,7 @@ def admin_setup(response: Response, request: Request, body: PasswordBody):
     _require_admin_request(request)
     if admin_store.is_configured():
         raise HTTPException(409, "Admin paroli allaqachon o'rnatilgan.")
-    if not _loopback_request(request):
+    if not _setup_allowed(request):
         raise HTTPException(403, "Birinchi sozlash faqat shu kompyuterdan ruxsat etiladi.")
     ip = _client_ip(request)
     if admin_store.failures(ip) >= admin_store.FAILURE_LIMIT:

@@ -30,6 +30,10 @@
       <h1>O'qishni boshlang</h1>
       <p class="muted">Ismingizni kiriting — progress shu profilga saqlanadi. SAT va IELTS ikkalasi ham noldan boshlanadi.</p>
       <form id="loginForm" class="stack">
+        <label class="field hidden" id="loginCodeField">
+          <span>Kirish kodi</span>
+          <input id="loginCode" name="code" type="password" autocomplete="off" placeholder="Kirish kodini kiriting" maxlength="64">
+        </label>
         <label class="field">
           <span>Ism va familiya</span>
           <input id="loginName" name="name" autocomplete="name" placeholder="Masalan: Ali Valiyev" maxlength="60" required>
@@ -37,7 +41,7 @@
         <button class="btn primary lg" type="submit">Boshlash</button>
         <p id="loginError" class="form-error hidden"></p>
       </form>
-      <p class="tiny muted">Ma'lumotlar faqat shu kompyuterda (SQLite) saqlanadi. AI kaliti brauzeringizda qoladi.</p>
+      <p class="tiny muted">Progress ismingiz bilan saqlanadi. AI kaliti faqat brauzeringizda qoladi.</p>
     </div>
   </div>
 

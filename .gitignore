@@ -5,6 +5,8 @@ __pycache__/
 
 # Maxfiy ma'lumotlar va lokal bazalar
 .env
+.env.*
+!.env.example
 bot/.env
 data/
 

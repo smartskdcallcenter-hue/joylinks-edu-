@@ -1,4 +1,22 @@
 const BASE = "";
+const K_ACCESS = "eduprep.access";
+
+export function getAccessCode() {
+  try {
+    return localStorage.getItem(K_ACCESS) || "";
+  } catch {
+    return "";
+  }
+}
+
+export function setAccessCode(code) {
+  try {
+    if (code) localStorage.setItem(K_ACCESS, code);
+    else localStorage.removeItem(K_ACCESS);
+  } catch {
+    /* storage may be unavailable */
+  }
+}
 
 export class ApiError extends Error {
   constructor(message, status) {
@@ -8,12 +26,17 @@ export class ApiError extends Error {
 }
 
 async function request(path, { method = "GET", body, headers = {} } = {}) {
+  const access = getAccessCode();
   let res;
   try {
     res = await fetch(BASE + path, {
       method,
       credentials: "same-origin",
-      headers: { ...(body ? { "Content-Type": "application/json" } : {}), ...headers },
+      headers: {
+        ...(access ? { "X-Access-Code": access } : {}),
+        ...(body ? { "Content-Type": "application/json" } : {}),
+        ...headers,
+      },
       body: body ? JSON.stringify(body) : undefined,
     });
   } catch {

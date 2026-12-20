@@ -1,0 +1,13 @@
+# Only used by `vercel deploy` from the CLI; Git deployments use tracked files.
+.venv/
+__pycache__/
+*.py[cod]
+.env
+bot/.env
+data/
+tools/
+presentation/
+deploy/
+.deploy-bundle/
+.deploy-bundle.tar.gz
+*.tar.gz

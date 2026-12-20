@@ -1,6 +1,6 @@
 import { store, loadCatalog, loadProgress } from "./store.js";
 import { addRoute, start, go } from "./router.js";
-import { api } from "./api.js";
+import { api, getAccessCode, setAccessCode } from "./api.js";
 import { hydrateIcons, setShellStats, setAiPill, initials, toast, runCleanup, confirmDialog, initTheme } from "./ui.js";
 import { Home } from "./pages/home.js";
 import { Course } from "./pages/course.js";
@@ -23,16 +23,21 @@ const loginEl = document.getElementById("login");
 const shellEl = document.getElementById("shell");
 const loginForm = document.getElementById("loginForm");
 const loginName = document.getElementById("loginName");
+const loginCode = document.getElementById("loginCode");
+const loginCodeField = document.getElementById("loginCodeField");
 const loginError = document.getElementById("loginError");
+let accessRequired = false;
 
 function showLogin(message = "") {
   loginEl.classList.remove("hidden");
   shellEl.classList.add("hidden");
+  loginCodeField.classList.toggle("hidden", !accessRequired);
+  loginCode.required = accessRequired;
   if (message) {
     loginError.textContent = message;
     loginError.classList.remove("hidden");
   }
-  setTimeout(() => loginName.focus(), 50);
+  setTimeout(() => (accessRequired && !getAccessCode() ? loginCode : loginName).focus(), 50);
 }
 
 async function openApp() {
@@ -46,6 +51,12 @@ async function openApp() {
     const progress = await loadProgress(true);
     setShellStats(progress);
   } catch (err) {
+    if (err.status === 401) {
+      store.clearStudent();
+      setAccessCode("");
+      showLogin("Kirish kodini kiriting.");
+      return;
+    }
     if (err.status === 404) {
       store.clearStudent();
       showLogin("Profil topilmadi. Qaytadan kiring.");
@@ -57,19 +68,32 @@ async function openApp() {
   if (!location.hash || location.hash === "#") location.hash = "#/home";
 }
 
+function showLoginError(message) {
+  loginError.textContent = message;
+  loginError.classList.remove("hidden");
+}
+
 loginForm.addEventListener("submit", async (e) => {
   e.preventDefault();
   const name = loginName.value.trim();
+  const code = loginCode.value.trim();
   loginError.classList.add("hidden");
+  if (accessRequired && !code) {
+    showLoginError("Kirish kodini kiriting.");
+    return;
+  }
   if (name.length < 2) {
-    loginError.textContent = "Ism kamida 2 ta harf bo'lishi kerak.";
-    loginError.classList.remove("hidden");
+    showLoginError("Ism kamida 2 ta harf bo'lishi kerak.");
     return;
   }
   const btn = loginForm.querySelector("button[type=submit]");
   btn.disabled = true;
   btn.innerHTML = '<span class="loader"></span> Kirish';
   try {
+    if (accessRequired) {
+      await api.post("/api/access", { code });
+      setAccessCode(code);
+    }
     let student;
     try {
       student = await api.post("/api/students/login", { name });
@@ -80,8 +104,7 @@ loginForm.addEventListener("submit", async (e) => {
     store.setStudent(student);
     await openApp();
   } catch (err) {
-    loginError.textContent = err.message || "Kirishda xatolik.";
-    loginError.classList.remove("hidden");
+    showLoginError(err.message || "Kirishda xatolik.");
   } finally {
     btn.disabled = false;
     btn.textContent = "Boshlash";
@@ -121,6 +144,12 @@ addRoute("/admin", Admin);
 async function bootstrap() {
   initTelegram();
   await initI18n();
+  try {
+    const access = await api.get("/api/access");
+    accessRequired = Boolean(access.required);
+  } catch {
+    /* server unreachable: the login screen still works offline */
+  }
   if (store.student) {
     await openApp();
   } else {

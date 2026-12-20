@@ -1,21 +1,29 @@
 """Joylinks Edu API — SAT & IELTS preparation platform."""
 from __future__ import annotations
 
+import hmac
+import os
 from contextlib import asynccontextmanager
 from pathlib import Path
 
-from fastapi import Body, FastAPI, HTTPException, Query
+from fastapi import Body, FastAPI, HTTPException, Query, Request
 from typing import Literal
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
-from . import admin_api, admin_store, ai, coach, content, db, scoring, library
+from . import admin_api, admin_store, ai, coach, content, db, scoring, library, pg, telegram
 
 STATIC_DIR = Path(__file__).resolve().parent.parent / "static"
+
+# Paths that stay reachable without the access code.
+ACCESS_EXEMPT = {"/api/health", "/api/access", "/api/telegram/webhook"}
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    if os.environ.get("VERCEL") and not pg.enabled():
+        # Serverless disks are ephemeral and read-only: SQLite would silently lose data.
+        raise RuntimeError("DATABASE_URL o'rnatilmagan — Vercel'da SQLite ishlamaydi.")
     db.init_db()
     admin_store.init_db()
     content.load()
@@ -25,6 +33,66 @@ async def lifespan(app: FastAPI):
 app = FastAPI(title="Joylinks Edu SAT & IELTS", version="1.0", lifespan=lifespan)
 app.include_router(admin_api.router)
 app.include_router(admin_api.qa_router)
+app.include_router(telegram.router)
+
+
+# ----------------------------- access code -----------------------------
+
+def _access_code() -> str:
+    return (os.environ.get("ACCESS_CODE") or "").strip()
+
+
+def _access_key(request: Request) -> str:
+    ip = request.client.host if request.client else "unknown"
+    return f"access:{ip}"
+
+
+def _code_matches(provided: str, expected: str) -> bool:
+    try:
+        return hmac.compare_digest(provided.encode("utf-8"), expected.encode("utf-8"))
+    except (UnicodeEncodeError, TypeError):
+        return False
+
+
+@app.middleware("http")
+async def access_gate(request: Request, call_next):
+    """When ACCESS_CODE is set, every /api call must carry it (header or cookie)."""
+    code = _access_code()
+    path = request.url.path
+    if not code or not path.startswith("/api/") or path in ACCESS_EXEMPT:
+        return await call_next(request)
+    provided = (request.headers.get("x-access-code")
+                or request.cookies.get("eduprep_access") or "").strip()
+    key = _access_key(request)
+    if admin_store.failures(key) >= admin_store.FAILURE_LIMIT:
+        return JSONResponse(
+            {"detail": "Juda ko'p urinish. 10 daqiqadan keyin qayta urinib ko'ring."},
+            status_code=429,
+        )
+    if not _code_matches(provided, code):
+        admin_store.register_failure(key)
+        return JSONResponse({"detail": "Kirish kodi noto'g'ri."}, status_code=401)
+    return await call_next(request)
+
+
+@app.get("/api/access")
+def access_required():
+    return {"required": bool(_access_code())}
+
+
+@app.post("/api/access")
+def access_check(request: Request, body: dict = Body(...)):
+    code = _access_code()
+    if not code:
+        return {"required": False, "ok": True}
+    key = _access_key(request)
+    if admin_store.failures(key) >= admin_store.FAILURE_LIMIT:
+        raise HTTPException(429, "Juda ko'p urinish. 10 daqiqadan keyin qayta urinib ko'ring.")
+    if not _code_matches((body.get("code") or "").strip(), code):
+        admin_store.register_failure(key)
+        raise HTTPException(401, "Kirish kodi noto'g'ri.")
+    admin_store.clear_failures(key)
+    return {"required": True, "ok": True}
 
 
 def require_student(student_id: str) -> dict:

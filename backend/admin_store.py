@@ -1,6 +1,7 @@
 """Admin credentials, sessions, content overrides and student questions.
 
-Kept in its own SQLite file so learner data and the read-only content library stay untouched.
+Kept separate from learner data and the read-only content library. SQLite
+locally, Postgres when DATABASE_URL is set (see pg.py).
 """
 from __future__ import annotations
 
@@ -14,60 +15,15 @@ import uuid
 from contextlib import contextmanager
 from pathlib import Path
 
+from . import pg
+
 DB_PATH = Path(__file__).resolve().parent.parent / "data" / "admin.sqlite3"
 SESSION_TTL = 8 * 3600
 PBKDF2_ROUNDS = 600_000
 FAILURE_WINDOW = 600
 FAILURE_LIMIT = 5
 
-
-class Conflict(Exception):
-    """Raised when a saved revision no longer matches the stored one."""
-
-
-def now_iso() -> str:
-    return time.strftime("%Y-%m-%dT%H:%M:%S")
-
-
-def connect(create: bool = True) -> sqlite3.Connection | None:
-    if not DB_PATH.exists():
-        if not create:
-            return None
-        DB_PATH.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(DB_PATH, isolation_level=None)
-    conn.row_factory = sqlite3.Row
-    conn.execute("PRAGMA journal_mode=WAL")
-    return conn
-
-
-@contextmanager
-def _session(create: bool = True):
-    conn = connect(create)
-    if conn is None:
-        yield None
-        return
-    try:
-        yield conn
-    finally:
-        conn.close()
-
-
-@contextmanager
-def _transaction():
-    with _session() as conn:
-        conn.execute("BEGIN IMMEDIATE")
-        try:
-            yield conn
-            conn.execute("COMMIT")
-        except BaseException:
-            conn.execute("ROLLBACK")
-            raise
-
-
-def init_db() -> None:
-    with _session() as conn:
-        conn.executescript(
-            """
+SCHEMA_SQLITE = """
             CREATE TABLE IF NOT EXISTS admin_config (
                 id INTEGER PRIMARY KEY CHECK (id = 1),
                 password_hash TEXT NOT NULL,
@@ -108,7 +64,102 @@ def init_db() -> None:
             CREATE INDEX IF NOT EXISTS idx_questions_student
                 ON student_questions(student_id, created_at);
             """
-        )
+
+SCHEMA_POSTGRES = """
+            CREATE TABLE IF NOT EXISTS admin_config (
+                id INTEGER PRIMARY KEY CHECK (id = 1),
+                password_hash TEXT NOT NULL,
+                salt TEXT NOT NULL,
+                created_at TEXT NOT NULL
+            );
+            CREATE TABLE IF NOT EXISTS admin_sessions (
+                token_hash TEXT PRIMARY KEY,
+                csrf TEXT NOT NULL,
+                created_at DOUBLE PRECISION NOT NULL,
+                expires_at DOUBLE PRECISION NOT NULL
+            );
+            CREATE TABLE IF NOT EXISTS auth_attempts (
+                id BIGSERIAL PRIMARY KEY,
+                ip TEXT NOT NULL,
+                at DOUBLE PRECISION NOT NULL
+            );
+            CREATE INDEX IF NOT EXISTS idx_auth_attempts ON auth_attempts(ip, at);
+            CREATE TABLE IF NOT EXISTS content_overrides (
+                item_id TEXT PRIMARY KEY,
+                kind TEXT NOT NULL,
+                course TEXT NOT NULL,
+                payload TEXT NOT NULL,
+                revision INTEGER NOT NULL,
+                updated_at TEXT NOT NULL
+            );
+            CREATE TABLE IF NOT EXISTS student_questions (
+                id TEXT PRIMARY KEY,
+                student_id TEXT NOT NULL,
+                student_name TEXT NOT NULL,
+                title TEXT NOT NULL,
+                body TEXT NOT NULL,
+                context TEXT NOT NULL DEFAULT '',
+                answer TEXT NOT NULL DEFAULT '',
+                created_at TEXT NOT NULL,
+                answered_at TEXT
+            );
+            CREATE INDEX IF NOT EXISTS idx_questions_student
+                ON student_questions(student_id, created_at);
+            """
+
+
+class Conflict(Exception):
+    """Raised when a saved revision no longer matches the stored one."""
+
+
+def now_iso() -> str:
+    return time.strftime("%Y-%m-%dT%H:%M:%S")
+
+
+def connect(create: bool = True):
+    if pg.enabled():
+        return pg.connect(autocommit=True)
+    if not DB_PATH.exists():
+        if not create:
+            return None
+        DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+    conn = sqlite3.connect(DB_PATH, isolation_level=None)
+    conn.row_factory = sqlite3.Row
+    conn.execute("PRAGMA journal_mode=WAL")
+    return conn
+
+
+@contextmanager
+def _session(create: bool = True):
+    conn = connect(create)
+    if conn is None:
+        yield None
+        return
+    try:
+        yield conn
+    finally:
+        conn.close()
+
+
+@contextmanager
+def _transaction():
+    if pg.enabled():
+        with pg.transaction() as conn:
+            yield conn
+        return
+    with _session() as conn:
+        conn.execute("BEGIN IMMEDIATE")
+        try:
+            yield conn
+            conn.execute("COMMIT")
+        except BaseException:
+            conn.execute("ROLLBACK")
+            raise
+
+
+def init_db() -> None:
+    with _session() as conn:
+        conn.executescript(SCHEMA_POSTGRES if pg.enabled() else SCHEMA_SQLITE)
 
 
 # ----------------------------- password -----------------------------

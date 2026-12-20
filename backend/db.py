@@ -1,4 +1,7 @@
-"""SQLite storage: students, results, writing/speaking submissions."""
+"""Storage: students, results, writing/speaking submissions.
+
+SQLite locally, Postgres when DATABASE_URL is set (see pg.py).
+"""
 from __future__ import annotations
 
 import json
@@ -7,21 +10,11 @@ import time
 import uuid
 from pathlib import Path
 
+from . import pg
+
 DB_PATH = Path(__file__).resolve().parent.parent / "data" / "edu.db"
 
-
-def connect() -> sqlite3.Connection:
-    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(DB_PATH)
-    conn.row_factory = sqlite3.Row
-    conn.execute("PRAGMA journal_mode=WAL")
-    return conn
-
-
-def init_db() -> None:
-    with connect() as conn:
-        conn.executescript(
-            """
+SCHEMA_SQLITE = """
             CREATE TABLE IF NOT EXISTS students (
                 id TEXT PRIMARY KEY,
                 name TEXT NOT NULL,
@@ -50,7 +43,51 @@ def init_db() -> None:
             );
             CREATE INDEX IF NOT EXISTS idx_sub_student ON submissions(student_id);
             """
-        )
+
+SCHEMA_POSTGRES = """
+            CREATE TABLE IF NOT EXISTS students (
+                id TEXT PRIMARY KEY,
+                name TEXT NOT NULL,
+                created_at TEXT NOT NULL
+            );
+            CREATE TABLE IF NOT EXISTS results (
+                id TEXT PRIMARY KEY,
+                student_id TEXT NOT NULL,
+                kind TEXT NOT NULL,
+                item_id TEXT NOT NULL,
+                course TEXT NOT NULL,
+                score DOUBLE PRECISION NOT NULL,
+                data TEXT NOT NULL,
+                duration INTEGER DEFAULT 0,
+                created_at TEXT NOT NULL
+            );
+            CREATE INDEX IF NOT EXISTS idx_results_student ON results(student_id);
+            CREATE TABLE IF NOT EXISTS submissions (
+                id TEXT PRIMARY KEY,
+                student_id TEXT NOT NULL,
+                kind TEXT NOT NULL,
+                item_id TEXT NOT NULL,
+                text TEXT NOT NULL,
+                data TEXT NOT NULL,
+                created_at TEXT NOT NULL
+            );
+            CREATE INDEX IF NOT EXISTS idx_sub_student ON submissions(student_id);
+            """
+
+
+def connect():
+    if pg.enabled():
+        return pg.connect()
+    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+    conn = sqlite3.connect(DB_PATH)
+    conn.row_factory = sqlite3.Row
+    conn.execute("PRAGMA journal_mode=WAL")
+    return conn
+
+
+def init_db() -> None:
+    with connect() as conn:
+        conn.executescript(SCHEMA_POSTGRES if pg.enabled() else SCHEMA_SQLITE)
 
 
 def now_iso() -> str:

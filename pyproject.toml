@@ -1,0 +1,3 @@
+# Vercel builds the whole FastAPI app into one function from this entrypoint.
+[tool.vercel]
+entrypoint = "backend.main:app"

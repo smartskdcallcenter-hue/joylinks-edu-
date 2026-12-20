@@ -19,19 +19,9 @@ from pathlib import Path
 import httpx
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
 
-WELCOME = (
-    "👋 *Joylinks Edu* — SAT va IELTS tayyorlov\n\n"
-    "Noldan darslar, mock imtihonlar, speaking, yozish va lug'at — hammasi shu yerda.\n"
-    "Ilovani ochish uchun pastdagi tugmani bosing."
-)
-HELP = (
-    "Ilova Telegram ichida ochiladi — alohida sayt ochish shart emas.\n\n"
-    "• /start — ilovani ochish tugmasi\n"
-    "• Pastdagi *Joylinks Edu* menyu tugmasi ham ilovani ochadi\n\n"
-    "Progress Telegram ismingiz bilan saqlanadi."
-)
-READY_LATER = "Ilova hozir ulanmoqda, 10-15 soniyadan keyin yana /start bering."
+from backend import bot_texts  # noqa: E402 - shared with the Vercel webhook
 
 STATE = {"url": ""}
 API = ""
@@ -100,7 +90,8 @@ def _drain(proc: subprocess.Popen) -> None:
 
 
 def register_webapp(url: str) -> bool:
-    payload = {"menu_button": {"type": "web_app", "text": "Joylinks Edu", "web_app": {"url": url}}}
+    payload = {"menu_button": {"type": "web_app", "text": bot_texts.MENU_TEXT,
+                               "web_app": {"url": url}}}
     try:
         with http_client(20) as client:
             data = client.post(f"{API}/setChatMenuButton", json=payload).json()
@@ -142,10 +133,7 @@ def tunnel_loop(port: str) -> None:
 
 
 def keyboard() -> dict | None:
-    url = STATE["url"]
-    if not url:
-        return None
-    return {"inline_keyboard": [[{"text": "🚀 Joylinks Edu'ni ochish", "web_app": {"url": url}}]]}
+    return bot_texts.keyboard(STATE["url"])
 
 
 def send(chat_id: int, text: str, reply_markup: dict | None = None) -> None:
@@ -175,10 +163,7 @@ def main() -> None:
         username = me["result"].get("username", "")
         print("Bot:", "@" + username, flush=True)
 
-        client.post(f"{API}/setMyCommands", json={"commands": [
-            {"command": "start", "description": "Joylinks Edu'ni ochish"},
-            {"command": "help", "description": "Yordam"},
-        ]})
+        client.post(f"{API}/setMyCommands", json={"commands": bot_texts.COMMANDS})
         direct = os.environ.get("WEBAPP_URL", "").strip()
         if direct:
             STATE["url"] = direct
@@ -213,14 +198,14 @@ def main() -> None:
                     continue
                 command = re.split(r"\s|@", text, maxsplit=1)[0].lower() if text else ""
                 if command == "/start":
-                    send(chat_id, WELCOME, keyboard() or {"inline_keyboard": []})
+                    send(chat_id, bot_texts.WELCOME, keyboard() or {"inline_keyboard": []})
                     if not STATE["url"]:
                         time.sleep(0.5)
-                        send(chat_id, READY_LATER)
+                        send(chat_id, bot_texts.READY_LATER)
                 elif command == "/help":
-                    send(chat_id, HELP, keyboard())
+                    send(chat_id, bot_texts.HELP, keyboard())
                 elif text:
-                    send(chat_id, "Ilovani ochish uchun pastdagi tugmani bosing 👇", keyboard())
+                    send(chat_id, bot_texts.FALLBACK, keyboard())
 
 
 if __name__ == "__main__":
