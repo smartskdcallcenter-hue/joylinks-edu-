@@ -40,7 +40,7 @@ if /i "%~1"=="--lan" (
 )
 
 echo.
-echo   Joylinks Edu ishga tushmoqda: http://127.0.0.1:8000
+echo   EduPrep ishga tushmoqda: http://127.0.0.1:8000
 echo   To'xtatish uchun bu oynada Ctrl+C bosing.
 echo.
 start "" powershell -WindowStyle Hidden -Command "Start-Sleep -Seconds 2; Start-Process 'http://127.0.0.1:8000'"

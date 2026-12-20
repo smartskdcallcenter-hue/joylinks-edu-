@@ -408,8 +408,7 @@ export const EXACT = {
   "Manba va litsenziya": ["Source and licence", "Источник и лицензия"],
   "Manbalar va foydalanish haqida": ["About sources and usage", "Об источниках и использовании"],
   "Ta'riflar inglizcha. Guruhlar so'zning umumiy ingliz tilidagi chastotasiga asoslangan, CEFR yoki rasmiy SAT/IELTS ro'yxati emas. Barcha so'zlarning imtihonda tushishi kafolatlanmaydi.": ["Definitions are in English. Groups are based on general English frequency, not CEFR or an official SAT/IELTS list. Not every word is guaranteed to appear on the exam.", "Определения на английском. Группы основаны на общей частоте в английском, а не на CEFR или официальном списке SAT/IELTS. Нет гарантии, что все слова встретятся на экзамене."],
-  "EduPrep lug'at tanlovi": ["Joylinks Edu vocabulary selection", "Подборка словаря Joylinks Edu"],
-  "Joylinks Edu lug'at tanlovi": ["Joylinks Edu vocabulary selection", "Подборка словаря Joylinks Edu"],
+  "EduPrep lug'at tanlovi": ["EduPrep vocabulary selection", "Подборка словаря EduPrep"],
   "Noyob inglizcha so'z": ["Unique English words", "Уникальных английских слов"],
   "Lug'at sahifalari": ["Vocabulary pages", "Страниц словаря"],
   "SQL baza ma'lumotlari yuklanmoqda...": ["Loading data from the SQL database...", "Загрузка данных из SQL-базы..."],
@@ -546,12 +545,12 @@ export const EXACT = {
   "Sha": ["Sat", "Сб"],
 
   // ---------- page titles ----------
-  "Joylinks Edu - SAT va IELTS tayyorlov": ["Joylinks Edu - SAT and IELTS preparation", "Joylinks Edu - подготовка к SAT и IELTS"],
-  "Bosh sahifa - Joylinks Edu": ["Home - Joylinks Edu", "Главная - Joylinks Edu"],
-  "Lug'at - Joylinks Edu": ["Vocabulary - Joylinks Edu", "Словарь - Joylinks Edu"],
-  "Sozlamalar - Joylinks Edu": ["Settings - Joylinks Edu", "Настройки - Joylinks Edu"],
-  "Savollarim - Joylinks Edu": ["My questions - Joylinks Edu", "Мои вопросы - Joylinks Edu"],
-  "Admin panel - Joylinks Edu": ["Admin panel - Joylinks Edu", "Админ-панель - Joylinks Edu"],
+  "EduPrep - SAT va IELTS tayyorlov": ["EduPrep - SAT and IELTS preparation", "EduPrep - подготовка к SAT и IELTS"],
+  "Bosh sahifa - EduPrep": ["Home - EduPrep", "Главная - EduPrep"],
+  "Lug'at - EduPrep": ["Vocabulary - EduPrep", "Словарь - EduPrep"],
+  "Sozlamalar - EduPrep": ["Settings - EduPrep", "Настройки - EduPrep"],
+  "Savollarim - EduPrep": ["My questions - EduPrep", "Мои вопросы - EduPrep"],
+  "Admin panel - EduPrep": ["Admin panel - EduPrep", "Админ-панель - EduPrep"],
 
   // ---------- leftovers ----------
   "bugun · maqsad 100 XP": ["today · goal 100 XP", "сегодня · цель 100 XP"],

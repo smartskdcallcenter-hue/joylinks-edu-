@@ -1,4 +1,4 @@
-# Joylinks Edu — SAT va IELTS tayyorlov platformasi
+# EduPrep — SAT va IELTS tayyorlov platformasi
 
 SAT va IELTS ni **noldan boshlab** o'rganish uchun to'liq mahalliy platforma:
 darslar, mock imtihonlar, tahlil, IELTS Speaking AI suhbatdosh, Writing tekshiruvi

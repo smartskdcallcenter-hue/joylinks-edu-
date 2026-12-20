@@ -1,4 +1,4 @@
-"""Capture Joylinks Edu product screenshots for the pitch deck.
+"""Capture EduPrep product screenshots for the pitch deck.
 
 Runs against the isolated server on :8001 (copied databases), never the real data/edu.db.
 """

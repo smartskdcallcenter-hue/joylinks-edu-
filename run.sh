@@ -10,7 +10,7 @@ if [ ! -x ".venv/bin/python" ]; then
 fi
 
 echo
-echo "Joylinks Edu: http://127.0.0.1:8000"
+echo "EduPrep: http://127.0.0.1:8000"
 echo "To'xtatish: Ctrl+C"
 echo
 ".venv/bin/python" -m uvicorn backend.main:app --host 127.0.0.1 --port 8000

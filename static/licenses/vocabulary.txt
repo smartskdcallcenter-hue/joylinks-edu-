@@ -1,4 +1,4 @@
-Joylinks Edu vocabulary database attribution
+EduPrep vocabulary database attribution
 
 Definitions, examples and sense-specific synonym relations: Princeton WordNet 3.0.
 Copyright 2006 Princeton University. See wordnet.txt for the full retained license.
@@ -9,8 +9,8 @@ Word frequencies: wordfreq 3.1.1, Robyn Speer and the source authors credited in
 Source: https://pypi.org/project/wordfreq/3.1.1/
 Frequency data and derived selection are licensed under Creative Commons Attribution-ShareAlike 4.0 International.
 License: https://creativecommons.org/licenses/by-sa/4.0/
-Changes by Joylinks Edu: lowercase lexical filtering, frequency cutoff and groups, sense filtering, SQL conversion.
+Changes by EduPrep: lowercase lexical filtering, frequency cutoff and groups, sense filtering, SQL conversion.
 This derived vocabulary dataset is offered under CC BY-SA 4.0, with original WordNet notices retained.
 No endorsement by Princeton, wordfreq, College Board, IELTS or their authors is implied.
 Frequency is general English usage, not exam occurrence. This is not an official or fully editorially reviewed exam list.
-Course documents stored alongside the vocabulary are separate Joylinks Edu practice materials, not official exam papers.
+Course documents stored alongside the vocabulary are separate EduPrep practice materials, not official exam papers.

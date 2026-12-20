@@ -1,4 +1,4 @@
-"""Render Joylinks Edu logo PNG exports from the same geometry as logo-mark.svg.
+"""Render EduPrep logo PNG exports from the same geometry as logo-mark.svg.
 
 Outputs (static/img/):
   logo-1024.png, logo-512.png, logo-192.png, logo-64.png, logo-32.png  (rounded, transparent corners)

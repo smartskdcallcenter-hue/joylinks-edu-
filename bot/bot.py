@@ -1,4 +1,4 @@
-"""Telegram bot that opens Joylinks Edu as a Mini App.
+"""Telegram bot that opens EduPrep as a Mini App.
 
 Run from the repo root:  .venv/Scripts/python.exe bot/bot.py
 

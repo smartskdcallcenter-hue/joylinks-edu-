@@ -1,4 +1,4 @@
-"""Joylinks Edu API — SAT & IELTS preparation platform."""
+"""EduPrep API — SAT & IELTS preparation platform."""
 from __future__ import annotations
 
 import hmac
@@ -30,7 +30,7 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="Joylinks Edu SAT & IELTS", version="1.0", lifespan=lifespan)
+app = FastAPI(title="EduPrep SAT & IELTS", version="1.0", lifespan=lifespan)
 app.include_router(admin_api.router)
 app.include_router(admin_api.qa_router)
 app.include_router(telegram.router)

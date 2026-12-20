@@ -88,7 +88,7 @@ export function setPage(title, sub = "") {
   const s = document.querySelector(".js-page-sub");
   if (t) t.textContent = title;
   if (s) s.textContent = sub;
-  document.title = title + " — Joylinks Edu";
+  document.title = title + " — EduPrep";
 }
 
 export function setActiveNav(key) {

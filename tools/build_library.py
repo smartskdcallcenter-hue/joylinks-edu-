@@ -147,7 +147,7 @@ def build() -> None:
                 "sources": [
                     {"name": "Princeton WordNet 3.0", "license": "WordNet License: Princeton University, 2006. Ta'riflar, misollar va ma'noga bog'langan sinonimlar.", "notice": "/licenses/wordnet.txt"},
                     {"name": "wordfreq 3.1.1 — Robyn Speer va manba mualliflari", "license": "Chastota ma'lumotlari va ulardan hosil qilingan tanlov: CC BY-SA 4.0. Dastur kodi: Apache-2.0.", "notice": "/licenses/wordfreq-sources.txt"},
-                    {"name": "Joylinks Edu lug'at tanlovi", "license": "CC BY-SA 4.0: chastota bo'yicha saralash, filtrlash, SQL shakliga o'tkazish. WordNet huquqlari saqlanadi.", "notice": "/licenses/vocabulary.txt"},
+                    {"name": "EduPrep lug'at tanlovi", "license": "CC BY-SA 4.0: chastota bo'yicha saralash, filtrlash, SQL shakliga o'tkazish. WordNet huquqlari saqlanadi.", "notice": "/licenses/vocabulary.txt"},
                 ],
                 "selection": "WordNet 3.0 ma'nolari va wordfreq 3.1.1 ingliz tili chastotalari asosida saralangan ochiq lug'at. Kamida bitta shu ma'nodagi sinonim va Zipf chastotasi 2.5+ talab qilingan. Atoqli nomlar, ayrim maxsus biologik/kimyoviy va eskirgan yoki haqoratli deb belgilangan ma'nolar chiqarilgan. Bu qo'lda to'liq tekshirilgan yoki imtihonda tushishi tasdiqlangan ro'yxat emas. Sinonimni ishlatishdan oldin ma'no va kontekstini tekshiring.",
                 "wordnetSHA256": WORDNET_SHA256,
@@ -165,7 +165,7 @@ def build() -> None:
     (LICENSES / "wordfreq-sources.txt").write_text(dist.read_text("METADATA"), encoding="utf-8")
     (LICENSES / "wordfreq-code.txt").write_text(dist.read_text("LICENSE.txt"), encoding="utf-8")
     (LICENSES / "vocabulary.txt").write_text(
-        "Joylinks Edu vocabulary database attribution\n\n"
+        "EduPrep vocabulary database attribution\n\n"
         "Definitions, examples and sense-specific synonym relations: Princeton WordNet 3.0.\n"
         "Copyright 2006 Princeton University. See wordnet.txt for the full retained license.\n"
         "Source: " + WORDNET_URL + "\nSHA256: " + WORDNET_SHA256 + "\n\n"
@@ -173,11 +173,11 @@ def build() -> None:
         "Source: https://pypi.org/project/wordfreq/3.1.1/\n"
         "Frequency data and derived selection are licensed under Creative Commons Attribution-ShareAlike 4.0 International.\n"
         "License: https://creativecommons.org/licenses/by-sa/4.0/\n"
-        "Changes by Joylinks Edu: lowercase lexical filtering, frequency cutoff and groups, sense filtering, SQL conversion.\n"
+        "Changes by EduPrep: lowercase lexical filtering, frequency cutoff and groups, sense filtering, SQL conversion.\n"
         "This derived vocabulary dataset is offered under CC BY-SA 4.0, with original WordNet notices retained.\n"
         "No endorsement by Princeton, wordfreq, College Board, IELTS or their authors is implied.\n"
         "Frequency is general English usage, not exam occurrence. This is not an official or fully editorially reviewed exam list.\n"
-        "Course documents stored alongside the vocabulary are separate Joylinks Edu practice materials, not official exam papers.\n",
+        "Course documents stored alongside the vocabulary are separate EduPrep practice materials, not official exam papers.\n",
         encoding="utf-8",
     )
     temp.replace(DATABASE)
