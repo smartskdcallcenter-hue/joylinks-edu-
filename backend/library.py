@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import random
 import sqlite3
 from contextlib import closing
 from pathlib import Path
@@ -88,3 +89,64 @@ def search(q: str = "", level: str = "", pos: str = "", page: int = 1, page_size
             for word in items:
                 word["senses"] = by_word.get(word["id"], [])
     return {"items": items, "total": total, "page": page, "pages": pages, "pageSize": page_size}
+
+
+def senses_by_ids(ids: list[int]) -> dict[int, dict]:
+    if not ids:
+        return {}
+    placeholders = ",".join("?" for _ in ids)
+    with closing(connect()) as conn:
+        rows = conn.execute(
+            f"SELECT s.id, w.word, s.definition, s.examples FROM senses s"
+            f" JOIN words w ON w.id = s.word_id WHERE s.id IN ({placeholders})",
+            ids,
+        ).fetchall()
+    return {
+        row["id"]: {
+            "word": row["word"],
+            "definition": row["definition"],
+            "examples": json.loads(row["examples"]),
+        }
+        for row in rows
+    }
+
+
+def game_sentences(count: int = 6) -> list[dict]:
+    """Word-order puzzles built from real example sentences; the answer stays on the server."""
+    with closing(connect()) as conn:
+        rows = conn.execute(
+            "SELECT s.id, w.word, s.examples FROM senses s JOIN words w ON w.id = s.word_id"
+            " WHERE s.examples != '[]' ORDER BY RANDOM() LIMIT 500"
+        ).fetchall()
+    items, seen = [], set()
+    for row in rows:
+        for index, sentence in enumerate(json.loads(row["examples"])):
+            words = sentence.split()
+            if not 5 <= len(words) <= 12 or sentence in seen:
+                continue
+            seen.add(sentence)
+            tokens = words[:]
+            random.shuffle(tokens)
+            items.append({"id": f"{row['id']}:{index}", "word": row["word"], "tokens": tokens})
+            break
+        if len(items) >= count:
+            break
+    return items
+
+
+def game_words(count: int = 6) -> list[dict]:
+    """Definition puzzles: one correct meaning plus three distractors."""
+    with closing(connect()) as conn:
+        rows = conn.execute(
+            "SELECT s.id, w.word, s.definition FROM senses s JOIN words w ON w.id = s.word_id"
+            " ORDER BY RANDOM() LIMIT ?",
+            (count * 5,),
+        ).fetchall()
+    picked = rows[:count]
+    pool = [row["definition"] for row in rows[count:]]
+    items = []
+    for row in picked:
+        options = [row["definition"], *random.sample(pool, min(3, len(pool)))]
+        random.shuffle(options)
+        items.append({"id": str(row["id"]), "word": row["word"], "options": options})
+    return items

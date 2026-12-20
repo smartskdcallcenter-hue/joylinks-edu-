@@ -12,6 +12,14 @@ export const EXACT = {
   "Writing": ["Writing", "Письмо"],
   "Speaking AI": ["Speaking AI", "Speaking AI"],
   "Profilni almashtirish": ["Switch profile", "Сменить профиль"],
+  "Chiqish": ["Log out", "Выйти"],
+  "O'yinlar": ["Games", "Игры"],
+  "Obuna": ["Subscription", "Подписка"],
+  "Kirish": ["Log in", "Войти"],
+  "Ro'yxatdan o'tish": ["Sign up", "Регистрация"],
+  "Telefon raqam": ["Phone number", "Номер телефона"],
+  "Parol": ["Password", "Пароль"],
+  "Ism va familiya": ["Full name", "Имя и фамилия"],
   "kunlik seriya": ["day streak", "дневная серия"],
   "Menyu": ["Menu", "Меню"],
   "Menyuni yopish": ["Close menu", "Закрыть меню"],
@@ -22,18 +30,6 @@ export const EXACT = {
   "AI sozlamalari": ["AI settings", "Настройки ИИ"],
   "AI: zaxira rejim": ["AI: fallback mode", "ИИ: запасной режим"],
   "AI: ulangan": ["AI: connected", "ИИ: подключён"],
-
-  // ---------- music ----------
-  "Musiqa": ["Music", "Музыка"],
-  "Fon musiqasi": ["Background music", "Фоновая музыка"],
-  "Musiqa balandligi": ["Music volume", "Громкость музыки"],
-  "Fon musiqasi balandligi": ["Background music volume", "Громкость фоновой музыки"],
-  "Fon musiqasi balandligi:": ["Background music volume:", "Громкость фоновой музыки:"],
-  "Fon musiqasini yoqish.": ["Turn on background music.", "Включить фоновую музыку."],
-  "Fon musiqasini o'chirish. Hozir yangramoqda.": ["Turn off background music. Now playing.", "Выключить фоновую музыку. Сейчас играет."],
-  "Fon musiqasini o'chirish. Musiqa": ["Turn off background music. Music", "Выключить фоновую музыку. Музыка"],
-  "Fon musiqasini o'chirish. Boshlash uchun sahifani bosing yoki klavishdan foydalaning.": ["Turn off background music. Click the page or press a key to start.", "Выключить фоновую музыку. Нажмите на страницу или клавишу, чтобы начать."],
-  "Bu brauzerda fon musiqasi mavjud emas.": ["Background music is not available in this browser.", "Фоновая музыка недоступна в этом браузере."],
 
   // ---------- levels ----------
   "Boshlovchi": ["Beginner", "Новичок"],

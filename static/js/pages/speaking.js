@@ -1,10 +1,10 @@
 import { api } from "../api.js";
-import { loadCatalog, invalidateProgress, loadProgress, store } from "../store.js";
+import { loadCatalog, invalidateProgress, loadProgress, hasAccess, store } from "../store.js";
 import { go } from "../router.js";
 import {
   esc, setPage, setActiveNav, icons, bandPill, toast, confirmDialog,
   openModal, speak, stopSpeak, ttsSupported, createAudioBox, hydrateIcons,
-  setShellStats, setCleanup,
+  setShellStats, setCleanup, renderLocked,
 } from "../ui.js";
 
 const SR = typeof window !== "undefined" && (window.SpeechRecognition || window.webkitSpeechRecognition);
@@ -34,6 +34,10 @@ export async function Speaking() {
   setPage("Speaking AI", "IELTS imtihon formati · ovozli suhbat");
 
   const app = document.getElementById("app");
+  if (!(await hasAccess())) {
+    renderLocked(app, "Speaking AI bo'limi obuna talab qiladi.");
+    return;
+  }
   let part = 1;
   let topic = topics.find((t) => t.part === 1) || topics[0] || null;
   let history = [];
@@ -236,6 +240,7 @@ export async function Speaking() {
     const startedTurn = Date.now();
     try {
       const res = await api.post("/api/speaking/turn", {
+        student_id: store.student.id,
         part,
         topicId: topic.id,
         history,

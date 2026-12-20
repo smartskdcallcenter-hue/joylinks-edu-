@@ -61,10 +61,11 @@ function recentTitle(r, catalog) {
     return "Writing mashqi";
   }
   if (r.kind === "speaking") return "Speaking sessiyasi";
+  if (r.kind === "game") return r.item === "game:vocab" ? "Lug'at o'yini" : "Gap tuzish o'yini";
   return r.item;
 }
 
-const KIND_LABEL = { lesson: "Dars", mock: "Mock", writing: "Yozuv", speaking: "Nutq" };
+const KIND_LABEL = { lesson: "Dars", mock: "Mock", writing: "Yozuv", speaking: "Nutq", game: "O'yin" };
 
 export async function Home() {
   setActiveNav("home");
@@ -126,6 +127,11 @@ export async function Home() {
       <button class="btn primary" data-go="/vocabulary">Lug'atni ochish</button>
     </article>
 
+    <article class="card spread section-gap">
+      <div><h2>O'yinlar</h2><p class="muted">Darsni tugatgach gap tuzish va lug'at o'yinlari orqali mavzuni mustahkamlang — har to'g'ri javob XP beradi.</p></div>
+      <button class="btn primary" data-go="/games">O'yinni boshlash</button>
+    </article>
+
     <div class="grid two section-gap">
       <article class="card">
         <div class="card-title">
@@ -175,7 +181,7 @@ export async function Home() {
     <article class="card section-gap">
       <div class="card-title"><h2>So'nggi natijalar</h2><button class="link-btn" data-go="/progress">Barchasi</button></div>
       ${recent.length ? recent.map((r) => {
-        const link = r.kind === "mock" ? `/result/${r.id}` : r.kind === "lesson" ? `/lesson/${r.item}` : r.kind === "writing" ? "/writing" : "/speaking";
+        const link = r.kind === "mock" ? `/result/${r.id}` : r.kind === "lesson" ? `/lesson/${r.item}` : r.kind === "writing" ? "/writing" : r.kind === "game" ? "/games" : "/speaking";
         const badge = r.kind === "writing" || r.kind === "speaking" ? bandPill(parseFloat(String(r.headline).replace(/[^0-9.]/g, "")) || null) : pctPill(r.pct);
         return `<div class="recent-row" data-go="${link}" style="cursor:pointer">
           <span class="recent-kind">${esc(KIND_LABEL[r.kind] || r.kind)}</span>

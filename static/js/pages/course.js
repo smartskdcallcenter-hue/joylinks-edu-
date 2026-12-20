@@ -1,7 +1,7 @@
-import { loadCatalog, loadProgress, store } from "../store.js";
+import { loadCatalog, loadProgress, hasAccess } from "../store.js";
 import { go } from "../router.js";
 import {
-  esc, setPage, setActiveNav, ring, bar, pctPill, formatDate, icons,
+  esc, setPage, setActiveNav, ring, bar, formatDate, icons,
 } from "../ui.js";
 
 export async function Course({ id }) {
@@ -15,6 +15,8 @@ export async function Course({ id }) {
   setPage(course.name, course.tagline);
   const app = document.getElementById("app");
   const progress = await loadProgress();
+  const access = await hasAccess();
+  const locked = (item) => !item.free && !access;
   const pc = progress.courses.find((c) => c.id === course.id) || {};
   const best = pc.lessonBest || {};
   const next = pc.nextLesson;
@@ -49,7 +51,9 @@ export async function Course({ id }) {
         <div style="font-weight:650">${esc(next.title)}</div>
         <div class="tiny muted">${esc(next.skillName || "")} · ~${next.minutes || 10} daqiqa</div>
       </div>
-      <button class="btn ${isIelts ? "teal" : "primary"}" data-go="/lesson/${esc(next.id)}">${icons.arrow}<span>Davom ettirish</span></button>
+      ${locked(next)
+        ? `<button class="btn ghost" data-go="/subscription">Obuna bilan ochiladi</button>`
+        : `<button class="btn ${isIelts ? "teal" : "primary"}" data-go="/lesson/${esc(next.id)}">${icons.arrow}<span>Davom ettirish</span></button>`}
     </div>` : ""}
 
     <a class="btn ghost" href="#/vocabulary">Lug'at va ma'noga mos sinonimlar</a>
@@ -72,18 +76,22 @@ export async function Course({ id }) {
             const b = best[l.id];
             const done = b?.passed;
             const isNext = next?.id === l.id;
-            return `<div class="lesson-row">
+            const lock = locked(l);
+            return `<div class="lesson-row ${lock ? "locked" : ""}">
               <span class="lesson-state ${done ? "done" : isNext ? "now" : ""}">${done ? "✓" : isNext ? "▶" : ""}</span>
               <div class="lesson-main">
                 <div class="lesson-title">${esc(l.title)}</div>
                 <div class="lesson-meta">
                   <span>${esc(l.skillName || l.sectionName || "")}</span><span>·</span><span>${l.questionCount} savol</span><span>·</span><span>~${l.minutes} daq</span>
                   ${b ? `<span>·</span><span class="lesson-best">${b.pct}%</span>` : ""}
+                  ${l.free ? `<span>·</span><span class="pill good">Bepul</span>` : ""}
                 </div>
               </div>
-              <button class="btn sm ${done ? "ghost" : isIelts ? "teal" : "primary"}" data-go="/lesson/${esc(l.id)}">
-                ${done ? "Takrorlash" : isNext ? "Davom ettirish" : "Boshlash"}
-              </button>
+              ${lock
+                ? `<button class="btn sm ghost" data-go="/subscription">Obuna bilan ochiladi</button>`
+                : `<button class="btn sm ${done ? "ghost" : isIelts ? "teal" : "primary"}" data-go="/lesson/${esc(l.id)}">
+                    ${done ? "Takrorlash" : isNext ? "Davom ettirish" : "Boshlash"}
+                  </button>`}
             </div>`;
           }).join("")}
         </div>
@@ -98,9 +106,10 @@ export async function Course({ id }) {
       const rest = mocks.slice(3);
       const card = (m, hidden) => {
         const b = pc.mockBest?.[m.id];
-        return `<article class="card mock-card ${hidden ? "hidden" : ""}" data-mockcard="${st.n}">
+        const lock = locked(m);
+        return `<article class="card mock-card ${hidden ? "hidden" : ""} ${lock ? "locked" : ""}" data-mockcard="${st.n}">
           <div class="mock-info">
-            <h3>${esc(m.title)}</h3>
+            <h3>${esc(m.title)} ${m.free ? `<span class="pill good">Bepul</span>` : ""}</h3>
             <div class="tiny muted">${esc(m.subtitle || "")} · ${m.questionCount} savol · ~${m.minutes} daqiqa</div>
             <div class="mock-sections">
               ${m.sections.map((s) => `<span class="pill">${esc(s.title)} · ${s.questions}</span>`).join("")}
@@ -109,7 +118,9 @@ export async function Course({ id }) {
           </div>
           <div class="mock-score">
             ${b ? `<div class="tiny muted">Eng yaxshi</div><div class="val">${esc(b.headline || b.pct + "%")}</div><div class="tiny muted">${formatDate(b.date)}</div>` : `<div class="tiny muted">Hali topshirilmagan</div>`}
-            <button class="btn ${b ? "ghost" : isIelts ? "teal" : "primary"} sm" style="margin-top:8px" data-go="/mock/${esc(m.id)}">${b ? "Qayta topshirish" : "Boshlash"}</button>
+            ${lock
+              ? `<button class="btn ghost sm" style="margin-top:8px" data-go="/subscription">Obuna bilan ochiladi</button>`
+              : `<button class="btn ${b ? "ghost" : isIelts ? "teal" : "primary"} sm" style="margin-top:8px" data-go="/mock/${esc(m.id)}">${b ? "Qayta topshirish" : "Boshlash"}</button>`}
           </div>
         </article>`;
       };
@@ -130,12 +141,12 @@ export async function Course({ id }) {
       <article class="card">
         <div class="card-title"><h3>Speaking mashqi</h3><span class="pill accent">AI</span></div>
         <p class="muted">Imtihon formatida ovozli suhbat: Part 1, 2, 3.</p>
-        <button class="btn teal sm" data-go="/speaking">Suhbatni boshlash</button>
+        <button class="btn teal sm" data-go="${access ? "/speaking" : "/subscription"}">${access ? "Suhbatni boshlash" : "Obuna bilan ochiladi"}</button>
       </article>
       <article class="card">
         <div class="card-title"><h3>Writing mashqi</h3><span class="pill">${catalog.writingPrompts?.length || 0} topshiriq</span></div>
         <p class="muted">Yozgan inshoni tekshirish va model javob bilan solishtirish.</p>
-        <button class="btn ghost sm" data-go="/writing">Yozish</button>
+        <button class="btn ghost sm" data-go="${access ? "/writing" : "/subscription"}">${access ? "Yozish" : "Obuna bilan ochiladi"}</button>
       </article>
     </div>` : ""}
   `;

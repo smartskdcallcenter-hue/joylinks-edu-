@@ -1,5 +1,5 @@
 import { api } from "../api.js";
-import { esc, setPage, setActiveNav, toast, formatDate } from "../ui.js";
+import { esc, setPage, setActiveNav, toast, formatDate, openModal, confirmDialog } from "../ui.js";
 
 const ADMIN_HEADERS = { "X-Admin-Request": "1" };
 const BLOCK_TYPES = [
@@ -10,7 +10,10 @@ const QUESTION_TYPES = [["mcq", "Variantli (mcq)"], ["tfng", "True/False/Not giv
 const KIND_LABEL = { lesson: "Dars", mock: "Mock" };
 
 let csrf = "";
-const state = { tab: "items", kind: "lesson", course: "", status: "", meta: null, draft: null, revision: 0 };
+const state = {
+  tab: "items", kind: "lesson", course: "", status: "", meta: null, draft: null, revision: 0,
+  payStatus: "",
+};
 
 function authHeaders() {
   return { "X-Admin-Request": "1", "X-CSRF-Token": csrf };
@@ -57,12 +60,12 @@ function passwordForm(title, note, buttonLabel) {
       <form id="adminAuth" class="stack">
         <label class="field">
           <span>Parol</span>
-          <input type="password" id="adminPass" autocomplete="current-password" minlength="12" maxlength="128" required>
-          <span class="hint">Kamida 12 ta belgi.</span>
+          <input type="password" id="adminPass" autocomplete="current-password" minlength="6" maxlength="128" required>
+          <span class="hint">Kamida 6 ta belgi.</span>
         </label>
         <label class="field" id="confirmWrap">
           <span>Parolni takrorlang</span>
-          <input type="password" id="adminPass2" autocomplete="new-password" minlength="12" maxlength="128">
+          <input type="password" id="adminPass2" autocomplete="new-password" minlength="6" maxlength="128">
         </label>
         <button class="btn primary lg" type="submit">${esc(buttonLabel)}</button>
       </form>
@@ -134,6 +137,9 @@ async function renderPanel(app) {
     </div>
     <div class="tabs">
       <button class="tab ${state.tab === "items" ? "active" : ""}" data-tab="items">Materiallar</button>
+      <button class="tab ${state.tab === "students" ? "active" : ""}" data-tab="students">O'quvchilar</button>
+      <button class="tab ${state.tab === "payments" ? "active" : ""}" data-tab="payments">To'lovlar</button>
+      <button class="tab ${state.tab === "settings" ? "active" : ""}" data-tab="settings">Sozlamalar</button>
       <button class="tab ${state.tab === "questions" ? "active" : ""}" data-tab="questions">O'quvchi savollari</button>
     </div>
     <div id="adminBody"></div>`;
@@ -156,6 +162,9 @@ async function renderPanel(app) {
   });
   const body = app.querySelector("#adminBody");
   if (state.tab === "questions") await guard(app, () => renderQuestions(body));
+  else if (state.tab === "students") await guard(app, () => renderStudents(body));
+  else if (state.tab === "payments") await guard(app, () => renderPayments(body));
+  else if (state.tab === "settings") await guard(app, () => renderSettings(body));
   else if (state.draft) await guard(app, () => renderEditor(body));
   else await guard(app, () => renderItems(body));
 }
@@ -577,6 +586,193 @@ function cleanQuestion(q) {
     out.answer = Number(q.answer) || 0;
   }
   return out;
+}
+
+/* ---------------- students, payments, settings ---------------- */
+
+function askValue(title, { type = "text", placeholder = "", hint = "" } = {}) {
+  return new Promise((resolve) => {
+    let settled = false;
+    const { close, root } = openModal(
+      `<div class="spread"><h2>${esc(title)}</h2><button class="modal-close" data-x>&times;</button></div>
+       <label class="field" style="margin-top:10px">
+         <input type="${type}" data-value placeholder="${esc(placeholder)}">
+         ${hint ? `<span class="hint">${esc(hint)}</span>` : ""}
+       </label>
+       <div class="row" style="justify-content:flex-end;margin-top:18px">
+         <button class="btn ghost" data-cancel>Bekor qilish</button>
+         <button class="btn primary" data-ok>Saqlash</button>
+       </div>`,
+      { onClose: () => { if (!settled) { settled = true; resolve(null); } } }
+    );
+    const input = root.querySelector("[data-value]");
+    setTimeout(() => input.focus(), 30);
+    root.querySelector("[data-x]").onclick = close;
+    root.querySelector("[data-cancel]").onclick = close;
+    root.querySelector("[data-ok]").onclick = () => {
+      settled = true;
+      const value = input.value.trim();
+      close();
+      resolve(value || null);
+    };
+  });
+}
+
+async function renderStudents(body) {
+  const data = await api.get("/api/admin/students", authHeaders());
+  body.innerHTML = `
+    <div class="admin-toolbar"><span class="pill">${data.students.length} ta o'quvchi</span></div>
+    <div class="card">
+      ${data.students.length ? data.students.map((s) => `
+        <div class="admin-item" style="align-items:flex-start;flex-direction:column;gap:8px">
+          <div class="spread" style="width:100%">
+            <b>${esc(s.name)}</b>
+            <span class="pill ${s.access ? "good" : "warn"}">${s.access ? "dostup bor" : "dostup yo'q"}</span>
+          </div>
+          <span class="tiny muted">
+            ${esc(s.phone || "telefon biriktirilmagan")} · ${s.xp} XP · ${s.results || 0} natija
+            ${s.plan ? ` · ${esc(s.plan)}` : ""}${s.expires_at ? ` · ${formatDate(s.expires_at)} gacha` : ""}
+            ${s.lastActivity ? ` · so'nggi faollik ${formatDate(s.lastActivity)}` : ""}
+          </span>
+          <div class="row" style="flex-wrap:wrap;gap:8px">
+            <button class="btn sm ${s.access ? "ghost" : "primary"}" data-access="${esc(s.id)}" data-on="${s.access ? "0" : "1"}">
+              ${s.access ? "Dostupni olish" : "Dostup berish"}
+            </button>
+            <button class="btn sm ghost" data-pass="${esc(s.id)}">Parol berish</button>
+            <button class="btn sm ghost" data-phone="${esc(s.id)}">Telefon</button>
+          </div>
+        </div>`).join("")
+      : `<p class="muted">Hozircha ro'yxatdan o'tgan o'quvchi yo'q.</p>`}
+    </div>`;
+
+  body.querySelectorAll("[data-access]").forEach((el) => el.addEventListener("click", async () => {
+    const turnOn = el.dataset.on === "1";
+    if (!turnOn) {
+      const yes = await confirmDialog("Dostupni olasizmi? O'quvchi pullik darslarni ko'ra olmay qoladi.", { ok: "Olish", danger: true });
+      if (!yes) return;
+    }
+    await guard(document.getElementById("app"), async () => {
+      await api.post(`/api/admin/students/${encodeURIComponent(el.dataset.access)}/access`,
+        { access: turnOn, plan: "", days: 0 }, authHeaders());
+      toast(turnOn ? "Dostup berildi." : "Dostup olindi.", "good");
+      await renderStudents(body);
+    });
+  }));
+
+  body.querySelectorAll("[data-pass]").forEach((el) => el.addEventListener("click", async () => {
+    const password = await askValue("Yangi parol", { type: "password", hint: "Kamida 6 ta belgi." });
+    if (!password) return;
+    await guard(document.getElementById("app"), async () => {
+      await api.post(`/api/admin/students/${encodeURIComponent(el.dataset.pass)}/password`, { password }, authHeaders());
+      toast("Parol o'rnatildi.", "good");
+    });
+  }));
+
+  body.querySelectorAll("[data-phone]").forEach((el) => el.addEventListener("click", async () => {
+    const phone = await askValue("Telefon raqam", { placeholder: "998901234567", hint: "Faqat raqamlar, 7–15 ta." });
+    if (!phone) return;
+    await guard(document.getElementById("app"), async () => {
+      await api.post(`/api/admin/students/${encodeURIComponent(el.dataset.phone)}/phone`, { phone }, authHeaders());
+      toast("Telefon yangilandi.", "good");
+      await renderStudents(body);
+    });
+  }));
+}
+
+async function renderPayments(body) {
+  const data = await api.get(`/api/admin/payments?status=${state.payStatus}`, authHeaders());
+  body.innerHTML = `
+    <div class="admin-toolbar">
+      ${[["", "Barchasi"], ["pending", "Kutilmoqda"], ["approved", "Tasdiqlangan"], ["rejected", "Rad etilgan"]].map(([value, label]) =>
+        `<button class="btn ${state.payStatus === value ? "primary" : "ghost"} sm" data-pay="${value}">${label}</button>`).join("")}
+      <span class="pill">${data.payments.length} ta</span>
+    </div>
+    <div class="card">
+      ${data.payments.length ? data.payments.map((p) => `
+        <div class="admin-item" style="align-items:flex-start;flex-direction:column;gap:8px">
+          <div class="spread" style="width:100%">
+            <b>${esc(p.studentName || p.student_id)} · ${esc(p.plan)}</b>
+            <span class="pill ${p.status === "approved" ? "good" : p.status === "rejected" ? "bad" : "warn"}">${esc(p.status)}</span>
+          </div>
+          <span class="tiny muted">${esc(p.studentPhone || "")} · ${formatDate(p.created_at)}${p.amount ? ` · ${p.amount} so'm` : ""}</span>
+          ${p.note ? `<span class="tiny">${esc(p.note)}</span>` : ""}
+          ${p.status === "pending" ? `<div class="row" style="gap:8px">
+            <button class="btn sm primary" data-review="${esc(p.id)}" data-status="approved">Tasdiqlash</button>
+            <button class="btn sm ghost" data-review="${esc(p.id)}" data-status="rejected">Rad etish</button>
+          </div>` : ""}
+        </div>`).join("")
+      : `<p class="muted">To'lov so'rovlari yo'q.</p>`}
+    </div>`;
+
+  body.querySelectorAll("[data-pay]").forEach((el) => el.addEventListener("click", () => {
+    state.payStatus = el.dataset.pay;
+    guard(document.getElementById("app"), () => renderPayments(body));
+  }));
+  body.querySelectorAll("[data-review]").forEach((el) => el.addEventListener("click", () => {
+    guard(document.getElementById("app"), async () => {
+      await api.post(`/api/admin/payments/${encodeURIComponent(el.dataset.review)}/review`,
+        { status: el.dataset.status }, authHeaders());
+      toast(el.dataset.status === "approved" ? "To'lov tasdiqlandi, dostup ochildi." : "So'rov rad etildi.", "good");
+      await renderPayments(body);
+    });
+  }));
+}
+
+async function renderSettings(body) {
+  const data = await api.get("/api/admin/settings", authHeaders());
+  const plans = data.plans || [];
+  const pay = data.payment || {};
+  const gift = data.gift || {};
+  body.innerHTML = `
+    <article class="card">
+      <div class="card-title"><h3>Tariflar</h3><span class="pill">obuna paneli</span></div>
+      ${plans.map((p, i) => `
+        <div class="grid three" data-plan="${i}" style="margin-bottom:10px">
+          <label class="field"><span>Nom</span><input data-p="title" value="${esc(p.title || "")}"></label>
+          <label class="field"><span>Kun</span><input type="number" data-p="days" value="${Number(p.days) || 30}"></label>
+          <label class="field"><span>Narx (so'm)</span><input type="number" data-p="price" value="${Number(p.price) || 0}"></label>
+        </div>`).join("")}
+    </article>
+
+    <article class="card section-gap">
+      <div class="card-title"><h3>To'lov ma'lumotlari</h3></div>
+      <div class="grid three">
+        <label class="field"><span>Karta raqam</span><input data-pay="card" value="${esc(pay.card || "")}"></label>
+        <label class="field"><span>Karta egasi</span><input data-pay="holder" value="${esc(pay.holder || "")}"></label>
+        <label class="field"><span>Telegram</span><input data-pay="telegram" value="${esc(pay.telegram || "")}"></label>
+      </div>
+    </article>
+
+    <article class="card section-gap">
+      <div class="card-title"><h3>Oylik sovg'a</h3></div>
+      <div class="grid two">
+        <label class="field"><span>Sovg'a nomi</span><input data-gift="title" value="${esc(gift.title || "")}"></label>
+        <label class="field"><span>Izoh</span><input data-gift="note" value="${esc(gift.note || "")}"></label>
+      </div>
+    </article>
+
+    <div class="exam-actions">
+      <button class="btn primary lg" id="saveSettings">Saqlash</button>
+    </div>`;
+
+  body.querySelector("#saveSettings").addEventListener("click", () => guard(document.getElementById("app"), async () => {
+    const nextPlans = plans.map((p, i) => {
+      const row = body.querySelector(`[data-plan="${i}"]`);
+      return {
+        id: p.id,
+        title: row.querySelector('[data-p="title"]').value.trim(),
+        days: Number(row.querySelector('[data-p="days"]').value) || 30,
+        price: Number(row.querySelector('[data-p="price"]').value) || 0,
+      };
+    });
+    const payment = {};
+    body.querySelectorAll("[data-pay]").forEach((el) => { payment[el.dataset.pay] = el.value.trim(); });
+    const giftOut = {};
+    body.querySelectorAll("[data-gift]").forEach((el) => { giftOut[el.dataset.gift] = el.value.trim(); });
+    await api.put("/api/admin/settings", { plans: nextPlans, payment, gift: giftOut }, authHeaders());
+    toast("Sozlamalar saqlandi.", "good");
+    await renderSettings(body);
+  }));
 }
 
 /* ---------------- student questions ---------------- */

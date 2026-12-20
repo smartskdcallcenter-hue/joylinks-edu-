@@ -28,20 +28,31 @@
         <select class="lang-select" data-lang-select aria-label="Til"></select>
       </div>
       <h1>O'qishni boshlang</h1>
-      <p class="muted">Ismingizni kiriting — progress shu profilga saqlanadi. SAT va IELTS ikkalasi ham noldan boshlanadi.</p>
+      <div class="tabs" id="authTabs" style="margin-bottom:14px">
+        <button class="tab active" type="button" data-auth="login">Kirish</button>
+        <button class="tab" type="button" data-auth="register">Ro'yxatdan o'tish</button>
+      </div>
       <form id="loginForm" class="stack">
         <label class="field hidden" id="loginCodeField">
           <span>Kirish kodi</span>
           <input id="loginCode" name="code" type="password" autocomplete="off" placeholder="Kirish kodini kiriting" maxlength="64">
         </label>
-        <label class="field">
+        <label class="field hidden" id="loginNameField">
           <span>Ism va familiya</span>
-          <input id="loginName" name="name" autocomplete="name" placeholder="Masalan: Ali Valiyev" maxlength="60" required>
+          <input id="loginName" name="name" autocomplete="name" placeholder="Masalan: Ali Valiyev" maxlength="60">
         </label>
-        <button class="btn primary lg" type="submit">Boshlash</button>
+        <label class="field">
+          <span>Telefon raqam</span>
+          <input id="loginPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 90 123 45 67" maxlength="20" required>
+        </label>
+        <label class="field">
+          <span>Parol</span>
+          <input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Kamida 6 ta belgi" minlength="6" required>
+        </label>
+        <button class="btn primary lg" type="submit" id="loginSubmit">Kirish</button>
         <p id="loginError" class="form-error hidden"></p>
       </form>
-      <p class="tiny muted">Progress ismingiz bilan saqlanadi. AI kaliti faqat brauzeringizda qoladi.</p>
+      <p class="tiny muted">Birinchi dars va birinchi mock bepul. Qolgan darslar, mocklar, Speaking va Writing obuna orqali ochiladi.</p>
     </div>
   </div>
 
@@ -58,8 +69,9 @@
         <a href="#/speaking" data-nav="speaking"><span class="nav-ico" data-icon="mic"></span>Speaking AI</a>
         <a href="#/writing" data-nav="writing"><span class="nav-ico" data-icon="pen"></span>Writing</a>
         <a href="#/vocabulary" data-nav="vocabulary"><span class="nav-ico" data-icon="sat"></span>Lug'at va sinonimlar</a>
+        <a href="#/games" data-nav="games"><span class="nav-ico" data-icon="spark"></span>O'yinlar</a>
         <a href="#/questions" data-nav="questions"><span class="nav-ico" data-icon="pen"></span>Savollarim</a>
-        <a href="#/admin" data-nav="admin"><span class="nav-ico" data-icon="gear"></span>Admin panel</a>
+        <a href="#/subscription" data-nav="subscription"><span class="nav-ico" data-icon="bolt"></span>Obuna</a>
         <a href="#/progress" data-nav="progress"><span class="nav-ico" data-icon="chart"></span>Progress</a>
         <a href="#/settings" data-nav="settings"><span class="nav-ico" data-icon="gear"></span>Sozlamalar</a>
       </nav>
@@ -72,7 +84,7 @@
           </div>
         </div>
         <div class="streak-mini"><span class="js-streak">0</span> kunlik seriya</div>
-        <button id="switchProfile" class="link-btn">Profilni almashtirish</button>
+        <button id="switchProfile" class="link-btn">Chiqish</button>
       </div>
     </aside>
     <div class="main">
@@ -86,11 +98,6 @@
         </div>
         <div class="topbar-right">
           <select class="lang-select" data-lang-select aria-label="Til"></select>
-          <div class="music-controls" role="group" aria-label="Fon musiqasi">
-            <button id="musicBtn" class="btn ghost sm" type="button" aria-label="Fon musiqasi" aria-pressed="false">Musiqa</button>
-            <input id="musicVolume" type="range" min="0" max="100" value="15" aria-label="Musiqa balandligi">
-            <span id="musicTrack" class="music-track" aria-hidden="true"></span>
-          </div>
           <button id="themeBtn" class="theme-btn" title="Mavzuni almashtirish" aria-label="Mavzuni almashtirish"></button>
           <span class="pill js-mode-pill" title="AI sozlamalari">AI: zaxira rejim</span>
           <span class="avatar js-avatar">?</span>

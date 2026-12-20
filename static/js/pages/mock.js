@@ -3,7 +3,7 @@ import { loadCatalog, invalidateProgress, store } from "../store.js";
 import { go } from "../router.js";
 import {
   esc, setPage, setActiveNav, icons, toast, confirmDialog, createAudioBox,
-  hydrateIcons, setCleanup, stopSpeak, formatDate,
+  hydrateIcons, setCleanup, stopSpeak, formatDate, renderLocked,
 } from "../ui.js";
 
 function mmss(total) {
@@ -37,7 +37,18 @@ function questionCard(q, index) {
 
 export async function Mock({ id }) {
   const catalog = await loadCatalog();
-  const mock = await api.get("/api/mock/" + encodeURIComponent(id));
+  const app = document.getElementById("app");
+  let mock;
+  try {
+    mock = await api.get("/api/mock/" + encodeURIComponent(id));
+  } catch (err) {
+    if (err.status === 403) {
+      setPage("Obuna talab qiladi", "");
+      renderLocked(app, err.message);
+      return;
+    }
+    throw err;
+  }
   const course = catalog.courses.find((c) => c.id === mock.course);
   const isIelts = mock.course === "ielts";
   const sections = mock.sections || [];
@@ -47,7 +58,6 @@ export async function Mock({ id }) {
   setActiveNav(isIelts ? "ielts" : "sat");
   setPage(mock.title, mock.subtitle || "");
 
-  const app = document.getElementById("app");
   let timerId = null;
   let deadline = 0;
   let startedAt = 0;

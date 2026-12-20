@@ -62,6 +62,13 @@ async function renderRoute() {
       if (path === parseHash()) window.scrollTo({ top: 0, behavior: "instant" });
     } catch (err) {
       if (path !== parseHash()) return;
+      if (err?.status === 401) {
+        const { store } = await import("./store.js");
+        store.clearStudent();
+        location.hash = "";
+        location.reload();
+        return;
+      }
       console.error(err);
       const app = document.getElementById("app");
       if (app) {

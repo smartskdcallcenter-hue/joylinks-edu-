@@ -32,7 +32,7 @@ export async function Settings() {
           <span class="avatar" style="width:52px;height:52px;font-size:18px">${esc(initials(student.name))}</span>
           <div>
             <div style="font-size:18px;font-weight:700">${esc(student.name || "")}</div>
-            <div class="tiny muted">Profil ID: <span class="mono">${esc(student.id || "")}</span></div>
+            <div class="tiny muted">Telefon: <span class="mono">${esc(student.phone || "—")}</span></div>
             ${student.created_at ? `<div class="tiny muted">Boshlangan: ${formatDate(student.created_at)}</div>` : ""}
           </div>
         </div>
@@ -42,9 +42,10 @@ export async function Settings() {
         </div>
         <div class="row" style="margin-top:14px;flex-wrap:wrap">
           <button class="btn ghost sm" data-go="/progress">Progressni ko'rish</button>
-          <button class="btn ghost sm" id="switchBtn">Profilni almashtirish</button>
+          <button class="btn ghost sm" data-go="/subscription">Obuna</button>
+          <button class="btn ghost sm" id="switchBtn">Chiqish</button>
         </div>
-        <p class="tiny muted" style="margin-top:10px">Progress SQLite bazasida saqlanadi. Xuddi shu ism bilan qayta kirsangiz, tarix tiklanadi.</p>
+        <p class="tiny muted" style="margin-top:10px">Progress shu telefon raqam va parol bilan qayta kirilganda tiklanadi.</p>
       </article>
 
       <article class="card">
@@ -219,10 +220,13 @@ export async function Settings() {
   });
 
   document.getElementById("switchBtn").addEventListener("click", async () => {
-    const yes = await confirmDialog("Profil almashtirilsinmi? Progress saqlanadi, keyin shu ism bilan qayta kirishingiz mumkin.", {
-      ok: "Almashtirish",
-    });
+    const yes = await confirmDialog("Hisobdan chiqasizmi? Progress saqlanib qoladi.", { ok: "Chiqish" });
     if (!yes) return;
+    try {
+      await api.post("/api/students/logout");
+    } catch {
+      /* sessiya allaqachon yo'q bo'lishi mumkin */
+    }
     store.clearStudent();
     location.hash = "";
     location.reload();

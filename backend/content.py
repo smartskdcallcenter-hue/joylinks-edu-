@@ -87,6 +87,17 @@ def courses() -> dict:
     return _STATE["courses"]
 
 
+def free_item_ids() -> set[str]:
+    """The first lesson and the first mock of every course stay free."""
+    free = set()
+    for course in _STATE["courses"].values():
+        if course["lessons"]:
+            free.add(course["lessons"][0]["id"])
+        if course["mocks"]:
+            free.add(course["mocks"][0]["id"])
+    return free
+
+
 def get_lesson(lesson_id: str) -> tuple[dict, dict] | tuple[None, None]:
     for course in _STATE["courses"].values():
         for lesson in course["lessons"]:
@@ -149,6 +160,7 @@ def mock_meta(mock: dict) -> dict:
 
 
 def catalog() -> dict:
+    free = free_item_ids()
     out = []
     for course in _STATE["courses"].values():
         lessons = []
@@ -165,6 +177,7 @@ def catalog() -> dict:
                 "order": l.get("order", 0),
                 "minutes": l.get("minutes", 10),
                 "questionCount": len(l.get("questions", [])),
+                "free": l["id"] in free,
             })
         out.append({
             "id": course["id"],
@@ -174,7 +187,7 @@ def catalog() -> dict:
             "stages": course["stages"],
             "sections": course["sections"],
             "lessons": lessons,
-            "mocks": [mock_meta(m) for m in course["mocks"]],
+            "mocks": [{**mock_meta(m), "free": m["id"] in free} for m in course["mocks"]],
         })
     writing = [
         {k: v for k, v in p.items() if k not in ("model",)}

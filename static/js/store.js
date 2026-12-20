@@ -1,4 +1,4 @@
-import { api } from "./api.js";
+import { api, getToken, setToken } from "./api.js";
 
 const K_STUDENT = "eduprep.student.v1";
 const K_AI = "eduprep.ai.v1";
@@ -25,11 +25,19 @@ export const store = {
   get student() {
     return read(K_STUDENT, null);
   },
+  get token() {
+    return getToken();
+  },
+  setSession(student, token) {
+    write(K_STUDENT, student);
+    setToken(token);
+  },
   setStudent(student) {
     write(K_STUDENT, student);
   },
   clearStudent() {
     write(K_STUDENT, null);
+    setToken("");
   },
   get ai() {
     return read(K_AI, { provider: "", apiKey: "", model: "", baseUrl: "" });
@@ -45,6 +53,7 @@ export const store = {
 let catalogPromise = null;
 let progressPromise = null;
 let progressCache = null;
+let subscriptionPromise = null;
 
 export function loadCatalog(force = false) {
   if (!catalogPromise || force) {
@@ -77,6 +86,29 @@ export function cachedProgress() {
 
 export function invalidateProgress() {
   progressPromise = null;
+}
+
+export function loadSubscription(force = false) {
+  if (!subscriptionPromise || force) {
+    subscriptionPromise = api.get("/api/subscription").catch((err) => {
+      subscriptionPromise = null;
+      throw err;
+    });
+  }
+  return subscriptionPromise;
+}
+
+export function invalidateSubscription() {
+  subscriptionPromise = null;
+}
+
+export async function hasAccess() {
+  try {
+    const sub = await loadSubscription();
+    return Boolean(sub.access);
+  } catch {
+    return false;
+  }
 }
 
 export function findCourse(catalog, id) {

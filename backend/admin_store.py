@@ -6,7 +6,6 @@ locally, Postgres when DATABASE_URL is set (see pg.py).
 from __future__ import annotations
 
 import hashlib
-import hmac
 import json
 import secrets
 import sqlite3
@@ -15,11 +14,10 @@ import uuid
 from contextlib import contextmanager
 from pathlib import Path
 
-from . import pg
+from . import pg, security
 
 DB_PATH = Path(__file__).resolve().parent.parent / "data" / "admin.sqlite3"
 SESSION_TTL = 8 * 3600
-PBKDF2_ROUNDS = 600_000
 FAILURE_WINDOW = 600
 FAILURE_LIMIT = 5
 
@@ -164,10 +162,6 @@ def init_db() -> None:
 
 # ----------------------------- password -----------------------------
 
-def _hash(password: str, salt: bytes) -> str:
-    return hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt, PBKDF2_ROUNDS).hex()
-
-
 def is_configured() -> bool:
     with _session(False) as conn:
         if conn is None:
@@ -177,16 +171,27 @@ def is_configured() -> bool:
 
 def set_password(password: str) -> bool:
     """Store the first admin password. Returns False when one already exists."""
-    salt = secrets.token_bytes(16)
-    digest = _hash(password, salt)
+    salt = security.new_salt()
+    digest = security.hash_password(password, salt)
     with _transaction() as conn:
         if conn.execute("SELECT 1 FROM admin_config WHERE id = 1").fetchone():
             return False
         conn.execute(
             "INSERT INTO admin_config (id, password_hash, salt, created_at) VALUES (1, ?, ?, ?)",
-            (digest, salt.hex(), now_iso()),
+            (digest, salt, now_iso()),
         )
     return True
+
+
+def change_password(password: str) -> bool:
+    """Replace the stored admin password."""
+    salt = security.new_salt()
+    digest = security.hash_password(password, salt)
+    with _transaction() as conn:
+        cur = conn.execute(
+            "UPDATE admin_config SET password_hash = ?, salt = ? WHERE id = 1", (digest, salt)
+        )
+    return cur.rowcount > 0
 
 
 def verify_password(password: str) -> bool:
@@ -196,7 +201,7 @@ def verify_password(password: str) -> bool:
         row = conn.execute("SELECT password_hash, salt FROM admin_config WHERE id = 1").fetchone()
     if not row:
         return False
-    return hmac.compare_digest(_hash(password, bytes.fromhex(row["salt"])), row["password_hash"])
+    return security.verify_password(password, row["salt"], row["password_hash"])
 
 
 # ----------------------------- rate limiting -----------------------------

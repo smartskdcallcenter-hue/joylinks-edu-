@@ -1,8 +1,8 @@
 import { api } from "../api.js";
-import { loadCatalog, invalidateProgress, loadProgress, store } from "../store.js";
+import { loadCatalog, invalidateProgress, loadProgress, hasAccess, store } from "../store.js";
 import {
   esc, setPage, setActiveNav, icons, bandPill, wordCount, toast, confirmDialog,
-  hydrateIcons, setShellStats,
+  hydrateIcons, setShellStats, renderLocked,
 } from "../ui.js";
 
 const DRAFT_KEY = "eduprep.draft.";
@@ -72,6 +72,10 @@ export async function Writing() {
   setPage("Writing", "IELTS Task 1 va Task 2 · tekshiruv va model javob");
 
   const app = document.getElementById("app");
+  if (!(await hasAccess())) {
+    renderLocked(app, "Writing bo'limi obuna talab qiladi.");
+    return;
+  }
   let activeId = prompts[0]?.id || null;
   let feedback = null;
 

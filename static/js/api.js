@@ -1,5 +1,6 @@
 const BASE = "";
 const K_ACCESS = "eduprep.access";
+const K_TOKEN = "eduprep.token";
 
 export function getAccessCode() {
   try {
@@ -18,6 +19,23 @@ export function setAccessCode(code) {
   }
 }
 
+export function getToken() {
+  try {
+    return localStorage.getItem(K_TOKEN) || "";
+  } catch {
+    return "";
+  }
+}
+
+export function setToken(token) {
+  try {
+    if (token) localStorage.setItem(K_TOKEN, token);
+    else localStorage.removeItem(K_TOKEN);
+  } catch {
+    /* storage may be unavailable */
+  }
+}
+
 export class ApiError extends Error {
   constructor(message, status) {
     super(message);
@@ -27,6 +45,7 @@ export class ApiError extends Error {
 
 async function request(path, { method = "GET", body, headers = {} } = {}) {
   const access = getAccessCode();
+  const token = getToken();
   let res;
   try {
     res = await fetch(BASE + path, {
@@ -34,6 +53,7 @@ async function request(path, { method = "GET", body, headers = {} } = {}) {
       credentials: "same-origin",
       headers: {
         ...(access ? { "X-Access-Code": access } : {}),
+        ...(token ? { "X-Student-Token": token } : {}),
         ...(body ? { "Content-Type": "application/json" } : {}),
         ...headers,
       },

@@ -1,3 +1,4 @@
+import { api } from "../api.js";
 import { loadCatalog, loadProgress, findLessonMeta, findMockMeta } from "../store.js";
 import { go } from "../router.js";
 import {
@@ -7,12 +8,13 @@ import {
 
 const WEEKDAYS = ["Yak", "Dush", "Sesh", "Chor", "Pay", "Jum", "Shan"];
 
-const KIND_LABEL = { lesson: "Dars", mock: "Mock", writing: "Yozuv", speaking: "Nutq" };
+const KIND_LABEL = { lesson: "Dars", mock: "Mock", writing: "Yozuv", speaking: "Nutq", game: "O'yin" };
 
 function recentLink(r) {
   if (r.kind === "mock") return `/result/${r.id}`;
   if (r.kind === "lesson") return `/lesson/${r.item}`;
   if (r.kind === "writing") return "/writing";
+  if (r.kind === "game") return "/games";
   return "/speaking";
 }
 
@@ -24,11 +26,18 @@ function recentTitle(r, catalog) {
     return p ? "Writing: " + (p.title || "Task") : r.item.includes("::") ? "Mock insho tahlili" : "Writing mashqi";
   }
   if (r.kind === "speaking") return "Speaking sessiyasi";
+  if (r.kind === "game") return r.item === "game:vocab" ? "Lug'at o'yini" : "Gap tuzish o'yini";
   return r.item;
 }
 
 export async function Progress() {
   const [catalog, progress] = await Promise.all([loadCatalog(), loadProgress(true)]);
+  let board = null;
+  try {
+    board = await api.get("/api/leaderboard");
+  } catch {
+    /* reyting ixtiyoriy */
+  }
   setActiveNav("progress");
   setPage("Progress", "Daraja, XP, seriya va ko'nikmalar tahlili");
   setShellStats(progress);
@@ -140,6 +149,18 @@ export async function Progress() {
       </div>${m.advice ? `<div class="advice" style="margin:-4px 0 8px">${esc(m.advice)}</div>` : ""}`).join("")
       : `<p class="muted">Darslar va mocklarni tugatganingizdan so'ng har bir ko'nikma bo'yicha aniqlik shu yerda ko'rinadi.</p>`}
     </article>
+
+    ${board ? `<article class="card section-gap">
+      <div class="card-title"><h2>Oylik reyting</h2><span class="pill accent">Top ${(board.leaders || []).length}</span></div>
+      ${(board.leaders || []).map((l, i) => `<div class="row" style="justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--line-soft)">
+        <div class="row" style="gap:10px">
+          <span class="stage-n" style="background:${i === 0 ? "rgba(52,211,153,.16)" : "rgba(124,92,255,.12)"};color:${i === 0 ? "var(--good)" : "var(--muted)"}">${i + 1}</span>
+          <span style="${i === 0 ? "font-weight:700" : ""}">${esc(l.name)}</span>
+        </div>
+        <span class="tiny muted">${compact(l.xp)} XP</span>
+      </div>`).join("")}
+      ${board.gift ? `<div class="note" style="margin-top:12px"><b>${esc(board.gift.title || "Sovg'a")}:</b> ${esc(board.gift.note || "")}</div>` : ""}
+    </article>` : ""}
 
     <article class="card section-gap">
       <div class="card-title"><h2>Natijalar tarixi</h2><span class="pill">${recent.length}</span></div>

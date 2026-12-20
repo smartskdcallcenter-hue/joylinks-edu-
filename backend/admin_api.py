@@ -4,13 +4,14 @@ from __future__ import annotations
 import hmac
 import os
 import time
+from datetime import datetime, timedelta
 from ipaddress import ip_address
 from typing import Literal
 
 from fastapi import APIRouter, Cookie, Depends, HTTPException, Query, Request, Response
 from pydantic import BaseModel, ConfigDict, Field
 
-from . import admin_schema, admin_store, content, db
+from . import admin_schema, admin_store, auth, content, db, scoring
 
 COOKIE = "eduprep_admin"
 COOKIE_PATH = "/api/admin"
@@ -21,7 +22,36 @@ QUESTION_WINDOW = 60
 
 class PasswordBody(BaseModel):
     model_config = ConfigDict(extra="forbid")
-    password: str = Field(min_length=12, max_length=128)
+    password: str = Field(min_length=6, max_length=128)
+
+
+class AccessBody(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    access: bool
+    plan: str = Field(default="", max_length=20)
+    days: int = Field(default=0, ge=0, le=3650)
+
+
+class StudentPasswordBody(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    password: str = Field(min_length=6, max_length=128)
+
+
+class StudentPhoneBody(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    phone: str = Field(min_length=7, max_length=20)
+
+
+class ReviewBody(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    status: Literal["approved", "rejected"]
+
+
+class SettingsBody(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    plans: list[dict] | None = None
+    payment: dict | None = None
+    gift: dict | None = None
 
 
 class SaveItemBody(BaseModel):
@@ -258,14 +288,125 @@ def admin_answer(question_id: str, body: AnswerBody, _=Depends(require_admin)):
     return record
 
 
+# ----------------------------- students, payments, settings -----------------------------
+
+def _expires(days: int) -> str | None:
+    if days <= 0:
+        return None
+    return (datetime.now() + timedelta(days=days)).isoformat(timespec="seconds")
+
+
+def _plan(plan_id: str) -> dict:
+    for plan in db.get_setting("plans") or []:
+        if plan.get("id") == plan_id:
+            return plan
+    return {}
+
+
+@router.get("/students")
+def admin_students(response: Response, _=Depends(require_admin)):
+    _no_store(response)
+    grouped: dict[str, list[dict]] = {}
+    for row in db.all_results():
+        grouped.setdefault(row["student_id"], []).append(row)
+    students = []
+    for student in db.list_students():
+        results = grouped.get(student["id"], [])
+        students.append({
+            **student,
+            "xp": scoring.xp_from_results(results),
+            "lastActivity": results[0]["created_at"] if results else None,
+        })
+    return {"students": students}
+
+
+@router.post("/students/{student_id}/access")
+def admin_student_access(student_id: str, body: AccessBody, _=Depends(require_admin)):
+    if not db.get_student(student_id):
+        raise HTTPException(404, "O'quvchi topilmadi.")
+    days = body.days or int(_plan(body.plan).get("days") or 0)
+    db.set_student_access(student_id, body.access, body.plan, _expires(days) if body.access else None)
+    return db.get_student(student_id)
+
+
+@router.post("/students/{student_id}/password")
+def admin_student_password(student_id: str, body: StudentPasswordBody, _=Depends(require_admin)):
+    if not db.set_student_password(student_id, body.password):
+        raise HTTPException(404, "O'quvchi topilmadi.")
+    return {"ok": True}
+
+
+@router.post("/students/{student_id}/phone")
+def admin_student_phone(student_id: str, body: StudentPhoneBody, _=Depends(require_admin)):
+    try:
+        phone = db.normalize_phone(body.phone)
+    except ValueError as exc:
+        raise HTTPException(400, str(exc))
+    existing = db.find_student_by_phone(phone)
+    if existing and existing["id"] != student_id:
+        raise HTTPException(409, "Bu telefon raqam boshqa o'quvchiga biriktirilgan.")
+    if not db.set_student_phone(student_id, phone):
+        raise HTTPException(404, "O'quvchi topilmadi.")
+    return db.get_student(student_id)
+
+
+@router.get("/payments")
+def admin_payments(response: Response, status: Literal["", "pending", "approved", "rejected"] = "",
+                   _=Depends(require_admin)):
+    _no_store(response)
+    students = {s["id"]: s for s in db.list_students()}
+    return {
+        "payments": [
+            {**payment, "studentName": students.get(payment["student_id"], {}).get("name", ""),
+             "studentPhone": students.get(payment["student_id"], {}).get("phone", "")}
+            for payment in db.list_payments(status)
+        ]
+    }
+
+
+@router.post("/payments/{payment_id}/review")
+def admin_review_payment(payment_id: str, body: ReviewBody, _=Depends(require_admin)):
+    payment = db.get_payment(payment_id)
+    if not payment:
+        raise HTTPException(404, "To'lov topilmadi.")
+    record = db.review_payment(payment_id, body.status)
+    if body.status == "approved":
+        plan = _plan(payment["plan"])
+        db.set_student_access(
+            payment["student_id"], True, payment["plan"],
+            _expires(int(plan.get("days") or 30)),
+        )
+    return record
+
+
+@router.get("/settings")
+def admin_settings(response: Response, _=Depends(require_admin)):
+    _no_store(response)
+    return {"plans": db.get_setting("plans"), "payment": db.get_setting("payment"),
+            "gift": db.get_setting("gift")}
+
+
+@router.put("/settings")
+def admin_save_settings(body: SettingsBody, _=Depends(require_admin)):
+    if body.plans is not None:
+        for plan in body.plans:
+            if not plan.get("id") or not plan.get("title"):
+                raise HTTPException(400, "Har bir tarifda ID va nom bo'lishi kerak.")
+        db.set_setting("plans", body.plans)
+    if body.payment is not None:
+        db.set_setting("payment", body.payment)
+    if body.gift is not None:
+        db.set_setting("gift", body.gift)
+    return {"plans": db.get_setting("plans"), "payment": db.get_setting("payment"),
+            "gift": db.get_setting("gift")}
+
+
 _recent_questions: dict[str, list[float]] = {}
 
 
 @qa_router.post("")
-def ask_question(body: QuestionBody):
-    student = db.get_student(body.student_id)
-    if not student:
-        raise HTTPException(404, "O'quvchi topilmadi. Qaytadan kiring.")
+def ask_question(request: Request, body: QuestionBody):
+    student = auth.require_student(request, body.student_id)
     now = time.time()
     stamps = [t for t in _recent_questions.get(body.student_id, []) if now - t < QUESTION_WINDOW]
     if len(stamps) >= QUESTION_LIMIT:
@@ -278,8 +419,7 @@ def ask_question(body: QuestionBody):
 
 
 @qa_router.get("/{student_id}")
-def my_questions(student_id: str, page: int = Query(1, ge=1, le=10000),
+def my_questions(student_id: str, request: Request, page: int = Query(1, ge=1, le=10000),
                  page_size: int = Query(20, ge=1, le=100)):
-    if not db.get_student(student_id):
-        raise HTTPException(404, "O'quvchi topilmadi. Qaytadan kiring.")
+    auth.require_student(request, student_id)
     return admin_store.questions(student_id, "", page, page_size)

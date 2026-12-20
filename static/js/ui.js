@@ -253,16 +253,12 @@ export function speak(text, { rate = 0.95, onstart, onend } = {}) {
   if (preferred) u.voice = preferred;
   u.onstart = () => onstart?.();
   const finished = () => {
-    if (currentUtterance === u) {
-      currentUtterance = null;
-      document.dispatchEvent(new CustomEvent("eduprep:speech", { detail: { active: false } }));
-    }
+    if (currentUtterance === u) currentUtterance = null;
     onend?.();
   };
   u.onend = finished;
   u.onerror = finished;
   currentUtterance = u;
-  document.dispatchEvent(new CustomEvent("eduprep:speech", { detail: { active: true } }));
   try {
     window.speechSynthesis.speak(u);
   } catch {
@@ -273,7 +269,6 @@ export function speak(text, { rate = 0.95, onstart, onend } = {}) {
 export function stopSpeak() {
   if (!ttsSupported()) return;
   currentUtterance = null;
-  document.dispatchEvent(new CustomEvent("eduprep:speech", { detail: { active: false } }));
   try {
     window.speechSynthesis.cancel();
   } catch {
@@ -361,4 +356,12 @@ export function renderError(container, message, retry) {
   </div>`;
   const btn = container.querySelector("[data-retry]");
   if (btn) btn.onclick = retry;
+}
+
+export function renderLocked(container, message = "Bu material obuna talab qiladi.") {
+  container.innerHTML = `<div class="card empty">
+    <h2>Obuna talab qiladi</h2>
+    <p class="muted">${esc(message)}</p>
+    <a class="btn primary" href="#/subscription">Obuna paneliga o'tish</a>
+  </div>`;
 }

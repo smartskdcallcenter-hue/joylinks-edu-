@@ -11,7 +11,7 @@ from typing import Literal
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
-from . import admin_api, admin_store, ai, coach, content, db, scoring, library, pg, telegram
+from . import admin_api, admin_store, ai, auth, coach, content, db, scoring, library, pg, telegram
 
 STATIC_DIR = Path(__file__).resolve().parent.parent / "static"
 
@@ -95,32 +95,74 @@ def access_check(request: Request, body: dict = Body(...)):
     return {"required": True, "ok": True}
 
 
-def require_student(student_id: str) -> dict:
-    student = db.get_student(student_id)
-    if not student:
-        raise HTTPException(404, "O'quvchi topilmadi. Qaytadan kiring.")
+def require_paid(request: Request, student_id: str) -> dict:
+    """Speaking and writing are paid features; the caller must be signed in."""
+    student = auth.require_student(request, student_id)
+    if not auth.has_access(student):
+        raise HTTPException(403, "Bu bo'lim obuna talab qiladi.")
+    return student
+
+
+def item_locked(student: dict, item_id: str) -> bool:
+    return item_id not in content.free_item_ids() and not auth.has_access(student)
+
+
+def require_item(request: Request, student_id: str, item_id: str) -> dict:
+    student = auth.require_student(request, student_id)
+    if item_locked(student, item_id):
+        raise HTTPException(403, "Bu material obuna talab qiladi. Obuna paneliga o'ting.")
     return student
 
 
 # ----------------------------- students -----------------------------
 
-@app.post("/api/students")
-def create_student(body: dict = Body(...)):
+@app.post("/api/students/register")
+def register_student(body: dict = Body(...)):
     name = (body.get("name") or "").strip()
     if len(name) < 2:
         raise HTTPException(400, "Ism kamida 2 ta harfdan iborat bo'lishi kerak.")
-    return db.create_student(name)
+    try:
+        phone = db.normalize_phone(body.get("phone"))
+    except ValueError as exc:
+        raise HTTPException(400, str(exc))
+    password = body.get("password") or ""
+    if len(password) < 6:
+        raise HTTPException(400, "Parol kamida 6 ta belgidan iborat bo'lsin.")
+    if db.find_student_by_phone(phone):
+        raise HTTPException(409, "Bu telefon raqam allaqachon ro'yxatdan o'tgan.")
+    student = db.create_student(name, phone, password)
+    return {"student": student, "token": db.create_session(student["id"])}
 
 
 @app.post("/api/students/login")
-def login_student(body: dict = Body(...)):
-    name = (body.get("name") or "").strip()
-    if not name:
-        raise HTTPException(400, "Ismni kiriting.")
-    student = db.find_student_by_name(name)
+def login_student(request: Request, body: dict = Body(...)):
+    try:
+        phone = db.normalize_phone(body.get("phone"))
+    except ValueError as exc:
+        raise HTTPException(400, str(exc))
+    key = f"student:{_access_key(request)}"
+    if admin_store.failures(key) >= admin_store.FAILURE_LIMIT:
+        raise HTTPException(429, "Juda ko'p urinish. 10 daqiqadan keyin qayta urinib ko'ring.")
+    student = db.check_password(phone, body.get("password") or "")
     if not student:
-        raise HTTPException(404, "Bu ism bilan o'quvchi topilmadi.")
-    return student
+        admin_store.register_failure(key)
+        raise HTTPException(401, "Telefon raqam yoki parol noto'g'ri.")
+    admin_store.clear_failures(key)
+    return {"student": student, "token": db.create_session(student["id"])}
+
+
+@app.post("/api/students/logout")
+def logout_student(request: Request):
+    db.delete_session((request.headers.get("x-student-token") or "").strip())
+    return {"ok": True}
+
+
+@app.get("/api/students/me")
+def current_student(request: Request):
+    student = auth.student_from_request(request)
+    if not student:
+        raise HTTPException(401, "Sessiya topilmadi. Qaytadan kiring.")
+    return {"student": student, "access": auth.has_access(student)}
 
 
 # ----------------------------- catalog -----------------------------
@@ -147,16 +189,21 @@ def get_catalog():
 
 
 @app.get("/api/lesson/{lesson_id}")
-def get_lesson(lesson_id: str):
+def get_lesson(lesson_id: str, request: Request):
     safe, _ = content.get_lesson(lesson_id)
     if not safe:
         raise HTTPException(404, "Dars topilmadi.")
+    student = auth.student_from_request(request)
+    if not student:
+        raise HTTPException(401, "Sessiya topilmadi. Qaytadan kiring.")
+    if item_locked(student, lesson_id):
+        raise HTTPException(403, "Bu dars obuna talab qiladi. Obuna paneliga o'ting.")
     return safe
 
 
 @app.post("/api/lesson/{lesson_id}/submit")
-def submit_lesson(lesson_id: str, body: dict = Body(...)):
-    require_student(body.get("student_id", ""))
+def submit_lesson(lesson_id: str, request: Request, body: dict = Body(...)):
+    require_item(request, body.get("student_id", ""), lesson_id)
     safe, raw = content.get_lesson(lesson_id)
     if not raw:
         raise HTTPException(404, "Dars topilmadi.")
@@ -183,16 +230,21 @@ def submit_lesson(lesson_id: str, body: dict = Body(...)):
 
 
 @app.get("/api/mock/{mock_id}")
-def get_mock(mock_id: str):
+def get_mock(mock_id: str, request: Request):
     safe, _ = content.get_mock(mock_id)
     if not safe:
         raise HTTPException(404, "Mock topilmadi.")
+    student = auth.student_from_request(request)
+    if not student:
+        raise HTTPException(401, "Sessiya topilmadi. Qaytadan kiring.")
+    if item_locked(student, mock_id):
+        raise HTTPException(403, "Bu mock obuna talab qiladi. Obuna paneliga o'ting.")
     return safe
 
 
 @app.post("/api/mock/{mock_id}/submit")
-def submit_mock(mock_id: str, body: dict = Body(...)):
-    require_student(body.get("student_id", ""))
+def submit_mock(mock_id: str, request: Request, body: dict = Body(...)):
+    require_item(request, body.get("student_id", ""), mock_id)
     _, raw = content.get_mock(mock_id)
     if not raw:
         raise HTTPException(404, "Mock topilmadi.")
@@ -264,8 +316,8 @@ def get_result(result_id: str):
 
 
 @app.get("/api/progress/{student_id}")
-def get_progress(student_id: str):
-    student = require_student(student_id)
+def get_progress(student_id: str, request: Request):
+    student = auth.require_student(request, student_id)
     results = db.get_results(student_id)
     writing_bands = {}
     for r in results:
@@ -281,8 +333,8 @@ def get_progress(student_id: str):
 # ----------------------------- writing -----------------------------
 
 @app.post("/api/writing/feedback")
-async def writing_feedback(body: dict = Body(...)):
-    require_student(body.get("student_id", ""))
+async def writing_feedback(request: Request, body: dict = Body(...)):
+    require_paid(request, body.get("student_id", ""))
     text = (body.get("text") or "").strip()
     if len(text.split()) < 20:
         raise HTTPException(400, "Kamida 20 so'z yozing — shundan keyin tahlil qilamiz.")
@@ -332,7 +384,8 @@ async def writing_feedback(body: dict = Body(...)):
 # ----------------------------- speaking -----------------------------
 
 @app.post("/api/speaking/turn")
-async def speaking_turn(body: dict = Body(...)):
+async def speaking_turn(request: Request, body: dict = Body(...)):
+    require_paid(request, body.get("student_id", ""))
     part = int(body.get("part") or 1)
     topic = content.speaking_topic(body.get("topicId") or "") or {"title": "", "part": part}
     history = body.get("history") or []
@@ -355,8 +408,8 @@ async def speaking_turn(body: dict = Body(...)):
 
 
 @app.post("/api/speaking/finish")
-async def speaking_finish(body: dict = Body(...)):
-    require_student(body.get("student_id", ""))
+async def speaking_finish(request: Request, body: dict = Body(...)):
+    require_paid(request, body.get("student_id", ""))
     part = int(body.get("part") or 1)
     topic_id = body.get("topicId") or ""
     topic = content.speaking_topic(topic_id) or {"title": "Speaking mock", "part": part}
@@ -386,6 +439,12 @@ async def speaking_finish(body: dict = Body(...)):
 
 # ----------------------------- ai -----------------------------
 
+@app.get("/api/ai/status")
+def ai_status():
+    key = (os.environ.get("GEMINI_API_KEY") or os.environ.get("OPENAI_API_KEY") or "").strip()
+    return {"serverKey": bool(key)}
+
+
 @app.post("/api/ai/test")
 async def ai_test(body: dict = Body(...)):
     try:
@@ -396,24 +455,110 @@ async def ai_test(body: dict = Body(...)):
         return {"ok": False, "error": str(exc)}
 
 
+# ----------------------------- subscription -----------------------------
+
+@app.get("/api/subscription")
+def subscription(request: Request):
+    student = auth.student_from_request(request)
+    if not student:
+        raise HTTPException(401, "Sessiya topilmadi. Qaytadan kiring.")
+    return {
+        **db.public_settings(),
+        "access": auth.has_access(student),
+        "plan": student.get("plan", ""),
+        "expiresAt": student.get("expires_at"),
+    }
+
+
+@app.post("/api/subscription/claim")
+def subscription_claim(request: Request, body: dict = Body(...)):
+    student = auth.student_from_request(request)
+    if not student:
+        raise HTTPException(401, "Sessiya topilmadi. Qaytadan kiring.")
+    plans = {p["id"]: p for p in (db.get_setting("plans") or [])}
+    plan_id = (body.get("plan") or "").strip()
+    if plan_id not in plans:
+        raise HTTPException(400, "Tarif topilmadi.")
+    note = (body.get("note") or "").strip()[:300]
+    return db.add_payment(student["id"], plan_id, float(plans[plan_id].get("price") or 0), note)
+
+
+# ----------------------------- leaderboard -----------------------------
+
+@app.get("/api/leaderboard")
+def leaderboard(request: Request):
+    if not auth.student_from_request(request):
+        raise HTTPException(401, "Sessiya topilmadi. Qaytadan kiring.")
+    grouped: dict[str, list[dict]] = {}
+    for row in db.all_results():
+        grouped.setdefault(row["student_id"], []).append(row)
+    rows = [
+        {"name": s["name"], "xp": scoring.xp_from_results(grouped.get(s["id"], []))}
+        for s in db.list_students()
+    ]
+    rows.sort(key=lambda r: (-r["xp"], r["name"]))
+    return {"leaders": rows[:10], "gift": db.get_setting("gift")}
+
+
+# ----------------------------- games -----------------------------
+
+@app.get("/api/games/sentence")
+def games_sentence(request: Request, count: int = Query(6, ge=3, le=10)):
+    if not auth.student_from_request(request):
+        raise HTTPException(401, "Sessiya topilmadi. Qaytadan kiring.")
+    return {"items": library.game_sentences(count)}
+
+
+@app.get("/api/games/vocab")
+def games_vocab(request: Request, count: int = Query(6, ge=3, le=10)):
+    if not auth.student_from_request(request):
+        raise HTTPException(401, "Sessiya topilmadi. Qaytadan kiring.")
+    return {"items": library.game_words(count)}
+
+
+@app.post("/api/games/submit")
+def games_submit(request: Request, body: dict = Body(...)):
+    student = auth.student_from_request(request)
+    if not student:
+        raise HTTPException(401, "Sessiya topilmadi. Qaytadan kiring.")
+    game = (body.get("game") or "").strip()
+    if game not in ("sentence", "vocab"):
+        raise HTTPException(400, "O'yin topilmadi.")
+    answers = body.get("answers") or {}
+    if not isinstance(answers, dict) or not answers:
+        raise HTTPException(400, "Javoblar yuborilmadi.")
+    sense_ids = [int(str(k).partition(":")[0]) for k in answers if str(k).partition(":")[0].isdigit()]
+    senses = library.senses_by_ids(sense_ids)
+    review, correct = [], 0
+    for key, value in answers.items():
+        sense_id, _, index = str(key).partition(":")
+        if not sense_id.isdigit():
+            continue
+        sense = senses.get(int(sense_id))
+        if not sense:
+            continue
+        if game == "sentence":
+            examples = sense["examples"]
+            position = int(index) if index.isdigit() and int(index) < len(examples) else 0
+            expected = examples[position] if examples else ""
+        else:
+            expected = sense["definition"]
+        ok = scoring.norm_text(value) == scoring.norm_text(expected)
+        correct += 1 if ok else 0
+        review.append({"id": key, "word": sense["word"], "correct": ok, "answer": expected})
+    total = len(review)
+    if not total:
+        raise HTTPException(400, "Javoblar yuborilmadi.")
+    xp = 10 * correct
+    pct = round(correct / total * 100)
+    db.add_result(
+        student["id"], "game", f"game:{game}", "game", float(pct),
+        {"game": game, "correct": correct, "total": total, "pct": pct, "xp": xp, "review": review},
+    )
+    return {"correct": correct, "total": total, "pct": pct, "xp": xp, "review": review}
+
+
 # ----------------------------- static -----------------------------
-
-MUSIC_DIR = STATIC_DIR / "audio"
-MUSIC_EXTS = {".mp3", ".m4a", ".ogg", ".opus", ".wav", ".flac"}
-
-
-@app.get("/api/music")
-def music_tracks():
-    """Audio files dropped into static/audio/ become the background playlist."""
-    tracks = []
-    if MUSIC_DIR.is_dir():
-        for path in sorted(MUSIC_DIR.iterdir()):
-            if not path.is_file() or path.suffix.lower() not in MUSIC_EXTS:
-                continue
-            title = path.stem.replace("_", " ").replace("-", " ").strip() or path.name
-            tracks.append({"title": title, "url": f"/audio/{path.name}"})
-    return {"tracks": tracks}
-
 
 @app.get("/api/health")
 def health():

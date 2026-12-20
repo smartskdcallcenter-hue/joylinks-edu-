@@ -3,7 +3,7 @@ import { loadCatalog, invalidateProgress, loadProgress, store, nextLessonAfter }
 import { go } from "../router.js";
 import {
   esc, setPage, setActiveNav, ring, icons, toast, confirmDialog, createAudioBox,
-  hydrateIcons, setShellStats, formatDate,
+  hydrateIcons, setShellStats, formatDate, renderLocked,
 } from "../ui.js";
 
 function explainBlock(block) {
@@ -154,7 +154,18 @@ function reviewCard(item, index) {
 
 export async function Lesson({ id }) {
   const catalog = await loadCatalog();
-  const lesson = await api.get("/api/lesson/" + encodeURIComponent(id));
+  const app = document.getElementById("app");
+  let lesson;
+  try {
+    lesson = await api.get("/api/lesson/" + encodeURIComponent(id));
+  } catch (err) {
+    if (err.status === 403) {
+      setPage("Obuna talab qiladi", "");
+      renderLocked(app, err.message);
+      return;
+    }
+    throw err;
+  }
   const course = catalog.courses.find((c) => c.id === lesson.course);
   const next = nextLessonAfter(catalog, lesson.id);
   const isIelts = lesson.course === "ielts";
@@ -162,7 +173,6 @@ export async function Lesson({ id }) {
   setActiveNav(isIelts ? "ielts" : "sat");
   setPage(lesson.title, `${lesson.skillName} · ${lesson.questions.length} savol`);
 
-  const app = document.getElementById("app");
   const started = Date.now();
   let submitted = false;
 
@@ -310,6 +320,7 @@ export async function Lesson({ id }) {
         <div id="reviewList"></div>
         <div class="exam-actions">
           ${next ? `<button class="btn ${isIelts ? "teal" : "primary"}" data-go="/lesson/${esc(next.id)}">Keyingi dars ${icons.arrow}</button>` : ""}
+          <button class="btn ghost" data-go="/games">O'yin orqali mustahkamlash</button>
           <button class="btn ghost" data-retry>Qayta ishlash</button>
           <button class="btn ghost" data-go="/course/${esc(lesson.course)}">Kursga qaytish</button>
         </div>`;

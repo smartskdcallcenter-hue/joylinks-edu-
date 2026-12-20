@@ -230,6 +230,33 @@ def level_for(xp: int) -> dict:
     }
 
 
+def xp_from_results(results: list[dict]) -> int:
+    """Total XP: best attempt per lesson/mock/game plus one bonus per writing/speaking item."""
+    best: dict[tuple[str, str], dict] = {}
+    for r in results:
+        if r["kind"] not in ("lesson", "mock", "game"):
+            continue
+        key = (r["kind"], r["item_id"])
+        prev = best.get(key)
+        if prev is None or r["data"].get("pct", 0) > prev["data"].get("pct", 0):
+            best[key] = r
+
+    xp = 0
+    for (kind, _), r in best.items():
+        data = r["data"]
+        if kind == "lesson":
+            xp += 10 * data.get("correct", 0) + (25 if data.get("passed") else 0)
+        elif kind == "mock":
+            xp += 2 * data.get("correct", 0) + 120
+        else:
+            xp += int(data.get("xp", 0))
+
+    items = {(r["kind"], r["item_id"]) for r in results if r["kind"] in ("writing", "speaking")}
+    xp += 40 * sum(1 for kind, _ in items if kind == "writing")
+    xp += 30 * sum(1 for kind, _ in items if kind == "speaking")
+    return xp
+
+
 def build_progress(student_id: str, results: list[dict], catalog: dict, writing_bands: dict | None = None) -> dict:
     writing_bands = writing_bands or {}
 
@@ -255,7 +282,7 @@ def build_progress(student_id: str, results: list[dict], catalog: dict, writing_
         if prev is None or r["data"].get("pct", 0) > prev["data"].get("pct", 0):
             by_item[key] = r
 
-    xp = 0
+    xp = xp_from_results(results)
     lesson_best: dict[str, dict] = {}
     mock_best: dict[str, dict] = {}
     skill_acc: dict[str, dict] = defaultdict(lambda: {"correct": 0, "total": 0})
@@ -264,24 +291,14 @@ def build_progress(student_id: str, results: list[dict], catalog: dict, writing_
         if kind == "lesson":
             lesson_best[item_id] = {"pct": data.get("pct", 0), "passed": data.get("passed", False),
                                     "date": r["created_at"]}
-            xp += 10 * data.get("correct", 0) + (25 if data.get("passed") else 0)
         else:
             headline, score = mock_display(r)
             mock_best[item_id] = {"pct": data.get("pct", 0), "date": r["created_at"],
                                   "headline": headline, "score": score}
-            xp += 2 * data.get("correct", 0) + 120
         for sk, val in data.get("skills", {}).items():
             if isinstance(val, dict):
                 skill_acc[sk]["correct"] += val.get("correct", 0)
                 skill_acc[sk]["total"] += val.get("total", 0)
-
-    writing_items, speaking_items = set(), set()
-    for r in results:
-        if r["kind"] == "writing":
-            writing_items.add(r["item_id"])
-        elif r["kind"] == "speaking":
-            speaking_items.add(r["item_id"])
-    xp += 40 * len(writing_items) + 30 * len(speaking_items)
 
     ld = level_for(xp)
 
@@ -304,6 +321,8 @@ def build_progress(student_id: str, results: list[dict], catalog: dict, writing_
             xp_by_day[d] += 10 * r["data"].get("correct", 0)
         elif r["kind"] == "mock":
             xp_by_day[d] += 2 * r["data"].get("correct", 0)
+        elif r["kind"] == "game":
+            xp_by_day[d] += int(r["data"].get("xp", 0))
         else:
             xp_by_day[d] += 20
     week = []
