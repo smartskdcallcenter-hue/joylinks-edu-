@@ -101,3 +101,29 @@ data/edu.db     o'quvchilar va natijalar bazasi (avtomatik yaratiladi)
   (keyingi ishga tushirishda yangi baza yaratiladi).
 - Javoblar topshirilgunga qadar API orqali yashiriladi (`answer`, `accepted`, `explain`,
   writing `model` maydonlari berilmaydi).
+
+## Vercel'da ishga tushirish (bulut)
+
+Serverless muhitda disk vaqtinchalik, uzoq ishlovchi jarayon esa umuman bo'lmaydi.
+Shuning uchun bulut rejimida:
+
+- ma'lumotlar Postgres'da (Neon) saqlanadi — `DATABASE_URL` o'rnatilsa Postgres,
+  o'rnatilmasa lokal SQLite ishlaydi;
+- bot webhook orqali ishlaydi (`POST /api/telegram/webhook`), polling bot kerak emas;
+- sayt kirish kodi bilan yopiladi (`ACCESS_CODE`), xato urinishlar 5 tadan keyin
+  10 daqiqaga bloklanadi.
+
+Tartib:
+
+1. Reponi Vercel'ga import qiling (Framework Preset: FastAPI).
+2. Environment Variables qo'shing: `DATABASE_URL`, `ACCESS_CODE`, `ADMIN_SETUP_SECRET`,
+   `TELEGRAM_BOT_TOKEN`, `TELEGRAM_WEBHOOK_SECRET`, `WEBAPP_URL`.
+3. Deploy qiling, so'ng `WEBAPP_URL` ga Vercel manzilini yozib qayta deploy qiling.
+4. Lokal ma'lumotlarni ko'chiring: `python tools/migrate_to_postgres.py`
+   (skript SQLite fayllarini faqat o'qiydi va takror ishga tushirish xavfsiz).
+5. Polling botni to'xtatib, webhook o'rnating:
+   `WEBAPP_URL=https://... python tools/set_webhook.py`.
+
+Admin paroli bazada saqlangan. Agar u yo'qolsa, birinchi sozlashni faqat shu sarlavha bilan
+yuborish mumkin: `x-admin-setup-secret: <ADMIN_SETUP_SECRET>`.
+

@@ -1,3 +1,14 @@
+[project]
+name = "joylinks-edu"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "httpx>=0.27",
+    "psycopg[binary]>=3.1",
+]
+
 # Vercel builds the whole FastAPI app into one function from this entrypoint.
 [tool.vercel]
 entrypoint = "backend.main:app"
